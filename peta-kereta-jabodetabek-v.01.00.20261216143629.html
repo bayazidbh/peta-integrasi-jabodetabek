@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Peta Integrasi MRT East-West &amp; KRL</title>
+<meta name="claude:search" content="Peta skematik interaktif integrasi rencana MRT Jakarta Lintas Timur-Barat (Balaraja–Cikarang, 48 stasiun, fase 1 dan 2) dengan KRL Commuter Line Lin Cikarang, Rangkasbitung, dan Tangerang. Bisa digeser, dizoom, dan layer dinyalakan atau dimatikan. Mirip peta jaringan kereta Jabodetabek.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f6f3;--fg:#1b1b1b;--mut:#666;--card:#fff;--bd:#d6d6cf;--dot:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--fg:#ececec;--mut:#9a9a9a;--card:#1f2226;--bd:#33373d;--dot:#15171a}}
+:root[data-theme="dark"]{--bg:#15171a;--fg:#ececec;--mut:#9a9a9a;--card:#1f2226;--bd:#33373d;--dot:#15171a}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:13px/1.4 system-ui,sans-serif;display:flex;flex-direction:column}
+header{padding:8px 10px 4px}
+h1{font-size:15px;margin:0}
+.sub{color:var(--mut);font-size:11px}
+#tg{display:flex;flex-wrap:wrap;gap:5px;padding:4px 10px 6px}
+#tg label{display:flex;align-items:center;gap:4px;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:3px 8px;font-size:11px;white-space:nowrap}
+#tg i{width:14px;height:4px;border-radius:2px;display:inline-block}
+#wrap{flex:1;min-height:0;position:relative;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+text{fill:var(--fg);pointer-events:none}
+#zb{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:4px}
+#zb button{width:34px;height:34px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font-size:18px}
+#info{padding:6px 10px;min-height:34px;font-size:12px}
+details{padding:0 10px 8px;font-size:12px}
+summary{font-weight:600;padding:4px 0}
+details ul{margin:4px 0;padding-left:16px}
+.n{color:var(--mut);font-size:11px}
+</style></head><body>
+<header><h1>Integrasi MRT Timur–Barat &amp; KRL Jabodetabek</h1>
+<div class="sub">Peta skematik (posisi stasiun perkiraan, bukan skala resmi) · data per 16 Des 2026</div></header>
+<div id="tg"></div>
+<div id="wrap"><svg id="m" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="zb"><button id="zi" aria-label="Perbesar">+</button><button id="zo" aria-label="Perkecil">−</button><button id="zr" aria-label="Reset">⟲</button></div></div>
+<div id="info">Ketuk stasiun untuk detail. Geser dan cubit untuk zoom; nama stasiun muncul saat diperbesar.</div>
+<details><summary>Ringkasan rencana MRT East-West</summary><ul>
+<li>Total ±84 km, 48 stasiun, 3 depo, Balaraja–Cikarang; Proyek Strategis Nasional.</li>
+<li><b>Fase 1 Tahap 1</b>: Tomang–Medan Satria, 24,5 km, 21 stasiun, plus ±5,9 km ke Depo Rorotan. Konstruksi ditargetkan mulai kuartal III/IV 2027; lelang internasional ditargetkan selesai pertengahan hingga akhir 2027.</li>
+<li><b>Fase 1 Tahap 2</b>: Tomang–Kembangan, ±9–10 km, 6 stasiun; menyusul setelah Tahap 1.</li>
+<li><b>Fase 2 Barat</b>: Kembangan–Balaraja, ±30 km, 14 stasiun, depo di Balaraja. Studi kelayakan masih berjalan, anggaran belum disepakati (Agu 2026).</li>
+<li><b>Fase 2 Timur</b>: Medan Satria–Cikarang, ±20,4 km, 7 stasiun.</li>
+<li>Target operasi yang dilaporkan: Fase 1 (DKI) 2031, Fase 2 (Banten &amp; Jawa Barat) 2033; potensi 284.000 penumpang/hari. Target ini bisa bergeser karena konstruksi baru mulai 2027.</li>
+<li>Trase di Senen sedang dikaji agar bergeser mendekati Stasiun Pasar Senen dan Terminal Senen.</li></ul>
+<div class="n">Sumber: MRT Jakarta via ANTARA, Kompas, Detik, Bisnis, CNBC Indonesia, IDX Channel, Katadata (Feb–Des 2026); daftar stasiun KRL dari KAI Commuter/Wikipedia. Geometri jalur adalah perkiraan untuk ilustrasi, bukan trase final.</div></details>
+<script>
+const S=1800,X=o=>(o-106.2)*S+30,Y=a=>(a-6.05)*S+10;
+const pr=s=>s.split(';').map(t=>{const[a,b,c]=t.split(',');return{n:a,x:X(+c),y:Y(+b)}});
+const M=pr("Balaraja,6.2,106.45;Cibadak,6.2035,106.469;Pasir Gadung,6.207,106.488;Otonom,6.2105,106.506;Bunder,6.214,106.525;Kadu,6.2175,106.544;Bencongan,6.221,106.563;Danau Ranau,6.2245,106.581;Kelapa Dua,6.228,106.6;Kebon Nanas,6.222,106.622;Panunggangan,6.205,106.64;Kunciran,6.195,106.662;Hasyim Asy’ari,6.19,106.69;Karang Tengah,6.19,106.715;Kembangan,6.19,106.738;Batu Mulia,6.188,106.752;Teknologi,6.187,106.768;Kebon Jeruk,6.186,106.781;Tanjung Duren,6.178,106.788;Arjuna Selatan,6.175,106.793;Tomang,6.172,106.798;Grogol,6.17,106.804;Roxy,6.17,106.809;Petojo,6.175,106.8135;Cideng,6.185,106.812;Thamrin,6.193,106.8225;Kebon Sirih,6.186,106.83;Kwitang,6.181,106.837;Senen,6.176,106.844;Galur,6.174,106.852;Cempaka Baru,6.17,106.859;Sumur Batu,6.167,106.867;Pakulonan Barat,6.17,106.877;Pakulonan Timur,6.176,106.886;Perintis,6.185,106.898;Pulogadung,6.187,106.91;Penggilingan,6.183,106.93;Cakung Barat,6.176,106.945;Pulo Gebang,6.17,106.953;Ujung Menteng,6.175,106.965;Medan Satria,6.201,106.985;Kaliabang,6.198,106.997;Harapan Baru,6.19,107.01;Karang Satria,6.178,107.03;Sumber Jaya,6.2,107.055;Wanajaya,6.225,107.078;Cibitung,6.263,107.1;Cikarang,6.258,107.15");
+const seg=[["w","Fase 2 Barat","#c2307a",0,14,1],["s2","Fase 1 Tahap 2","#f08a1c",14,20,1],["s1","Fase 1 Tahap 1","#d6293e",20,40,0],["e","Fase 2 Timur","#7b4bd1",40,47,1]];
+const K={cik:["KRL Lin Cikarang","#2a6fdb",pr("Cikarang,6.256,107.15;Metland Telagamurni,6.261,107.125;Cibitung,6.264,107.099;Tambun,6.26,107.06;Bekasi Timur,6.248,107.015;Bekasi,6.236,106.999;Kranji,6.225,106.978;Cakung,6.218,106.95;Klender Baru,6.215,106.93;Buaran,6.213,106.92;Klender,6.213,106.9;Jatinegara,6.215,106.87")],
+cl:["","#2a6fdb",pr("Jatinegara,6.215,106.87;Matraman,6.208,106.86;Manggarai,6.21,106.85;Sudirman,6.202,106.823;Karet,6.2,106.816;Tanah Abang,6.1855,106.8115;Duri,6.15,106.8;Angke,6.145,106.812;Kampung Bandan,6.135,106.828;Rajawali,6.142,106.835;Kemayoran,6.158,106.846;Pasar Senen,6.1745,106.844;Gang Sentiong,6.18,106.853;Kramat,6.191,106.86;Pondok Jati,6.198,106.864;Jatinegara,6.215,106.87")],
+rk:["KRL Lin Rangkasbitung","#2e9e4f",pr("Tanah Abang,6.1855,106.8115;Palmerah,6.208,106.797;Kebayoran,6.237,106.783;Pondok Ranji,6.276,106.745;Jurangmangu,6.283,106.716;Sudimara,6.294,106.71;Rawa Buntu,6.315,106.695;Serpong,6.32,106.665;Cisauk,6.326,106.635;Cicayur,6.331,106.619;Jatake,6.336,106.598;Parung Panjang,6.342,106.57;Cilejit,6.345,106.545;Daru,6.341,106.505;Tenjo,6.34,106.47;Tigaraksa,6.337,106.44;Cikoya,6.34,106.41;Maja,6.345,106.33;Citeras,6.35,106.29;Rangkasbitung,6.356,106.253")],
+tg:["KRL Lin Tangerang","#8b5a2b",pr("Duri,6.15,106.8;Grogol,6.162,106.79;Pesing,6.159,106.77;Taman Kota,6.158,106.743;Bojong Indah,6.154,106.73;Rawa Buaya,6.152,106.717;Kalideres,6.153,106.703;Poris,6.159,106.69;Batu Ceper,6.164,106.67;Tanah Tinggi,6.172,106.65;Tangerang,6.179,106.633")]};
+const IC={"Cideng":"Transfer ke KRL Lin Rangkasbitung dan Lin Lingkar Cikarang di Stasiun Tanah Abang","Thamrin":"Transfer ke MRT Utara–Selatan (Stasiun Thamrin)","Senen":"Transfer ke KRL Lingkar Cikarang dan KA jarak jauh di Stasiun Pasar Senen; trase dikaji bergeser mendekat","Pakulonan Timur":"Dekat Stasiun Pulomas (LRT Jakarta)","Cikarang":"Terminus timur; sambung ke KRL Lin Cikarang","Balaraja":"Terminus barat; depo MRT","Tomang":"Ujung Tahap 1, sambungan ke Tahap 2","Medan Satria":"Ujung Tahap 1; dekat Kota Harapan Indah","Ujung Menteng":"Akses ke Depo Rorotan","Kelapa Dua":"Dekat Lippo Village"};
+const ns="http://www.w3.org/2000/svg",svg=document.getElementById('m');
+const el=(t,a,p)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
+const pts=a=>a.map(p=>p.x+','+p.y).join(' ');
+const layers={},tg=document.getElementById('tg'),LB=el('g',{id:'lb'}),IL=el('g',{id:'il'});
+const hitL=[];let sel=document.getElementById('info');
+function layer(id,name,color){const g=el('g',{},svg);layers[id]=g;svg.insertBefore(g,LB);const l=document.createElement('label');l.innerHTML='<input type="checkbox" checked><i style="background:'+color+'"></i>'+name;l.firstChild.onchange=e=>{g.style.display=e.target.checked?'':'none';apply()};tg.appendChild(l);return g}
+function stn(g,p,r,col,desc,mrt,idx){const c=el('circle',{cx:p.x,cy:p.y,r:r,fill:'var(--dot)',stroke:col,'stroke-width':1.6},g);
+el('circle',{cx:p.x,cy:p.y,r:7,fill:'transparent','data-d':p.n+' — '+desc},g);
+const t=el('text',{transform:'translate('+p.x+','+p.y+') rotate('+(mrt?-38:38)+')',dx:'0.5em',dy:mrt?'-0.2em':'0.9em','data-i':1},g);t.textContent=p.n}
+const kl={};for(const k in K)if(k!=='cl')kl[k]=layer(k,K[k][0],K[k][1]);
+kl.cik.insertAdjacentHTML('afterbegin','');
+for(const k of['rk','tg','cik']){const g=kl[k],c=K[k][1];el('polyline',{points:pts(K[k][2]),fill:'none',stroke:c,'stroke-width':3.2,'stroke-linejoin':'round'},g);
+if(k==='cik')el('polyline',{points:pts(K.cl[2]),fill:'none',stroke:c,'stroke-width':3.2,'stroke-linejoin':'round'},g);
+const L=K[k][2].concat(k==='cik'?K.cl[2].slice(1,-1):[]);const seen={};
+L.forEach(p=>{if(seen[p.n])return;seen[p.n]=1;stn(g,p,2.2,c,K[k][0]+(IC[p.n]?'':''),0)})}
+seg.forEach(([id,name,col,a,b,dash])=>{const g=layer(id,name,col);const s=M.slice(a,b+1);
+el('polyline',{points:pts(s),fill:'none',stroke:col,'stroke-width':4.2,'stroke-linejoin':'round','stroke-dasharray':dash?'9 5':'none'},g);
+if(id==='s1'){const u=M[39];el('polyline',{points:u.x+','+u.y+' '+X(106.96)+','+Y(6.14),fill:'none',stroke:col,'stroke-width':2.4,'stroke-dasharray':'3 3'},g);
+el('rect',{x:X(106.96)-4,y:Y(6.14)-4,width:8,height:8,fill:col},g);el('text',{x:X(106.96)+7,y:Y(6.14)+2,'font-size':8,'data-s':1},g).textContent='Depo Rorotan'}
+s.forEach((p,i)=>{if((id!=='s1'&&(i===0&&a>0))||(id==='s1'&&i===0))return;stn(g,p,3.2,col,name+(IC[p.n]?' · '+IC[p.n]:''),1)})});
+[["Cideng",6.185,106.812],["Thamrin",6.193,106.8225],["Senen",6.176,106.844],["Pakulonan Timur",6.176,106.886],["Cikarang",6.258,106.15+1]].forEach(()=>{});
+['Cideng','Thamrin','Senen','Pakulonan Timur','Cikarang'].forEach(n=>{const p=M.find(q=>q.n===n);el('circle',{cx:p.x,cy:p.y,r:6.5,fill:'none',stroke:'var(--fg)','stroke-width':1.6},IL)});
+svg.appendChild(IL);svg.appendChild(LB);
+// pindahkan teks stasiun ke layer label agar bisa disembunyikan saat zoom jauh
+const lbs=[...svg.querySelectorAll('text[data-i]')];
+let vb={x:0,y:0,w:1760,h:640},r;
+function fit(){r=svg.getBoundingClientRect();vb.w=1760;vb.h=vb.w*r.height/r.width;vb.x=0;vb.y=320-vb.h/2;apply()}
+function apply(){r=svg.getBoundingClientRect();svg.setAttribute('viewBox',vb.x+' '+vb.y+' '+vb.w+' '+vb.h);const ppu=r.width/vb.w;
+const show=ppu>0.8;lbs.forEach(t=>{const vis=t.parentNode.style.display!=='none';t.style.display=show?'':'none';t.setAttribute('font-size',10/ppu)});
+svg.querySelectorAll('text[data-s]').forEach(t=>t.setAttribute('font-size',10/ppu))}
+function zoom(f,cx,cy){r=svg.getBoundingClientRect();const ux=vb.x+(cx-r.left)*vb.w/r.width,uy=vb.y+(cy-r.top)*vb.h/r.height;let w=Math.min(2200,Math.max(140,vb.w*f));f=w/vb.w;vb.w=w;vb.h*=f;vb.x=ux-(cx-r.left)*vb.w/r.width;vb.y=uy-(cy-r.top)*vb.h/r.height;apply()}
+const P={};let moved=0,pd=0;
+svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);P[e.pointerId]=[e.clientX,e.clientY];moved=0;pd=0});
+svg.addEventListener('pointermove',e=>{if(!P[e.pointerId])return;const ids=Object.keys(P);const o=P[e.pointerId];
+if(ids.length===1){const dx=e.clientX-o[0],dy=e.clientY-o[1];moved+=Math.abs(dx)+Math.abs(dy);vb.x-=dx*vb.w/r.width;vb.y-=dy*vb.h/r.height;P[e.pointerId]=[e.clientX,e.clientY];apply()}
+else{const q=P[ids.find(i=>i!=e.pointerId)];const d0=Math.hypot(o[0]-q[0],o[1]-q[1]);P[e.pointerId]=[e.clientX,e.clientY];const d1=Math.hypot(e.clientX-q[0],e.clientY-q[1]);moved+=99;if(d1>0)zoom(d0/d1,(e.clientX+q[0])/2,(e.clientY+q[1])/2)}});
+const up=e=>{const was=P[e.pointerId];delete P[e.pointerId];if(was&&moved<8&&e.type==='pointerup'){const t=document.elementsFromPoint(e.clientX,e.clientY).find(n=>n.dataset&&n.dataset.d);document.getElementById('info').textContent=t?t.dataset.d:''}};
+svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+svg.addEventListener('wheel',e=>{e.preventDefault();zoom(e.deltaY>0?1.15:0.87,e.clientX,e.clientY)},{passive:false});
+const mid=()=>{r=svg.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
+document.getElementById('zi').onclick=()=>zoom(0.6,...mid());document.getElementById('zo').onclick=()=>zoom(1.6,...mid());document.getElementById('zr').onclick=fit;
+addEventListener('resize',fit);fit();
+</script></body></html>
