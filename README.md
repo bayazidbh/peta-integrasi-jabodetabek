@@ -59,6 +59,7 @@ sebelah search bar dan akan membuka panel samping.
 | Geser dan zoom | Drag untuk geser; pinch, scroll, double tap, atau tombol + dan − untuk zoom |
 | Balik ke tampilan awal | Tap tombol di bawah − |
 | Refresh di HP | Geser peta sampai ujung utara, tarik ke bawah, lalu lepas |
+| Munculkan lagi address bar di Android | Zoom out lagi saat peta sudah paling jauh, atau tap tombol di bawah − |
 | Simpan untuk offline | **Layer** > **Simpan untuk offline** |
 
 Shortcut keyboard: `/` untuk search, `+` dan `-` untuk zoom, `0` untuk reset, tombol panah untuk geser, `Esc` untuk menutup,
