@@ -217,6 +217,18 @@ body[data-left=trip] #chip,body[data-left=jalur] #chip,body[data-left=trip] #sea
 /* a highlighted route dims the rest of the network */
 #dim{fill:#fff;opacity:0;pointer-events:none}[data-bg=sat] #dim{fill:#0a1218}
 .hl #dim{opacity:.42}.hl #net{opacity:.16}
+/* phones: the open panel is in the page flow, so scrolling it scrolls the document */
+html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
+.doc #m{position:fixed;inset:0}
+.doc #station.open,.doc #trip.open,.doc #jalur.open{position:relative;bottom:auto;height:auto;min-height:100lvh;padding-bottom:calc(var(--tb) + var(--sb));transition:none;animation:rise .22s cubic-bezier(.2,.8,.2,1)}
+.doc #station.open{margin-top:calc(48svh - var(--tb) - var(--sb))}.doc #jalur.half.open{margin-top:calc(38svh - var(--tb) - var(--sb))}.doc #trip.over{margin-top:calc(72px + var(--st))}
+.doc #station .bd,.doc #trip .bd,.doc #jalur .bd{overflow:visible}
+.doc #station .hd,.doc #trip .ph,.doc #jalur .ph{position:sticky;top:0;z-index:6;background:var(--surface)}
+.doc #lq{position:sticky;top:0;z-index:6;margin:0;padding:calc(10px + var(--st)) 10px 0;background:var(--surface)}
+.doc #cats{position:sticky;top:calc(58px + var(--st));z-index:6;margin:0;padding:6px 10px 0;background:var(--surface)}
+@keyframes rise{from{transform:translateY(48px);opacity:.4}}
+@media (prefers-reduced-motion: reduce){.panel{animation:none!important}}
+.doc .half .ph,.doc .over .ph,.doc #station .hd{padding-top:6px}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -571,7 +583,7 @@ const wide=()=>matchMedia('(min-width:900px),(min-width:760px) and (orientation:
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 // screen insets covered by the interface, in pixels
 // height covered by a bottom sheet on phones
-const sheetH=()=>wide()||!(LEFT==='station'||(LEFT==='jalur'&&LV))?0:(LEFT==='jalur'&&!$('jalur').classList.contains('full')?innerHeight*.62:$(LEFT).offsetHeight)+$('nav').offsetHeight;
+const sheetH=()=>wide()||!(LEFT==='station'||(LEFT==='jalur'&&LV))?0:innerHeight*(LEFT==='station'?.52:.62)+$('nav').offsetHeight;
 function insets(){const w=wide(),s=sheetH(),chip=!$('chip').hidden;return{l:w&&LEFT?$(LEFT).offsetWidth+24:0,r:0,t:w?(LEFT?16:chip?132:72):s&&LEFT==='jalur'?16:chip?126:64,b:s||$('dock').offsetHeight+(w?0:$('nav').offsetHeight)+8}}
 let anim=0;
 function animate(to,ms=260){cancelAnimationFrame(anim);if(calm.matches||!ms){vb={...to};apply();return}
@@ -619,12 +631,15 @@ const badge=(k,s='')=>`<i class="bg ${s}${!RAILS[k]||['LM','LW','LJ','PG'].inclu
 // ===== Panels =====
 // LEFT is the main panel (station, trip or jalur), POP a popover (layers or presets). Phones show one of them at a time.
 let LEFT='',POP='',opener=null,pushed=false,skipPop=0,RET=false;
+// On phones the main panels are part of the page and the document itself scrolls, because browsers only hide their toolbars for that.
+const docMode=()=>document.documentElement.classList.toggle('doc',!wide());docMode();addEventListener('resize',docMode);try{history.scrollRestoration='manual'}catch(e){}
+const toTop=id=>{$(id).querySelector('.bd').scrollTop=0;if(!wide()&&isL(id))scrollTo(0,0)};
 const isL=id=>id!=='layers'&&id!=='presets';
 const push=()=>{if(!wide()&&!pushed){try{history.pushState({p:1},'');pushed=true}catch(e){}}};
 function drop(id){$(id).classList.remove('open','full');$(id).style.height='';if(id==='station'){SEL=null;sqUI('')}if(isL(id))LEFT='';else POP=''}
 function openPanel(id){const w=wide(),L=isL(id);if(!L&&POP===id){closePanel(id);return}
  if(L){if(LEFT&&LEFT!==id)drop(LEFT);if(!w&&POP)drop(POP);if(id!=='station')RET=false}else{if(POP)drop(POP);if(!w&&LEFT){drop(LEFT);updHL()}opener=document.activeElement}
- $(id).classList.remove('full');$(id).classList.add('open');if(L)LEFT=id;else POP=id;$(id).querySelector('.bd').scrollTop=0;panelState();$(id).focus({preventScroll:true});push()}
+ $(id).classList.remove('full');$(id).classList.add('open');if(L)LEFT=id;else POP=id;toTop(id);panelState();$(id).focus({preventScroll:true});push()}
 function closePanel(id=POP||LEFT,pop){if(!id||(isL(id)?LEFT:POP)!==id)return;const L=isL(id);drop(id);if(L)updHL(id==='trip');else if(opener)opener.focus({preventScroll:true});
  const back=id==='station'&&RET&&pop;RET=false;panelState();apply();if(back){navTo('jalur');return}
  if(pushed&&!LEFT&&!POP){pushed=false;if(!pop){skipPop++;history.back()}}}
@@ -642,12 +657,11 @@ document.querySelectorAll('.lt').forEach(d=>d.innerHTML=`<div class="seg">${[['s
 $('scrim').onclick=()=>exitTrip();
 document.addEventListener('click',e=>{const b=e.target.closest('[data-nav]');if(b)navTo(b.dataset.nav)});
 document.querySelectorAll('[data-close]').forEach(b=>{b.innerHTML=icon('close');b.onclick=()=>closePanel(b.closest('.panel').id)});
-// drag a bottom sheet by its header: up = full height, down = close
-document.querySelectorAll('.panel').forEach(p=>{let y0=null,h0=0,dy=0;for(const h of p.querySelectorAll('.grab,.hd,.ph')){
- h.addEventListener('pointerdown',e=>{if(wide()||e.target.closest('button')||(h.classList.contains('ph')&&!p.classList.contains('half')&&!p.classList.contains('over')))return;y0=e.clientY;h0=p.offsetHeight;dy=0;h.setPointerCapture(e.pointerId);p.classList.add('dragging')});
- h.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;if(isL(p.id)&&p.id!=='trip'&&dy<0){p.style.height=Math.min(innerHeight-130,h0-dy)+'px'}else p.style.transform=`translateY(${Math.max(0,dy)}px)`});
- const end=()=>{if(y0===null)return;y0=null;p.classList.remove('dragging');p.style.height=p.style.transform='';const S=isL(p.id)&&p.id!=='trip',full=p.classList.contains('full');
-  if(dy>70&&!(S&&full)){if(p.id==='trip')exitTrip();else closePanel(p.id)}else if(S&&full&&dy>70){if(dy>innerHeight*.45)closePanel(p.id);else p.classList.remove('full')}else if(S&&(dy<-50||(Math.abs(dy)<5&&!full&&h.className==='grab')))p.classList.add('full')};
+// drag a sheet by its header: up scrolls it over the map, down from its top closes it
+document.querySelectorAll('.panel').forEach(p=>{let y0=null,s0=0,dy=0;const L=isL(p.id);for(const h of p.querySelectorAll('.grab,.hd,.ph')){
+ h.addEventListener('pointerdown',e=>{if(wide()||e.target.closest('button')||(h.classList.contains('ph')&&!p.classList.contains('half')&&!p.classList.contains('over')))return;y0=e.clientY;s0=L?scrollY:0;dy=0;h.setPointerCapture(e.pointerId);p.classList.add('dragging')});
+ h.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;if(L)scrollTo(0,Math.max(0,s0-dy));p.style.transform=dy>s0?`translateY(${dy-s0}px)`:''});
+ const end=()=>{if(y0===null)return;y0=null;p.classList.remove('dragging');p.style.transform='';if(dy-s0>70){if(p.id==='trip')exitTrip();else closePanel(p.id)}else if(L&&!s0&&Math.abs(dy)<5&&h.className==='grab')scrollTo({top:p.offsetTop,behavior:calm.matches?'auto':'smooth'})};
  h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)}});
 // ===== Dock =====
 $('zoom').innerHTML=[['zi','plus','Zoom in'],['zo','minus','Zoom out'],['zr','home','Kembali ke Jabodetabek']].map(([i,n,t])=>`<button id="${i}" aria-label="${t}" title="${t}">${icon(n)}</button>`).join('');
@@ -690,7 +704,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.01.20261229152608. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229164009. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
@@ -864,7 +878,7 @@ $('by').onclick=e=>{const b=e.target.closest('button');if(!b||(b.dataset.a==='1'
 // one line that states the chosen time on every later step
 const timeLine=(x='',w)=>`<p class="tg${w?' warn':''}">${icon(w?'warn':'clock')}<span>${ARR?`Sampai sebelum ${hm(AT)}`:`Berangkat mulai ${hm(now())}`}, ${DAYS[TD].toLowerCase()}${x}</span><button class="txt" data-do="time">Ubah</button></p>`;
 $('md').onchange=e=>{MODE=e.target.value;WANT=5;renderTrip()};
-function go(o){STK.push({step:TP.step,legs:TP.legs,pend:TP.pend});Object.assign(TP,o);allDir=false;openG=-1;$('tout').parentNode.scrollTop=0;updHL(1);renderTrip()}
+function go(o){STK.push({step:TP.step,legs:TP.legs,pend:TP.pend});Object.assign(TP,o);allDir=false;openG=-1;toTop('trip');updHL(1);renderTrip()}
 function backTrip(){const o=STK.pop();if(!o)return false;if(o.step==='station'){TP.legs=[];TP.pend=null;TP.step='form';record();openStation(o.c,false,o.n);updHL();return true}Object.assign(TP,o);allDir=false;openG=-1;updHL(1);renderTrip();return true}
 function tripTitle(){const L=TP.legs;return sn(L[0].a)+' ke '+sn(last(L).b)}
 function renderTrip(){tick();const s=TP.step,H=$('trip').querySelector('.ph');$('tform').hidden=s!=='form';$('ttime').hidden=!(s==='form'||(s==='conn'&&!TP.legs.length));$('md').hidden=s!=='form';$('by').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.a==='1')===ARR));
@@ -876,7 +890,7 @@ function renderTrip(){tick();const s=TP.step,H=$('trip').querySelector('.ph');$(
 let HST=[],HI=-1,OVER=false;
 const snap=()=>({TP:{...TP},STK:[...STK],MODE,live,TD,TM,ARR,AT}),snapKey=h=>JSON.stringify([h.TP.from&&h.TP.from.n,h.TP.to&&h.TP.to.n,h.TP.step,h.TP.legs.map(l=>[l.p,l.s,l.i,l.j]),h.TP.pend&&[h.TP.pend.p,h.TP.pend.s,h.TP.pend.i],h.MODE,h.live?0:[h.TD,h.TM],h.ARR&&h.AT]);
 function record(){const h=snap();if(HI>=0&&snapKey(HST[HI])===snapKey(h)){HST[HI]=h;return}HST=HST.slice(0,HI+1);HST.push(h);if(HST.length>60)HST.shift();HI=HST.length-1}
-function undo(d){if(!HST[HI+d])return;HI+=d;const h=HST[HI];TP={...h.TP};STK=[...h.STK];({MODE,live,TD,TM,ARR,AT}=h);$('md').value=MODE;allDir=false;openG=-1;WANT=5;syncForm();$('tout').parentNode.scrollTop=0;updHL(1);renderTrip()}
+function undo(d){if(!HST[HI+d])return;HI+=d;const h=HST[HI];TP={...h.TP};STK=[...h.STK];({MODE,live,TD,TM,ARR,AT}=h);$('md').value=MODE;allDir=false;openG=-1;WANT=5;syncForm();toTop('trip');updHL(1);renderTrip()}
 // leaving the overlay drops an unfinished route; a finished one stays on the map
 function exitTrip(){if(TP.step!=='sum'){TP.legs=[];TP.pend=null;TP.step='form';STK=[];record()}closePanel('trip')}
 const bdg=(J,s)=>J.map(l=>badge(code(l.p),s)).join(icon('next'));
@@ -945,14 +959,14 @@ const info=k=>RAILS[k]?[RAILS[k][2],RAILS[k][3]]:[LN[k].nm.split(': ')[1].replac
 let CAT='all',LV=null,REC=[];try{REC=(JSON.parse(localStorage.getItem('jalur'))||[]).filter(k=>RAILS[k]||LN[k])}catch(e){}
 $('lq').innerHTML=`<div class="field">${icon('search')}<input id="lqi" type="search" autocomplete="off" spellcheck="false" placeholder="Cari jalur" aria-label="Cari jalur"></div>`;
 $('cats').innerHTML=CATN.map(([k,t])=>`<button data-k="${k}">${t}</button>`).join('');
-$('cats').onclick=e=>{const b=e.target.closest('button');if(b){CAT=b.dataset.k;$('jout').parentNode.scrollTop=0;renderLines()}};$('lqi').oninput=()=>renderLines();
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b){CAT=b.dataset.k;toTop('jalur');renderLines()}};$('lqi').oninput=()=>renderLines();
 const lrow=k=>{const[a,b]=info(k);return `<button class="lr" data-line="${k}">${badge(k)}<span><b>${esc(a)}</b><small>${esc(b)}</small></span></button>`};
 function renderLines(){tick();const J=$('jalur'),d=!!LV;J.classList.toggle('half',d);$('lq').hidden=$('cats').hidden=d;J.querySelector('.ph').hidden=!d;if(d){renderLine();return}
  $('cats').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===CAT));const q=nk($('lqi').value),ok=(k,o)=>(CAT==='all'||catOf(k)===CAT)&&(!q||nk(info(k).join('')+nameOf(k)+o).includes(q)||nk(label(k))===q);
  const R=q?[]:REC.filter(k=>ok(k,''));$('jwhen').hidden=true;
  $('jout').innerHTML='<div class="ll">'+((R.length?'<h3>Terakhir dibuka</h3>'+R.map(lrow).join(''):'')+OPS.map(([o,L])=>{const A=L.filter(k=>ok(k,o));return A.length?`<h3>${o}</h3>`+A.map(lrow).join(''):''}).join('')||empty('Tidak ada jalur dengan nama itu.'))+'</div>'}
-function openLine(k){LV={k,dest:null,run:null,all:false};REC=[k,...REC.filter(x=>x!==k)].slice(0,3);try{localStorage.setItem('jalur',JSON.stringify(REC))}catch(e){}$('jout').parentNode.scrollTop=0;renderLines();updHL(1)}
-function backLine(){if(!LV)return false;LV=null;$('jout').parentNode.scrollTop=0;renderLines();updHL();return true}
+function openLine(k){LV={k,dest:null,run:null,all:false};REC=[k,...REC.filter(x=>x!==k)].slice(0,3);try{localStorage.setItem('jalur',JSON.stringify(REC))}catch(e){}toTop('jalur');renderLines();updHL(1)}
+function backLine(){if(!LV)return false;LV=null;toTop('jalur');renderLines();updHL();return true}
 function renderLine(){const k=LV.k,[a,b]=info(k),G=new Map(),T=now(),pm=RAILS[k]?'':'±';let n=0,f=1e9,z=0;
  runs().forEach(v=>{if(code(v.p)!==k)return;const d=v.D+via(v.p,0),Q=PT[v.p];if(!G.has(d))G.set(d,{d,L:[]});v.S.forEach((s,x)=>{n++;const t=s+Q[3][0];f=Math.min(f,t);z=Math.max(z,t);G.get(d).L.push({p:v.p,s,t,i:0,no:v.N[x],h:v.H[x],D:v.D})})});
  const D=[...G.values()].sort((x,y)=>y.L.length-x.L.length);$('jwhen').hidden=false;
