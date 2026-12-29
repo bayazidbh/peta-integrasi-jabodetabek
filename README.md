@@ -43,7 +43,7 @@ bus times, marked ±, are estimated from service intervals. Check the operator's
 Timetables
 
 - KRL and airport train: [RiHuuang/JadwalKereta](https://github.com/RiHuuang/JadwalKereta) (GAPEKA 2026)
-- MRT, LRT Jakarta and local trains: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d)
+- MRT, LRT Jakarta and local trains: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
 - Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
 
