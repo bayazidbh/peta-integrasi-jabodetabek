@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Bayazid B. Halim
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Build the basemap tiles (run by GitHub Actions, see .github/workflows/build-tiles.yml).
 
