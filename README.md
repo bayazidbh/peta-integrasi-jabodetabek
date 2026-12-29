@@ -1,36 +1,40 @@
-# Peta Kereta & Bus Jabodetabek
+# Jabodetabek Transit Integration Map
 
-**[Buka peta](https://bayazidbh.github.io/peta-integrasi-jabodetabek/)**
+**[Open the map](https://bayazidbh.github.io/peta-integrasi-jabodetabek/)** (interface in Indonesian)
 
-Peta HTML interaktif KRL, MRT, LRT, dan BRT Jabodetabek. Satu file peta per commit,
-dinamai `peta-kereta-jabodetabek-v.xx.yy.YYYYMMDDhhmmss.html` (xx major, yy minor, waktu WIB).
+Interactive HTML map of KRL, commuter rail, MRT, LRT and BRT in Greater Jakarta, including planned lines,
+with timetables, station search and rail transfer routing. No framework and no build step for the page itself.
 
-`index.html` mengarah ke versi terbaru.
+Each map version is one commit, named `peta-kereta-jabodetabek-v.xx.yy.YYYYMMDDhhmmss.html`
+(xx major, yy minor, time in WIB). `index.html` points to the latest version.
 
-## Latar peta
+## Backgrounds
 
-Dua mode (satelit dan peta jalan), masing-masing 4 level resolusi yang dimuat sesuai zoom:
+Two modes (satellite and road map), each with 4 resolution levels loaded according to zoom:
 
-| Level | Satelit | Peta jalan |
+| Level | Satellite | Road map |
 |---|---|---|
-| 1 | Sentinel-2, 59 m/piksel | Jalan tol dan arteri |
-| 2 | Sentinel-2, 23 m/piksel | + jalan utama dan sekunder, rel |
-| 3 | Sentinel-2, 10 m/piksel (sekitar jalur) | + jalan kolektor, sungai, taman |
-| 4 | Esri World Imagery langsung (perlu internet) | + jalan permukiman (sekitar jalur) |
+| 1 | Sentinel-2, 59 m/pixel | Motorways and trunk roads |
+| 2 | Sentinel-2, 23 m/pixel | + primary and secondary roads, railways |
+| 3 | Sentinel-2, 10 m/pixel (around the lines) | + tertiary roads, rivers, parks |
+| 4 | Live Esri World Imagery (online only) | + residential streets (around the lines) |
 
-Ubin dibuat `alat/bangun_latar.py` lewat workflow *Bangun latar peta* di tab Actions. Kalau ubin tidak tersedia,
-peta memakai Esri secara langsung, lalu peta vektor sederhana yang tertanam di HTML.
+Tiles are produced by `tools/build_tiles.py` through the *Build basemap tiles* workflow. If the tiles are unavailable,
+the map falls back to live Esri maps, then to a simplified vector map embedded in the HTML.
 
-**Versi offline satu file:** buka peta di web, lalu Layer > Offline.
+**Single-file offline version:** open the map on the web, then Layer > Offline.
 
-## Data dan lisensi
+## Data and licences
 
+Some positions and alignments are approximate. Timetables are not real-time and come from third-party compilations:
 
-Posisi dan trase sebagian perkiraan. Jadwal bukan real-time dan berasal dari kompilasi pihak ketiga:
-RiHuuang/JadwalKereta (GAPEKA 2026), rifqifdr/jakarta-transit-3d (MRT, LRT, KAI Commuter; data OSM, ODbL),
-darren7753/Jakarta-Public-Transport-Dashboard (GTFS Transjakarta). 
+- RiHuuang/JadwalKereta (KRL and airport train, GAPEKA 2026)
+- rifqifdr/jakarta-transit-3d (MRT, LRT, KAI Commuter; OSM data, ODbL)
+- darren7753/Jakarta-Public-Transport-Dashboard (Transjakarta GTFS)
 
-- Citra satelit di `assets/`: [EOxCloudless](https://cloudless.eox.at) oleh EOX IT Services GmbH (memuat data Copernicus Sentinel 2024 yang dimodifikasi), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), hanya untuk penggunaan nonkomersial.
-- Peta jalan di `assets/v/`: © kontributor [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, diolah dari ekstrak [Geofabrik](https://download.geofabrik.de).
-- Peta vektor cadangan: [Natural Earth](https://www.naturalearthdata.com), domain publik.
-- Satelit level 4 dan cadangan: Esri, dimuat langsung dari server Esri dan tidak disimpan di repo.
+Backgrounds:
+
+- Satellite images in `assets/`: [EOxCloudless](https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), non-commercial use only.
+- Road and rail data in `assets/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, processed from the [Geofabrik](https://download.geofabrik.de) extract.
+- Embedded fallback map: [Natural Earth](https://www.naturalearthdata.com), public domain.
+- Satellite level 4 and fallbacks: Esri, streamed from Esri servers and not stored in this repository.
