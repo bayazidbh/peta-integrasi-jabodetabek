@@ -229,6 +229,10 @@ html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
 @keyframes rise{from{transform:translateY(48px);opacity:.4}}
 @media (prefers-reduced-motion: reduce){.panel{animation:none!important}}
 .doc .half .ph,.doc .over .ph,.doc #station .hd{padding-top:6px}
+.lvh{position:fixed;top:0;width:0;height:100lvh;visibility:hidden;pointer-events:none}
+/* while the browser toolbars are showing, an upward swipe on the map also scrolls the page, which hides them */
+.doc body:not(.st){min-height:calc(100lvh + 160px)}
+.doc.bars #m{touch-action:none;touch-action:pan-down}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -597,7 +601,7 @@ function home(ms=420){const i=insets(),x0=X(106.54),x1=X(107.21),y0=Y(-6.05),y1=
 function zoom(f,cx,cy,ms=0){const ux=vb.x+(cx-r.left)*vb.w/r.width,uy=vb.y+(cy-r.top)*vb.h/r.height,b=box(Math.min(W,Math.max(W/ZMAX,vb.w*f)));
  const v=clampBox({...b,x:ux-(cx-r.left)*b.w/r.width,y:uy-(cy-r.top)*b.h/r.height});if(ms)animate(v,ms);else{vb=v;apply()}}
 const mid=()=>{const i=insets();return[r.left+i.l+(r.width-i.l)/2,r.top+i.t+(r.height-i.t-i.b)/2]};
-addEventListener('resize',()=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,u=vb.w/r.width;r=svg.getBoundingClientRect();const b=box(u*r.width);vb={...b,x:cx-b.w/2,y:cy-b.h/2};dockVar();apply()});
+addEventListener('resize',()=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,u=vb.w/r.width;r=svg.getBoundingClientRect();const b=box(u*r.width);vb=Math.abs(b.w-vb.w)<.01?{...vb,h:b.h}:{...b,x:cx-b.w/2,y:cy-b.h/2};dockVar();apply()});
 const dockVar=()=>document.documentElement.style.setProperty('--dock',$('dock').offsetHeight+'px');
 if(window.ResizeObserver)new ResizeObserver(dockVar).observe($('dock'));
 // ===== Gestures: drag, pinch, wheel, tap, double tap =====
@@ -616,6 +620,13 @@ svg.addEventListener('wheel',e=>{e.preventDefault();cancelAnimationFrame(anim);c
 svg.addEventListener('keydown',e=>{const s=vb.w*.12,k={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[e.key];if(k){e.preventDefault();animate(clampBox({...vb,x:vb.x+k[0],y:vb.y+k[1]}),160)}});
 addEventListener('keydown',e=>{if(LEFT==='trip'&&(e.ctrlKey||e.metaKey)&&/^[zy]$/i.test(e.key)&&!e.target.matches('input,select')){e.preventDefault();undo(/y/i.test(e.key)||e.shiftKey?1:-1);return}if(e.key==='Escape'){if(asking)answer(false);else closePanel();return}if(e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key==='+'||e.key==='=')zoom(.6,...mid(),200);else if(e.key==='-')zoom(1.65,...mid(),200);else if(e.key==='0')home();else if(e.key==='/'){e.preventDefault();if(LEFT&&LEFT!=='station')navTo('station');$('sq').focus()}});
+// Toolbars: Chrome hands the swipe to the page scroll (pointercancel), so the map follows the raw touches for the rest of it.
+const lv=document.body.appendChild(Object.assign(document.createElement('i'),{className:'lvh'}));let fol=null;
+const bars=()=>{const on=!wide()&&innerHeight<lv.offsetHeight-2,H=document.documentElement;if(on&&!H.classList.contains('bars')&&!LEFT)scrollTo(0,0);H.classList.toggle('bars',on)};
+svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide())fol=[e.pointerId]});
+svg.addEventListener('touchmove',e=>{const t=e.touches[0];if(!fol||e.touches.length>1)return;if(fol.length>1){vb.x-=(t.clientX-fol[1])*vb.w/r.width;vb.y-=(t.clientY-fol[2])*vb.h/r.height;apply()}fol=[0,t.clientX,t.clientY]},{passive:true});
+for(const n of['touchend','touchcancel'])svg.addEventListener(n,()=>{fol=null},{passive:true});
+addEventListener('resize',bars);
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ICON={krl:'<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M9.5 17 8 21M14.5 17l1.5 4M8.8 13.600h.01M15.2 13.600h.01"/>',lrt:'<path d="M9 2.500h6M12 2.500V6M10 17l-1.5 4M14 17l1.5 4M6 12h12"/><rect x="6" y="6" width="12" height="11" rx="3.5"/>',mrt:'<path d="M3 21V11a9 9 0 0 1 18 0v10M8 12.500h8M10 18l-1 3M14 18l1 3"/><rect x="8" y="7.5" width="8" height="10.5" rx="2.5"/>',brt:'<rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16M12 4v7"/><circle cx="8" cy="18.5" r="1.8"/><circle cx="16" cy="18.5" r="1.8"/>',plan:'<circle cx="5" cy="18.5" r="2.3"/><circle cx="19" cy="5.5" r="2.3"/><path d="M7.2 16.5 17 7.3" stroke-dasharray="2.8 3"/>',
@@ -704,7 +715,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229164009. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229164920. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
@@ -1013,7 +1024,7 @@ $('chip').addEventListener('click',e=>{if(e.target.closest('[data-c]')){TP.legs=
 function refresh(){tick();if(LEFT==='station')render();else if(LEFT==='trip'){if(TP.step==='form'||(TP.step==='conn'&&!TP.legs.length))renderTrip()}else if(LEFT==='jalur')renderLines()}
 setInterval(()=>{if(!live||!LEFT||document.activeElement.matches('input,select')||WHEN.some(d=>d.open))return;if(LEFT==='station'?!$('res').querySelector('details[open]'):LEFT==='trip'?TP.step==='form':false)refresh();else tick()},30000);
 // ===== Start =====
-LINES.forEach(l=>l.on=!!PALL[0][2](l));r=svg.getBoundingClientRect();vb=box(W);vb.x=vb.y=0;sync();dockVar();panelState();tick();record();home(0);setBase('sat');ui();
+LINES.forEach(l=>l.on=!!PALL[0][2](l));r=svg.getBoundingClientRect();vb=box(W);vb.x=vb.y=0;sync();dockVar();panelState();bars();tick();record();home(0);setBase('sat');ui();
 try{if(!localStorage.getItem('seen')){localStorage.setItem('seen',1);setTimeout(()=>toast('Tap stasiun untuk lihat jadwalnya',5000),900)}}catch(e){}
 
 </script></body></html>
