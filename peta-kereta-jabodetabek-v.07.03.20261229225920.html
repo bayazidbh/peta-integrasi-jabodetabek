@@ -149,7 +149,7 @@ body[data-left=trip] #chip,body[data-left=jalur] #chip,body[data-left=trip] #sea
 #trip.over{height:calc(100dvh - var(--tb) - var(--sb) - var(--st) - 72px);border-radius:18px 18px 0 0;box-shadow:var(--shadow)}
 #scrim{position:fixed;z-index:29;inset:0;background:#0a121899}
 .od{position:relative;display:flex;align-items:center;background:var(--fill);border-radius:12px;margin-bottom:10px}
-.od>div{flex:1;min-width:0}.od .combo+.combo{border-top:1px solid var(--line);margin-left:14px}.od .combo+.combo .field{padding-left:0}
+.od>div{flex:1;min-width:0}.od .combo+.combo::before{content:"";display:block;height:1px;margin:0 14px;background:var(--line)}
 .od .field{background:none;height:52px;outline-offset:-3px}.od .field>.ic{display:none}
 .od .field::before{content:attr(data-lab);width:34px;color:var(--muted);font-size:13.5px}
 .od input{font-weight:600}.od input::placeholder{font-weight:400}
@@ -240,6 +240,24 @@ html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
 /* while the browser toolbars are showing, a swipe on the map also scrolls the page, which hides them */
 .doc body:not(.st){min-height:300lvh}
 .doc.chrome-ui #m{touch-action:pan-x pan-y}
+#pull{position:fixed;z-index:39;left:50%;top:calc(66px + var(--st));display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;background:var(--surface);color:var(--ink);font-size:14px;box-shadow:var(--shadow);pointer-events:none;opacity:0;visibility:hidden;transform:translate(-50%,-10px);transition:opacity .18s,transform .18s,visibility .18s}
+#pull svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(calc(var(--d,0)*270deg))}
+#pull.show{opacity:1;visibility:visible;transform:translate(-50%,calc(var(--d,0)*26px));transition:opacity .18s,visibility .18s}
+#pull.ready{font-weight:600}
+#pull.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#pull.busy svg{animation:none}}
+#shy{position:fixed;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px;pointer-events:none}
+/* stops to choose from: each one is a card with an arrow, so it reads as a button */
+.sl.go button,.sl.go summary{min-height:54px;padding:3px 0;color:var(--ink)}
+.sl.go .cd{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 8px 6px 12px;background:var(--fill);border-radius:10px}
+.sl.go .cd>.ic{flex:none;width:18px;height:18px;color:var(--muted)}
+.sl.go .nm small{display:block;color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sl.go summary .cd{background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.sl.go .to .cd{box-shadow:inset 0 0 0 2px var(--accent)}
+.sl.go button:active .cd,.sl.go summary:active .cd{background:var(--line)}
+@media(hover:hover){.sl.go button:hover .cd,.sl.go summary:hover .cd{background:var(--line)}}
+.jr .du{display:flex;align-items:center;gap:4px}.jr .du .ic{width:18px;height:18px;margin-right:-4px}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -343,7 +361,7 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
 <section class="panel" id="layers" role="dialog" aria-label="Layer" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Layer</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
 <section class="panel" id="presets" role="dialog" aria-label="Preset" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Preset</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
 <div id="ask" role="alertdialog" aria-labelledby="askt" hidden><span id="askt">Belum ada moda yang dipilih. Tampilkan semua jalur rencana?</span><div><button data-a="0">Tutup</button><button data-a="1">Tampilkan</button></div></div>
-<div id="toast" role="status" aria-live="polite"></div>
+<div id="toast" role="status" aria-live="polite"></div><div id="pull" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.300 6.200M20 4.500V11h-6.500"/></svg><span>Tarik untuk refresh</span></div>
 <script>
 const W=2200,H=1682,LON0=105.85,LON1=107.55,LAT0=-5.8,LAT1=-7.1;
 const Z2=2.0,Z3=5.0,ZD2=1.4,ZDOT=3.0,ZMAX=120; // label/dot thresholds in effective zoom (1 = whole map on a 1366 px screen)
@@ -648,10 +666,33 @@ addEventListener('keydown',e=>{if(LEFT==='trip'&&(e.ctrlKey||e.metaKey)&&/^[zy]$
 // Toolbars: Chrome hands the swipe to the page scroll (pointercancel), so the map follows the raw touches for the rest of it.
 const lv=document.body.appendChild(Object.assign(document.createElement('i'),{className:'lvh'}));let fol=null;
 const bars=()=>{const on=!wide()&&innerHeight<lv.offsetHeight-2;document.documentElement.classList.toggle('chrome-ui',on);if(on&&!LEFT&&!fol&&scrollY)scrollTo(0,0)};
-svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide())fol={v:{...vb}}});
-svg.addEventListener('touchmove',e=>{const t=e.touches[0];if(!fol||e.touches.length>1)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:true});
-for(const n of['touchend','touchcancel'])svg.addEventListener(n,()=>{fol=null;setTimeout(bars,400)},{passive:true});
-addEventListener('resize',bars);
+svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide()&&!fol)fol={v:{...vb}}});
+// Some browsers let a pinch zoom the whole page even when the site forbids it (accessibility setting "force enable zoom").
+// Two fingers on the map belong to the map; a page that is already zoomed stays under browser control so it can be zoomed back.
+const paged=()=>!!window.visualViewport&&visualViewport.scale>1.02;
+// Bring the toolbars back. Pages have no call for this, but Chromium keeps its toolbars shown while a text field has focus,
+// so an invisible field without a keyboard takes the focus for a moment. The view settles again once the map is shorter.
+const shy=Object.assign(document.createElement('input'),{id:'shy',tabIndex:-1,autocomplete:'off'});shy.setAttribute('inputmode','none');shy.setAttribute('aria-hidden','true');document.body.appendChild(shy);
+let shyT=0,settle=null;
+const reveal=again=>{if(!/Android/i.test(navigator.userAgent)||wide()||LEFT||document.documentElement.classList.contains('chrome-ui'))return;
+ settle=again||(()=>animate(clampBox(vb),160));shy.focus({preventScroll:true});clearTimeout(shyT);shyT=setTimeout(()=>{shy.blur();settle=null},900)};
+const far=()=>clampBox(box(vb.w*1.05)).w<=vb.w*1.001; // zoomed out as far as the map goes
+const reset=()=>{home();reveal(()=>home(200))};
+// Pull down to refresh: only from the north edge of the map, with no panel open and no route that a reload would lose.
+const PULL=110,pl=$('pull');let pull=null,nip=null;
+const north=()=>!LEFT&&!POP&&!paged()&&!TP.from&&!TP.to&&!TP.legs.length&&clampBox({...vb,y:vb.y-1}).y>vb.y-.001;
+const pullTo=d=>{const on=d>14;pl.classList.toggle('show',on);pl.classList.toggle('ready',d>=PULL);if(on){hush();pl.style.setProperty('--d',Math.min(d,PULL*1.25)/PULL);pl.lastElementChild.textContent=d>=PULL?'Lepas untuk refresh':'Tarik untuk refresh'}};
+const grip=e=>{const[a,b]=e.touches;return[(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)]};
+svg.addEventListener('touchstart',e=>{const t=e.touches[0];if(fol)fol.x=fol.g=undefined;
+ if(e.touches.length>1){if(e.cancelable&&!paged())e.preventDefault();pull=null;pullTo(0);nip=e.touches.length===2&&far()&&!paged()?{d:grip(e)[2],k:1}:null}else pull=north()?{x:t.clientX,y:t.clientY,d:0}:null},{passive:false});
+svg.addEventListener('touchmove',e=>{const t=e.touches[0];
+ if(e.touches.length>1){if(paged())return;if(e.cancelable)e.preventDefault();if(nip)nip.k=grip(e)[2]/nip.d;if(!fol)return;
+  const g=grip(e),o=fol.g;fol.g=g;if(o){cancelAnimationFrame(anim);vb=clampBox({...vb,x:vb.x-(g[0]-o[0])*vb.w/r.width,y:vb.y-(g[1]-o[1])*vb.h/r.height});if(g[2]>0)zoom(o[2]/g[2],g[0],g[1]);fol.v={...vb}}return}
+ if(pull){const dx=Math.abs(t.clientX-pull.x);pull.d=t.clientY-pull.y;if(pull.d<-10||(dx>24&&dx>pull.d)){pull=null;pullTo(0)}else pullTo(pull.d)}
+ if(!fol)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:false});
+for(const n of['touchend','touchcancel'])svg.addEventListener(n,e=>{if(fol)fol.x=fol.g=undefined;if(e.touches.length)return;if(nip&&nip.k<.85&&n==='touchend')reveal();nip=null;
+ if(pull&&pull.d>=PULL&&n==='touchend'){pl.classList.add('busy');pl.lastElementChild.textContent='Memuat ulang';location.reload()}else pullTo(0);pull=null;fol=null;setTimeout(bars,400)},{passive:true});
+addEventListener('resize',()=>{bars();if(settle&&document.documentElement.classList.contains('chrome-ui'))settle()});
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ICON={krl:'<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M9.5 17 8 21M14.5 17l1.5 4M8.8 13.600h.01M15.2 13.600h.01"/>',lrt:'<path d="M9 2.500h6M12 2.500V6M10 17l-1.5 4M14 17l1.5 4M6 12h12"/><rect x="6" y="6" width="12" height="11" rx="3.5"/>',mrt:'<path d="M3 21V11a9 9 0 0 1 18 0v10M8 12.500h8M10 18l-1 3M14 18l1 3"/><rect x="8" y="7.5" width="8" height="10.5" rx="2.5"/>',brt:'<rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16M12 4v7"/><circle cx="8" cy="18.5" r="1.8"/><circle cx="16" cy="18.5" r="1.8"/>',plan:'<circle cx="5" cy="18.5" r="2.3"/><circle cx="19" cy="5.5" r="2.3"/><path d="M7.2 16.5 17 7.3" stroke-dasharray="2.8 3"/>',
@@ -701,7 +742,7 @@ document.querySelectorAll('.panel').forEach(p=>{let y0=null,s0=0,dy=0;const L=is
  h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)}});
 // ===== Dock =====
 $('zoom').innerHTML=[['zi','plus','Zoom in'],['zo','minus','Zoom out'],['zr','home','Kembali ke Jabodetabek']].map(([i,n,t])=>`<button id="${i}" aria-label="${t}" title="${t}">${icon(n)}</button>`).join('');
-$('zi').onclick=()=>zoom(.5,...mid(),220);$('zo').onclick=()=>zoom(2,...mid(),220);$('zr').onclick=()=>home();
+$('zi').onclick=()=>zoom(.5,...mid(),220);$('zo').onclick=()=>{if(far())reveal();else zoom(2,...mid(),220)};$('zr').onclick=reset;
 $('act').innerHTML=[['presets','Preset'],['layers','Layer']].map(([i,t])=>`<button id="b-${i}" aria-expanded="false" aria-controls="${i}">${icon(i)}${t}</button>`).join('');
 $('b-presets').onclick=()=>openPanel('presets');$('b-layers').onclick=()=>openPanel('layers');
 // Mode buttons pick the modes; Rencana adds the planned and under-construction lines of the picked modes.
@@ -740,7 +781,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229182838. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.03.20261229225920. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
@@ -936,7 +977,7 @@ function renderForm(){const o=$('tout');RES=[];if(!TP.from||!TP.to){o.innerHTML=
  const R=ARR?planArr(A,B,AT,WANT):plan(A,B,WANT);RES=R.L;
  o.innerHTML=RES.map((q,n)=>{const f=q.J[0],a=bus(f.p)?'±':'',b=q.J.every(l=>bus(l.p)),T=q.X.findIndex(x=>x.miss),t=T>=0?T:q.X.findIndex(x=>x.tight),at=k=>esc(sn(q.J[k].b)),w=ARR?'':wait(q.dep),gone=ARR&&live&&q.dep<now(),early=AT-q.arr;
   const note=t>=0?(q.X[t].miss?`Bisa ketinggalan transit di ${at(t)}`:q.X[t].gap<TIGHT?`Transit hanya ${q.X[t].gap} menit di ${at(t)}`:`Transit mepet di ${at(t)}, ${q.X[t].gap} menit termasuk jalan kaki`):q.n===1?(toFirst(q.J)?'Naik di '+esc(sn(f.a))+', t':nk(sn(q.J[0].b))===nk(TP.to.n)?'Langsung':'Langsung, t')+(!toFirst(q.J)&&nk(sn(q.J[0].b))===nk(TP.to.n)?'':'urun di '+at(0))+(b?`, tiap ±${f.h} menit`:''):q.n===2?`Transit ${q.X[0].gap} menit di ${at(0)}`:`${q.n-1} transit: ${q.X.map((_,k)=>at(k)).join(', ')}`;
-  return `<button class="jr" data-j="${n}"><span class="a"><b>${a}${hm(q.dep)} – ${bus(last(q.J).p)?'±':''}${hm(q.arr)}</b><span>${dur(q.arr-q.dep)}</span></span><span>${bdg(q.J)}</span><span class="n${t>=0||q.over?' warn':''}">${t>=0||q.over?icon('warn'):''}<span>${note}${w?`, berangkat ${w==='sekarang'?w:w+' lagi'}`:''}${ARR?`. ${q.over?`Di jam sibuk bisa lewat dari ${hm(AT)}`:early?`Tiba ${dur(early,' menit')} lebih awal`:'Tiba tepat waktu'}${gone?', tetapi jam berangkatnya sudah lewat hari ini':''}`:''}</span></span></button>`}).join('')
+  return `<button class="jr" data-j="${n}"><span class="a"><b>${a}${hm(q.dep)} – ${bus(last(q.J).p)?'±':''}${hm(q.arr)}</b><span class="du">${dur(q.arr-q.dep)}${icon('next')}</span></span><span>${bdg(q.J)}</span><span class="n${t>=0||q.over?' warn':''}">${t>=0||q.over?icon('warn'):''}<span>${note}${w?`, berangkat ${w==='sekarang'?w:w+' lagi'}`:''}${ARR?`. ${q.over?`Di jam sibuk bisa lewat dari ${hm(AT)}`:early?`Tiba ${dur(early,' menit')} lebih awal`:'Tiba tepat waktu'}${gone?', tetapi jam berangkatnya sudah lewat hari ini':''}`:''}</span></span></button>`}).join('')
   ||empty((ARR?`Tidak ada rute yang tiba sebelum ${hm(AT)}`:'Sudah tidak ada rute setelah jam ini')+(MODE==='all'?'':' dengan moda yang dipilih')+'. Coba ganti jamnya'+(MODE==='all'?'.':' atau pilih Semua moda.'));
  o.innerHTML+=(R.more?`<button class="txt" data-do="more">${ARR?'Tampilkan jam sebelumnya':'Tampilkan jam berikutnya'}</button><br>`:'')+'<button class="txt" data-do="build">Susun sendiri per kereta</button>'}
 // lines that can be boarded at a stop or a short walk away
@@ -944,10 +985,12 @@ const ATS=new Map();let AT0=null;
 function linesAt(s){if(!AT0){AT0=ST.map(()=>new Set());PT.forEach(p=>p[1].forEach((x,i)=>{if(i<p[1].length-1)AT0[x].add(p[0])}))}
  if(!ATS.has(s)){const o=new Set(AT0[s]);near(s).forEach(n=>AT0[n].forEach(k=>o.add(k)));ATS.set(s,[...o].sort((a,b)=>rank(a)-rank(b)))}return ATS.get(s)}
 const xfers=(s,k)=>linesAt(s).filter(c=>c!==k),many=(L,s)=>`<span class="bgs">${L.slice(0,4).map(k=>badge(k,s)).join('')}${L.length>4?`<small>+${L.length-4}</small>`:''}</span>`;
-function renderStopsOf(){const e=TP.pend,p=e.p,Q=PT[p],a=bus(p)?'±':'',B=TO(),k=code(p);let h=`<div class="vh">${badge(k)}<span class="g"><b>${esc(cnm(p))} ke ${esc(e.D+via(p,e.i))}</b><small>${bus(p)?`tiap ±${e.h} menit`:runNo(p,e.no)}, dari ${esc(sn(Q[1][e.i]))}</small></span><time>${a}${hm(e.s+Q[3][e.i])}</time></div>${timeLine()}<p class="note">Ikon di kanan artinya bisa transit ke jalur itu.</p><ul class="sl" style="--c:${col(p)}">`;
- const row=(j,c,X)=>`<li><button class="${c}${ARR&&e.s+Q[2][j]>AT?' lt8':''}" data-s="${j}"><time>${hm(e.s+Q[2][j])}</time><i class="d"></i><span class="nm">${esc(sn(Q[1][j]))}</span>${X.length?many(X,'s'):''}</button></li>`;
+// a departure picked from the live clock can pass while the page stays open: move on to the next one of the same trip
+function renderStopsOf(){let old=false;if(live&&!ARR&&!TP.legs.length&&TP.pend.s+PT[TP.pend.p][3][TP.pend.i]<now()){const n=onward().flatMap(g=>g.L).filter(x=>x.p===TP.pend.p&&x.D===TP.pend.D).sort((a,b)=>a.t-b.t)[0];if(n)TP.pend=n;else old=true}
+ const e=TP.pend,p=e.p,Q=PT[p],a=bus(p)?'±':'',B=TO(),k=code(p);let h=`<div class="vh">${badge(k)}<span class="g"><b>${esc(cnm(p))} ke ${esc(e.D+via(p,e.i))}</b><small>${bus(p)?`tiap ±${e.h} menit`:runNo(p,e.no)}, dari ${esc(sn(Q[1][e.i]))}</small></span><time>${a}${hm(e.s+Q[3][e.i])}</time></div>${old?`<p class="hint">${icon('warn')}<span>Keberangkatan ini sudah lewat dan tidak ada lagi hari ini.</span></p><button class="txt" data-back>Pilih yang lain</button>`:timeLine()}`;if(old){$('tout').innerHTML=h;return}h+=`<ul class="sl go" style="--c:${col(p)}">`;
+ const row=(j,c,X)=>`<li><button class="${c}${ARR&&e.s+Q[2][j]>AT?' lt8':''}" data-s="${j}"><time>${hm(e.s+Q[2][j])}</time><i class="d"></i><span class="cd"><span class="nm">${esc(sn(Q[1][j]))}</span>${X.length?many(X,'s'):''}${icon('next')}</span></button></li>`;
  for(let i=e.i+1,g=[];i<Q[1].length;i++){const X=xfers(Q[1][i],k),t=B.has(Q[1][i]),end=i===Q[1].length-1;if(!X.length&&!t&&!end){g.push(i)}
-  if((X.length||t||end)&&g.length||0){h+=g.length<2?row(g[0],'mut',[]):`<li><details><summary><time>${hm(e.s+Q[2][g[0]])}</time><i class="d"></i><span class="nm">${esc(sn(Q[1][g[0]]))} sampai ${esc(sn(Q[1][last(g)]))}</span>${icon('down')}</summary><ul>${g.map(j=>row(j,'mut',[])).join('')}</ul></details></li>`;g=[]}
+  if((X.length||t||end)&&g.length||0){h+=g.length<2?row(g[0],'mut',[]):`<li><details><summary><time>${hm(e.s+Q[2][g[0]])}</time><i class="d"></i><span class="cd"><span class="nm">${g.length} ${bus(p)?'halte':'stasiun'} lain<small>${esc(sn(Q[1][g[0]]))} sampai ${esc(sn(Q[1][last(g)]))}</small></span>${icon('down')}</span></summary><ul>${g.map(j=>row(j,'mut',[])).join('')}</ul></details></li>`;g=[]}
   if(X.length||t||end)h+=row(i,'tx'+(t?' to':''),X)}
  $('tout').innerHTML=h+'</ul>'}
 // first departures to offer: from the chosen time, or early enough to meet the arrival target

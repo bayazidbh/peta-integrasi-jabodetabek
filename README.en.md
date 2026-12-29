@@ -59,6 +59,8 @@ On phones, the **Peta** (map), **Rute** (routes) and **Jalur** (lines) tabs are 
 | Choose individual lines or the background | Tap **Layer** |
 | Move and zoom | Drag; pinch, scroll or double-tap; or use the + and − buttons |
 | Return to the Greater Jakarta view | Tap the frame button below − |
+| Refresh on a phone | Move the map to its northern edge, pull down, then release |
+| Bring the address bar back on Android | Zoom out again when the map is already at its widest, or tap the frame button below − |
 | Save an offline copy | **Layer** > **Simpan untuk offline** |
 
 Keyboard: `/` search, `+` `-` zoom, `0` reset, arrow keys to move, `Esc` to close, `Ctrl+Z` and `Ctrl+Y` to undo and redo
