@@ -68,6 +68,8 @@ route changes.
 
 - **Not real-time.** Check the operator's app before you travel.
 - **Buses:** times marked ± are estimated from service intervals, not a fixed timetable.
+- **TransJabodetabek:** running times on toll roads are recalculated, because the source data makes them far too long. The results
+  were checked against reported times for B51, D41, P11 and T31.
 - **Tight transfers:** transfers under 5 minutes are marked ⚠️, as are those where walking takes up nearly all the time.
 - **Walking:** estimated from the straight-line distance between stations, so the real time may differ.
 - **Peak hours:** on weekdays at 06.00–09.00 and 16.00–20.00, buses are assumed to run up to 20% late on busways and 50% late
@@ -86,6 +88,7 @@ Timetables
 - MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
 - Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
+- Service intervals of B25, B51, D41 and S61 follow news reports from when the routes were launched
 
 Line colours
 

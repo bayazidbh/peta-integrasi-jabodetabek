@@ -25,18 +25,18 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Lebak Bulus 1
-    6 mnt  Jln. Sandratex 2
-    7 mnt  UMJ 2
-    8 mnt  Komplek Mandiri Giant Express 2
-   11 mnt  Situ Gintung 2
-   14 mnt  Kampus 2 Uin
-   16 mnt  Kampus Uin 2
-   18 mnt  Polsek Ciputat 2
-   19 mnt  Pusdiklat Kemenag 2
-   24 mnt  Ps. Ciputat
-   27 mnt  Pom Bensin Ciputat
-   33 mnt  TIP TOP Ciputat
-   37 mnt  Pool BMP Ciputat
+    4 mnt  Jln. Sandratex 2
+    5 mnt  UMJ 2
+    6 mnt  Komplek Mandiri Giant Express 2
+    9 mnt  Situ Gintung 2
+   11 mnt  Kampus 2 Uin
+   13 mnt  Kampus Uin 2
+   15 mnt  Polsek Ciputat 2
+   16 mnt  Pusdiklat Kemenag 2
+   20 mnt  Ps. Ciputat
+   22 mnt  Pom Bensin Ciputat
+   26 mnt  TIP TOP Ciputat
+   29 mnt  Pool BMP Ciputat
 
 Perkiraan berangkat dari Lebak Bulus 1, setiap hari:
   05 | 00 20 40
@@ -71,20 +71,20 @@ Halte dan waktu tempuh dari halte pertama:
     7 mnt  Supriyadi
     9 mnt  Jln. Makmur
    10 mnt  Flyover Raya Bogor 1
-   58 mnt  Poins Square
-   59 mnt  Lebak Bulus 1
-   65 mnt  Jln. Sandratex 2
-   67 mnt  UMJ 2
-   68 mnt  Komplek Mandiri Giant Express 2
-   71 mnt  Situ Gintung 2
-   74 mnt  Kampus 2 Uin
-   75 mnt  Kampus Uin 2
-   77 mnt  Polsek Ciputat 2
-   79 mnt  Pusdiklat Kemenag 2
-   84 mnt  Ps. Ciputat
-   87 mnt  Pom Bensin Ciputat
-   93 mnt  TIP TOP Ciputat
-   96 mnt  Pool BMP Ciputat
+   27 mnt  Poins Square
+   28 mnt  Lebak Bulus 1
+   32 mnt  Jln. Sandratex 2
+   34 mnt  UMJ 2
+   35 mnt  Komplek Mandiri Giant Express 2
+   37 mnt  Situ Gintung 2
+   40 mnt  Kampus 2 Uin
+   41 mnt  Kampus Uin 2
+   43 mnt  Polsek Ciputat 2
+   45 mnt  Pusdiklat Kemenag 2
+   48 mnt  Ps. Ciputat
+   51 mnt  Pom Bensin Ciputat
+   55 mnt  TIP TOP Ciputat
+   57 mnt  Pool BMP Ciputat
 
 Perkiraan berangkat dari Kampung Rambutan 1, setiap hari:
   05 | 00 20 40
@@ -112,30 +112,30 @@ Perkiraan berangkat dari Kampung Rambutan 1, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Pool BMP Ciputat
-    4 mnt  Pool PPD Ciputat
-   12 mnt  SMK Darussalam
-   14 mnt  Baileys Lagoon City
-   19 mnt  Pusdiklat Kemenag 1
-   21 mnt  Polsek Ciputat 1
-   22 mnt  Jln. Pesanggrahan
-   23 mnt  Kampus Uin 1
-   24 mnt  Jln. Wr Supratman
-   28 mnt  Jln. Pahlawan
-   30 mnt  Komplek Mandiri Giant Express 1
-   31 mnt  UMJ 1
-   32 mnt  Jln. Sandratex 1
-   38 mnt  Selapa Polri
-   40 mnt  MTsN 3 Jakarta
-   42 mnt  RA Kartini
-   93 mnt  Depan Flyover Raya Bogor
-   95 mnt  Jln. Ar Ridho
-   96 mnt  RS Jantung Binawaluya
-   97 mnt  Jln. Baru Tanah Merdeka
-   99 mnt  Gg. Molen
-  100 mnt  Jln. Mastrip
-  101 mnt  Sbr. Term. Kampung Rambutan
-  112 mnt  Term. Kampung Rambutan 3
-  113 mnt  Kampung Rambutan 1
+    3 mnt  Pool PPD Ciputat
+    8 mnt  SMK Darussalam
+   10 mnt  Baileys Lagoon City
+   13 mnt  Pusdiklat Kemenag 1
+   15 mnt  Polsek Ciputat 1
+   16 mnt  Jln. Pesanggrahan
+   17 mnt  Kampus Uin 1
+   18 mnt  Jln. Wr Supratman
+   21 mnt  Jln. Pahlawan
+   23 mnt  Komplek Mandiri Giant Express 1
+   24 mnt  UMJ 1
+   25 mnt  Jln. Sandratex 1
+   29 mnt  Selapa Polri
+   31 mnt  MTsN 3 Jakarta
+   33 mnt  RA Kartini
+   51 mnt  Depan Flyover Raya Bogor
+   53 mnt  Jln. Ar Ridho
+   54 mnt  RS Jantung Binawaluya
+   55 mnt  Jln. Baru Tanah Merdeka
+   57 mnt  Gg. Molen
+   58 mnt  Jln. Mastrip
+   59 mnt  Sbr. Term. Kampung Rambutan
+   65 mnt  Term. Kampung Rambutan 3
+   66 mnt  Kampung Rambutan 1
 
 Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
   05 | 00
@@ -165,14 +165,14 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Selapa Polri
     2 mnt  MTsN 3 Jakarta
     3 mnt  RA Kartini
-   55 mnt  Depan Flyover Raya Bogor
-   57 mnt  Jln. Ar Ridho
-   58 mnt  RS Jantung Binawaluya
-   59 mnt  Jln. Baru Tanah Merdeka
-   61 mnt  Jln. Mastrip
-   63 mnt  Sbr. Term. Kampung Rambutan
-   73 mnt  Term. Kampung Rambutan 3
-   74 mnt  Kampung Rambutan 1
+   21 mnt  Depan Flyover Raya Bogor
+   23 mnt  Jln. Ar Ridho
+   24 mnt  RS Jantung Binawaluya
+   25 mnt  Jln. Baru Tanah Merdeka
+   27 mnt  Jln. Mastrip
+   29 mnt  Sbr. Term. Kampung Rambutan
+   35 mnt  Term. Kampung Rambutan 3
+   36 mnt  Kampung Rambutan 1
 
 Perkiraan berangkat dari Selapa Polri, setiap hari:
   05 | 00
@@ -200,51 +200,51 @@ Perkiraan berangkat dari Selapa Polri, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Pool BMP Ciputat
-    4 mnt  Pool PPD Ciputat
-   12 mnt  SMK Darussalam
-   14 mnt  Baileys Lagoon City
-   19 mnt  Pusdiklat Kemenag 1
-   21 mnt  Polsek Ciputat 1
-   22 mnt  Jln. Pesanggrahan
-   23 mnt  Kampus Uin 1
-   24 mnt  Jln. Wr Supratman
-   28 mnt  Jln. Pahlawan
-   30 mnt  Komplek Mandiri Giant Express 1
-   31 mnt  UMJ 1
-   33 mnt  Jln. Sandratex 1
-   39 mnt  Selapa Polri
-   41 mnt  MTsN 3 Jakarta
-   43 mnt  RA Kartini
-   94 mnt  Depan Flyover Raya Bogor
-   96 mnt  Jln. Ar Ridho
-   97 mnt  RS Jantung Binawaluya
-   99 mnt  Jln. Baru Tanah Merdeka
-  100 mnt  Gg. Molen
-  101 mnt  Jln. Mastrip
-  103 mnt  Sbr. Term. Kampung Rambutan
-  113 mnt  Term. Kampung Rambutan 3
-  114 mnt  Kampung Rambutan 1
-  117 mnt  SMPN 188
-  118 mnt  Gg. Ali
-  119 mnt  Tanah Merdeka 1
-  121 mnt  Jln. Asmin 2
-  122 mnt  Supriyadi
-  124 mnt  Jln. Makmur
-  125 mnt  Flyover Raya Bogor 1
-  172 mnt  Poins Square
-  173 mnt  Lebak Bulus 1
-  180 mnt  Jln. Sandratex 2
-  181 mnt  UMJ 2
-  182 mnt  Komplek Mandiri Giant Express 2
-  185 mnt  Situ Gintung 2
-  188 mnt  Kampus 2 Uin
-  190 mnt  Kampus Uin 2
-  191 mnt  Polsek Ciputat 2
-  193 mnt  Pusdiklat Kemenag 2
-  198 mnt  Ps. Ciputat
-  201 mnt  Pom Bensin Ciputat
-  207 mnt  TIP TOP Ciputat
-  211 mnt  Pool BMP Ciputat
+    3 mnt  Pool PPD Ciputat
+    8 mnt  SMK Darussalam
+   10 mnt  Baileys Lagoon City
+   13 mnt  Pusdiklat Kemenag 1
+   15 mnt  Polsek Ciputat 1
+   16 mnt  Jln. Pesanggrahan
+   17 mnt  Kampus Uin 1
+   18 mnt  Jln. Wr Supratman
+   21 mnt  Jln. Pahlawan
+   23 mnt  Komplek Mandiri Giant Express 1
+   24 mnt  UMJ 1
+   26 mnt  Jln. Sandratex 1
+   30 mnt  Selapa Polri
+   32 mnt  MTsN 3 Jakarta
+   34 mnt  RA Kartini
+   52 mnt  Depan Flyover Raya Bogor
+   54 mnt  Jln. Ar Ridho
+   55 mnt  RS Jantung Binawaluya
+   57 mnt  Jln. Baru Tanah Merdeka
+   58 mnt  Gg. Molen
+   59 mnt  Jln. Mastrip
+   61 mnt  Sbr. Term. Kampung Rambutan
+   67 mnt  Term. Kampung Rambutan 3
+   68 mnt  Kampung Rambutan 1
+   70 mnt  SMPN 188
+   71 mnt  Gg. Ali
+   72 mnt  Tanah Merdeka 1
+   74 mnt  Jln. Asmin 2
+   75 mnt  Supriyadi
+   77 mnt  Jln. Makmur
+   78 mnt  Flyover Raya Bogor 1
+   95 mnt  Poins Square
+   96 mnt  Lebak Bulus 1
+  100 mnt  Jln. Sandratex 2
+  101 mnt  UMJ 2
+  102 mnt  Komplek Mandiri Giant Express 2
+  105 mnt  Situ Gintung 2
+  108 mnt  Kampus 2 Uin
+  110 mnt  Kampus Uin 2
+  111 mnt  Polsek Ciputat 2
+  113 mnt  Pusdiklat Kemenag 2
+  116 mnt  Ps. Ciputat
+  119 mnt  Pom Bensin Ciputat
+  123 mnt  TIP TOP Ciputat
+  126 mnt  Pool BMP Ciputat
 
 Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
   05 | 00 20 40
@@ -272,35 +272,35 @@ Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Pool BMP Ciputat
-    4 mnt  Pool PPD Ciputat
-   12 mnt  SMK Darussalam
-   14 mnt  Baileys Lagoon City
-   19 mnt  Pusdiklat Kemenag 1
-   21 mnt  Polsek Ciputat 1
-   22 mnt  Jln. Pesanggrahan
-   23 mnt  Kampus Uin 1
-   24 mnt  Jln. Wr Supratman
-   28 mnt  Jln. Pahlawan
-   30 mnt  Komplek Mandiri Giant Express 1
-   31 mnt  UMJ 1
-   32 mnt  Jln. Sandratex 1
-   38 mnt  Selapa Polri
-   41 mnt  MTsN 3 Jakarta
-   42 mnt  RA Kartini
-   47 mnt  Poins Square
-   48 mnt  Lebak Bulus 1
-   55 mnt  Jln. Sandratex 2
-   56 mnt  UMJ 2
-   57 mnt  Komplek Mandiri Giant Express 2
-   60 mnt  Situ Gintung 2
-   63 mnt  Kampus 2 Uin
-   64 mnt  Kampus Uin 2
-   66 mnt  Polsek Ciputat 2
-   68 mnt  Pusdiklat Kemenag 2
-   73 mnt  Ps. Ciputat
-   76 mnt  Pom Bensin Ciputat
-   82 mnt  TIP TOP Ciputat
-   86 mnt  Pool BMP Ciputat
+    3 mnt  Pool PPD Ciputat
+    8 mnt  SMK Darussalam
+   10 mnt  Baileys Lagoon City
+   13 mnt  Pusdiklat Kemenag 1
+   15 mnt  Polsek Ciputat 1
+   16 mnt  Jln. Pesanggrahan
+   17 mnt  Kampus Uin 1
+   18 mnt  Jln. Wr Supratman
+   21 mnt  Jln. Pahlawan
+   23 mnt  Komplek Mandiri Giant Express 1
+   24 mnt  UMJ 1
+   25 mnt  Jln. Sandratex 1
+   29 mnt  Selapa Polri
+   32 mnt  MTsN 3 Jakarta
+   33 mnt  RA Kartini
+   36 mnt  Poins Square
+   37 mnt  Lebak Bulus 1
+   42 mnt  Jln. Sandratex 2
+   43 mnt  UMJ 2
+   44 mnt  Komplek Mandiri Giant Express 2
+   46 mnt  Situ Gintung 2
+   49 mnt  Kampus 2 Uin
+   50 mnt  Kampus Uin 2
+   52 mnt  Polsek Ciputat 2
+   54 mnt  Pusdiklat Kemenag 2
+   57 mnt  Ps. Ciputat
+   60 mnt  Pom Bensin Ciputat
+   64 mnt  TIP TOP Ciputat
+   67 mnt  Pool BMP Ciputat
 
 Perkiraan berangkat dari Pool BMP Ciputat, hari kerja:
   05 | 00 20 40

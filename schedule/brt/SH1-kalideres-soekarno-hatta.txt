@@ -19,27 +19,27 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Perkantoran Soekarno-Hatta
     2 mnt  Stasiun KA Bandara
     4 mnt  Imigrasi SHIA
-    8 mnt  Bundaran Cargo
-   38 mnt  Simpang Rawa Bokor
-   40 mnt  Perumahan Taman Mahkota
-   43 mnt  Kp. Kemandoran
-   47 mnt  Jln. Peta Barat 1
-   51 mnt  Sbr. SMPN 186
-   53 mnt  Sbr. Jln. Rawa Lele 1
-   54 mnt  Jln. Peta Barat
-   56 mnt  Masjid Jami' Almarhumah
-   58 mnt  Sbr. Jln. Alam Raya
-   60 mnt  Sbr. Jln. Citra Garden VII
-   61 mnt  Jln. Peta Barat 2
-   61 mnt  Jln. Peta Utara
-   62 mnt  Simpang Jln. Peta Selatan
-   63 mnt  SMK Jakarta 1
-   64 mnt  Ps. Hari Hari Kalideres
-   65 mnt  Sbr. RS Mitra Keluarga Kalideres
-   66 mnt  Sbr. Heinz Abc Kalideres
-   68 mnt  Sbr. Gg. Bali III Kalideres
-   70 mnt  Komplek Polri Kalideres
-   72 mnt  Kalideres 1
+    7 mnt  Bundaran Cargo
+   19 mnt  Simpang Rawa Bokor
+   21 mnt  Perumahan Taman Mahkota
+   24 mnt  Kp. Kemandoran
+   27 mnt  Jln. Peta Barat 1
+   30 mnt  Sbr. SMPN 186
+   32 mnt  Sbr. Jln. Rawa Lele 1
+   33 mnt  Jln. Peta Barat
+   35 mnt  Masjid Jami' Almarhumah
+   37 mnt  Sbr. Jln. Alam Raya
+   39 mnt  Sbr. Jln. Citra Garden VII
+   40 mnt  Jln. Peta Barat 2
+   40 mnt  Jln. Peta Utara
+   41 mnt  Simpang Jln. Peta Selatan
+   42 mnt  SMK Jakarta 1
+   43 mnt  Ps. Hari Hari Kalideres
+   44 mnt  Sbr. RS Mitra Keluarga Kalideres
+   45 mnt  Sbr. Heinz Abc Kalideres
+   47 mnt  Sbr. Gg. Bali III Kalideres
+   49 mnt  Komplek Polri Kalideres
+   51 mnt  Kalideres 1
 
 Perkiraan berangkat dari Perkantoran Soekarno-Hatta, setiap hari:
   05 | 00 20 40
@@ -67,51 +67,51 @@ Perkiraan berangkat dari Perkantoran Soekarno-Hatta, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Kalideres 1
-    5 mnt  Pospol Daan Mogot Baru
-    7 mnt  Mall Daan Mogot Baru
-   12 mnt  RSUD Kalideres
-   15 mnt  SMAN 84
-   16 mnt  Simpang Jln. Peta Selatan
-   18 mnt  Sekolah Kairos Gracia
-   19 mnt  Jln. Citra Garden VII
-   21 mnt  Jln. Alam Raya
-   24 mnt  Jln. Rawa Lele
-   27 mnt  Jln. Rawa Lele 1
-   28 mnt  SMPN 186
-   32 mnt  Sbr. Jln. Peta Barat 1
-   36 mnt  Jln. Husein Sastranegara 2
-   45 mnt  Jln. Husein Sastranegara
-   47 mnt  Gerbang SHIA 1
-   52 mnt  Sbr. Sowan Wisata Belanja
-   55 mnt  Jln. Cengkareng Golf Club 1
-   56 mnt  Soewarna Foodhall 1
-   58 mnt  Jln. Cengkareng Golf Club 3
-   59 mnt  Terminal Kargo 1
-   60 mnt  Terminal Kargo 2
-   64 mnt  Perkantoran Soekarno-Hatta
-   67 mnt  Stasiun KA Bandara
-   69 mnt  Imigrasi SHIA
-   72 mnt  Bundaran Cargo
-  103 mnt  Simpang Rawa Bokor
-  105 mnt  Perumahan Taman Mahkota
-  108 mnt  Kp. Kemandoran
-  112 mnt  Jln. Peta Barat 1
-  116 mnt  Sbr. SMPN 186
-  118 mnt  Sbr. Jln. Rawa Lele 1
-  119 mnt  Jln. Peta Barat
-  121 mnt  Masjid Jami' Almarhumah
-  123 mnt  Sbr. Jln. Alam Raya
-  125 mnt  Sbr. Jln. Citra Garden VII
-  126 mnt  Jln. Peta Barat 2
-  126 mnt  Jln. Peta Utara
-  127 mnt  Simpang Jln. Peta Selatan
-  128 mnt  SMK Jakarta 1
-  128 mnt  Ps. Hari Hari Kalideres
-  129 mnt  Sbr. RS Mitra Keluarga Kalideres
-  131 mnt  Sbr. Heinz Abc Kalideres
-  133 mnt  Sbr. Gg. Bali III Kalideres
-  134 mnt  Komplek Polri Kalideres
-  136 mnt  Kalideres 1
+    3 mnt  Pospol Daan Mogot Baru
+    5 mnt  Mall Daan Mogot Baru
+    9 mnt  RSUD Kalideres
+   12 mnt  SMAN 84
+   13 mnt  Simpang Jln. Peta Selatan
+   15 mnt  Sekolah Kairos Gracia
+   16 mnt  Jln. Citra Garden VII
+   18 mnt  Jln. Alam Raya
+   20 mnt  Jln. Rawa Lele
+   23 mnt  Jln. Rawa Lele 1
+   24 mnt  SMPN 186
+   27 mnt  Sbr. Jln. Peta Barat 1
+   30 mnt  Jln. Husein Sastranegara 2
+   35 mnt  Jln. Husein Sastranegara
+   37 mnt  Gerbang SHIA 1
+   41 mnt  Sbr. Sowan Wisata Belanja
+   43 mnt  Jln. Cengkareng Golf Club 1
+   44 mnt  Soewarna Foodhall 1
+   46 mnt  Jln. Cengkareng Golf Club 3
+   47 mnt  Terminal Kargo 1
+   48 mnt  Terminal Kargo 2
+   51 mnt  Perkantoran Soekarno-Hatta
+   54 mnt  Stasiun KA Bandara
+   56 mnt  Imigrasi SHIA
+   59 mnt  Bundaran Cargo
+   71 mnt  Simpang Rawa Bokor
+   73 mnt  Perumahan Taman Mahkota
+   75 mnt  Kp. Kemandoran
+   78 mnt  Jln. Peta Barat 1
+   81 mnt  Sbr. SMPN 186
+   83 mnt  Sbr. Jln. Rawa Lele 1
+   84 mnt  Jln. Peta Barat
+   86 mnt  Masjid Jami' Almarhumah
+   88 mnt  Sbr. Jln. Alam Raya
+   90 mnt  Sbr. Jln. Citra Garden VII
+   91 mnt  Jln. Peta Barat 2
+   91 mnt  Jln. Peta Utara
+   92 mnt  Simpang Jln. Peta Selatan
+   93 mnt  SMK Jakarta 1
+   93 mnt  Ps. Hari Hari Kalideres
+   94 mnt  Sbr. RS Mitra Keluarga Kalideres
+   96 mnt  Sbr. Heinz Abc Kalideres
+   98 mnt  Sbr. Gg. Bali III Kalideres
+   99 mnt  Komplek Polri Kalideres
+  101 mnt  Kalideres 1
 
 Perkiraan berangkat dari Kalideres 1, setiap hari:
   05 | 00 20 40

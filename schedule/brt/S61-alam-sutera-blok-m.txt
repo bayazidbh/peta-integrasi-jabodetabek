@@ -11,11 +11,11 @@ VARIAN RUTE
 2. Flavor Bliss ke Blok M Jalur 4 (Blok M)
    Setiap hari, 05.00-22.00, tiap sekitar 20 menit
 3. Flavor Bliss ke Flavor Bliss (Blok M dan Alam Sutera)
-   Minggu dan hari libur, 05.00-22.00, tiap sekitar 15 menit
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 20 menit
 4. Flavor Bliss ke Flavor Bliss (Kemanggisan dan Alam Sutera)
    Setiap hari, 05.00-10.00, tiap sekitar 20 menit
 5. Flavor Bliss ke Flavor Bliss (Semanggi dan Alam Sutera)
-   Minggu dan hari libur, 05.00-22.00, tiap sekitar 6 menit
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 20 menit
 
 
 1. KE ALAM SUTERA
@@ -23,24 +23,24 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Blok M Jalur 4
-    4 mnt  Asean
-    6 mnt  Masjid Agung
-   11 mnt  Bundaran Senayan
-   14 mnt  Senayan Bank Jakarta
-   21 mnt  Gerbang Pemuda
-   29 mnt  Petamburan
-   36 mnt  Kemanggisan
-   39 mnt  Kota Bambu
-   57 mnt  Tol Kb. Jeruk 1
-  105 mnt  Rest Area Km 13 Jakarta Merak
-  117 mnt  Renata
-  120 mnt  Escala 1
-  122 mnt  Forest Park
-  126 mnt  Prominence
-  131 mnt  Onyx
-  134 mnt  Sports Center
-  137 mnt  Sutera Utama
-  140 mnt  Flavor Bliss
+    3 mnt  Asean
+    5 mnt  Masjid Agung
+    9 mnt  Bundaran Senayan
+   11 mnt  Senayan Bank Jakarta
+   15 mnt  Gerbang Pemuda
+   20 mnt  Petamburan
+   25 mnt  Kemanggisan
+   27 mnt  Kota Bambu
+   36 mnt  Tol Kb. Jeruk 1
+   53 mnt  Rest Area Km 13 Jakarta Merak
+   59 mnt  Renata
+   62 mnt  Escala 1
+   64 mnt  Forest Park
+   67 mnt  Prominence
+   70 mnt  Onyx
+   73 mnt  Sports Center
+   76 mnt  Sutera Utama
+   78 mnt  Flavor Bliss
 
 Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
   05 | 00 20 40
@@ -68,20 +68,20 @@ Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Flavor Bliss
-    7 mnt  Olivia
-   16 mnt  Mall
-   21 mnt  IKEA
-   32 mnt  Rest Area Km 13 Merak Jakarta
-   81 mnt  Tol Kb. Jeruk 2
-  101 mnt  Kota Bambu
-  103 mnt  Kemanggisan
-  110 mnt  Petamburan
-  118 mnt  Gerbang Pemuda
-  127 mnt  Senayan Bank Jakarta
-  130 mnt  Bundaran Senayan
-  135 mnt  Masjid Agung
-  138 mnt  Kejaksaan Agung
-  141 mnt  Blok M Jalur 4
+    4 mnt  Olivia
+   10 mnt  Mall
+   13 mnt  IKEA
+   19 mnt  Rest Area Km 13 Merak Jakarta
+   36 mnt  Tol Kb. Jeruk 2
+   45 mnt  Kota Bambu
+   47 mnt  Kemanggisan
+   52 mnt  Petamburan
+   56 mnt  Gerbang Pemuda
+   62 mnt  Senayan Bank Jakarta
+   64 mnt  Bundaran Senayan
+   68 mnt  Masjid Agung
+   70 mnt  Kejaksaan Agung
+   73 mnt  Blok M Jalur 4
 
 Perkiraan berangkat dari Flavor Bliss, setiap hari:
   05 | 00 20 40
@@ -109,57 +109,57 @@ Perkiraan berangkat dari Flavor Bliss, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Flavor Bliss
-    7 mnt  Olivia
-   16 mnt  Mall
-   21 mnt  IKEA
-   32 mnt  Rest Area Km 13 Merak Jakarta
-   81 mnt  Tol Kb. Jeruk 2
-  101 mnt  Kota Bambu
-  103 mnt  Kemanggisan
-  110 mnt  Petamburan
-  118 mnt  Gerbang Pemuda
-  127 mnt  Senayan Bank Jakarta
-  130 mnt  Bundaran Senayan
-  135 mnt  Masjid Agung
-  137 mnt  Kejaksaan Agung
-  140 mnt  Blok M Jalur 4
-  144 mnt  Asean
-  146 mnt  Masjid Agung
-  151 mnt  Bundaran Senayan
-  155 mnt  Senayan Bank Jakarta
-  162 mnt  Gerbang Pemuda
-  169 mnt  Petamburan
-  176 mnt  Kemanggisan
-  179 mnt  Kota Bambu
-  197 mnt  Tol Kb. Jeruk 1
-  245 mnt  Rest Area Km 13 Jakarta Merak
-  257 mnt  Renata
-  260 mnt  Escala 1
-  263 mnt  Forest Park
-  266 mnt  Prominence
-  271 mnt  Onyx
-  274 mnt  Sports Center
-  278 mnt  Sutera Utama
-  281 mnt  Flavor Bliss
+    4 mnt  Olivia
+   10 mnt  Mall
+   13 mnt  IKEA
+   19 mnt  Rest Area Km 13 Merak Jakarta
+   36 mnt  Tol Kb. Jeruk 2
+   45 mnt  Kota Bambu
+   47 mnt  Kemanggisan
+   52 mnt  Petamburan
+   56 mnt  Gerbang Pemuda
+   62 mnt  Senayan Bank Jakarta
+   64 mnt  Bundaran Senayan
+   68 mnt  Masjid Agung
+   70 mnt  Kejaksaan Agung
+   72 mnt  Blok M Jalur 4
+   75 mnt  Asean
+   77 mnt  Masjid Agung
+   81 mnt  Bundaran Senayan
+   84 mnt  Senayan Bank Jakarta
+   88 mnt  Gerbang Pemuda
+   93 mnt  Petamburan
+   97 mnt  Kemanggisan
+  100 mnt  Kota Bambu
+  108 mnt  Tol Kb. Jeruk 1
+  125 mnt  Rest Area Km 13 Jakarta Merak
+  131 mnt  Renata
+  134 mnt  Escala 1
+  137 mnt  Forest Park
+  139 mnt  Prominence
+  143 mnt  Onyx
+  145 mnt  Sports Center
+  148 mnt  Sutera Utama
+  151 mnt  Flavor Bliss
 
 Perkiraan berangkat dari Flavor Bliss, minggu dan hari libur:
-  05 | 00 15 30 45
-  06 | 00 15 30 45
-  07 | 00 15 30 45
-  08 | 00 15 30 45
-  09 | 00 15 30 45
-  10 | 00 15 30 45
-  11 | 00 15 30 45
-  12 | 00 15 30 45
-  13 | 00 15 30 45
-  14 | 00 15 30 45
-  15 | 00 15 30 45
-  16 | 00 15 30 45
-  17 | 00 15 30 45
-  18 | 00 15 30 45
-  19 | 00 15 30 45
-  20 | 00 15 30 45
-  21 | 00 15 30 45
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
   22 | 00
 
 
@@ -168,25 +168,25 @@ Perkiraan berangkat dari Flavor Bliss, minggu dan hari libur:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Flavor Bliss
-    7 mnt  Olivia
-   16 mnt  Mall
-   21 mnt  IKEA
-   32 mnt  Rest Area Km 13 Merak Jakarta
-   81 mnt  Tol Kb. Jeruk 2
-  101 mnt  Kota Bambu
-  103 mnt  Kemanggisan
-  115 mnt  Kemanggisan
-  118 mnt  Kota Bambu
-  137 mnt  Tol Kb. Jeruk 1
-  185 mnt  Rest Area Km 13 Jakarta Merak
-  197 mnt  Renata
-  200 mnt  Escala 1
-  202 mnt  Forest Park
-  205 mnt  Prominence
-  210 mnt  Onyx
-  213 mnt  Sports Center
-  217 mnt  Sutera Utama
-  220 mnt  Flavor Bliss
+    4 mnt  Olivia
+   10 mnt  Mall
+   13 mnt  IKEA
+   19 mnt  Rest Area Km 13 Merak Jakarta
+   36 mnt  Tol Kb. Jeruk 2
+   45 mnt  Kota Bambu
+   47 mnt  Kemanggisan
+   54 mnt  Kemanggisan
+   56 mnt  Kota Bambu
+   65 mnt  Tol Kb. Jeruk 1
+   82 mnt  Rest Area Km 13 Jakarta Merak
+   89 mnt  Renata
+   91 mnt  Escala 1
+   93 mnt  Forest Park
+   96 mnt  Prominence
+   99 mnt  Onyx
+  102 mnt  Sports Center
+  105 mnt  Sutera Utama
+  108 mnt  Flavor Bliss
 
 Perkiraan berangkat dari Flavor Bliss, setiap hari:
   05 | 00 20 40
@@ -202,48 +202,48 @@ Perkiraan berangkat dari Flavor Bliss, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Flavor Bliss
-    7 mnt  Olivia
-   16 mnt  Mall
-   21 mnt  IKEA
-   32 mnt  Rest Area Km 13 Merak Jakarta
-   81 mnt  Tol Kb. Jeruk 2
-  101 mnt  Kota Bambu
-  103 mnt  Kemanggisan
-  110 mnt  Petamburan
-  118 mnt  Gerbang Pemuda
-  122 mnt  Semanggi
-  144 mnt  Semanggi
-  148 mnt  Gerbang Pemuda
-  156 mnt  Petamburan
-  163 mnt  Kemanggisan
-  166 mnt  Kota Bambu
-  184 mnt  Tol Kb. Jeruk 1
-  232 mnt  Rest Area Km 13 Jakarta Merak
-  244 mnt  Renata
-  247 mnt  Escala 1
-  249 mnt  Forest Park
-  253 mnt  Prominence
-  258 mnt  Onyx
-  261 mnt  Sports Center
-  264 mnt  Sutera Utama
-  267 mnt  Flavor Bliss
+    4 mnt  Olivia
+   10 mnt  Mall
+   13 mnt  IKEA
+   19 mnt  Rest Area Km 13 Merak Jakarta
+   36 mnt  Tol Kb. Jeruk 2
+   45 mnt  Kota Bambu
+   47 mnt  Kemanggisan
+   52 mnt  Petamburan
+   56 mnt  Gerbang Pemuda
+   59 mnt  Semanggi
+   69 mnt  Semanggi
+   72 mnt  Gerbang Pemuda
+   77 mnt  Petamburan
+   81 mnt  Kemanggisan
+   84 mnt  Kota Bambu
+   92 mnt  Tol Kb. Jeruk 1
+  109 mnt  Rest Area Km 13 Jakarta Merak
+  116 mnt  Renata
+  118 mnt  Escala 1
+  120 mnt  Forest Park
+  123 mnt  Prominence
+  127 mnt  Onyx
+  130 mnt  Sports Center
+  132 mnt  Sutera Utama
+  135 mnt  Flavor Bliss
 
 Perkiraan berangkat dari Flavor Bliss, minggu dan hari libur:
-  05 | 00 06 12 18 24 30 36 42 48 54
-  06 | 00 06 12 18 24 30 36 42 48 54
-  07 | 00 06 12 18 24 30 36 42 48 54
-  08 | 00 06 12 18 24 30 36 42 48 54
-  09 | 00 06 12 18 24 30 36 42 48 54
-  10 | 00 06 12 18 24 30 36 42 48 54
-  11 | 00 06 12 18 24 30 36 42 48 54
-  12 | 00 06 12 18 24 30 36 42 48 54
-  13 | 00 06 12 18 24 30 36 42 48 54
-  14 | 00 06 12 18 24 30 36 42 48 54
-  15 | 00 06 12 18 24 30 36 42 48 54
-  16 | 00 06 12 18 24 30 36 42 48 54
-  17 | 00 06 12 18 24 30 36 42 48 54
-  18 | 00 06 12 18 24 30 36 42 48 54
-  19 | 00 06 12 18 24 30 36 42 48 54
-  20 | 00 06 12 18 24 30 36 42 48 54
-  21 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
   22 | 00

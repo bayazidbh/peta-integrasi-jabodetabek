@@ -1,0 +1,195 @@
+TRANSJABODETABEK B41: VIDA BEKASI - CAWANG SENTRAL
+==================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Komsen ke Cawang Sentral (Cawang Sentral)
+   Setiap hari, 05.00-22.00, tiap sekitar 51 menit
+2. Sbr. Marketing Office Vida ke Cawang Sentral (Cawang Sentral)
+   Setiap hari, 05.00-22.00, tiap sekitar 29 menit
+3. Komsen ke Komsen (Cawang Sentral dan Komsen)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+4. Sbr. Marketing Office Vida ke Sbr. Marketing Office Vida (Cawang Sentral via Jatiasih dan Vida Bekasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+5. Cawang Sentral ke Cawang Sentral (Komsen dan Cawang Sentral)
+   Setiap hari, 05.00-07.00, tiap sekitar 20 menit
+6. Cawang Sentral ke Sbr. Marketing Office Vida (Vida Bekasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 24 menit
+
+
+1. KE CAWANG SENTRAL
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Komsen
+   12 mnt  Jatibening 1
+   27 mnt  Pool Taksi Cawang
+   29 mnt  Cawang Sentral
+
+Perkiraan berangkat dari Komsen, setiap hari:
+  05 | 00 51
+  06 | 42
+  07 | 33
+  08 | 24
+  09 | 15
+  10 | 06 57
+  11 | 48
+  12 | 39
+  13 | 30
+  14 | 21
+  15 | 12
+  16 | 03 54
+  17 | 45
+  18 | 36
+  19 | 27
+  20 | 18
+  21 | 09
+  22 | 00
+
+
+2. KE CAWANG SENTRAL
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Sbr. Marketing Office Vida
+    8 mnt  Simpang Cipendawa 1
+   15 mnt  Komsen
+   27 mnt  Jatibening 1
+   42 mnt  Pool Taksi Cawang
+   44 mnt  Cawang Sentral
+
+Perkiraan berangkat dari Sbr. Marketing Office Vida, setiap hari:
+  05 | 00 29 58
+  06 | 27 56
+  07 | 25 54
+  08 | 23 52
+  09 | 21 50
+  10 | 19 48
+  11 | 17 46
+  12 | 15 44
+  13 | 13 42
+  14 | 11 40
+  15 | 09 38
+  16 | 07 36
+  17 | 05 34
+  18 | 03 32
+  19 | 01 30 59
+  20 | 28 57
+  21 | 26 55
+
+
+3. KE CAWANG SENTRAL DAN KOMSEN
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Komsen
+   12 mnt  Jatibening 1
+   27 mnt  Pool Taksi Cawang
+   30 mnt  Cawang Sentral
+   46 mnt  Jatibening 2
+   59 mnt  Komsen
+
+Perkiraan berangkat dari Komsen, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE CAWANG SENTRAL VIA JATIASIH DAN VIDA BEKASI
+=================================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Sbr. Marketing Office Vida
+    8 mnt  Simpang Cipendawa 1
+   15 mnt  Komsen
+   27 mnt  Jatibening 1
+   42 mnt  Pool Taksi Cawang
+   45 mnt  Cawang Sentral
+   61 mnt  Jatibening 2
+   74 mnt  Komsen
+   82 mnt  Simpang Cipendawa 2
+   86 mnt  Jln. Raya Narogong
+   92 mnt  Sbr. Marketing Office Vida
+
+Perkiraan berangkat dari Sbr. Marketing Office Vida, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE KOMSEN DAN CAWANG SENTRAL
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral
+   26 mnt  Komsen
+   50 mnt  Cawang Sentral
+
+Perkiraan berangkat dari Cawang Sentral, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00
+
+
+6. KE VIDA BEKASI
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral
+   16 mnt  Jatibening 2
+   29 mnt  Komsen
+   37 mnt  Simpang Cipendawa 2
+   42 mnt  Jln. Raya Narogong
+   48 mnt  Sbr. Marketing Office Vida
+
+Perkiraan berangkat dari Cawang Sentral, setiap hari:
+  05 | 00 24 48
+  06 | 12 36
+  07 | 00 24 48
+  08 | 12 36
+  09 | 00 24 48
+  10 | 12 36
+  11 | 00 24 48
+  12 | 12 36
+  13 | 00 24 48
+  14 | 12 36
+  15 | 00 24 48
+  16 | 12 36
+  17 | 00 24 48
+  18 | 12 36
+  19 | 00 24 48
+  20 | 12 36
+  21 | 00 24 48

@@ -19,13 +19,13 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Pintu Tol Citeureup 1
-   63 mnt  Cibubur Junction
-  148 mnt  Pancoran
-  152 mnt  Tegal Mampang
-  160 mnt  Rawa Barat
-  164 mnt  Pasar Santa
-  169 mnt  Kejaksaan Agung
-  172 mnt  Blok M Jalur 4
+   21 mnt  Cibubur Junction
+   49 mnt  Pancoran
+   52 mnt  Tegal Mampang
+   57 mnt  Rawa Barat
+   60 mnt  Pasar Santa
+   63 mnt  Kejaksaan Agung
+   66 mnt  Blok M Jalur 4
 
 Perkiraan berangkat dari Pintu Tol Citeureup 1, hari kerja:
   05 | 00 31
@@ -52,17 +52,17 @@ Perkiraan berangkat dari Pintu Tol Citeureup 1, hari kerja:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Botani Square
-   40 mnt  Mall Bellanova Sentul
-   60 mnt  Sentul
-   67 mnt  Simpang Sentul
-   94 mnt  Pintu Tol Citeureup 1
-  157 mnt  Cibubur Junction
-  242 mnt  Pancoran
-  246 mnt  Tegal Mampang
-  254 mnt  Rawa Barat
-  258 mnt  Pasar Santa
-  263 mnt  Kejaksaan Agung
-  266 mnt  Blok M Jalur 4
+   15 mnt  Mall Bellanova Sentul
+   24 mnt  Sentul
+   28 mnt  Simpang Sentul
+   39 mnt  Pintu Tol Citeureup 1
+   60 mnt  Cibubur Junction
+   88 mnt  Pancoran
+   91 mnt  Tegal Mampang
+   96 mnt  Rawa Barat
+   99 mnt  Pasar Santa
+  102 mnt  Kejaksaan Agung
+  105 mnt  Blok M Jalur 4
 
 Perkiraan berangkat dari Botani Square, setiap hari:
   05 | 00 20 40
@@ -90,15 +90,15 @@ Perkiraan berangkat dari Botani Square, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Blok M Jalur 4
-    5 mnt  Pasar Santa
-    9 mnt  Rawa Barat
-   21 mnt  Pancoran
-   24 mnt  Pancoran Tugu
-  108 mnt  Buperta Cibubur
-  171 mnt  Pintu Tol Citeureup 2
-  198 mnt  Monumen Pancakarsa
-  219 mnt  Mall Bellanova Sentul
-  259 mnt  Botani Square
+    3 mnt  Pasar Santa
+    7 mnt  Rawa Barat
+   13 mnt  Pancoran
+   16 mnt  Pancoran Tugu
+   43 mnt  Buperta Cibubur
+   64 mnt  Pintu Tol Citeureup 2
+   75 mnt  Monumen Pancakarsa
+   84 mnt  Mall Bellanova Sentul
+   99 mnt  Botani Square
 
 Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
   05 | 00 20 40

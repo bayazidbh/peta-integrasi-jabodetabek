@@ -1,0 +1,428 @@
+TRANSJABODETABEK B51: CIKARANG (JABABEKA) - CAWANG
+==================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Cawang Sentral 2 ke Cawang Sentral 1 (Cafe Walk dan Cawang Sentral 1)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+2. Hollywood Junction ke Cawang Sentral 1 (Cawang)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 17 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 17 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+3. Cafe Walk ke Cafe Walk (Cawang Sentral 1 dan Cafe Walk)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+4. Cafe Walk ke Hollywood Junction (Cawang Sentral 1 dan Cikarang)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+5. Hollywood Junction ke Hollywood Junction (Cawang dan Cikarang)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+6. Cawang Sentral 2 ke Hollywood Junction (Cikarang)
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 18 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 18 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
+
+
+1. KE CAFE WALK DAN CAWANG SENTRAL 1
+====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral 2
+   36 mnt  Cafe Walk
+   68 mnt  Pool Taksi Cawang
+   71 mnt  Cawang Sentral 1
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Cawang Sentral 2, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE CAWANG
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Hollywood Junction
+    7 mnt  Kedasih
+   11 mnt  Arjuna
+   13 mnt  Boulevard Arcade
+   15 mnt  Niaga Raya
+   22 mnt  Jln. Industri Raya 2
+   44 mnt  Cafe Walk
+   76 mnt  Pool Taksi Cawang
+   78 mnt  Cawang Sentral 1
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Hollywood Junction, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  06 | 00 17 34 51
+  07 | 08 25 42 59
+  08 | 16 33 50
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  16 | 00 17 34 51
+  17 | 08 25 42 59
+  18 | 16 33 50
+  19 | 07 24 41 58
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE CAWANG SENTRAL 1 DAN CAFE WALK
+====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cafe Walk
+   32 mnt  Pool Taksi Cawang
+   35 mnt  Cawang Sentral 1
+   42 mnt  Cawang Sentral 2
+   78 mnt  Cafe Walk
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Cafe Walk, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE CAWANG SENTRAL 1 DAN CIKARANG
+===================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cafe Walk
+   32 mnt  Pool Taksi Cawang
+   35 mnt  Cawang Sentral 1
+   42 mnt  Cawang Sentral 2
+   78 mnt  Cafe Walk
+   98 mnt  Jln. Industri Raya 1
+  103 mnt  Living Plaza Cikarang
+  106 mnt  Industri Utama 1
+  110 mnt  Kasuari
+  112 mnt  Movieland
+  116 mnt  Hollywood Junction
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Cafe Walk, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Cafe Walk, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE CAWANG DAN CIKARANG
+=========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Hollywood Junction
+    7 mnt  Kedasih
+   11 mnt  Arjuna
+   13 mnt  Boulevard Arcade
+   15 mnt  Niaga Raya
+   22 mnt  Jln. Industri Raya 2
+   44 mnt  Cafe Walk
+   76 mnt  Pool Taksi Cawang
+   79 mnt  Cawang Sentral 1
+   86 mnt  Cawang Sentral 2
+  121 mnt  Cafe Walk
+  141 mnt  Jln. Industri Raya 1
+  147 mnt  Living Plaza Cikarang
+  150 mnt  Industri Utama 1
+  153 mnt  Kasuari
+  156 mnt  Movieland
+  159 mnt  Hollywood Junction
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Hollywood Junction, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Hollywood Junction, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+6. KE CIKARANG
+==============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral 2
+   36 mnt  Cafe Walk
+   55 mnt  Jln. Industri Raya 1
+   61 mnt  Living Plaza Cikarang
+   64 mnt  Industri Utama 1
+   67 mnt  Kasuari
+   70 mnt  Movieland
+   73 mnt  Hollywood Junction
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Cawang Sentral 2, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  06 | 00 18 36 54
+  07 | 12 30 48
+  08 | 06 24 42
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  16 | 00 18 36 54
+  17 | 12 30 48
+  18 | 06 24 42
+  19 | 00 18 36 54
+
+Perkiraan berangkat dari Cawang Sentral 2, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

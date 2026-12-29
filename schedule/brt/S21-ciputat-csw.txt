@@ -1,0 +1,212 @@
+TRANSJABODETABEK S21: CIPUTAT - CSW
+===================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pool BMP Ciputat ke Pool BMP Ciputat (CSW dan Ciputat)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. M Bloc ke Pool BMP Ciputat (Ciputat)
+   Setiap hari, 05.00-06.00, tiap sekitar 10 menit
+3. Pool BMP Ciputat ke M Bloc (Kejaksaan Agung)
+   Setiap hari, 05.00-22.00, tiap sekitar 9 menit
+
+
+1. KE CSW DAN CIPUTAT
+=====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pool BMP Ciputat
+    3 mnt  Pool PPD Ciputat
+    8 mnt  SMK Darussalam
+   10 mnt  Baileys Lagoon City
+   14 mnt  Pusdiklat Kemenag 1
+   16 mnt  Polsek Ciputat 1
+   17 mnt  Jln. Pesanggrahan
+   18 mnt  Kampus Uin 1
+   19 mnt  Jln. Wr Supratman
+   22 mnt  Jln. Pahlawan
+   24 mnt  Komplek Mandiri Giant Express 1
+   25 mnt  UMJ 1
+   27 mnt  Jln. Sandratex 1
+   31 mnt  Selapa Polri
+   33 mnt  MTsN 3 Jakarta
+   35 mnt  RA Kartini
+   36 mnt  Jln. Niaga Hijau 1
+   39 mnt  JPO Barat Pondok Indah 1
+   41 mnt  Sbr. Pondok Indah Plaza
+   45 mnt  Sbr. Jln. Metro Kencana IV
+   48 mnt  Metro Pondok Indah
+   51 mnt  Ranch Market Pondok Indah
+   52 mnt  Margaguna 1
+   53 mnt  Dwijaya
+   54 mnt  Masjid Annur Radio Dalam
+   55 mnt  Auto 2000
+   57 mnt  Kel. Gandaria Utara
+   58 mnt  Yado III
+   59 mnt  Yado I
+   60 mnt  LPP RRI 1
+   61 mnt  Antena II
+   63 mnt  KH Ahmad Dahlan
+   65 mnt  Taman Ayodya
+   67 mnt  Hotel Melawai
+   69 mnt  Melawai Plaza
+   72 mnt  Jln. Palatehan
+   74 mnt  M Bloc
+   75 mnt  Taman Martha Tiahahu
+   77 mnt  St. MRT Blok M 1
+   78 mnt  Sbr. Ps. Blok A
+   81 mnt  Kramat Pela
+   83 mnt  Antena III
+   84 mnt  LPP RRI 2
+   85 mnt  Jln. KRI Harimau
+   86 mnt  Gg. Langgar II
+   87 mnt  STMIK Jakarta
+   89 mnt  Jln. H. Zainuddin
+   90 mnt  SMPN 240
+   91 mnt  Jln. H. Ahmad
+   92 mnt  Margaguna 2
+   93 mnt  Pondok Indah Mall 1
+   96 mnt  Pondok Indah 3
+   99 mnt  Jln. Metro Kencana IV
+  103 mnt  Pondok Indah Plaza
+  105 mnt  JPO Timur Pondok Indah 1
+  107 mnt  Lebak Bulus 1
+  111 mnt  Jln. Sandratex 2
+  113 mnt  UMJ 2
+  114 mnt  Komplek Mandiri Giant Express 2
+  117 mnt  Situ Gintung 2
+  119 mnt  Kampus 2 Uin
+  121 mnt  Kampus Uin 2
+  123 mnt  Polsek Ciputat 2
+  124 mnt  Pusdiklat Kemenag 2
+  128 mnt  Ps. Ciputat
+  131 mnt  Pom Bensin Ciputat
+  135 mnt  TIP TOP Ciputat
+  137 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE CIPUTAT
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  M Bloc
+    1 mnt  Taman Martha Tiahahu
+    2 mnt  St. MRT Blok M 1
+    4 mnt  Sbr. Ps. Blok A
+    6 mnt  Kramat Pela
+    9 mnt  Antena III
+   10 mnt  LPP RRI 2
+   11 mnt  Jln. KRI Harimau
+   12 mnt  Gg. Langgar II
+   13 mnt  STMIK Jakarta
+   14 mnt  Jln. H. Zainuddin
+   15 mnt  SMPN 240
+   16 mnt  Jln. H. Ahmad
+   17 mnt  Margaguna 2
+   19 mnt  Pondok Indah Mall 1
+   22 mnt  Pondok Indah 3
+   25 mnt  Jln. Metro Kencana IV
+   28 mnt  Pondok Indah Plaza
+   30 mnt  JPO Timur Pondok Indah 1
+   33 mnt  Lebak Bulus 1
+   37 mnt  Jln. Sandratex 2
+   38 mnt  UMJ 2
+   39 mnt  Komplek Mandiri Giant Express 2
+   42 mnt  Situ Gintung 2
+   45 mnt  Kampus 2 Uin
+   46 mnt  Kampus Uin 2
+   48 mnt  Polsek Ciputat 2
+   50 mnt  Pusdiklat Kemenag 2
+   53 mnt  Ps. Ciputat
+   56 mnt  Pom Bensin Ciputat
+   60 mnt  TIP TOP Ciputat
+   63 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari M Bloc, setiap hari:
+  05 | 00 10 20 30 40 50
+  06 | 00
+
+
+3. KE KEJAKSAAN AGUNG
+=====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pool BMP Ciputat
+    3 mnt  Pool PPD Ciputat
+    8 mnt  SMK Darussalam
+   10 mnt  Baileys Lagoon City
+   14 mnt  Pusdiklat Kemenag 1
+   16 mnt  Polsek Ciputat 1
+   17 mnt  Jln. Pesanggrahan
+   18 mnt  Kampus Uin 1
+   19 mnt  Jln. Wr Supratman
+   22 mnt  Jln. Pahlawan
+   24 mnt  Komplek Mandiri Giant Express 1
+   25 mnt  UMJ 1
+   27 mnt  Jln. Sandratex 1
+   31 mnt  Selapa Polri
+   33 mnt  MTsN 3 Jakarta
+   34 mnt  RA Kartini
+   36 mnt  Jln. Niaga Hijau 1
+   39 mnt  JPO Barat Pondok Indah 1
+   41 mnt  Sbr. Pondok Indah Plaza
+   45 mnt  Sbr. Jln. Metro Kencana IV
+   48 mnt  Metro Pondok Indah
+   50 mnt  Ranch Market Pondok Indah
+   52 mnt  Margaguna 1
+   53 mnt  Dwijaya
+   54 mnt  Masjid Annur Radio Dalam
+   55 mnt  Auto 2000
+   56 mnt  Kel. Gandaria Utara
+   57 mnt  Yado III
+   58 mnt  Yado I
+   59 mnt  LPP RRI 1
+   60 mnt  Antena II
+   62 mnt  KH Ahmad Dahlan
+   64 mnt  Taman Ayodya
+   67 mnt  Hotel Melawai
+   69 mnt  Melawai Plaza
+   72 mnt  Jln. Palatehan
+   74 mnt  M Bloc
+
+Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
+  05 | 00 09 18 27 36 45 54
+  06 | 03 12 21 30 39 48 57
+  07 | 06 15 24 33 42 51
+  08 | 00 09 18 27 36 45 54
+  09 | 03 12 21 30 39 48 57
+  10 | 06 15 24 33 42 51
+  11 | 00 09 18 27 36 45 54
+  12 | 03 12 21 30 39 48 57
+  13 | 06 15 24 33 42 51
+  14 | 00 09 18 27 36 45 54
+  15 | 03 12 21 30 39 48 57
+  16 | 06 15 24 33 42 51
+  17 | 00 09 18 27 36 45 54
+  18 | 03 12 21 30 39 48 57
+  19 | 06 15 24 33 42 51
+  20 | 00 09 18 27 36 45 54
+  21 | 03 12 21 30 39 48 57

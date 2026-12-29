@@ -67,6 +67,8 @@ Shortcut keyboard: `/` untuk search, `+` dan `-` untuk zoom, `0` untuk reset, to
 
 - **Jadwalnya bukan real-time.** Tetap cek aplikasi operator sebelum berangkat.
 - **Bus:** jam dengan tanda ± adalah estimasi dari jarak waktu antarbus, bukan jadwal pasti.
+- **TransJabodetabek:** waktu tempuh di jalan tol dihitung ulang, karena di data aslinya terlalu lama. Hasilnya dicocokkan dengan
+  waktu tempuh yang diberitakan untuk B51, D41, P11, dan T31.
 - **Transit mepet:** transit di bawah 5 menit diberi tanda ⚠️. Tanda ini juga muncul kalau waktunya hampir habis untuk jalan kaki.
 - **Jalan kaki:** dihitung dari jarak garis lurus antarstasiun, jadi aslinya bisa lebih lama.
 - **Jam sibuk:** di hari kerja pukul 06.00–09.00 dan 16.00–20.00, bus dianggap bisa telat sampai 20% di jalur BRT dan 50%
@@ -85,6 +87,7 @@ Jadwal
 - MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, Lisensi MIT
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, Lisensi MIT
 - Transjakarta: salinan GTFS dari [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
+- Jarak waktu bus B25, B51, D41, dan S61 di jam ramai dan sepi mengikuti pemberitaan saat rutenya diluncurkan
 
 Warna jalur
 

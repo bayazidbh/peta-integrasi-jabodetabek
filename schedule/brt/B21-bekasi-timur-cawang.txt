@@ -1,0 +1,142 @@
+TRANSJABODETABEK B21: BEKASI TIMUR - CAWANG
+===========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. BNN 2 ke Bulak Kapal 3 (Bekasi Timur)
+   Setiap hari, 05.00-22.00, tiap sekitar 11 menit
+2. Bulak Kapal 3 ke BNN 2 (Cawang)
+   Setiap hari, 05.00-22.00, tiap sekitar 11 menit
+3. Bulak Kapal 3 ke Bulak Kapal 3 (Cawang dan Bekasi Timur)
+   Setiap hari, 05.00-22.00, tiap sekitar 11 menit
+
+
+1. KE BEKASI TIMUR
+==================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  BNN 2
+   15 mnt  Jatibening 2
+   30 mnt  Tol Bekasi Timur 2
+   32 mnt  GP Mall 2
+   33 mnt  BTC 2
+   33 mnt  Jln. Kunang Kunang 2
+   35 mnt  Masjid Amar Maruf 2
+   35 mnt  Kemensos Bekasi Timur
+   37 mnt  Bulak Kapal 4
+   38 mnt  Superindo Bulak Kapal 2
+   40 mnt  Taman Margahayu 2
+   42 mnt  Groserindo
+   45 mnt  Terminal Bekasi
+   47 mnt  Jln. Bakti
+   49 mnt  Taman Margahayu 1
+   51 mnt  Superindo Bulak Kapal 1
+   52 mnt  Bulak Kapal 3
+
+Perkiraan berangkat dari BNN 2, setiap hari:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+2. KE CAWANG
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Bulak Kapal 3
+    1 mnt  Pom Bensin Mulyadi
+    3 mnt  Masjid Amar Maruf 1
+    4 mnt  Jln. Kunang Kunang 1
+    5 mnt  BTC 1
+    6 mnt  GP Mall 1
+    7 mnt  Grand Dhika City
+   22 mnt  Jatibening 1
+   37 mnt  Pool Taksi Cawang
+   41 mnt  BNN 2
+
+Perkiraan berangkat dari Bulak Kapal 3, setiap hari:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+3. KE CAWANG DAN BEKASI TIMUR
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Bulak Kapal 3
+    1 mnt  Pom Bensin Mulyadi
+    3 mnt  Masjid Amar Maruf 1
+    4 mnt  Jln. Kunang Kunang 1
+    5 mnt  BTC 1
+    6 mnt  GP Mall 1
+    8 mnt  Grand Dhika City
+   22 mnt  Jatibening 1
+   37 mnt  Pool Taksi Cawang
+   41 mnt  BNN 2
+   56 mnt  Jatibening 2
+   72 mnt  Tol Bekasi Timur 2
+   73 mnt  GP Mall 2
+   74 mnt  BTC 2
+   75 mnt  Jln. Kunang Kunang 2
+   76 mnt  Masjid Amar Maruf 2
+   77 mnt  Kemensos Bekasi Timur
+   79 mnt  Bulak Kapal 4
+   80 mnt  Superindo Bulak Kapal 2
+   81 mnt  Taman Margahayu 2
+   84 mnt  Groserindo
+   87 mnt  Terminal Bekasi
+   88 mnt  Jln. Bakti
+   91 mnt  Taman Margahayu 1
+   93 mnt  Superindo Bulak Kapal 1
+   94 mnt  Bulak Kapal 3
+
+Perkiraan berangkat dari Bulak Kapal 3, setiap hari:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52

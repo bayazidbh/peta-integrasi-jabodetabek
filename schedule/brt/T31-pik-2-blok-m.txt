@@ -24,24 +24,24 @@ VARIAN RUTE
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Shelter PIK 2
     3 mnt  Mega Kuningan PIK 2
-   11 mnt  Nice
-   17 mnt  San Antonio
-   22 mnt  Sedayu Watertown
-   24 mnt  Menara Syariah
-   30 mnt  Aloha
-   32 mnt  Pantai Pasir Putih 1
-   36 mnt  Marketing Gallery
-   44 mnt  Simpang Empat 1
-   57 mnt  Pantai Maju
-   66 mnt  Fresh Market PIK
-   69 mnt  PIK Avenue
-  136 mnt  Kemanggisan
-  142 mnt  Petamburan
-  150 mnt  Gerbang Pemuda
-  159 mnt  Senayan Bank Jakarta
-  168 mnt  Masjid Agung
-  170 mnt  Kejaksaan Agung
-  173 mnt  Blok M Jalur 4
+    7 mnt  Nice
+   11 mnt  San Antonio
+   15 mnt  Sedayu Watertown
+   17 mnt  Menara Syariah
+   21 mnt  Aloha
+   23 mnt  Pantai Pasir Putih 1
+   26 mnt  Marketing Gallery
+   30 mnt  Simpang Empat 1
+   37 mnt  Pantai Maju
+   43 mnt  Fresh Market PIK
+   45 mnt  PIK Avenue
+   68 mnt  Kemanggisan
+   71 mnt  Petamburan
+   76 mnt  Gerbang Pemuda
+   81 mnt  Senayan Bank Jakarta
+   87 mnt  Masjid Agung
+   89 mnt  Kejaksaan Agung
+   91 mnt  Blok M Jalur 4
 
 Perkiraan berangkat dari Shelter PIK 2, setiap hari:
   05 | 00 20 40
@@ -70,27 +70,27 @@ Perkiraan berangkat dari Shelter PIK 2, setiap hari:
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Shelter PIK 2
     3 mnt  Mega Kuningan PIK 2
-   11 mnt  Nice
-   17 mnt  San Antonio
-   22 mnt  Sedayu Watertown
-   24 mnt  Menara Syariah
-   30 mnt  Aloha
-   32 mnt  Pantai Pasir Putih 1
-   36 mnt  Marketing Gallery
-   44 mnt  Simpang Empat 1
-   57 mnt  Pantai Maju
-   66 mnt  Fresh Market PIK
-   69 mnt  PIK Avenue
-  136 mnt  Kemanggisan
-  223 mnt  Buddha Tzu Chi
-  226 mnt  Gold Coast
-  232 mnt  Food Street
-  240 mnt  Simpang Empat 2
-  247 mnt  Pantai Pasir Putih
-  258 mnt  Thamrin CBD
-  266 mnt  Spring Ville
-  283 mnt  Tokyo Riverside Selatan
-  287 mnt  Shelter PIK 2
+    7 mnt  Nice
+   11 mnt  San Antonio
+   15 mnt  Sedayu Watertown
+   17 mnt  Menara Syariah
+   21 mnt  Aloha
+   23 mnt  Pantai Pasir Putih 1
+   26 mnt  Marketing Gallery
+   30 mnt  Simpang Empat 1
+   37 mnt  Pantai Maju
+   43 mnt  Fresh Market PIK
+   45 mnt  PIK Avenue
+   68 mnt  Kemanggisan
+   96 mnt  Buddha Tzu Chi
+   98 mnt  Gold Coast
+  102 mnt  Food Street
+  107 mnt  Simpang Empat 2
+  111 mnt  Pantai Pasir Putih
+  117 mnt  Thamrin CBD
+  122 mnt  Spring Ville
+  130 mnt  Tokyo Riverside Selatan
+  133 mnt  Shelter PIK 2
 
 Perkiraan berangkat dari Shelter PIK 2, minggu dan hari libur:
   05 | 00 20 40
@@ -107,19 +107,19 @@ Perkiraan berangkat dari Shelter PIK 2, minggu dan hari libur:
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Blok M Jalur 4
     3 mnt  Asean
-    6 mnt  Masjid Agung
-   14 mnt  Senayan Bank Jakarta
-   21 mnt  Gerbang Pemuda
-   29 mnt  Petamburan
-  104 mnt  Buddha Tzu Chi
-  107 mnt  Gold Coast
-  113 mnt  Food Street
-  122 mnt  Simpang Empat 2
-  128 mnt  Pantai Pasir Putih
-  139 mnt  Thamrin CBD
-  147 mnt  Spring Ville
-  165 mnt  Tokyo Riverside Selatan
-  168 mnt  Shelter PIK 2
+    5 mnt  Masjid Agung
+   10 mnt  Senayan Bank Jakarta
+   14 mnt  Gerbang Pemuda
+   19 mnt  Petamburan
+   44 mnt  Buddha Tzu Chi
+   46 mnt  Gold Coast
+   50 mnt  Food Street
+   55 mnt  Simpang Empat 2
+   59 mnt  Pantai Pasir Putih
+   65 mnt  Thamrin CBD
+   70 mnt  Spring Ville
+   79 mnt  Tokyo Riverside Selatan
+   81 mnt  Shelter PIK 2
 
 Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
   05 | 00 20 40
@@ -148,29 +148,29 @@ Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Shelter PIK 2
     3 mnt  Mega Kuningan PIK 2
-   11 mnt  Nice
-   17 mnt  San Antonio
-   21 mnt  Sedayu Watertown
-   24 mnt  Menara Syariah
-   29 mnt  Aloha
-   32 mnt  Pantai Pasir Putih 1
-   36 mnt  Marketing Gallery
-   44 mnt  Simpang Empat 1
-   56 mnt  Pantai Maju
-   67 mnt  Fresh Market PIK
-   70 mnt  PIK Avenue
-  137 mnt  Kemanggisan
-  143 mnt  Petamburan
-  148 mnt  Petamburan
-  224 mnt  Buddha Tzu Chi
-  227 mnt  Gold Coast
-  233 mnt  Food Street
-  241 mnt  Simpang Empat 2
-  248 mnt  Pantai Pasir Putih
-  259 mnt  Thamrin CBD
-  267 mnt  Spring Ville
-  285 mnt  Tokyo Riverside Selatan
-  288 mnt  Shelter PIK 2
+    7 mnt  Nice
+   11 mnt  San Antonio
+   14 mnt  Sedayu Watertown
+   17 mnt  Menara Syariah
+   20 mnt  Aloha
+   23 mnt  Pantai Pasir Putih 1
+   26 mnt  Marketing Gallery
+   31 mnt  Simpang Empat 1
+   37 mnt  Pantai Maju
+   43 mnt  Fresh Market PIK
+   46 mnt  PIK Avenue
+   68 mnt  Kemanggisan
+   72 mnt  Petamburan
+   76 mnt  Petamburan
+  101 mnt  Buddha Tzu Chi
+  103 mnt  Gold Coast
+  107 mnt  Food Street
+  112 mnt  Simpang Empat 2
+  116 mnt  Pantai Pasir Putih
+  122 mnt  Thamrin CBD
+  127 mnt  Spring Ville
+  136 mnt  Tokyo Riverside Selatan
+  138 mnt  Shelter PIK 2
 
 Perkiraan berangkat dari Shelter PIK 2, setiap hari:
   05 | 00 20 40
@@ -187,33 +187,33 @@ Perkiraan berangkat dari Shelter PIK 2, setiap hari:
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Shelter PIK 2
     3 mnt  Mega Kuningan PIK 2
-   11 mnt  Nice
-   17 mnt  San Antonio
-   22 mnt  Sedayu Watertown
-   24 mnt  Menara Syariah
-   30 mnt  Aloha
-   32 mnt  Pantai Pasir Putih 1
-   36 mnt  Marketing Gallery
-   44 mnt  Simpang Empat 1
-   57 mnt  Pantai Maju
-   66 mnt  Fresh Market PIK
-   69 mnt  PIK Avenue
-  136 mnt  Kemanggisan
-  142 mnt  Petamburan
-  150 mnt  Gerbang Pemuda
-  154 mnt  Semanggi
-  176 mnt  Semanggi
-  181 mnt  Gerbang Pemuda
-  188 mnt  Petamburan
-  264 mnt  Buddha Tzu Chi
-  267 mnt  Gold Coast
-  273 mnt  Food Street
-  281 mnt  Simpang Empat 2
-  288 mnt  Pantai Pasir Putih
-  299 mnt  Thamrin CBD
-  307 mnt  Spring Ville
-  324 mnt  Tokyo Riverside Selatan
-  328 mnt  Shelter PIK 2
+    7 mnt  Nice
+   11 mnt  San Antonio
+   15 mnt  Sedayu Watertown
+   17 mnt  Menara Syariah
+   21 mnt  Aloha
+   23 mnt  Pantai Pasir Putih 1
+   26 mnt  Marketing Gallery
+   30 mnt  Simpang Empat 1
+   37 mnt  Pantai Maju
+   43 mnt  Fresh Market PIK
+   45 mnt  PIK Avenue
+   68 mnt  Kemanggisan
+   71 mnt  Petamburan
+   76 mnt  Gerbang Pemuda
+   79 mnt  Semanggi
+   89 mnt  Semanggi
+   92 mnt  Gerbang Pemuda
+   97 mnt  Petamburan
+  122 mnt  Buddha Tzu Chi
+  124 mnt  Gold Coast
+  128 mnt  Food Street
+  133 mnt  Simpang Empat 2
+  137 mnt  Pantai Pasir Putih
+  143 mnt  Thamrin CBD
+  148 mnt  Spring Ville
+  156 mnt  Tokyo Riverside Selatan
+  159 mnt  Shelter PIK 2
 
 Perkiraan berangkat dari Shelter PIK 2, minggu dan hari libur:
   05 | 00 20 40

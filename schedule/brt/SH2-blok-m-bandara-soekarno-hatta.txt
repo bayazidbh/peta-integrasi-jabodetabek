@@ -1,0 +1,207 @@
+TRANSJABODETABEK SH2: BLOK M - BANDARA SOEKARNO-HATTA
+=====================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Blok M Jalur 6 ke Perkantoran Soekarno-Hatta (Bandara Soekarno-Hatta)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Slipi Petamburan 3 ke Slipi Petamburan 2 (Bandara Soekarno-Hatta dan Akses Bawah Flyover Slipi)
+   Setiap hari, 05.00-10.00, tiap sekitar 20 menit
+3. Blok M Jalur 6 ke Blok M Jalur 6 (Bandara Soekarno-Hatta dan Blok M)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+4. Perkantoran Soekarno-Hatta ke Blok M Jalur 6 (Blok M)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+5. Perkantoran Soekarno-Hatta ke Perkantoran Soekarno-Hatta (DPR MPR 1 dan Bandara Soekarno-Hatta)
+   Minggu dan hari libur, 05.00-10.00, tiap sekitar 20 menit
+
+
+1. KE BANDARA SOEKARNO-HATTA
+============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M Jalur 6
+    6 mnt  Bundaran Senayan 2
+    8 mnt  FX Sudirman
+    9 mnt  Gelora Bung Karno 2
+   16 mnt  DPR MPR 1
+   19 mnt  Slipi Petamburan 3
+   53 mnt  Sbr. Sowan Wisata Belanja
+   55 mnt  Jln. Cengkareng Golf Club 1
+   57 mnt  Soewarna Foodhall 1
+   58 mnt  Jln. Cengkareng Golf Club 3
+   60 mnt  Terminal Kargo 1
+   61 mnt  Terminal Kargo 2
+   64 mnt  Perkantoran Soekarno-Hatta
+
+Perkiraan berangkat dari Blok M Jalur 6, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE BANDARA SOEKARNO-HATTA DAN AKSES BAWAH FLYOVER SLIPI
+==========================================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Slipi Petamburan 3
+   34 mnt  Sbr. Sowan Wisata Belanja
+   36 mnt  Jln. Cengkareng Golf Club 1
+   38 mnt  Soewarna Foodhall 1
+   39 mnt  Jln. Cengkareng Golf Club 3
+   41 mnt  Terminal Kargo 1
+   42 mnt  Terminal Kargo 2
+   45 mnt  Perkantoran Soekarno-Hatta
+   47 mnt  Stasiun KA Bandara
+   50 mnt  Imigrasi SHIA
+   53 mnt  Bundaran Cargo
+   87 mnt  Sekolah Ibu Pertiwi
+   89 mnt  Swadaya Slipi
+   91 mnt  Slipi Petamburan 2
+
+Perkiraan berangkat dari Slipi Petamburan 3, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
+
+
+3. KE BANDARA SOEKARNO-HATTA DAN BLOK M
+=======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M Jalur 6
+    6 mnt  Bundaran Senayan 2
+    8 mnt  FX Sudirman
+    9 mnt  Gelora Bung Karno 2
+   16 mnt  DPR MPR 1
+   19 mnt  Slipi Petamburan 3
+   53 mnt  Sbr. Sowan Wisata Belanja
+   55 mnt  Jln. Cengkareng Golf Club 1
+   57 mnt  Soewarna Foodhall 1
+   58 mnt  Jln. Cengkareng Golf Club 3
+   60 mnt  Terminal Kargo 1
+   61 mnt  Terminal Kargo 2
+   64 mnt  Perkantoran Soekarno-Hatta
+   66 mnt  Stasiun KA Bandara
+   69 mnt  Imigrasi SHIA
+   72 mnt  Bundaran Cargo
+  106 mnt  Sekolah Ibu Pertiwi
+  108 mnt  Swadaya Slipi
+  110 mnt  Slipi Petamburan 2
+  113 mnt  Perpustakaan Riset BPK
+  114 mnt  Sbr. DPR MPR 1
+  121 mnt  Gelora Bung Karno 1
+  123 mnt  Summitmas
+  124 mnt  Bundaran Senayan 1
+  130 mnt  Blok M Jalur 6
+
+Perkiraan berangkat dari Blok M Jalur 6, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Perkantoran Soekarno-Hatta
+    2 mnt  Stasiun KA Bandara
+    5 mnt  Imigrasi SHIA
+    8 mnt  Bundaran Cargo
+   42 mnt  Sekolah Ibu Pertiwi
+   44 mnt  Swadaya Slipi
+   46 mnt  Slipi Petamburan 2
+   49 mnt  Perpustakaan Riset BPK
+   50 mnt  Sbr. DPR MPR 1
+   57 mnt  Gelora Bung Karno 1
+   59 mnt  Summitmas
+   60 mnt  Bundaran Senayan 1
+   66 mnt  Blok M Jalur 6
+
+Perkiraan berangkat dari Perkantoran Soekarno-Hatta, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE DPR MPR 1 DAN BANDARA SOEKARNO-HATTA
+==========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Perkantoran Soekarno-Hatta
+    2 mnt  Stasiun KA Bandara
+    5 mnt  Imigrasi SHIA
+    8 mnt  Bundaran Cargo
+   42 mnt  Sekolah Ibu Pertiwi
+   44 mnt  Swadaya Slipi
+   46 mnt  Slipi Petamburan 2
+   49 mnt  Perpustakaan Riset BPK
+   50 mnt  Sbr. DPR MPR 1
+   59 mnt  DPR MPR 1
+   62 mnt  Slipi Petamburan 3
+   96 mnt  Sbr. Sowan Wisata Belanja
+   99 mnt  Jln. Cengkareng Golf Club 1
+  100 mnt  Soewarna Foodhall 1
+  102 mnt  Jln. Cengkareng Golf Club 3
+  103 mnt  Terminal Kargo 1
+  104 mnt  Terminal Kargo 2
+  107 mnt  Perkantoran Soekarno-Hatta
+
+Perkiraan berangkat dari Perkantoran Soekarno-Hatta, minggu dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
