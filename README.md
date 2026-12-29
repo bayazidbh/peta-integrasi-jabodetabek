@@ -19,6 +19,8 @@ Two modes (satellite and road map), each with 4 resolution levels loaded accordi
 | 3 | Sentinel-2, 10 m/pixel (around the lines) | + tertiary roads, rivers, parks |
 | 4 | Live Esri World Imagery (online only) | + residential streets (around the lines) |
 
+Operating rail lines follow real OSM tracks, traced by `tools/trace_rail.py` from `assets/rail.json`.
+
 Tiles are produced by `tools/build_tiles.py` through the *Build basemap tiles* workflow. If the tiles are unavailable,
 the map falls back to live Esri maps, then to a simplified vector map embedded in the HTML.
 
