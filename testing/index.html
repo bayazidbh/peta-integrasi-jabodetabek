@@ -4,8 +4,15 @@
 <title>Peta Kereta &amp; Bus Jabodetabek</title>
 <meta name="description" content="Peta interaktif KRL, LRT, MRT, dan BRT Jabodetabek dengan jadwal dan rencana jalur.">
 <meta name="color-scheme" content="light dark">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<style>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual">
+<script>
+// Pick the layout from the device, not from the page area: a keyboard or a browser toolbar changes the area, never the screen.
+// The width against the shortest side of the screen tells a turned phone; the reported orientation is not reliable.
+(()=>{const c=document.documentElement.classList,shape=()=>{const w=innerWidth,h=innerHeight,side=Math.min(screen.width,screen.height)||w,
+ touch=matchMedia("(pointer:coarse)").matches,wide=w>=900||(w>=600&&(touch?w>side*1.15:w>h&&(w>=760||h<=520))),short=wide&&h<=520;
+ c.toggle("wide",wide);c.toggle("doc",!wide);c.toggle("short",short);c.toggle("mid",wide&&(short||w<=1080))};
+shape();addEventListener("resize",shape)})();
+</script><style>
 :root{--surface:#fff;--ink:#1c2733;--muted:#566472;--line:#dce2e8;--fill:#edf1f4;--accent:#0a5cad;--on:#1c2733;--seg:#fff;--on-ink:#fff;--shadow:0 1px 2px #0f1a2430,0 4px 16px #0f1a2433;
  --st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--dock:120px;--tb:60px;--bar:#f3f5f7;--edge:#c0cad3;--amber:#8f5200;--amberbg:#fff1d0}
 @media(prefers-color-scheme:dark){:root{--surface:#1d2731;--ink:#eef3f7;--muted:#a5b3bf;--line:#35434f;--fill:#2a3641;--accent:#86c0f7;--on:#eef3f7;--seg:#465562;--on-ink:#1d2731;--bar:#161e26;--edge:#465562;--amber:#ffc861;--amberbg:#3a3220;--shadow:0 1px 2px #0006,0 4px 16px #0007}}
@@ -219,20 +226,20 @@ body[data-left=trip] #chip,body[data-left=jalur] #chip,body[data-left=trip] #sea
 .hl #dim{opacity:.42}.hl #net{opacity:.16}
 /* phones: the open panel is in the page flow, so scrolling it scrolls the document */
 html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
-.doc #m{position:fixed;inset:0}
+.doc #m{position:fixed;left:0;top:0;width:100%;height:100lvh}
 .doc #station.open,.doc #trip.open,.doc #jalur.open{position:relative;bottom:auto;height:auto;min-height:100lvh;padding-bottom:calc(var(--tb) + var(--sb));transition:none;animation:rise .22s cubic-bezier(.2,.8,.2,1)}
 .doc #station.open{margin-top:calc(48svh - var(--tb) - var(--sb))}.doc #jalur.half.open{margin-top:calc(38svh - var(--tb) - var(--sb))}.doc #trip.over{margin-top:calc(72px + var(--st))}
 .doc #station .bd,.doc #trip .bd,.doc #jalur .bd{overflow:visible}
 .doc #station .hd,.doc #trip .ph,.doc #jalur .ph{position:sticky;top:0;z-index:6;background:var(--surface)}
 .doc #lq{position:sticky;top:0;z-index:6;margin:0;padding:calc(10px + var(--st)) 10px 0;background:var(--surface)}
 .doc #cats{position:sticky;top:calc(58px + var(--st));z-index:6;margin:0;padding:6px 10px 0;background:var(--surface)}
-@keyframes rise{from{transform:translateY(48px);opacity:.4}}
+@keyframes rise{from{transform:translateY(48px)}}
 @media (prefers-reduced-motion: reduce){.panel{animation:none!important}}
 .doc .half .ph,.doc .over .ph,.doc #station .hd{padding-top:6px}
 .lvh{position:fixed;top:0;width:0;height:100lvh;visibility:hidden;pointer-events:none}
-/* while the browser toolbars are showing, an upward swipe on the map also scrolls the page, which hides them */
-.doc body:not(.st){min-height:calc(100lvh + 160px)}
-.doc.bars #m{touch-action:none;touch-action:pan-down}
+/* while the browser toolbars are showing, a swipe on the map also scrolls the page, which hides them */
+.doc body:not(.st){min-height:300lvh}
+.doc.chrome-ui #m{touch-action:pan-x pan-y}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -260,36 +267,54 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
 .dl small{display:block;color:var(--muted);font-weight:400;font-size:12.5px}.dl button:disabled{opacity:.5}
 .dl span:last-child{white-space:nowrap;font-weight:500;color:var(--muted)}
 /* tablets, desktops and landscape phones */
-@media (min-width:900px),(min-width:760px) and (orientation:landscape),(orientation:landscape) and (max-height:520px){
- :root{--tb:0px}#nav{display:none}
- #search{left:16px;right:auto;width:420px;top:calc(16px + var(--st))}
- #qb{display:flex;position:absolute;right:0;top:0;height:48px}#qb button{display:flex;align-items:center;gap:7px;padding:0 13px;border-left:1px solid var(--line);font-weight:600}#qb .ic{width:20px;height:20px}
- body:not(.st) #search .field{padding-right:188px}
- body.st #qb,body.st #chip{display:none}
- #chip{left:16px;right:auto;width:420px;top:calc(74px + var(--st))}
- .lt{flex:none;display:flex;align-items:center;gap:4px;padding:12px 8px 8px 16px}.lt .seg{flex:1}.lt .seg button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px}.lt .seg .ic{width:18px;height:18px}
- body[data-left=station] #search{z-index:31;left:32px;width:358px;top:calc(82px + var(--st))}body[data-left=station] #search .field{box-shadow:none;background:var(--fill)}
- #station .hd{margin-top:54px}#station .hd .x{display:none}#station.none>:not(.lt):not(.hold){display:none}
- #station.none .hold{display:block;padding:62px 18px 0}
- .ph{padding-top:4px}#lq{margin-top:4px}
- #dock{left:16px;right:16px;bottom:calc(6px + var(--sb))}
- .right{flex-direction:row-reverse;align-items:flex-end}
- .right .pill{height:60px;align-items:center}#plan button{height:52px}
- .act button{height:52px}
- body.st #zoom{margin-left:406px}
- #toast{top:calc(20px + var(--st));left:calc(50% + 198px);max-width:calc(100vw - 440px)}
- .grab{display:none}.hd{padding-top:10px;touch-action:auto}
- .panel{border-radius:16px;transform:translateY(8px);opacity:0;transition:transform .16s,opacity .16s,visibility .16s}
- .panel.open{opacity:1}
- #station,#station.full,#trip,#trip.over,#jalur,#jalur.half,#jalur.half.full{left:16px;right:auto;width:390px;top:calc(16px + var(--st));bottom:16px;height:auto;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
- .half .grab,.over .grab,#trip.over .ex,#scrim{display:none}
- #layers,#presets{left:auto;right:16px;bottom:calc(var(--dock) + 12px);width:400px;max-height:calc(100dvh - var(--dock) - 28px)}
- #presets{width:460px}
- #ask{left:auto;right:16px;width:400px}
-}
-@media(orientation:landscape) and (max-height:520px){#station,#station.full,#trip,#trip.over,#jalur,#jalur.half,#jalur.half.full{width:330px;top:8px;bottom:8px}body[data-left=station] #search{width:298px;top:74px}.lt{padding-top:8px}body.st #zoom{margin-left:346px}#zoom button{height:34px}}
-@media (min-width:760px) and (max-width:1080px) and (orientation:landscape),(min-width:900px) and (max-width:1080px),(orientation:landscape) and (max-height:520px){body.st .right{flex-direction:column}body.st #at{margin-left:406px}body.st .act button{height:42px}body.st #act{height:50px}}
-@media(orientation:landscape) and (max-height:520px){body.st #at{margin-left:346px}}
+.wide{--tb:0px}
+.wide #nav{display:none}
+.wide #search{left:16px;right:auto;width:420px;top:calc(16px + var(--st))}
+.wide #qb{display:flex;position:absolute;right:0;top:0;height:48px}
+.wide #qb button{display:flex;align-items:center;gap:7px;padding:0 13px;border-left:1px solid var(--line);font-weight:600}
+.wide #qb .ic{width:20px;height:20px}
+.wide body:not(.st) #search .field{padding-right:188px}
+.wide body.st #qb,.wide body.st #chip{display:none}
+.wide #chip{left:16px;right:auto;width:420px;top:calc(74px + var(--st))}
+.wide .lt{flex:none;display:flex;align-items:center;gap:4px;padding:12px 8px 8px 16px}
+.wide .lt .seg{flex:1}
+.wide .lt .seg button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:42px}
+.wide .lt .seg .ic{width:18px;height:18px}
+.wide body[data-left=station] #search{z-index:31;left:32px;width:358px;top:calc(82px + var(--st))}
+.wide body[data-left=station] #search .field{box-shadow:none;background:var(--fill)}
+.wide #station .hd{margin-top:54px}
+.wide #station .hd .x{display:none}
+.wide #station.none>:not(.lt):not(.hold){display:none}
+.wide #station.none .hold{display:block;padding:62px 18px 0}
+.wide .ph{padding-top:4px}
+.wide .half .ph,.wide .over .ph{padding-top:0}
+.wide #lq{margin-top:4px}
+.wide #dock{left:16px;right:16px;bottom:calc(6px + var(--sb))}
+.wide .right{flex-direction:row-reverse;align-items:flex-end}
+.wide .right .pill{height:60px;align-items:center}
+.wide #plan button{height:52px}
+.wide .act button{height:52px}
+.wide body.st #zoom{margin-left:406px}
+.wide #toast{top:calc(20px + var(--st));left:calc(50% + 198px);max-width:calc(100vw - 440px)}
+.wide .grab{display:none}
+.wide .hd{padding-top:10px;touch-action:auto}
+.wide .panel{border-radius:16px;transform:translateY(8px);opacity:0;transition:transform .16s,opacity .16s,visibility .16s}
+.wide .panel.open{opacity:1;transform:none}
+.wide #station,.wide #station.full,.wide #trip,.wide #trip.over,.wide #jalur,.wide #jalur.half,.wide #jalur.half.full{left:16px;right:auto;width:390px;top:calc(16px + var(--st));bottom:16px;height:auto;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.wide .half .grab,.wide .over .grab,.wide #trip.over .ex,.wide #scrim{display:none}
+.wide #layers,.wide #presets{left:auto;right:16px;bottom:calc(var(--dock) + 12px);width:400px;max-height:calc(100dvh - var(--dock) - 28px)}
+.wide #presets{width:460px}
+.wide #ask{left:auto;right:16px;width:400px}
+.short #station,.short #station.full,.short #trip,.short #trip.over,.short #jalur,.short #jalur.half,.short #jalur.half.full{width:330px;top:8px;bottom:8px}
+.short body[data-left=station] #search{width:298px;top:74px}
+.short .lt{padding-top:8px}
+.short body.st #zoom{margin-left:346px}
+.short #zoom button{height:34px}
+.mid body.st .right{flex-direction:column}
+.mid body.st #at{margin-left:406px}
+.mid body.st .act button{height:42px}
+.mid body.st #act{height:50px}
+.short body.st #at{margin-left:346px}
 @media(min-width:620px) and (max-width:899px) and (orientation:portrait){#trip .bd>*,#jalur .bd>*,.ph,#lq,#cats{width:100%;max-width:640px;margin-left:auto;margin-right:auto}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body data-bg="sat">
@@ -510,7 +535,7 @@ C.forEach((c,i)=>{c.t=!c.rail?4:c.term?1:(c.fam.size>1||c.cnt>=3?2:3);c.x=X(c.lo
  c.tx=el('text',{x:c.x,y:c.y,class:'lbl','dominant-baseline':'central'},c.g);c.txt=(c.rail?c.nm:c.bnm).slice(0,2).join(' / ');c.tx.textContent=c.txt});
 let vb={x:0,y:0,w:W,h:H},r=svg.getBoundingClientRect();
 function clamp(){vb.w=Math.min(W,Math.max(W/ZMAX,vb.w));vb.h=vb.w*r.height/r.width;
- vb.x=vb.w>=W?0:Math.min(W-vb.w,Math.max(0,vb.x));const m=(H-vb.h)/2,e=sheetH()*vb.w/r.width;vb.y=Math.min(Math.max(H-vb.h,m)+e,Math.max(Math.min(0,m),vb.y))} // a bottom sheet lets the map scroll further up
+ vb.x=vb.w>=W?0:Math.min(W-vb.w,Math.max(0,vb.x));const m=(H-vb.h)/2,e=(sheetH()+hid())*vb.w/r.width;vb.y=Math.min(Math.max(H-vb.h,m)+e,Math.max(Math.min(0,m),vb.y))} // a bottom sheet lets the map scroll further up
 let SEL=null,HL=null;const ring=el('circle',{fill:'none',stroke:'#fff','stroke-width':7,'vector-effect':'non-scaling-stroke'},gs),ring2=el('circle',{fill:'none',stroke:'#0a5cad','stroke-width':3.5,'vector-effect':'non-scaling-stroke'},gs);
 const ORD=C.map((c,i)=>i),ordSort=()=>ORD.sort((a,b)=>C[a].t-C[b].t||C[b].ln.size-C[a].ln.size);ordSort();
 // name, rank and colour of each stop follow the lines that are currently visible
@@ -583,12 +608,12 @@ function layout(){const ppu=r.width/vb.w,z=W/vb.w*r.width/1366,DOTS=[],LBL=[],L0
  places(ppu,LBL,DOTS);clearTimeout(tm0);tm0=setTimeout(tiles,TL.size?90:0)}
 // ===== View: clamp, animate, zoom =====
 const $=id=>document.getElementById(id),MPU=85.4; // metres per map unit
-const wide=()=>matchMedia('(min-width:900px),(min-width:760px) and (orientation:landscape),(orientation:landscape) and (max-height:520px)').matches;
+const wide=()=>document.documentElement.classList.contains('wide');
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
 // screen insets covered by the interface, in pixels
 // height covered by a bottom sheet on phones
-const sheetH=()=>wide()||!(LEFT==='station'||(LEFT==='jalur'&&LV))?0:innerHeight*(LEFT==='station'?.52:.62)+$('nav').offsetHeight;
-function insets(){const w=wide(),s=sheetH(),chip=!$('chip').hidden;return{l:w&&LEFT?$(LEFT).offsetWidth+24:0,r:0,t:w?(LEFT?16:chip?132:72):s&&LEFT==='jalur'?16:chip?126:64,b:s||$('dock').offsetHeight+(w?0:$('nav').offsetHeight)+8}}
+const sheetH=()=>wide()||!(LEFT==='station'||(LEFT==='jalur'&&LV))?0:innerHeight*(LEFT==='station'?.52:.62)+$('nav').offsetHeight,hid=()=>wide()?0:Math.max(0,r.height-innerHeight);
+function insets(){const w=wide(),s=sheetH(),chip=!$('chip').hidden;return{l:w&&LEFT?$(LEFT).offsetWidth+24:0,r:0,t:w?(LEFT?16:chip?132:72):s&&LEFT==='jalur'?16:chip?126:64,b:hid()+(s||$('dock').offsetHeight+(w?0:$('nav').offsetHeight)+8)}}
 let anim=0;
 function animate(to,ms=260){cancelAnimationFrame(anim);if(calm.matches||!ms){vb={...to};apply();return}
  const a={...vb},t0=performance.now(),k=to.w/a.w;(function step(t){const p=Math.min(1,Math.max(0,(t-t0)/ms)),e=1-(1-p)**3,w=a.w*k**e,f=Math.abs(k-1)<1e-6?e:(w-a.w)/(to.w-a.w);
@@ -622,10 +647,10 @@ addEventListener('keydown',e=>{if(LEFT==='trip'&&(e.ctrlKey||e.metaKey)&&/^[zy]$
  if(e.key==='+'||e.key==='=')zoom(.6,...mid(),200);else if(e.key==='-')zoom(1.65,...mid(),200);else if(e.key==='0')home();else if(e.key==='/'){e.preventDefault();if(LEFT&&LEFT!=='station')navTo('station');$('sq').focus()}});
 // Toolbars: Chrome hands the swipe to the page scroll (pointercancel), so the map follows the raw touches for the rest of it.
 const lv=document.body.appendChild(Object.assign(document.createElement('i'),{className:'lvh'}));let fol=null;
-const bars=()=>{const on=!wide()&&innerHeight<lv.offsetHeight-2,H=document.documentElement;if(on&&!H.classList.contains('bars')&&!LEFT)scrollTo(0,0);H.classList.toggle('bars',on)};
-svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide())fol=[e.pointerId]});
-svg.addEventListener('touchmove',e=>{const t=e.touches[0];if(!fol||e.touches.length>1)return;if(fol.length>1){vb.x-=(t.clientX-fol[1])*vb.w/r.width;vb.y-=(t.clientY-fol[2])*vb.h/r.height;apply()}fol=[0,t.clientX,t.clientY]},{passive:true});
-for(const n of['touchend','touchcancel'])svg.addEventListener(n,()=>{fol=null},{passive:true});
+const bars=()=>{const on=!wide()&&innerHeight<lv.offsetHeight-2;document.documentElement.classList.toggle('chrome-ui',on);if(on&&!LEFT&&!fol&&scrollY)scrollTo(0,0)};
+svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide())fol={v:{...vb}}});
+svg.addEventListener('touchmove',e=>{const t=e.touches[0];if(!fol||e.touches.length>1)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:true});
+for(const n of['touchend','touchcancel'])svg.addEventListener(n,()=>{fol=null;setTimeout(bars,400)},{passive:true});
 addEventListener('resize',bars);
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -643,7 +668,7 @@ const badge=(k,s='')=>`<i class="bg ${s}${!RAILS[k]||['LM','LW','LJ','PG'].inclu
 // LEFT is the main panel (station, trip or jalur), POP a popover (layers or presets). Phones show one of them at a time.
 let LEFT='',POP='',opener=null,pushed=false,skipPop=0,RET=false;
 // On phones the main panels are part of the page and the document itself scrolls, because browsers only hide their toolbars for that.
-const docMode=()=>document.documentElement.classList.toggle('doc',!wide());docMode();addEventListener('resize',docMode);try{history.scrollRestoration='manual'}catch(e){}
+try{history.scrollRestoration='manual'}catch(e){}
 const toTop=id=>{$(id).querySelector('.bd').scrollTop=0;if(!wide()&&isL(id))scrollTo(0,0)};
 const isL=id=>id!=='layers'&&id!=='presets';
 const push=()=>{if(!wide()&&!pushed){try{history.pushState({p:1},'');pushed=true}catch(e){}}};
@@ -715,7 +740,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229164920. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229182838. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
