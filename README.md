@@ -5,14 +5,16 @@ together with the lines that are planned or under construction. The interface is
 
 **[Open the map](https://bayazidbh.github.io/peta-integrasi-jabodetabek/)**
 
-<p><img src="docs/desktop.png" alt="The map on a desktop with the Manggarai station panel open" width="72%"> <img src="docs/phone.png" alt="The same station on a phone" width="22%"></p>
+<p><img src="docs/desktop.png" alt="A route from Cibitung to Tangerang on a desktop" width="72%"> <img src="docs/phone.png" alt="The same route on a phone" width="22%"></p>
 
 ## Features
 
 - Operating and planned lines on one map; operating rail lines follow the real tracks
 - Next departures and arrivals for each station, with the stops and times of every trip
 - Timetables for every operating line, also available as [text files](schedule/)
-- Trip search between two stations, including rail transfers
+- Route planner with transfers across trains and buses, or a trip built one vehicle at a time
+- Warnings for tight transfers, and wider arrival estimates for buses on weekday peaks
+- A page for every line, with its stops, transfers and departures; the chosen line or route stands out on the map
 - Station and stop finder
 - Satellite and road map backgrounds that get sharper as you zoom in
 - Works on phones, tablets and desktops, in light and dark mode
@@ -26,8 +28,10 @@ together with the lines that are planned or under construction. The interface is
 | Return to the Greater Jakarta view | Tap the frame button below − |
 | Find a station or stop | Type its name in the search bar |
 | See a timetable | Tap a station, then choose **Berangkat** (departures) or **Tiba** (arrivals) |
-| Plan a trip | Tap the origin station, open **Rute**, then pick a destination |
-| Check another day or time | Tap **Ubah waktu** in the station panel |
+| Plan a trip | Open **Rute**, then fill in the origin and destination |
+| Build a trip yourself | In **Rute**, tap **Susun sendiri per kereta**, or tap a departure in the station panel |
+| Browse the lines | Open **Jalur** |
+| Check another day or time | Tap the button with the clock |
 | Show or hide a mode | Tap **KRL**, **LRT**, **MRT** or **BRT** |
 | Show planned lines of the selected modes | Tap **Rencana** |
 | Switch to a ready-made view | Tap **Preset** |
@@ -37,7 +41,9 @@ together with the lines that are planned or under construction. The interface is
 Keyboard: `/` search, `+` `-` zoom, `0` reset, arrow keys to move, `Esc` to close.
 
 Dashed lines are planned or under construction, and their alignments are approximate. Timetables are not real-time;
-bus times, marked ±, are estimated from service intervals. Check the operator's app before you travel.
+bus times, marked ±, are estimated from service intervals. A transfer is marked as tight when it is under 5 minutes. On weekday
+peaks (06.00–09.00 and 16.00–20.00) the planner allows for buses running late: up to 20% on busways and 50% for TransJabodetabek.
+These margins are assumptions, not traffic data. Check the operator's app before you travel.
 
 ## Credits
 
@@ -50,6 +56,11 @@ Timetables
 - MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
 - Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
+
+Line colours
+
+- Rail: the DKI Jakarta wayfinding guideline (Governor's Decree 31/2022), as transcribed in [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d); airport, Merak, Walahar, Jatiluhur, Pangrango and planned lines are our own choice
+- Bus: Transjakarta GTFS
 
 Maps
 
