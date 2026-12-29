@@ -1,0 +1,235 @@
+BRT 7: KAMPUNG RAMBUTAN - KAMPUNG MELAYU
+========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kampung Rambutan ke Kampung Melayu (Kampung Melayu)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+2. Kampung Rambutan ke Kampung Melayu (Kampung Melayu via Tol Hek)
+   Hari kerja, 00.00-24.00, tiap sekitar 6 menit
+3. Kampung Rambutan ke Kampung Melayu (Kampung Melayu via Tol TMII)
+   Hari kerja, 00.00-24.00, tiap sekitar 13 menit
+4. Kampung Melayu ke Kampung Rambutan (Kampung Rambutan)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+5. Kampung Melayu ke Kampung Rambutan (Kampung Rambutan via Tol Hek)
+   Setiap hari, 00.00-24.00, tiap sekitar 5 menit
+
+
+1. KE KAMPUNG MELAYU
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   32 mnt  Kramat Jati
+   36 mnt  Cililitan
+   39 mnt  Cawang Cililitan
+   43 mnt  Cawang Sentral
+   47 mnt  Cawang
+   49 mnt  Cawang Baru
+   54 mnt  Gelanggang Remaja
+   57 mnt  Bidara Cina
+   60 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Kampung Rambutan, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+2. KE KAMPUNG MELAYU VIA TOL HEK
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   46 mnt  Cawang Sentral
+   50 mnt  Cawang
+   53 mnt  Cawang Baru
+   57 mnt  Gelanggang Remaja
+   60 mnt  Bidara Cina
+   63 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Kampung Rambutan, hari kerja:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+3. KE KAMPUNG MELAYU VIA TOL TMII
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+   39 mnt  Cawang Sentral
+   43 mnt  Cawang
+   45 mnt  Cawang Baru
+   50 mnt  Gelanggang Remaja
+   53 mnt  Bidara Cina
+   56 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Kampung Rambutan, hari kerja:
+  00 | 00 13 26 39 52
+  01 | 05 18 31 44 57
+  02 | 10 23 36 49
+  03 | 02 15 28 41 54
+  04 | 07 20 33 46 59
+  05 | 12 25 38 51
+  06 | 04 17 30 43 56
+  07 | 09 22 35 48
+  08 | 01 14 27 40 53
+  09 | 06 19 32 45 58
+  10 | 11 24 37 50
+  11 | 03 16 29 42 55
+  12 | 08 21 34 47
+  13 | 00 13 26 39 52
+  14 | 05 18 31 44 57
+  15 | 10 23 36 49
+  16 | 02 15 28 41 54
+  17 | 07 20 33 46 59
+  18 | 12 25 38 51
+  19 | 04 17 30 43 56
+  20 | 09 22 35 48
+  21 | 01 14 27 40 53
+  22 | 06 19 32 45 58
+  23 | 11 24 37 50
+
+
+4. KE KAMPUNG RAMBUTAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    3 mnt  Bidara Cina
+    6 mnt  Gelanggang Remaja
+   10 mnt  Cawang Baru
+   12 mnt  Cawang
+   16 mnt  Cawang Sentral
+   21 mnt  Cawang Cililitan
+   24 mnt  Cililitan
+   27 mnt  Kramat Jati
+   42 mnt  Pasar Induk
+   46 mnt  Trikora
+   49 mnt  Flyover Raya Bogor
+   54 mnt  Tanah Merdeka
+   68 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+5. KE KAMPUNG RAMBUTAN VIA TOL HEK
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    3 mnt  Bidara Cina
+    6 mnt  Gelanggang Remaja
+   10 mnt  Cawang Baru
+   12 mnt  Cawang
+   16 mnt  Cawang Sentral
+   47 mnt  Pasar Induk
+   52 mnt  Trikora
+   55 mnt  Flyover Raya Bogor
+   59 mnt  Tanah Merdeka
+   74 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  00 | 00 05 10 15 20 25 30 35 40 45 50 55
+  01 | 00 05 10 15 20 25 30 35 40 45 50 55
+  02 | 00 05 10 15 20 25 30 35 40 45 50 55
+  03 | 00 05 10 15 20 25 30 35 40 45 50 55
+  04 | 00 05 10 15 20 25 30 35 40 45 50 55
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00 05 10 15 20 25 30 35 40 45 50 55
+  23 | 00 05 10 15 20 25 30 35 40 45 50 55

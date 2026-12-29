@@ -1,0 +1,268 @@
+TRANSJABODETABEK D41: SAWANGAN - LEBAK BULUS
+============================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Term. Sawangan ke Lebak Bulus (Lebak Bulus)
+   Setiap hari, 05.00-22.00, tiap sekitar 13 menit
+2. Exit Tol Desari 1 ke Exit Tol Desari 2 (Lebak Bulus dan Exit Tol Desari)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+3. Exit Tol Desari 1 ke Term. Sawangan (Lebak Bulus dan Sawangan)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+4. Term. Sawangan ke Term. Sawangan (Lebak Bulus dan Sawangan)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+5. Lebak Bulus ke Term. Sawangan (Sawangan)
+   Setiap hari, 05.00-22.00, tiap sekitar 9 menit
+6. Lebak Bulus ke Lebak Bulus (Exit Tol Desari dan Lebak Bulus)
+   Hari kerja, 15.00-19.00, tiap sekitar 20 menit
+
+
+1. KE LEBAK BULUS
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Sawangan
+    5 mnt  Simpang Parung Bingung 1
+    7 mnt  Gg. H. Sara Sawangan
+   10 mnt  Exit Tol Desari 1
+   72 mnt  St. MRT Fatmawati
+   74 mnt  Gg. Ampera BMW Astra
+   76 mnt  Jln. Kaimun Jaya
+   78 mnt  RS Siloam
+   82 mnt  Poins Square
+   84 mnt  Lebak Bulus 1
+   84 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Term. Sawangan, setiap hari:
+  05 | 00 13 26 39 52
+  06 | 05 18 31 44 57
+  07 | 10 23 36 49
+  08 | 02 15 28 41 54
+  09 | 07 20 33 46 59
+  10 | 12 25 38 51
+  11 | 04 17 30 43 56
+  12 | 09 22 35 48
+  13 | 01 14 27 40 53
+  14 | 06 19 32 45 58
+  15 | 11 24 37 50
+  16 | 03 16 29 42 55
+  17 | 08 21 34 47
+  18 | 00 13 26 39 52
+  19 | 05 18 31 44 57
+  20 | 10 23 36 49
+  21 | 02 15 28 41 54
+
+
+2. KE LEBAK BULUS DAN EXIT TOL DESARI
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Exit Tol Desari 1
+   61 mnt  St. MRT Fatmawati
+   64 mnt  Gg. Ampera BMW Astra
+   65 mnt  Jln. Kaimun Jaya
+   67 mnt  RS Siloam
+   72 mnt  Poins Square
+   73 mnt  Lebak Bulus 1
+   74 mnt  Lebak Bulus
+   77 mnt  Selapa Polri
+   79 mnt  Pondok Pinang
+   81 mnt  RA Kartini
+   86 mnt  Gelanggang TB Simatupang
+   90 mnt  Beverly Tower
+   91 mnt  Prasetya Mulya
+   93 mnt  Gereja St. Stefanus
+   95 mnt  Fatmawati 2
+   97 mnt  Cilandak Town Square
+  159 mnt  Exit Tol Desari 2
+
+Perkiraan berangkat dari Exit Tol Desari 1, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+3. KE LEBAK BULUS DAN SAWANGAN
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Exit Tol Desari 1
+   61 mnt  St. MRT Fatmawati
+   64 mnt  Gg. Ampera BMW Astra
+   65 mnt  Jln. Kaimun Jaya
+   67 mnt  RS Siloam
+   72 mnt  Poins Square
+   73 mnt  Lebak Bulus 1
+   74 mnt  Lebak Bulus
+   77 mnt  Selapa Polri
+   79 mnt  Pondok Pinang
+   81 mnt  RA Kartini
+   86 mnt  Gelanggang TB Simatupang
+   90 mnt  Beverly Tower
+   91 mnt  Prasetya Mulya
+   93 mnt  Gereja St. Stefanus
+   95 mnt  Fatmawati 2
+   97 mnt  Cilandak Town Square
+  159 mnt  Exit Tol Desari 2
+  161 mnt  Jln. Tiang Dua Sawangan
+  164 mnt  Simpang Parung Bingung 2
+  169 mnt  Term. Sawangan
+
+Perkiraan berangkat dari Exit Tol Desari 1, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+4. KE LEBAK BULUS DAN SAWANGAN
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Sawangan
+    5 mnt  Simpang Parung Bingung 1
+    9 mnt  Gg. H. Sara Sawangan
+   10 mnt  Exit Tol Desari 1
+   72 mnt  St. MRT Fatmawati
+   74 mnt  Gg. Ampera BMW Astra
+   76 mnt  Jln. Kaimun Jaya
+   77 mnt  RS Siloam
+   82 mnt  Poins Square
+   83 mnt  Lebak Bulus 1
+   83 mnt  Lebak Bulus
+   87 mnt  Selapa Polri
+   90 mnt  Pondok Pinang
+   91 mnt  RA Kartini
+   96 mnt  Gelanggang TB Simatupang
+  100 mnt  Beverly Tower
+  102 mnt  Prasetya Mulya
+  103 mnt  Gereja St. Stefanus
+  105 mnt  Fatmawati 2
+  108 mnt  Cilandak Town Square
+  169 mnt  Exit Tol Desari 2
+  170 mnt  Jln. Tiang Dua Sawangan
+  174 mnt  Simpang Parung Bingung 2
+  179 mnt  Term. Sawangan
+
+Perkiraan berangkat dari Term. Sawangan, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE SAWANGAN
+==============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    3 mnt  Selapa Polri
+    6 mnt  Pondok Pinang
+    7 mnt  RA Kartini
+   12 mnt  Gelanggang TB Simatupang
+   16 mnt  Beverly Tower
+   18 mnt  Prasetya Mulya
+   19 mnt  Gereja St. Stefanus
+   22 mnt  Fatmawati 2
+   24 mnt  Cilandak Town Square
+   85 mnt  Exit Tol Desari 2
+   86 mnt  Jln. Tiang Dua Sawangan
+   90 mnt  Simpang Parung Bingung 2
+   95 mnt  Term. Sawangan
+
+Perkiraan berangkat dari Lebak Bulus, setiap hari:
+  05 | 00 09 18 27 36 45 54
+  06 | 03 12 21 30 39 48 57
+  07 | 06 15 24 33 42 51
+  08 | 00 09 18 27 36 45 54
+  09 | 03 12 21 30 39 48 57
+  10 | 06 15 24 33 42 51
+  11 | 00 09 18 27 36 45 54
+  12 | 03 12 21 30 39 48 57
+  13 | 06 15 24 33 42 51
+  14 | 00 09 18 27 36 45 54
+  15 | 03 12 21 30 39 48 57
+  16 | 06 15 24 33 42 51
+  17 | 00 09 18 27 36 45 54
+  18 | 03 12 21 30 39 48 57
+  19 | 06 15 24 33 42 51
+  20 | 00 09 18 27 36 45 54
+  21 | 03 12 21 30 39 48 57
+
+
+6. KE EXIT TOL DESARI DAN LEBAK BULUS
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    3 mnt  Selapa Polri
+    5 mnt  Pondok Pinang
+    7 mnt  RA Kartini
+   11 mnt  Gelanggang TB Simatupang
+   16 mnt  Beverly Tower
+   17 mnt  Prasetya Mulya
+   19 mnt  Gereja St. Stefanus
+   21 mnt  Fatmawati 2
+   23 mnt  Cilandak Town Square
+   84 mnt  Exit Tol Desari 2
+   85 mnt  Exit Tol Desari 1
+  147 mnt  St. MRT Fatmawati
+  149 mnt  Gg. Ampera BMW Astra
+  150 mnt  Jln. Kaimun Jaya
+  152 mnt  RS Siloam
+  156 mnt  Poins Square
+  157 mnt  Lebak Bulus 1
+  158 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Lebak Bulus, hari kerja:
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00

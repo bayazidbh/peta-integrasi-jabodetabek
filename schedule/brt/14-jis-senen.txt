@@ -1,0 +1,145 @@
+BRT 14: JIS - SENEN
+===================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Senen TOYOTA Rangga ke Jakarta International Stadium (Jakarta International Stadium)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+2. Jakarta International Stadium ke Senen TOYOTA Rangga (Senen)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+3. Jakarta International Stadium ke Jakarta International Stadium (Senen dan JIS)
+   Setiap hari, 00.00-24.00, tiap sekitar 7 menit
+
+
+1. KE JAKARTA INTERNATIONAL STADIUM
+===================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Senen TOYOTA Rangga
+    2 mnt  Senen Raya
+   19 mnt  Tanah Tinggi
+   25 mnt  Kemayoran
+   33 mnt  JIEXPO Kemayoran
+   50 mnt  Landasan Pacu
+   54 mnt  Danau Agung
+   58 mnt  Danau Sunter
+   63 mnt  Jembatan Item
+   66 mnt  Jakarta International Stadium
+
+Perkiraan berangkat dari Senen TOYOTA Rangga, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+2. KE SENEN
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Jakarta International Stadium
+    3 mnt  Jembatan Item
+    8 mnt  Danau Sunter
+   11 mnt  Danau Agung
+   15 mnt  Landasan Pacu
+   21 mnt  Kemayoran
+   28 mnt  Tanah Tinggi
+   35 mnt  Senen TOYOTA Rangga
+
+Perkiraan berangkat dari Jakarta International Stadium, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+3. KE SENEN DAN JIS
+===================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Jakarta International Stadium
+    3 mnt  Jembatan Item
+    8 mnt  Danau Sunter
+   11 mnt  Danau Agung
+   15 mnt  Landasan Pacu
+   21 mnt  Kemayoran
+   28 mnt  Tanah Tinggi
+   35 mnt  Senen TOYOTA Rangga
+   37 mnt  Senen Raya
+   54 mnt  Tanah Tinggi
+   61 mnt  Kemayoran
+   68 mnt  JIEXPO Kemayoran
+   86 mnt  Landasan Pacu
+   90 mnt  Danau Agung
+   93 mnt  Danau Sunter
+   98 mnt  Jembatan Item
+  101 mnt  Jakarta International Stadium
+
+Perkiraan berangkat dari Jakarta International Stadium, setiap hari:
+  00 | 00 07 14 21 28 35 42 49 56
+  01 | 03 10 17 24 31 38 45 52 59
+  02 | 06 13 20 27 34 41 48 55
+  03 | 02 09 16 23 30 37 44 51 58
+  04 | 05 12 19 26 33 40 47 54
+  05 | 01 08 15 22 29 36 43 50 57
+  06 | 04 11 18 25 32 39 46 53
+  07 | 00 07 14 21 28 35 42 49 56
+  08 | 03 10 17 24 31 38 45 52 59
+  09 | 06 13 20 27 34 41 48 55
+  10 | 02 09 16 23 30 37 44 51 58
+  11 | 05 12 19 26 33 40 47 54
+  12 | 01 08 15 22 29 36 43 50 57
+  13 | 04 11 18 25 32 39 46 53
+  14 | 00 07 14 21 28 35 42 49 56
+  15 | 03 10 17 24 31 38 45 52 59
+  16 | 06 13 20 27 34 41 48 55
+  17 | 02 09 16 23 30 37 44 51 58
+  18 | 05 12 19 26 33 40 47 54
+  19 | 01 08 15 22 29 36 43 50 57
+  20 | 04 11 18 25 32 39 46 53
+  21 | 00 07 14 21 28 35 42 49 56
+  22 | 03 10 17 24 31 38 45 52 59
+  23 | 06 13 20 27 34 41 48 55

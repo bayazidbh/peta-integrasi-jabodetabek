@@ -1,0 +1,134 @@
+TRANSJABODETABEK SH1: KALIDERES - SOEKARNO-HATTA
+================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Perkantoran Soekarno-Hatta ke Kalideres 1 (Kalideres)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Kalideres 1 ke Kalideres 1 (Perkantoran Soetta dan Kalideres)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE KALIDERES
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Perkantoran Soekarno-Hatta
+    2 mnt  Stasiun KA Bandara
+    4 mnt  Imigrasi SHIA
+    8 mnt  Bundaran Cargo
+   38 mnt  Simpang Rawa Bokor
+   40 mnt  Perumahan Taman Mahkota
+   43 mnt  Kp. Kemandoran
+   47 mnt  Jln. Peta Barat 1
+   51 mnt  Sbr. SMPN 186
+   53 mnt  Sbr. Jln. Rawa Lele 1
+   54 mnt  Jln. Peta Barat
+   56 mnt  Masjid Jami' Almarhumah
+   58 mnt  Sbr. Jln. Alam Raya
+   60 mnt  Sbr. Jln. Citra Garden VII
+   61 mnt  Jln. Peta Barat 2
+   61 mnt  Jln. Peta Utara
+   62 mnt  Simpang Jln. Peta Selatan
+   63 mnt  SMK Jakarta 1
+   64 mnt  Ps. Hari Hari Kalideres
+   65 mnt  Sbr. RS Mitra Keluarga Kalideres
+   66 mnt  Sbr. Heinz Abc Kalideres
+   68 mnt  Sbr. Gg. Bali III Kalideres
+   70 mnt  Komplek Polri Kalideres
+   72 mnt  Kalideres 1
+
+Perkiraan berangkat dari Perkantoran Soekarno-Hatta, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE PERKANTORAN SOETTA DAN KALIDERES
+======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres 1
+    5 mnt  Pospol Daan Mogot Baru
+    7 mnt  Mall Daan Mogot Baru
+   12 mnt  RSUD Kalideres
+   15 mnt  SMAN 84
+   16 mnt  Simpang Jln. Peta Selatan
+   18 mnt  Sekolah Kairos Gracia
+   19 mnt  Jln. Citra Garden VII
+   21 mnt  Jln. Alam Raya
+   24 mnt  Jln. Rawa Lele
+   27 mnt  Jln. Rawa Lele 1
+   28 mnt  SMPN 186
+   32 mnt  Sbr. Jln. Peta Barat 1
+   36 mnt  Jln. Husein Sastranegara 2
+   45 mnt  Jln. Husein Sastranegara
+   47 mnt  Gerbang SHIA 1
+   52 mnt  Sbr. Sowan Wisata Belanja
+   55 mnt  Jln. Cengkareng Golf Club 1
+   56 mnt  Soewarna Foodhall 1
+   58 mnt  Jln. Cengkareng Golf Club 3
+   59 mnt  Terminal Kargo 1
+   60 mnt  Terminal Kargo 2
+   64 mnt  Perkantoran Soekarno-Hatta
+   67 mnt  Stasiun KA Bandara
+   69 mnt  Imigrasi SHIA
+   72 mnt  Bundaran Cargo
+  103 mnt  Simpang Rawa Bokor
+  105 mnt  Perumahan Taman Mahkota
+  108 mnt  Kp. Kemandoran
+  112 mnt  Jln. Peta Barat 1
+  116 mnt  Sbr. SMPN 186
+  118 mnt  Sbr. Jln. Rawa Lele 1
+  119 mnt  Jln. Peta Barat
+  121 mnt  Masjid Jami' Almarhumah
+  123 mnt  Sbr. Jln. Alam Raya
+  125 mnt  Sbr. Jln. Citra Garden VII
+  126 mnt  Jln. Peta Barat 2
+  126 mnt  Jln. Peta Utara
+  127 mnt  Simpang Jln. Peta Selatan
+  128 mnt  SMK Jakarta 1
+  128 mnt  Ps. Hari Hari Kalideres
+  129 mnt  Sbr. RS Mitra Keluarga Kalideres
+  131 mnt  Sbr. Heinz Abc Kalideres
+  133 mnt  Sbr. Gg. Bali III Kalideres
+  134 mnt  Komplek Polri Kalideres
+  136 mnt  Kalideres 1
+
+Perkiraan berangkat dari Kalideres 1, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

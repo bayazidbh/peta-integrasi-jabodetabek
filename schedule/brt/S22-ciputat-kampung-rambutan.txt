@@ -1,0 +1,323 @@
+TRANSJABODETABEK S22: CIPUTAT - KAMPUNG RAMBUTAN
+================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Lebak Bulus 1 ke Pool BMP Ciputat (Ciputat)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Kampung Rambutan 1 ke Pool BMP Ciputat (Ciputat)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+3. Pool BMP Ciputat ke Kampung Rambutan 1 (Kampung Rambutan)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+4. Selapa Polri ke Kampung Rambutan 1 (Kampung Rambutan)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+5. Pool BMP Ciputat ke Pool BMP Ciputat (Kampung Rambutan dan Ciputat)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+6. Pool BMP Ciputat ke Pool BMP Ciputat (Lebak Bulus dan Ciputat)
+   Hari kerja, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE CIPUTAT
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus 1
+    6 mnt  Jln. Sandratex 2
+    7 mnt  UMJ 2
+    8 mnt  Komplek Mandiri Giant Express 2
+   11 mnt  Situ Gintung 2
+   14 mnt  Kampus 2 Uin
+   16 mnt  Kampus Uin 2
+   18 mnt  Polsek Ciputat 2
+   19 mnt  Pusdiklat Kemenag 2
+   24 mnt  Ps. Ciputat
+   27 mnt  Pom Bensin Ciputat
+   33 mnt  TIP TOP Ciputat
+   37 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari Lebak Bulus 1, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE CIPUTAT
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan 1
+    3 mnt  SMPN 188
+    4 mnt  Gg. Ali
+    5 mnt  Tanah Merdeka 1
+    6 mnt  Jln. Asmin 2
+    7 mnt  Supriyadi
+    9 mnt  Jln. Makmur
+   10 mnt  Flyover Raya Bogor 1
+   58 mnt  Poins Square
+   59 mnt  Lebak Bulus 1
+   65 mnt  Jln. Sandratex 2
+   67 mnt  UMJ 2
+   68 mnt  Komplek Mandiri Giant Express 2
+   71 mnt  Situ Gintung 2
+   74 mnt  Kampus 2 Uin
+   75 mnt  Kampus Uin 2
+   77 mnt  Polsek Ciputat 2
+   79 mnt  Pusdiklat Kemenag 2
+   84 mnt  Ps. Ciputat
+   87 mnt  Pom Bensin Ciputat
+   93 mnt  TIP TOP Ciputat
+   96 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari Kampung Rambutan 1, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE KAMPUNG RAMBUTAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pool BMP Ciputat
+    4 mnt  Pool PPD Ciputat
+   12 mnt  SMK Darussalam
+   14 mnt  Baileys Lagoon City
+   19 mnt  Pusdiklat Kemenag 1
+   21 mnt  Polsek Ciputat 1
+   22 mnt  Jln. Pesanggrahan
+   23 mnt  Kampus Uin 1
+   24 mnt  Jln. Wr Supratman
+   28 mnt  Jln. Pahlawan
+   30 mnt  Komplek Mandiri Giant Express 1
+   31 mnt  UMJ 1
+   32 mnt  Jln. Sandratex 1
+   38 mnt  Selapa Polri
+   40 mnt  MTsN 3 Jakarta
+   42 mnt  RA Kartini
+   93 mnt  Depan Flyover Raya Bogor
+   95 mnt  Jln. Ar Ridho
+   96 mnt  RS Jantung Binawaluya
+   97 mnt  Jln. Baru Tanah Merdeka
+   99 mnt  Gg. Molen
+  100 mnt  Jln. Mastrip
+  101 mnt  Sbr. Term. Kampung Rambutan
+  112 mnt  Term. Kampung Rambutan 3
+  113 mnt  Kampung Rambutan 1
+
+Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+4. KE KAMPUNG RAMBUTAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Selapa Polri
+    2 mnt  MTsN 3 Jakarta
+    3 mnt  RA Kartini
+   55 mnt  Depan Flyover Raya Bogor
+   57 mnt  Jln. Ar Ridho
+   58 mnt  RS Jantung Binawaluya
+   59 mnt  Jln. Baru Tanah Merdeka
+   61 mnt  Jln. Mastrip
+   63 mnt  Sbr. Term. Kampung Rambutan
+   73 mnt  Term. Kampung Rambutan 3
+   74 mnt  Kampung Rambutan 1
+
+Perkiraan berangkat dari Selapa Polri, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+5. KE KAMPUNG RAMBUTAN DAN CIPUTAT
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pool BMP Ciputat
+    4 mnt  Pool PPD Ciputat
+   12 mnt  SMK Darussalam
+   14 mnt  Baileys Lagoon City
+   19 mnt  Pusdiklat Kemenag 1
+   21 mnt  Polsek Ciputat 1
+   22 mnt  Jln. Pesanggrahan
+   23 mnt  Kampus Uin 1
+   24 mnt  Jln. Wr Supratman
+   28 mnt  Jln. Pahlawan
+   30 mnt  Komplek Mandiri Giant Express 1
+   31 mnt  UMJ 1
+   33 mnt  Jln. Sandratex 1
+   39 mnt  Selapa Polri
+   41 mnt  MTsN 3 Jakarta
+   43 mnt  RA Kartini
+   94 mnt  Depan Flyover Raya Bogor
+   96 mnt  Jln. Ar Ridho
+   97 mnt  RS Jantung Binawaluya
+   99 mnt  Jln. Baru Tanah Merdeka
+  100 mnt  Gg. Molen
+  101 mnt  Jln. Mastrip
+  103 mnt  Sbr. Term. Kampung Rambutan
+  113 mnt  Term. Kampung Rambutan 3
+  114 mnt  Kampung Rambutan 1
+  117 mnt  SMPN 188
+  118 mnt  Gg. Ali
+  119 mnt  Tanah Merdeka 1
+  121 mnt  Jln. Asmin 2
+  122 mnt  Supriyadi
+  124 mnt  Jln. Makmur
+  125 mnt  Flyover Raya Bogor 1
+  172 mnt  Poins Square
+  173 mnt  Lebak Bulus 1
+  180 mnt  Jln. Sandratex 2
+  181 mnt  UMJ 2
+  182 mnt  Komplek Mandiri Giant Express 2
+  185 mnt  Situ Gintung 2
+  188 mnt  Kampus 2 Uin
+  190 mnt  Kampus Uin 2
+  191 mnt  Polsek Ciputat 2
+  193 mnt  Pusdiklat Kemenag 2
+  198 mnt  Ps. Ciputat
+  201 mnt  Pom Bensin Ciputat
+  207 mnt  TIP TOP Ciputat
+  211 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari Pool BMP Ciputat, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+6. KE LEBAK BULUS DAN CIPUTAT
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pool BMP Ciputat
+    4 mnt  Pool PPD Ciputat
+   12 mnt  SMK Darussalam
+   14 mnt  Baileys Lagoon City
+   19 mnt  Pusdiklat Kemenag 1
+   21 mnt  Polsek Ciputat 1
+   22 mnt  Jln. Pesanggrahan
+   23 mnt  Kampus Uin 1
+   24 mnt  Jln. Wr Supratman
+   28 mnt  Jln. Pahlawan
+   30 mnt  Komplek Mandiri Giant Express 1
+   31 mnt  UMJ 1
+   32 mnt  Jln. Sandratex 1
+   38 mnt  Selapa Polri
+   41 mnt  MTsN 3 Jakarta
+   42 mnt  RA Kartini
+   47 mnt  Poins Square
+   48 mnt  Lebak Bulus 1
+   55 mnt  Jln. Sandratex 2
+   56 mnt  UMJ 2
+   57 mnt  Komplek Mandiri Giant Express 2
+   60 mnt  Situ Gintung 2
+   63 mnt  Kampus 2 Uin
+   64 mnt  Kampus Uin 2
+   66 mnt  Polsek Ciputat 2
+   68 mnt  Pusdiklat Kemenag 2
+   73 mnt  Ps. Ciputat
+   76 mnt  Pom Bensin Ciputat
+   82 mnt  TIP TOP Ciputat
+   86 mnt  Pool BMP Ciputat
+
+Perkiraan berangkat dari Pool BMP Ciputat, hari kerja:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

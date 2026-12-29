@@ -1,0 +1,121 @@
+TRANSJABODETABEK P11: BLOK M - BOGOR
+====================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pintu Tol Citeureup 1 ke Blok M Jalur 4 (Blok M)
+   Hari kerja, 05.00-22.00, tiap sekitar 31 menit
+2. Botani Square ke Blok M Jalur 4 (Blok M)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+3. Blok M Jalur 4 ke Botani Square (Bogor)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pintu Tol Citeureup 1
+   63 mnt  Cibubur Junction
+  148 mnt  Pancoran
+  152 mnt  Tegal Mampang
+  160 mnt  Rawa Barat
+  164 mnt  Pasar Santa
+  169 mnt  Kejaksaan Agung
+  172 mnt  Blok M Jalur 4
+
+Perkiraan berangkat dari Pintu Tol Citeureup 1, hari kerja:
+  05 | 00 31
+  06 | 02 33
+  07 | 04 35
+  08 | 06 37
+  09 | 08 39
+  10 | 10 41
+  11 | 12 43
+  12 | 14 45
+  13 | 16 47
+  14 | 18 49
+  15 | 20 51
+  16 | 22 53
+  17 | 24 55
+  18 | 26 57
+  19 | 28 59
+  20 | 30
+  21 | 01 32
+
+
+2. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Botani Square
+   40 mnt  Mall Bellanova Sentul
+   60 mnt  Sentul
+   67 mnt  Simpang Sentul
+   94 mnt  Pintu Tol Citeureup 1
+  157 mnt  Cibubur Junction
+  242 mnt  Pancoran
+  246 mnt  Tegal Mampang
+  254 mnt  Rawa Barat
+  258 mnt  Pasar Santa
+  263 mnt  Kejaksaan Agung
+  266 mnt  Blok M Jalur 4
+
+Perkiraan berangkat dari Botani Square, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE BOGOR
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M Jalur 4
+    5 mnt  Pasar Santa
+    9 mnt  Rawa Barat
+   21 mnt  Pancoran
+   24 mnt  Pancoran Tugu
+  108 mnt  Buperta Cibubur
+  171 mnt  Pintu Tol Citeureup 2
+  198 mnt  Monumen Pancakarsa
+  219 mnt  Mall Bellanova Sentul
+  259 mnt  Botani Square
+
+Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

@@ -1,0 +1,45 @@
+COMMUTER LINE JATILUHUR
+=======================
+
+Sumber      : GAPEKA 2026 (KP-DJKA 116/2026), berlaku 1 Desember 2026
+Perjalanan  : 4 per hari kerja, 4 per Sabtu, Minggu, dan hari libur
+Jam         : WIB, waktu berangkat; di stasiun terakhir waktu tiba
+Catatan     : KA 381 tidak berhenti di Dawuan, Kosambi, dan Klari.
+
+RINGKASAN
+
+1. Arah Cikampek, dari Cikarang
+   Berangkat pertama 15.34, terakhir 21.05. 2 perjalanan.
+2. Arah Cikarang, dari Cikampek
+   Berangkat pertama 04.48, terakhir 16.54. 2 perjalanan.
+
+
+1. ARAH CIKAMPEK, DARI CIKARANG (Setiap hari)
+=============================================
+
+No.              382    384
+---------------------------
+Cikarang       15.34  21.05
+Lemahabang     15.40  21.18
+Kedunggedeh    15.50  21.34
+Karawang       15.58  21.49
+Klari          16.06  21.57
+Kosambi        16.12  22.20
+Dawuan         16.20  22.28
+Cikampek       16.25  22.33
+
+
+
+2. ARAH CIKARANG, DARI CIKAMPEK (Setiap hari)
+=============================================
+
+No.              381    383
+---------------------------
+Cikampek       04.48  16.54
+Dawuan             -  17.00
+Kosambi            -  17.16
+Klari              -  17.30
+Karawang       05.07  17.44
+Kedunggedeh    05.29  18.02
+Lemahabang     05.39  18.12
+Cikarang       05.45  18.17

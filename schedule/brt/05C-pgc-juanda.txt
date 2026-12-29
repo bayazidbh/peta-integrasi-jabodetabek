@@ -1,0 +1,434 @@
+BRT 5C: PGC - JUANDA
+====================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kampung Melayu ke Juanda (Juanda)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Cililitan ke Juanda (Juanda)
+   Setiap hari, 05.00-22.00, tiap sekitar 4 menit
+3. Cililitan ke PGC (Juanda dan Cililitan)
+   Setiap hari, 05.00-22.00, tiap sekitar 8 menit
+4. Kampung Melayu ke Kampung Melayu (Juanda dan Kampung Melayu)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+5. Juanda ke Kampung Melayu (Kampung Melayu)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+6. Cililitan ke PGC (Monas dan Cililitan)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+7. Juanda ke PGC (PGC)
+   Setiap hari, 05.00-06.00, tiap sekitar 4 menit
+8. Cililitan ke PGC (Pecenongan dan Cililitan)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE JUANDA
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    7 mnt  Matraman Baru
+    9 mnt  Kesatrian
+   12 mnt  Tegalan
+   15 mnt  Matraman
+   17 mnt  Paseban
+   19 mnt  Salemba
+   23 mnt  Kramat Sentiong
+   25 mnt  Pal Putih
+   30 mnt  Kwitang
+   38 mnt  Balai Kota
+   42 mnt  Monumen Nasional
+   51 mnt  Pecenongan
+   53 mnt  Juanda
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE JUANDA
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+    7 mnt  Cawang Sentral
+   11 mnt  Cawang
+   13 mnt  Cawang Baru
+   18 mnt  Gelanggang Remaja
+   21 mnt  Bidara Cina
+   24 mnt  Kampung Melayu
+   31 mnt  Matraman Baru
+   33 mnt  Kesatrian
+   37 mnt  Tegalan
+   39 mnt  Matraman
+   41 mnt  Paseban
+   44 mnt  Salemba
+   47 mnt  Kramat Sentiong
+   49 mnt  Pal Putih
+   54 mnt  Kwitang
+   62 mnt  Balai Kota
+   66 mnt  Monumen Nasional
+   75 mnt  Pecenongan
+   77 mnt  Juanda
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  06 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  07 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  08 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  09 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  10 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  11 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  12 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  13 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  14 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  15 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  16 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  17 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  18 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  19 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  20 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  21 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  22 | 00
+
+
+3. KE JUANDA DAN CILILITAN
+==========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+    7 mnt  Cawang Sentral
+   11 mnt  Cawang
+   13 mnt  Cawang Baru
+   18 mnt  Gelanggang Remaja
+   21 mnt  Bidara Cina
+   24 mnt  Kampung Melayu
+   31 mnt  Matraman Baru
+   33 mnt  Kesatrian
+   37 mnt  Tegalan
+   39 mnt  Matraman
+   41 mnt  Paseban
+   44 mnt  Salemba
+   47 mnt  Kramat Sentiong
+   49 mnt  Pal Putih
+   54 mnt  Kwitang
+   62 mnt  Balai Kota
+   66 mnt  Monumen Nasional
+   75 mnt  Pecenongan
+   77 mnt  Juanda
+   83 mnt  Lapangan Banteng
+   93 mnt  Pal Putih
+   95 mnt  Kramat Sentiong
+   98 mnt  Salemba
+  101 mnt  Paseban
+  103 mnt  Matraman
+  106 mnt  Tegalan
+  109 mnt  Kesatrian
+  111 mnt  Matraman Baru
+  115 mnt  Bali Mester
+  118 mnt  Jatinegara
+  120 mnt  Kampung Melayu
+  122 mnt  Bidara Cina
+  126 mnt  Gelanggang Remaja
+  130 mnt  Cawang Baru
+  132 mnt  Cawang
+  136 mnt  Cawang Sentral
+  141 mnt  Cawang Cililitan
+  144 mnt  PGC
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 08 16 24 32 40 48 56
+  06 | 04 12 20 28 36 44 52
+  07 | 00 08 16 24 32 40 48 56
+  08 | 04 12 20 28 36 44 52
+  09 | 00 08 16 24 32 40 48 56
+  10 | 04 12 20 28 36 44 52
+  11 | 00 08 16 24 32 40 48 56
+  12 | 04 12 20 28 36 44 52
+  13 | 00 08 16 24 32 40 48 56
+  14 | 04 12 20 28 36 44 52
+  15 | 00 08 16 24 32 40 48 56
+  16 | 04 12 20 28 36 44 52
+  17 | 00 08 16 24 32 40 48 56
+  18 | 04 12 20 28 36 44 52
+  19 | 00 08 16 24 32 40 48 56
+  20 | 04 12 20 28 36 44 52
+  21 | 00 08 16 24 32 40 48 56
+
+
+4. KE JUANDA DAN KAMPUNG MELAYU
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    7 mnt  Matraman Baru
+    9 mnt  Kesatrian
+   12 mnt  Tegalan
+   15 mnt  Matraman
+   17 mnt  Paseban
+   19 mnt  Salemba
+   23 mnt  Kramat Sentiong
+   25 mnt  Pal Putih
+   30 mnt  Kwitang
+   38 mnt  Balai Kota
+   42 mnt  Monumen Nasional
+   51 mnt  Pecenongan
+   53 mnt  Juanda
+   59 mnt  Lapangan Banteng
+   69 mnt  Pal Putih
+   71 mnt  Kramat Sentiong
+   74 mnt  Salemba
+   77 mnt  Paseban
+   79 mnt  Matraman
+   81 mnt  Tegalan
+   85 mnt  Kesatrian
+   87 mnt  Matraman Baru
+   90 mnt  Bali Mester
+   94 mnt  Jatinegara
+   96 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE KAMPUNG MELAYU
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Juanda
+    4 mnt  Lapangan Banteng
+   14 mnt  Pal Putih
+   16 mnt  Kramat Sentiong
+   20 mnt  Salemba
+   22 mnt  Paseban
+   24 mnt  Matraman
+   27 mnt  Tegalan
+   30 mnt  Kesatrian
+   33 mnt  Matraman Baru
+   36 mnt  Bali Mester
+   39 mnt  Jatinegara
+   41 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Juanda, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+6. KE MONAS DAN CILILITAN
+=========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+    7 mnt  Cawang Sentral
+   11 mnt  Cawang
+   13 mnt  Cawang Baru
+   18 mnt  Gelanggang Remaja
+   21 mnt  Bidara Cina
+   24 mnt  Kampung Melayu
+   31 mnt  Matraman Baru
+   33 mnt  Kesatrian
+   37 mnt  Tegalan
+   39 mnt  Matraman
+   41 mnt  Paseban
+   44 mnt  Salemba
+   47 mnt  Kramat Sentiong
+   49 mnt  Pal Putih
+   54 mnt  Kwitang
+   62 mnt  Gambir
+   64 mnt  Istiqlal
+   67 mnt  Juanda
+   69 mnt  Pecenongan
+   76 mnt  Monumen Nasional
+   81 mnt  Monumen Nasional
+   90 mnt  Pecenongan
+   92 mnt  Juanda
+   98 mnt  Lapangan Banteng
+  108 mnt  Pal Putih
+  110 mnt  Kramat Sentiong
+  113 mnt  Salemba
+  116 mnt  Paseban
+  118 mnt  Matraman
+  120 mnt  Tegalan
+  124 mnt  Kesatrian
+  126 mnt  Matraman Baru
+  129 mnt  Bali Mester
+  133 mnt  Jatinegara
+  135 mnt  Kampung Melayu
+  137 mnt  Bidara Cina
+  141 mnt  Gelanggang Remaja
+  145 mnt  Cawang Baru
+  147 mnt  Cawang
+  151 mnt  Cawang Sentral
+  156 mnt  Cawang Cililitan
+  159 mnt  PGC
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+7. KE PGC
+=========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Juanda
+    6 mnt  Lapangan Banteng
+   16 mnt  Pal Putih
+   18 mnt  Kramat Sentiong
+   21 mnt  Salemba
+   23 mnt  Paseban
+   26 mnt  Matraman
+   28 mnt  Tegalan
+   31 mnt  Kesatrian
+   34 mnt  Matraman Baru
+   37 mnt  Bali Mester
+   40 mnt  Jatinegara
+   42 mnt  Kampung Melayu
+   45 mnt  Bidara Cina
+   48 mnt  Gelanggang Remaja
+   53 mnt  Cawang Baru
+   55 mnt  Cawang
+   59 mnt  Cawang Sentral
+   63 mnt  Cawang Cililitan
+   67 mnt  PGC
+
+Perkiraan berangkat dari Juanda, setiap hari:
+  05 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  06 | 00
+
+
+8. KE PECENONGAN DAN CILILITAN
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+    7 mnt  Cawang Sentral
+   11 mnt  Cawang
+   13 mnt  Cawang Baru
+   18 mnt  Gelanggang Remaja
+   21 mnt  Bidara Cina
+   24 mnt  Kampung Melayu
+   31 mnt  Matraman Baru
+   33 mnt  Kesatrian
+   37 mnt  Tegalan
+   39 mnt  Matraman
+   41 mnt  Paseban
+   44 mnt  Salemba
+   47 mnt  Kramat Sentiong
+   49 mnt  Pal Putih
+   54 mnt  Kwitang
+   62 mnt  Gambir
+   67 mnt  Juanda
+   69 mnt  Pecenongan
+   71 mnt  Pecenongan
+   72 mnt  Juanda
+   78 mnt  Lapangan Banteng
+   88 mnt  Pal Putih
+   90 mnt  Kramat Sentiong
+   94 mnt  Salemba
+   96 mnt  Paseban
+   99 mnt  Matraman
+  101 mnt  Tegalan
+  104 mnt  Kesatrian
+  107 mnt  Matraman Baru
+  110 mnt  Bali Mester
+  113 mnt  Jatinegara
+  115 mnt  Kampung Melayu
+  118 mnt  Bidara Cina
+  121 mnt  Gelanggang Remaja
+  125 mnt  Cawang Baru
+  127 mnt  Cawang
+  132 mnt  Cawang Sentral
+  136 mnt  Cawang Cililitan
+  139 mnt  PGC
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

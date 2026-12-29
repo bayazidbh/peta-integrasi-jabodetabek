@@ -1,0 +1,236 @@
+TRANSJABODETABEK T31: PIK 2 - BLOK M
+====================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Shelter PIK 2 ke Blok M Jalur 4 (Blok M)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Shelter PIK 2 ke Shelter PIK 2 (Kemanggisan dan PIK 2)
+   Minggu dan hari libur, 05.00-10.00, tiap sekitar 20 menit
+3. Blok M Jalur 4 ke Shelter PIK 2 (PIK 2)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+4. Shelter PIK 2 ke Shelter PIK 2 (Petamburan dan PIK 2)
+   Setiap hari, 05.00-10.00, tiap sekitar 20 menit
+5. Shelter PIK 2 ke Shelter PIK 2 (Semanggi dan PIK 2)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Shelter PIK 2
+    3 mnt  Mega Kuningan PIK 2
+   11 mnt  Nice
+   17 mnt  San Antonio
+   22 mnt  Sedayu Watertown
+   24 mnt  Menara Syariah
+   30 mnt  Aloha
+   32 mnt  Pantai Pasir Putih 1
+   36 mnt  Marketing Gallery
+   44 mnt  Simpang Empat 1
+   57 mnt  Pantai Maju
+   66 mnt  Fresh Market PIK
+   69 mnt  PIK Avenue
+  136 mnt  Kemanggisan
+  142 mnt  Petamburan
+  150 mnt  Gerbang Pemuda
+  159 mnt  Senayan Bank Jakarta
+  168 mnt  Masjid Agung
+  170 mnt  Kejaksaan Agung
+  173 mnt  Blok M Jalur 4
+
+Perkiraan berangkat dari Shelter PIK 2, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE KEMANGGISAN DAN PIK 2
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Shelter PIK 2
+    3 mnt  Mega Kuningan PIK 2
+   11 mnt  Nice
+   17 mnt  San Antonio
+   22 mnt  Sedayu Watertown
+   24 mnt  Menara Syariah
+   30 mnt  Aloha
+   32 mnt  Pantai Pasir Putih 1
+   36 mnt  Marketing Gallery
+   44 mnt  Simpang Empat 1
+   57 mnt  Pantai Maju
+   66 mnt  Fresh Market PIK
+   69 mnt  PIK Avenue
+  136 mnt  Kemanggisan
+  223 mnt  Buddha Tzu Chi
+  226 mnt  Gold Coast
+  232 mnt  Food Street
+  240 mnt  Simpang Empat 2
+  247 mnt  Pantai Pasir Putih
+  258 mnt  Thamrin CBD
+  266 mnt  Spring Ville
+  283 mnt  Tokyo Riverside Selatan
+  287 mnt  Shelter PIK 2
+
+Perkiraan berangkat dari Shelter PIK 2, minggu dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
+
+
+3. KE PIK 2
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M Jalur 4
+    3 mnt  Asean
+    6 mnt  Masjid Agung
+   14 mnt  Senayan Bank Jakarta
+   21 mnt  Gerbang Pemuda
+   29 mnt  Petamburan
+  104 mnt  Buddha Tzu Chi
+  107 mnt  Gold Coast
+  113 mnt  Food Street
+  122 mnt  Simpang Empat 2
+  128 mnt  Pantai Pasir Putih
+  139 mnt  Thamrin CBD
+  147 mnt  Spring Ville
+  165 mnt  Tokyo Riverside Selatan
+  168 mnt  Shelter PIK 2
+
+Perkiraan berangkat dari Blok M Jalur 4, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE PETAMBURAN DAN PIK 2
+==========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Shelter PIK 2
+    3 mnt  Mega Kuningan PIK 2
+   11 mnt  Nice
+   17 mnt  San Antonio
+   21 mnt  Sedayu Watertown
+   24 mnt  Menara Syariah
+   29 mnt  Aloha
+   32 mnt  Pantai Pasir Putih 1
+   36 mnt  Marketing Gallery
+   44 mnt  Simpang Empat 1
+   56 mnt  Pantai Maju
+   67 mnt  Fresh Market PIK
+   70 mnt  PIK Avenue
+  137 mnt  Kemanggisan
+  143 mnt  Petamburan
+  148 mnt  Petamburan
+  224 mnt  Buddha Tzu Chi
+  227 mnt  Gold Coast
+  233 mnt  Food Street
+  241 mnt  Simpang Empat 2
+  248 mnt  Pantai Pasir Putih
+  259 mnt  Thamrin CBD
+  267 mnt  Spring Ville
+  285 mnt  Tokyo Riverside Selatan
+  288 mnt  Shelter PIK 2
+
+Perkiraan berangkat dari Shelter PIK 2, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
+
+
+5. KE SEMANGGI DAN PIK 2
+========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Shelter PIK 2
+    3 mnt  Mega Kuningan PIK 2
+   11 mnt  Nice
+   17 mnt  San Antonio
+   22 mnt  Sedayu Watertown
+   24 mnt  Menara Syariah
+   30 mnt  Aloha
+   32 mnt  Pantai Pasir Putih 1
+   36 mnt  Marketing Gallery
+   44 mnt  Simpang Empat 1
+   57 mnt  Pantai Maju
+   66 mnt  Fresh Market PIK
+   69 mnt  PIK Avenue
+  136 mnt  Kemanggisan
+  142 mnt  Petamburan
+  150 mnt  Gerbang Pemuda
+  154 mnt  Semanggi
+  176 mnt  Semanggi
+  181 mnt  Gerbang Pemuda
+  188 mnt  Petamburan
+  264 mnt  Buddha Tzu Chi
+  267 mnt  Gold Coast
+  273 mnt  Food Street
+  281 mnt  Simpang Empat 2
+  288 mnt  Pantai Pasir Putih
+  299 mnt  Thamrin CBD
+  307 mnt  Spring Ville
+  324 mnt  Tokyo Riverside Selatan
+  328 mnt  Shelter PIK 2
+
+Perkiraan berangkat dari Shelter PIK 2, minggu dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

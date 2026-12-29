@@ -11,6 +11,7 @@ together with the lines that are planned or under construction. The interface is
 
 - Operating and planned lines on one map; operating rail lines follow the real tracks
 - Next departures and arrivals for each station, with the stops and times of every trip
+- Timetables for every operating line, also available as [text files](schedule/)
 - Trip search between two stations, including rail transfers
 - Station and stop finder
 - Satellite and road map backgrounds that get sharper as you zoom in
@@ -43,7 +44,10 @@ bus times, marked ±, are estimated from service intervals. Check the operator's
 Timetables
 
 - KRL and airport train: [RiHuuang/JadwalKereta](https://github.com/RiHuuang/JadwalKereta) (GAPEKA 2026)
-- MRT, LRT Jakarta and local trains: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
+- Merak, Walahar and Jatiluhur: GAPEKA 2026 tables on [168railway](https://168railway.com/gapeka-2026/krl)
+- KA Pangrango: [BTHunter](https://bthunter.live/jadwal-kereta/pangrango) (GAPEKA 2026)
+- LRT Jakarta: [ModaHub](https://modahub.petakpeta.com/rute/lrtj/LRT_JAKARTA/kelapa-gading-manggarai)
+- MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
 - Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
 

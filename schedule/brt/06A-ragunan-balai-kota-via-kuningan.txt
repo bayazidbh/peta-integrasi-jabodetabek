@@ -1,0 +1,302 @@
+BRT 6A: RAGUNAN - BALAI KOTA VIA KUNINGAN
+=========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Ragunan ke Ragunan (Balai Kota dan Ragunan via Kuningan)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+2. Ragunan ke Balai Kota (Balai Kota via Kuningan)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+3. Ragunan ke Ragunan (Kebon Sirih - Ragunan)
+   Setiap hari, 05.00-22.00, tiap sekitar 60 menit
+4. Balai Kota ke Ragunan (Ragunan via Kuningan)
+   Setiap hari, 05.00-22.00, tiap sekitar 9 menit
+5. Ragunan ke Ragunan (Tosari dan Ragunan via Semanggi)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE BALAI KOTA DAN RAGUNAN VIA KUNINGAN
+=========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   46 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   66 mnt  Bundaran HI Astra
+   69 mnt  MH Thamrin
+   72 mnt  Kebon Sirih
+   76 mnt  Balai Kota
+   79 mnt  Balai Kota
+   83 mnt  Kebon Sirih
+   85 mnt  MH Thamrin
+   88 mnt  Bundaran HI Astra
+   97 mnt  Setiabudi Integritas
+  100 mnt  Kuningan Madya
+  102 mnt  Karet Kuningan
+  104 mnt  Rasuna Said
+  108 mnt  Kuningan
+  111 mnt  Patra Kuningan
+  113 mnt  Underpass Kuningan
+  117 mnt  Mampang Prapatan
+  123 mnt  Duren Tiga
+  126 mnt  Warung Buncit
+  129 mnt  Warung Jati
+  136 mnt  Buncit Indah
+  138 mnt  Pejaten
+  142 mnt  Jati Padang
+  145 mnt  Jati Barat
+  148 mnt  Simpang Ragunan Ar-Raudhah
+  154 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+2. KE BALAI KOTA VIA KUNINGAN
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   46 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   66 mnt  Bundaran HI Astra
+   69 mnt  MH Thamrin
+   72 mnt  Kebon Sirih
+   76 mnt  Balai Kota
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+3. KE KEBON SIRIH - RAGUNAN
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   12 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   25 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   45 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   66 mnt  Bundaran HI Astra
+   69 mnt  MH Thamrin
+   72 mnt  Kebon Sirih
+   76 mnt  Kebon Sirih
+   78 mnt  MH Thamrin
+   81 mnt  Bundaran HI Astra
+   91 mnt  Setiabudi Integritas
+   93 mnt  Kuningan Madya
+   95 mnt  Karet Kuningan
+   98 mnt  Rasuna Said
+  102 mnt  Kuningan
+  104 mnt  Patra Kuningan
+  106 mnt  Underpass Kuningan
+  111 mnt  Mampang Prapatan
+  116 mnt  Duren Tiga
+  119 mnt  Warung Buncit
+  122 mnt  Warung Jati
+  128 mnt  Buncit Indah
+  131 mnt  Pejaten
+  135 mnt  Jati Padang
+  138 mnt  Jati Barat
+  140 mnt  Simpang Ragunan Ar-Raudhah
+  147 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+4. KE RAGUNAN VIA KUNINGAN
+==========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Balai Kota
+    3 mnt  Kebon Sirih
+    5 mnt  MH Thamrin
+    9 mnt  Bundaran HI Astra
+   18 mnt  Setiabudi Integritas
+   21 mnt  Kuningan Madya
+   22 mnt  Karet Kuningan
+   25 mnt  Rasuna Said
+   29 mnt  Kuningan
+   31 mnt  Patra Kuningan
+   33 mnt  Underpass Kuningan
+   38 mnt  Mampang Prapatan
+   43 mnt  Duren Tiga
+   46 mnt  Warung Buncit
+   49 mnt  Warung Jati
+   56 mnt  Buncit Indah
+   58 mnt  Pejaten
+   62 mnt  Jati Padang
+   65 mnt  Jati Barat
+   68 mnt  Simpang Ragunan Ar-Raudhah
+   75 mnt  Ragunan
+
+Perkiraan berangkat dari Balai Kota, setiap hari:
+  05 | 00 09 18 27 36 45 54
+  06 | 03 12 21 30 39 48 57
+  07 | 06 15 24 33 42 51
+  08 | 00 09 18 27 36 45 54
+  09 | 03 12 21 30 39 48 57
+  10 | 06 15 24 33 42 51
+  11 | 00 09 18 27 36 45 54
+  12 | 03 12 21 30 39 48 57
+  13 | 06 15 24 33 42 51
+  14 | 00 09 18 27 36 45 54
+  15 | 03 12 21 30 39 48 57
+  16 | 06 15 24 33 42 51
+  17 | 00 09 18 27 36 45 54
+  18 | 03 12 21 30 39 48 57
+  19 | 06 15 24 33 42 51
+  20 | 00 09 18 27 36 45 54
+  21 | 03 12 21 30 39 48 57
+
+
+5. KE TOSARI DAN RAGUNAN VIA SEMANGGI
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   46 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   66 mnt  Tosari
+   71 mnt  Dukuh Atas
+   74 mnt  Karet
+   84 mnt  Widya Chandra Telkomsel
+   95 mnt  Mampang Prapatan
+  102 mnt  Duren Tiga
+  111 mnt  Warung Buncit
+  122 mnt  Warung Jati
+  131 mnt  Buncit Indah
+  134 mnt  Pejaten
+  138 mnt  Jati Padang
+  141 mnt  Jati Barat
+  143 mnt  Simpang Ragunan Ar-Raudhah
+  150 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

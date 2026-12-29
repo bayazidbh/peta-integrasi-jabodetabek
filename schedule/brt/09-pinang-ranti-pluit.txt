@@ -1,0 +1,575 @@
+BRT 9: PINANG RANTI - PLUIT
+===========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pluit ke Pluit (Cawang Sentral dan Pluit)
+   Setiap hari, 00.00-24.00, tiap sekitar 26 menit
+2. Pluit ke Pinang Ranti (Pinang Ranti)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+3. Cawang Sentral ke Pluit (Pluit)
+   Setiap hari, 00.00-24.00, tiap sekitar 17 menit
+4. Pinang Ranti ke Pluit (Pluit)
+   Setiap hari, 00.00-24.00, tiap sekitar 3 menit
+5. Pinang Ranti ke Pluit (Pluit via Tol Kemanggisan)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+6. Pinang Ranti ke Pinang Ranti (Semanggi dan Pinang Ranti)
+   Setiap hari, 00.00-24.00, tiap sekitar 26 menit
+7. Pinang Ranti ke Pinang Ranti (Simpang Kuningan dan Pinang Ranti)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+8. Pluit ke Pinang Ranti (Pinang Ranti via Tol Jembatan Tiga)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+9. Grogol Reformasi ke Pluit (Pluit)
+   Hari kerja, 05.00-22.00, tiap sekitar 20 menit
+10. Pinang Ranti ke Pluit (Pluit via Tol Petamburan)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+
+
+1. KE CAWANG SENTRAL DAN PLUIT
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pluit
+    8 mnt  Penjaringan
+   12 mnt  Jembatan Tiga
+   17 mnt  Jembatan Dua
+   22 mnt  Jembatan Besi
+   27 mnt  Kali Grogol
+   31 mnt  Grogol Reformasi
+   36 mnt  Tanjung Duren
+   42 mnt  Kota Bambu
+   44 mnt  Kemanggisan
+   51 mnt  Petamburan
+   59 mnt  Gerbang Pemuda
+   63 mnt  Semanggi
+   67 mnt  Widya Chandra Telkomsel
+   71 mnt  Denpasar
+   75 mnt  Simpang Kuningan
+   77 mnt  Tegal Parang
+   81 mnt  Pancoran
+   84 mnt  Pancoran Tugu
+   89 mnt  Tebet Eco Park
+   92 mnt  Cikoko
+   95 mnt  Ciliwung
+   99 mnt  Cawang
+  103 mnt  Cawang Sentral
+  108 mnt  Cawang Sentral
+  111 mnt  Cawang
+  116 mnt  Ciliwung
+  119 mnt  Cikoko
+  122 mnt  Tebet Eco Park
+  126 mnt  Pancoran Tugu
+  130 mnt  Pancoran
+  134 mnt  Tegal Parang
+  136 mnt  Simpang Kuningan
+  139 mnt  Denpasar
+  143 mnt  Widya Chandra Telkomsel
+  148 mnt  Semanggi
+  152 mnt  Gerbang Pemuda
+  160 mnt  Petamburan
+  167 mnt  Kemanggisan
+  169 mnt  Kota Bambu
+  175 mnt  Tanjung Duren
+  180 mnt  Grogol Reformasi
+  184 mnt  Kali Grogol
+  189 mnt  Jembatan Besi
+  194 mnt  Jembatan Dua
+  199 mnt  Jembatan Tiga
+  203 mnt  Penjaringan
+  216 mnt  Pluit
+
+Perkiraan berangkat dari Pluit, setiap hari:
+  00 | 00 26 52
+  01 | 18 44
+  02 | 10 36
+  03 | 02 28 54
+  04 | 20 46
+  05 | 12 38
+  06 | 04 30 56
+  07 | 22 48
+  08 | 14 40
+  09 | 06 32 58
+  10 | 24 50
+  11 | 16 42
+  12 | 08 34
+  13 | 00 26 52
+  14 | 18 44
+  15 | 10 36
+  16 | 02 28 54
+  17 | 20 46
+  18 | 12 38
+  19 | 04 30 56
+  20 | 22 48
+  21 | 14 40
+  22 | 06 32 58
+  23 | 24 50
+
+
+2. KE PINANG RANTI
+==================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pluit
+    8 mnt  Penjaringan
+   12 mnt  Jembatan Tiga
+   17 mnt  Jembatan Dua
+   22 mnt  Jembatan Besi
+   27 mnt  Kali Grogol
+   31 mnt  Grogol Reformasi
+   36 mnt  Tanjung Duren
+   42 mnt  Kota Bambu
+   44 mnt  Kemanggisan
+   51 mnt  Petamburan
+   59 mnt  Gerbang Pemuda
+   63 mnt  Semanggi
+   67 mnt  Widya Chandra Telkomsel
+   71 mnt  Denpasar
+   75 mnt  Simpang Kuningan
+   77 mnt  Tegal Parang
+   81 mnt  Pancoran
+   84 mnt  Pancoran Tugu
+   89 mnt  Tebet Eco Park
+   92 mnt  Cikoko
+   95 mnt  Ciliwung
+   99 mnt  Cawang
+  103 mnt  Cawang Sentral
+  125 mnt  Makasar
+  129 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pluit, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+3. KE PLUIT
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral
+    3 mnt  Cawang
+    8 mnt  Ciliwung
+   11 mnt  Cikoko
+   14 mnt  Tebet Eco Park
+   18 mnt  Pancoran Tugu
+   22 mnt  Pancoran
+   26 mnt  Tegal Parang
+   28 mnt  Simpang Kuningan
+   31 mnt  Denpasar
+   35 mnt  Widya Chandra Telkomsel
+   40 mnt  Semanggi
+   44 mnt  Gerbang Pemuda
+   52 mnt  Petamburan
+   58 mnt  Kemanggisan
+   61 mnt  Kota Bambu
+   67 mnt  Tanjung Duren
+   72 mnt  Grogol Reformasi
+   76 mnt  Kali Grogol
+   81 mnt  Jembatan Besi
+   86 mnt  Jembatan Dua
+   91 mnt  Jembatan Tiga
+   95 mnt  Penjaringan
+  108 mnt  Pluit
+
+Perkiraan berangkat dari Cawang Sentral, setiap hari:
+  00 | 00 17 34 51
+  01 | 08 25 42 59
+  02 | 16 33 50
+  03 | 07 24 41 58
+  04 | 15 32 49
+  05 | 06 23 40 57
+  06 | 14 31 48
+  07 | 05 22 39 56
+  08 | 13 30 47
+  09 | 04 21 38 55
+  10 | 12 29 46
+  11 | 03 20 37 54
+  12 | 11 28 45
+  13 | 02 19 36 53
+  14 | 10 27 44
+  15 | 01 18 35 52
+  16 | 09 26 43
+  17 | 00 17 34 51
+  18 | 08 25 42 59
+  19 | 16 33 50
+  20 | 07 24 41 58
+  21 | 15 32 49
+  22 | 06 23 40 57
+  23 | 14 31 48
+
+
+4. KE PLUIT
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   46 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   54 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   60 mnt  Denpasar
+   64 mnt  Widya Chandra Telkomsel
+   68 mnt  Semanggi
+   72 mnt  Gerbang Pemuda
+   80 mnt  Petamburan
+   87 mnt  Kemanggisan
+   90 mnt  Kota Bambu
+   95 mnt  Tanjung Duren
+  101 mnt  Grogol Reformasi
+  104 mnt  Kali Grogol
+  110 mnt  Jembatan Besi
+  114 mnt  Jembatan Dua
+  120 mnt  Jembatan Tiga
+  123 mnt  Penjaringan
+  136 mnt  Pluit
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  00 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  01 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  02 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  03 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  04 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  23 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+
+
+5. KE PLUIT VIA TOL KEMANGGISAN
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   46 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   54 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   60 mnt  Denpasar
+   64 mnt  Widya Chandra Telkomsel
+   68 mnt  Semanggi
+   86 mnt  Kemanggisan
+   89 mnt  Kota Bambu
+   95 mnt  Tanjung Duren
+  100 mnt  Grogol Reformasi
+  104 mnt  Kali Grogol
+  109 mnt  Jembatan Besi
+  114 mnt  Jembatan Dua
+  119 mnt  Jembatan Tiga
+  123 mnt  Penjaringan
+  136 mnt  Pluit
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+6. KE SEMANGGI DAN PINANG RANTI
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   46 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   54 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   60 mnt  Denpasar
+   64 mnt  Widya Chandra Telkomsel
+   68 mnt  Semanggi
+   73 mnt  Semanggi
+   77 mnt  Widya Chandra Telkomsel
+   81 mnt  Denpasar
+   85 mnt  Simpang Kuningan
+   87 mnt  Tegal Parang
+   91 mnt  Pancoran
+   94 mnt  Pancoran Tugu
+   98 mnt  Tebet Eco Park
+  102 mnt  Cikoko
+  105 mnt  Ciliwung
+  109 mnt  Cawang
+  113 mnt  Cawang Sentral
+  135 mnt  Makasar
+  139 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  00 | 00 26 52
+  01 | 18 44
+  02 | 10 36
+  03 | 02 28 54
+  04 | 20 46
+  05 | 12 38
+  06 | 04 30 56
+  07 | 22 48
+  08 | 14 40
+  09 | 06 32 58
+  10 | 24 50
+  11 | 16 42
+  12 | 08 34
+  13 | 00 26 52
+  14 | 18 44
+  15 | 10 36
+  16 | 02 28 54
+  17 | 20 46
+  18 | 12 38
+  19 | 04 30 56
+  20 | 22 48
+  21 | 14 40
+  22 | 06 32 58
+  23 | 24 50
+
+
+7. KE SIMPANG KUNINGAN DAN PINANG RANTI
+=======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   46 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   54 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   57 mnt  Simpang Kuningan
+   59 mnt  Tegal Parang
+   63 mnt  Pancoran
+   66 mnt  Pancoran Tugu
+   71 mnt  Tebet Eco Park
+   74 mnt  Cikoko
+   77 mnt  Ciliwung
+   81 mnt  Cawang
+   85 mnt  Cawang Sentral
+  107 mnt  Makasar
+  111 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+8. KE PINANG RANTI VIA TOL JEMBATAN TIGA
+========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pluit
+    8 mnt  Penjaringan
+   12 mnt  Jembatan Tiga
+   17 mnt  Jembatan Dua
+   22 mnt  Jembatan Besi
+   44 mnt  Kemanggisan
+   50 mnt  Petamburan
+   58 mnt  Gerbang Pemuda
+   62 mnt  Semanggi
+   66 mnt  Widya Chandra Telkomsel
+   70 mnt  Denpasar
+   74 mnt  Simpang Kuningan
+   76 mnt  Tegal Parang
+   80 mnt  Pancoran
+   84 mnt  Pancoran Tugu
+   88 mnt  Tebet Eco Park
+   91 mnt  Cikoko
+   94 mnt  Ciliwung
+   99 mnt  Cawang
+  103 mnt  Cawang Sentral
+  125 mnt  Makasar
+  128 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pluit, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+9. KE PLUIT
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Grogol Reformasi
+    4 mnt  Kali Grogol
+    9 mnt  Jembatan Besi
+   14 mnt  Jembatan Dua
+   19 mnt  Jembatan Tiga
+   23 mnt  Penjaringan
+   35 mnt  Pluit
+
+Perkiraan berangkat dari Grogol Reformasi, hari kerja:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+10. KE PLUIT VIA TOL PETAMBURAN
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   46 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   54 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   60 mnt  Denpasar
+   64 mnt  Widya Chandra Telkomsel
+   68 mnt  Semanggi
+   72 mnt  Gerbang Pemuda
+   80 mnt  Petamburan
+  127 mnt  Penjaringan
+  139 mnt  Pluit
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00

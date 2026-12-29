@@ -1,0 +1,905 @@
+BRT 1: BLOK M - KOTA
+====================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Monumen Nasional ke Blok M (Blok M)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+2. Kali Besar ke Blok M (Blok M)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+3. Kali Besar ke Blok M (Blok M via Cideng)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+4. Kali Besar ke Kali Besar (Bundaran HI dan Kali Besar Barat)
+   Setiap hari, 00.00-24.00, tiap sekitar 23 menit
+5. Kali Besar ke Kali Besar (Bundaran Senayan dan Kali Besar Barat)
+   Setiap hari, 00.00-24.00, tiap sekitar 16 menit
+6. Blok M ke Kali Besar (Kali Besar Barat)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+7. Blok M ke Kali Besar (Kali Besar Barat via Kebon Sirih)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+8. Monumen Nasional ke Kali Besar (Kota)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+9. Blok M ke Blok M (Monas dan Blok M)
+   Setiap hari, 00.00-24.00, tiap sekitar 15 menit
+10. Kali Besar ke Kali Besar (Monas dan Kali Besar Barat)
+   Setiap hari, 00.00-24.00, tiap sekitar 30 menit
+11. Blok M ke Monumen Nasional (Monumen Nasional)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+12. Kali Besar ke Monumen Nasional (Monumen Nasional)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+13. Blok M ke Blok M (Taman Sari dan Blok M)
+   Setiap hari, 00.00-24.00, tiap sekitar 56 menit
+14. Blok M ke Blok M (Tosari dan Blok M)
+   Setiap hari, 00.00-24.00, tiap sekitar 25 menit
+15. Kali Besar ke Blok M (Blok M)
+   Minggu dan hari libur, 05.00-10.00, tiap sekitar 20 menit
+16. Kali Besar ke Blok M (Blok M via Gerbang Pemuda)
+   Setiap hari, 05.00-10.00, tiap sekitar 20 menit
+17. Blok M ke Kali Besar (Kota)
+   Setiap hari, 05.00-10.00, tiap sekitar 7 menit
+18. Blok M ke Kali Besar (Kota via Gerbang Pemuda)
+   Setiap hari, 05.00-10.00, tiap sekitar 20 menit
+
+
+1. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    4 mnt  Kebon Sirih
+    6 mnt  MH Thamrin
+    9 mnt  Bundaran HI Astra
+   11 mnt  Tosari
+   16 mnt  Dukuh Atas
+   20 mnt  Karet
+   23 mnt  Bendungan Hilir
+   27 mnt  Polda Metro Jaya
+   30 mnt  Senayan Bank Jakarta
+   33 mnt  Bundaran Senayan
+   38 mnt  Masjid Agung
+   40 mnt  Kejaksaan Agung
+   43 mnt  Blok M
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+2. KE BLOK M
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   27 mnt  Monumen Nasional
+   31 mnt  Kebon Sirih
+   34 mnt  MH Thamrin
+   37 mnt  Bundaran HI Astra
+   39 mnt  Tosari
+   43 mnt  Dukuh Atas
+   47 mnt  Karet
+   51 mnt  Bendungan Hilir
+   54 mnt  Polda Metro Jaya
+   57 mnt  Senayan Bank Jakarta
+   61 mnt  Bundaran Senayan
+   65 mnt  Masjid Agung
+   68 mnt  Kejaksaan Agung
+   71 mnt  Blok M
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+3. KE BLOK M VIA CIDENG
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   29 mnt  Petojo
+   43 mnt  Kebon Sirih
+   46 mnt  MH Thamrin
+   49 mnt  Bundaran HI Astra
+   51 mnt  Tosari
+   55 mnt  Dukuh Atas
+   59 mnt  Karet
+   63 mnt  Bendungan Hilir
+   66 mnt  Polda Metro Jaya
+   69 mnt  Senayan Bank Jakarta
+   72 mnt  Bundaran Senayan
+   77 mnt  Masjid Agung
+   80 mnt  Kejaksaan Agung
+   83 mnt  Blok M
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+4. KE BUNDARAN HI DAN KALI BESAR BARAT
+======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   27 mnt  Monumen Nasional
+   31 mnt  Kebon Sirih
+   34 mnt  MH Thamrin
+   37 mnt  Bundaran HI Astra
+   39 mnt  Bundaran HI Astra
+   42 mnt  MH Thamrin
+   45 mnt  Kebon Sirih
+   49 mnt  Monumen Nasional
+   56 mnt  Harmoni
+   59 mnt  Sawah Besar
+   61 mnt  Mangga Besar
+   64 mnt  Taman Sari
+   66 mnt  Glodok
+   72 mnt  Kali Besar
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 23 46
+  01 | 09 32 55
+  02 | 18 41
+  03 | 04 27 50
+  04 | 13 36 59
+  05 | 22 45
+  06 | 08 31 54
+  07 | 17 40
+  08 | 03 26 49
+  09 | 12 35 58
+  10 | 21 44
+  11 | 07 30 53
+  12 | 16 39
+  13 | 02 25 48
+  14 | 11 34 57
+  15 | 20 43
+  16 | 06 29 52
+  17 | 15 38
+  18 | 01 24 47
+  19 | 10 33 56
+  20 | 19 42
+  21 | 05 28 51
+  22 | 14 37
+  23 | 00 23 46
+
+
+5. KE BUNDARAN SENAYAN DAN KALI BESAR BARAT
+===========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   27 mnt  Monumen Nasional
+   31 mnt  Kebon Sirih
+   34 mnt  MH Thamrin
+   37 mnt  Bundaran HI Astra
+   39 mnt  Tosari
+   43 mnt  Dukuh Atas
+   47 mnt  Karet
+   51 mnt  Bendungan Hilir
+   54 mnt  Polda Metro Jaya
+   57 mnt  Senayan Bank Jakarta
+   60 mnt  Bundaran Senayan
+   63 mnt  Bundaran Senayan
+   66 mnt  Senayan Bank Jakarta
+   69 mnt  Polda Metro Jaya
+   73 mnt  Bendungan Hilir
+   76 mnt  Karet
+   80 mnt  Dukuh Atas
+   85 mnt  Tosari
+   87 mnt  Bundaran HI Astra
+   90 mnt  MH Thamrin
+   93 mnt  Kebon Sirih
+   96 mnt  Monumen Nasional
+  104 mnt  Harmoni
+  107 mnt  Sawah Besar
+  109 mnt  Mangga Besar
+  112 mnt  Taman Sari
+  114 mnt  Glodok
+  120 mnt  Kali Besar
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 16 32 48
+  01 | 04 20 36 52
+  02 | 08 24 40 56
+  03 | 12 28 44
+  04 | 00 16 32 48
+  05 | 04 20 36 52
+  06 | 08 24 40 56
+  07 | 12 28 44
+  08 | 00 16 32 48
+  09 | 04 20 36 52
+  10 | 08 24 40 56
+  11 | 12 28 44
+  12 | 00 16 32 48
+  13 | 04 20 36 52
+  14 | 08 24 40 56
+  15 | 12 28 44
+  16 | 00 16 32 48
+  17 | 04 20 36 52
+  18 | 08 24 40 56
+  19 | 12 28 44
+  20 | 00 16 32 48
+  21 | 04 20 36 52
+  22 | 08 24 40 56
+  23 | 12 28 44
+
+
+6. KE KALI BESAR BARAT
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    3 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   20 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   35 mnt  Bundaran HI Astra
+   38 mnt  MH Thamrin
+   40 mnt  Kebon Sirih
+   44 mnt  Monumen Nasional
+   52 mnt  Harmoni
+   55 mnt  Sawah Besar
+   57 mnt  Mangga Besar
+   59 mnt  Taman Sari
+   62 mnt  Glodok
+   68 mnt  Kali Besar
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+7. KE KALI BESAR BARAT VIA KEBON SIRIH
+======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    4 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   21 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   35 mnt  Bundaran HI Astra
+   38 mnt  MH Thamrin
+   56 mnt  Petojo
+   61 mnt  Harmoni
+   64 mnt  Sawah Besar
+   66 mnt  Mangga Besar
+   68 mnt  Taman Sari
+   71 mnt  Glodok
+   77 mnt  Kali Besar
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+8. KE KOTA
+==========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    7 mnt  Harmoni
+   10 mnt  Sawah Besar
+   13 mnt  Mangga Besar
+   15 mnt  Taman Sari
+   18 mnt  Glodok
+   23 mnt  Kali Besar
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+9. KE MONAS DAN BLOK M
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    4 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   21 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   35 mnt  Bundaran HI Astra
+   38 mnt  MH Thamrin
+   41 mnt  Kebon Sirih
+   44 mnt  Monumen Nasional
+   46 mnt  Monumen Nasional
+   51 mnt  Kebon Sirih
+   53 mnt  MH Thamrin
+   56 mnt  Bundaran HI Astra
+   58 mnt  Tosari
+   62 mnt  Dukuh Atas
+   66 mnt  Karet
+   70 mnt  Bendungan Hilir
+   73 mnt  Polda Metro Jaya
+   76 mnt  Senayan Bank Jakarta
+   80 mnt  Bundaran Senayan
+   84 mnt  Masjid Agung
+   87 mnt  Kejaksaan Agung
+   90 mnt  Blok M
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 15 30 45
+  01 | 00 15 30 45
+  02 | 00 15 30 45
+  03 | 00 15 30 45
+  04 | 00 15 30 45
+  05 | 00 15 30 45
+  06 | 00 15 30 45
+  07 | 00 15 30 45
+  08 | 00 15 30 45
+  09 | 00 15 30 45
+  10 | 00 15 30 45
+  11 | 00 15 30 45
+  12 | 00 15 30 45
+  13 | 00 15 30 45
+  14 | 00 15 30 45
+  15 | 00 15 30 45
+  16 | 00 15 30 45
+  17 | 00 15 30 45
+  18 | 00 15 30 45
+  19 | 00 15 30 45
+  20 | 00 15 30 45
+  21 | 00 15 30 45
+  22 | 00 15 30 45
+  23 | 00 15 30 45
+
+
+10. KE MONAS DAN KALI BESAR BARAT
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   27 mnt  Monumen Nasional
+   32 mnt  Monumen Nasional
+   40 mnt  Harmoni
+   43 mnt  Sawah Besar
+   45 mnt  Mangga Besar
+   48 mnt  Taman Sari
+   50 mnt  Glodok
+   56 mnt  Kali Besar
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 30
+  01 | 00 30
+  02 | 00 30
+  03 | 00 30
+  04 | 00 30
+  05 | 00 30
+  06 | 00 30
+  07 | 00 30
+  08 | 00 30
+  09 | 00 30
+  10 | 00 30
+  11 | 00 30
+  12 | 00 30
+  13 | 00 30
+  14 | 00 30
+  15 | 00 30
+  16 | 00 30
+  17 | 00 30
+  18 | 00 30
+  19 | 00 30
+  20 | 00 30
+  21 | 00 30
+  22 | 00 30
+  23 | 00 30
+
+
+11. KE MONUMEN NASIONAL
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    4 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   21 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   35 mnt  Bundaran HI Astra
+   38 mnt  MH Thamrin
+   41 mnt  Kebon Sirih
+   44 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+12. KE MONUMEN NASIONAL
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   27 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+13. KE TAMAN SARI DAN BLOK M
+============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    4 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   21 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   35 mnt  Bundaran HI Astra
+   38 mnt  MH Thamrin
+   41 mnt  Kebon Sirih
+   44 mnt  Monumen Nasional
+   52 mnt  Harmoni
+   55 mnt  Sawah Besar
+   57 mnt  Mangga Besar
+   59 mnt  Taman Sari
+   62 mnt  Taman Sari
+   65 mnt  Mangga Besar
+   67 mnt  Sawah Besar
+   70 mnt  Harmoni
+   77 mnt  Monumen Nasional
+   82 mnt  Kebon Sirih
+   84 mnt  MH Thamrin
+   87 mnt  Bundaran HI Astra
+   89 mnt  Tosari
+   93 mnt  Dukuh Atas
+   97 mnt  Karet
+  101 mnt  Bendungan Hilir
+  104 mnt  Polda Metro Jaya
+  107 mnt  Senayan Bank Jakarta
+  111 mnt  Bundaran Senayan
+  115 mnt  Masjid Agung
+  118 mnt  Kejaksaan Agung
+  121 mnt  Blok M
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 56
+  01 | 52
+  02 | 48
+  03 | 44
+  04 | 40
+  05 | 36
+  06 | 32
+  07 | 28
+  08 | 24
+  09 | 20
+  10 | 16
+  11 | 12
+  12 | 08
+  13 | 04
+  14 | 00 56
+  15 | 52
+  16 | 48
+  17 | 44
+  18 | 40
+  19 | 36
+  20 | 32
+  21 | 28
+  22 | 24
+  23 | 20
+
+
+14. KE TOSARI DAN BLOK M
+========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    4 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   17 mnt  Polda Metro Jaya
+   21 mnt  Bendungan Hilir
+   24 mnt  Karet
+   28 mnt  Dukuh Atas
+   33 mnt  Tosari
+   36 mnt  Tosari
+   40 mnt  Dukuh Atas
+   44 mnt  Karet
+   48 mnt  Bendungan Hilir
+   51 mnt  Polda Metro Jaya
+   54 mnt  Senayan Bank Jakarta
+   58 mnt  Bundaran Senayan
+   63 mnt  Masjid Agung
+   65 mnt  Kejaksaan Agung
+   68 mnt  Blok M
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  00 | 00 25 50
+  01 | 15 40
+  02 | 05 30 55
+  03 | 20 45
+  04 | 10 35
+  05 | 00 25 50
+  06 | 15 40
+  07 | 05 30 55
+  08 | 20 45
+  09 | 10 35
+  10 | 00 25 50
+  11 | 15 40
+  12 | 05 30 55
+  13 | 20 45
+  14 | 10 35
+  15 | 00 25 50
+  16 | 15 40
+  17 | 05 30 55
+  18 | 20 45
+  19 | 10 35
+  20 | 00 25 50
+  21 | 15 40
+  22 | 05 30 55
+  23 | 20 45
+
+
+15. KE BLOK M
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   17 mnt  Sawah Besar
+   20 mnt  Harmoni
+   29 mnt  Petojo
+   33 mnt  Tarakan
+   39 mnt  Tomang Raya
+   44 mnt  Kota Bambu
+   47 mnt  Kemanggisan
+   54 mnt  Petamburan
+  100 mnt  Rawa Barat
+  104 mnt  Pasar Santa
+  109 mnt  Kejaksaan Agung
+  112 mnt  Blok M
+
+Perkiraan berangkat dari Kali Besar, minggu dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
+
+
+16. KE BLOK M VIA GERBANG PEMUDA
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kali Besar
+    1 mnt  Museum Sejarah Jakarta
+    5 mnt  Kota
+    9 mnt  Glodok
+   12 mnt  Taman Sari
+   15 mnt  Mangga Besar
+   16 mnt  Sawah Besar
+   19 mnt  Harmoni
+   27 mnt  Monumen Nasional
+   39 mnt  Petojo
+   43 mnt  Tarakan
+   49 mnt  Tomang Raya
+   55 mnt  Kota Bambu
+   57 mnt  Kemanggisan
+   64 mnt  Petamburan
+   72 mnt  Gerbang Pemuda
+   81 mnt  Senayan Bank Jakarta
+   84 mnt  Bundaran Senayan
+   89 mnt  Masjid Agung
+   91 mnt  Kejaksaan Agung
+   94 mnt  Blok M
+
+Perkiraan berangkat dari Kali Besar, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00
+
+
+17. KE KOTA
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    5 mnt  Pasar Santa
+    9 mnt  Rawa Barat
+   39 mnt  Petamburan
+   46 mnt  Kemanggisan
+   49 mnt  Kota Bambu
+   54 mnt  Tomang Raya
+   60 mnt  Tarakan
+   64 mnt  Petojo
+   69 mnt  Harmoni
+   72 mnt  Sawah Besar
+   74 mnt  Mangga Besar
+   77 mnt  Taman Sari
+   79 mnt  Glodok
+   85 mnt  Kali Besar
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  05 | 00 07 14 21 28 35 42 49 56
+  06 | 03 10 17 24 31 38 45 52 59
+  07 | 06 13 20 27 34 41 48 55
+  08 | 02 09 16 23 30 37 44 51 58
+  09 | 05 12 19 26 33 40 47 54
+
+
+18. KE KOTA VIA GERBANG PEMUDA
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Blok M
+    3 mnt  Asean
+    6 mnt  Masjid Agung
+   11 mnt  Bundaran Senayan
+   14 mnt  Senayan Bank Jakarta
+   21 mnt  Gerbang Pemuda
+   29 mnt  Petamburan
+   36 mnt  Kemanggisan
+   38 mnt  Kota Bambu
+   44 mnt  Tomang Raya
+   50 mnt  Tarakan
+   54 mnt  Petojo
+   70 mnt  Monumen Nasional
+   77 mnt  Harmoni
+   80 mnt  Sawah Besar
+   83 mnt  Mangga Besar
+   85 mnt  Taman Sari
+   88 mnt  Glodok
+   94 mnt  Kali Besar
+
+Perkiraan berangkat dari Blok M, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00

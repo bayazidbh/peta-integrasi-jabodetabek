@@ -1,0 +1,166 @@
+BRT 5: PGC - ANCOL
+==================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kampung Melayu ke Ancol (Ancol)
+   Setiap hari, 00.00-24.00, tiap sekitar 5 menit
+2. Ancol ke Kampung Melayu (Kampung Melayu)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+3. Kampung Melayu ke Kampung Melayu (Senen dan Kampung Melayu)
+   Hari kerja, 00.00-24.00, tiap sekitar 10 menit
+
+
+1. KE ANCOL
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    7 mnt  Matraman Baru
+    9 mnt  Kesatrian
+   12 mnt  Tegalan
+   15 mnt  Matraman
+   17 mnt  Paseban
+   20 mnt  Salemba
+   23 mnt  Kramat Sentiong
+   25 mnt  Pal Putih
+   29 mnt  Jaga Jakarta
+   35 mnt  Lapangan Banteng
+   37 mnt  Pasar Baru Timur
+   46 mnt  Jembatan Merah
+   51 mnt  Gunung Sahari
+   53 mnt  Pademangan
+   56 mnt  Ancol
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  00 | 00 05 10 15 20 25 30 35 40 45 50 55
+  01 | 00 05 10 15 20 25 30 35 40 45 50 55
+  02 | 00 05 10 15 20 25 30 35 40 45 50 55
+  03 | 00 05 10 15 20 25 30 35 40 45 50 55
+  04 | 00 05 10 15 20 25 30 35 40 45 50 55
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00 05 10 15 20 25 30 35 40 45 50 55
+  23 | 00 05 10 15 20 25 30 35 40 45 50 55
+
+
+2. KE KAMPUNG MELAYU
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ancol
+    4 mnt  Pademangan
+    5 mnt  Gunung Sahari
+   11 mnt  Jembatan Merah
+   19 mnt  Pasar Baru Timur
+   21 mnt  Lapangan Banteng
+   28 mnt  Jaga Jakarta
+   32 mnt  Pal Putih
+   34 mnt  Kramat Sentiong
+   37 mnt  Salemba
+   39 mnt  Paseban
+   42 mnt  Matraman
+   44 mnt  Tegalan
+   47 mnt  Kesatrian
+   50 mnt  Matraman Baru
+   53 mnt  Bali Mester
+   56 mnt  Jatinegara
+   58 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Ancol, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+3. KE SENEN DAN KAMPUNG MELAYU
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+    7 mnt  Matraman Baru
+    9 mnt  Kesatrian
+   12 mnt  Tegalan
+   15 mnt  Matraman
+   17 mnt  Paseban
+   20 mnt  Salemba
+   23 mnt  Kramat Sentiong
+   25 mnt  Pal Putih
+   29 mnt  Jaga Jakarta
+   41 mnt  Jaga Jakarta
+   45 mnt  Pal Putih
+   47 mnt  Kramat Sentiong
+   50 mnt  Salemba
+   53 mnt  Paseban
+   55 mnt  Matraman
+   58 mnt  Tegalan
+   61 mnt  Kesatrian
+   63 mnt  Matraman Baru
+   67 mnt  Bali Mester
+   70 mnt  Jatinegara
+   72 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Kampung Melayu, hari kerja:
+  00 | 00 10 20 30 40 50
+  01 | 00 10 20 30 40 50
+  02 | 00 10 20 30 40 50
+  03 | 00 10 20 30 40 50
+  04 | 00 10 20 30 40 50
+  05 | 00 10 20 30 40 50
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+  09 | 00 10 20 30 40 50
+  10 | 00 10 20 30 40 50
+  11 | 00 10 20 30 40 50
+  12 | 00 10 20 30 40 50
+  13 | 00 10 20 30 40 50
+  14 | 00 10 20 30 40 50
+  15 | 00 10 20 30 40 50
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+  20 | 00 10 20 30 40 50
+  21 | 00 10 20 30 40 50
+  22 | 00 10 20 30 40 50
+  23 | 00 10 20 30 40 50

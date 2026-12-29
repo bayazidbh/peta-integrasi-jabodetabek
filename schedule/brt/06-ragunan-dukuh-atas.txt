@@ -1,0 +1,176 @@
+BRT 6: RAGUNAN - DUKUH ATAS
+===========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Ragunan ke Ragunan (Flyover Kuningan dan Ragunan)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+2. Galunggung ke Ragunan (Ragunan)
+   Setiap hari, 00.00-24.00, tiap sekitar 3 menit
+3. Ragunan ke Galunggung (Galunggung)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+
+
+1. KE FLYOVER KUNINGAN DAN RAGUNAN
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   46 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   61 mnt  Flyover Kuningan
+   70 mnt  Setiabudi Integritas
+   73 mnt  Kuningan Madya
+   75 mnt  Karet Kuningan
+   77 mnt  Rasuna Said
+   81 mnt  Kuningan
+   84 mnt  Patra Kuningan
+   86 mnt  Underpass Kuningan
+   91 mnt  Mampang Prapatan
+   96 mnt  Duren Tiga
+   98 mnt  Warung Buncit
+  101 mnt  Warung Jati
+  108 mnt  Buncit Indah
+  110 mnt  Pejaten
+  114 mnt  Jati Padang
+  118 mnt  Jati Barat
+  120 mnt  Simpang Ragunan Ar-Raudhah
+  127 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+2. KE RAGUNAN
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Galunggung
+    6 mnt  Setiabudi Integritas
+    9 mnt  Kuningan Madya
+   11 mnt  Karet Kuningan
+   13 mnt  Rasuna Said
+   17 mnt  Kuningan
+   20 mnt  Patra Kuningan
+   22 mnt  Underpass Kuningan
+   26 mnt  Mampang Prapatan
+   31 mnt  Duren Tiga
+   34 mnt  Warung Buncit
+   37 mnt  Warung Jati
+   44 mnt  Buncit Indah
+   46 mnt  Pejaten
+   50 mnt  Jati Padang
+   54 mnt  Jati Barat
+   56 mnt  Simpang Ragunan Ar-Raudhah
+   63 mnt  Ragunan
+
+Perkiraan berangkat dari Galunggung, setiap hari:
+  00 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  01 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  02 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  03 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  04 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  23 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+
+
+3. KE GALUNGGUNG
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+    9 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   31 mnt  Duren Tiga
+   36 mnt  Mampang Prapatan
+   41 mnt  Underpass Kuningan
+   43 mnt  Patra Kuningan
+   46 mnt  Kuningan
+   49 mnt  Rasuna Said
+   52 mnt  Karet Kuningan
+   54 mnt  Kuningan Madya
+   56 mnt  Setiabudi Integritas
+   61 mnt  Flyover Kuningan
+   74 mnt  Galunggung
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00

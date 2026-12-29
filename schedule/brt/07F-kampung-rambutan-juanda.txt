@@ -1,0 +1,242 @@
+BRT 7F: KAMPUNG RAMBUTAN - JUANDA
+=================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kampung Rambutan ke Kampung Rambutan (Juanda dan Kampung Rambutan)
+   Setiap hari, 05.00-09.30, tiap sekitar 28 menit
+2. Juanda ke Kampung Rambutan (Kampung Rambutan)
+   Setiap hari, 05.00-06.00, tiap sekitar 10 menit
+3. Kampung Rambutan ke Juanda (Juanda)
+   Setiap hari, 07.00-08.30, tiap sekitar 10 menit
+4. Kampung Rambutan ke Kampung Rambutan (Juanda dan Kampung Rambutan)
+   Setiap hari, 14.00-20.30, tiap sekitar 20 menit
+5. Kampung Rambutan ke Kampung Rambutan (Pecenongan dan Kampung Rambutan)
+   Setiap hari, 14.00-20.30, tiap sekitar 20 menit
+
+
+1. KE JUANDA DAN KAMPUNG RAMBUTAN
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   74 mnt  Utan Kayu Rawamangun
+   77 mnt  Pemuda Pramuka
+   80 mnt  Kayu Putih Rawasari
+   85 mnt  Pulo Mas Bypass
+   87 mnt  Cempaka Putih
+   93 mnt  Cempaka Mas
+   96 mnt  Sumur Batu
+   98 mnt  Cempaka Baru
+  100 mnt  Pasar Cempaka Putih
+  103 mnt  Rawa Selatan
+  105 mnt  Galur
+  112 mnt  Senen TOYOTA Rangga
+  115 mnt  Kwitang
+  122 mnt  Balai Kota
+  127 mnt  Monumen Nasional
+  136 mnt  Pecenongan
+  137 mnt  Juanda
+  140 mnt  Pasar Baru
+  153 mnt  Kwitang
+  156 mnt  Senen TOYOTA Rangga
+  163 mnt  Galur
+  165 mnt  Rawa Selatan
+  167 mnt  Pasar Cempaka Putih
+  170 mnt  Cempaka Baru
+  172 mnt  Sumur Batu
+  184 mnt  Pulo Mas Bypass
+  190 mnt  Kayu Putih Rawasari
+  193 mnt  Pemuda Pramuka
+  196 mnt  Utan Kayu Rawamangun
+  255 mnt  Pasar Induk
+  259 mnt  Trikora
+  262 mnt  Flyover Raya Bogor
+  267 mnt  Tanah Merdeka
+  281 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Kampung Rambutan, setiap hari:
+  05 | 00 28 56
+  06 | 24 52
+  07 | 20 48
+  08 | 16 44
+  09 | 12
+
+
+2. KE KAMPUNG RAMBUTAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Juanda
+    2 mnt  Pasar Baru
+   16 mnt  Kwitang
+   18 mnt  Senen TOYOTA Rangga
+   25 mnt  Galur
+   27 mnt  Rawa Selatan
+   30 mnt  Pasar Cempaka Putih
+   32 mnt  Cempaka Baru
+   34 mnt  Sumur Batu
+   47 mnt  Pulo Mas Bypass
+   52 mnt  Kayu Putih Rawasari
+   55 mnt  Pemuda Pramuka
+   58 mnt  Utan Kayu Rawamangun
+  117 mnt  Pasar Induk
+  122 mnt  Trikora
+  125 mnt  Flyover Raya Bogor
+  129 mnt  Tanah Merdeka
+  143 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Juanda, setiap hari:
+  05 | 00 10 20 30 40 50
+  06 | 00
+
+
+3. KE JUANDA
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   75 mnt  Utan Kayu Rawamangun
+   77 mnt  Pemuda Pramuka
+   80 mnt  Kayu Putih Rawasari
+   86 mnt  Pulo Mas Bypass
+   87 mnt  Cempaka Putih
+   93 mnt  Cempaka Mas
+   96 mnt  Sumur Batu
+   98 mnt  Cempaka Baru
+  101 mnt  Pasar Cempaka Putih
+  103 mnt  Rawa Selatan
+  105 mnt  Galur
+  112 mnt  Senen TOYOTA Rangga
+  115 mnt  Kwitang
+  123 mnt  Balai Kota
+  127 mnt  Monumen Nasional
+  136 mnt  Pecenongan
+  138 mnt  Juanda
+
+Perkiraan berangkat dari Kampung Rambutan, setiap hari:
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30
+
+
+4. KE JUANDA DAN KAMPUNG RAMBUTAN
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   70 mnt  Utan Kayu Rawamangun
+   73 mnt  Pemuda Pramuka
+   76 mnt  Kayu Putih Rawasari
+   82 mnt  Pulo Mas Bypass
+   83 mnt  Cempaka Putih
+   89 mnt  Cempaka Mas
+   92 mnt  Sumur Batu
+   94 mnt  Cempaka Baru
+   97 mnt  Pasar Cempaka Putih
+   99 mnt  Rawa Selatan
+  101 mnt  Galur
+  108 mnt  Senen TOYOTA Rangga
+  111 mnt  Kwitang
+  119 mnt  Gambir
+  120 mnt  Istiqlal
+  124 mnt  Juanda
+  126 mnt  Pecenongan
+  133 mnt  Monumen Nasional
+  138 mnt  Monumen Nasional
+  147 mnt  Pecenongan
+  148 mnt  Juanda
+  151 mnt  Pasar Baru
+  164 mnt  Kwitang
+  167 mnt  Senen TOYOTA Rangga
+  174 mnt  Galur
+  176 mnt  Rawa Selatan
+  178 mnt  Pasar Cempaka Putih
+  181 mnt  Cempaka Baru
+  183 mnt  Sumur Batu
+  196 mnt  Pulo Mas Bypass
+  201 mnt  Kayu Putih Rawasari
+  204 mnt  Pemuda Pramuka
+  207 mnt  Utan Kayu Rawamangun
+  259 mnt  Pasar Induk
+  264 mnt  Trikora
+  267 mnt  Flyover Raya Bogor
+  272 mnt  Tanah Merdeka
+  286 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Kampung Rambutan, setiap hari:
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20
+
+
+5. KE PECENONGAN DAN KAMPUNG RAMBUTAN
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Rambutan
+    5 mnt  Tanah Merdeka
+   10 mnt  Flyover Raya Bogor
+   13 mnt  Trikora
+   18 mnt  Pasar Induk
+   70 mnt  Utan Kayu Rawamangun
+   73 mnt  Pemuda Pramuka
+   76 mnt  Kayu Putih Rawasari
+   82 mnt  Pulo Mas Bypass
+   83 mnt  Cempaka Putih
+   89 mnt  Cempaka Mas
+   92 mnt  Sumur Batu
+   94 mnt  Cempaka Baru
+   97 mnt  Pasar Cempaka Putih
+   99 mnt  Rawa Selatan
+  101 mnt  Galur
+  108 mnt  Senen TOYOTA Rangga
+  111 mnt  Kwitang
+  119 mnt  Gambir
+  120 mnt  Istiqlal
+  124 mnt  Juanda
+  127 mnt  Pecenongan
+  129 mnt  Juanda
+  131 mnt  Pasar Baru
+  145 mnt  Kwitang
+  147 mnt  Senen TOYOTA Rangga
+  155 mnt  Galur
+  156 mnt  Rawa Selatan
+  159 mnt  Pasar Cempaka Putih
+  161 mnt  Cempaka Baru
+  164 mnt  Sumur Batu
+  176 mnt  Pulo Mas Bypass
+  182 mnt  Kayu Putih Rawasari
+  184 mnt  Pemuda Pramuka
+  187 mnt  Utan Kayu Rawamangun
+  240 mnt  Pasar Induk
+  247 mnt  Flyover Raya Bogor
+  252 mnt  Tanah Merdeka
+  266 mnt  Kampung Rambutan
+
+Perkiraan berangkat dari Kampung Rambutan, setiap hari:
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20

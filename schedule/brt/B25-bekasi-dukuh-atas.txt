@@ -1,0 +1,300 @@
+TRANSJABODETABEK B25: BEKASI - DUKUH ATAS
+=========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Galunggung ke Terminal Bekasi (Bekasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 42 menit
+2. Terminal Bekasi ke Galunggung (Galunggung)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+3. Terminal Bekasi ke Terminal Bekasi (Galunggung dan Bekasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 5 menit
+4. Terminal Bekasi ke Kampung Melayu (Kampung Melayu)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+5. Terminal Bekasi ke Terminal Bekasi (Kampung Melayu dan Bekasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 18 menit
+
+
+1. KE BEKASI
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Galunggung
+    5 mnt  Halimun
+   10 mnt  Pasar Rumput
+   13 mnt  Halte Manggarai Temporer 1
+   18 mnt  Timur St. Manggarai
+   25 mnt  Matraman Baru
+   29 mnt  Stasiun Jatinegara
+   32 mnt  Flyover Jatinegara
+   88 mnt  Grand Kota Bintang
+   94 mnt  Ruko Jakasampurna
+   98 mnt  Jln. Satria Raya
+  102 mnt  Rumah Sakit Kayuringin Kalimalang
+  105 mnt  Jln. Lele Kayuringin
+  108 mnt  Mega Mall Bekasi
+  112 mnt  Sbr. Simpang Pekayon Ahmad Yani
+  114 mnt  Simpang Rw. Panjang Ahmad Yani
+  116 mnt  Cut Mutia 4
+  117 mnt  Sbr. Cut Mutia 5
+  120 mnt  Cut Mutia 3
+  122 mnt  Sbr. Unisma
+  123 mnt  Melati Cut Mutia
+  126 mnt  Sbr. GOR Betos Cut Mutia
+  129 mnt  Terminal Bekasi
+
+Perkiraan berangkat dari Galunggung, setiap hari:
+  05 | 00 42
+  06 | 24
+  07 | 06 48
+  08 | 30
+  09 | 12 54
+  10 | 36
+  11 | 18
+  12 | 00 42
+  13 | 24
+  14 | 06 48
+  15 | 30
+  16 | 12 54
+  17 | 36
+  18 | 18
+  19 | 00 42
+  20 | 24
+  21 | 06 48
+
+
+2. KE GALUNGGUNG
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Terminal Bekasi
+    5 mnt  GOR Betos Cut Mutia
+    6 mnt  Rawa Baru Cut Mutia
+    8 mnt  Unisma
+   10 mnt  Sbr. Cut Mutia 3
+   13 mnt  Cut Mutia 5
+   15 mnt  Cut Mutia 6
+   18 mnt  Pekayon Ahmad Yani
+   19 mnt  Simpang Pekayon Ahmad Yani
+   22 mnt  Bekasi Barat
+   23 mnt  Mall Metropolitan
+   25 mnt  Jln. Villa Utama
+   27 mnt  Halte Grand
+   34 mnt  Jln. Chandrabaga
+   36 mnt  Jembatan Chandrabaga
+   42 mnt  Jln. Borobudur Malabar
+   99 mnt  Pedati Prumpung
+  104 mnt  Stasiun Jatinegara
+  108 mnt  Jatinegara
+  110 mnt  Kampung Melayu
+  117 mnt  Matraman Baru
+  125 mnt  Plaza St. Manggarai
+  128 mnt  Halte Manggarai Temporer 2
+  138 mnt  Pasar Rumput
+  142 mnt  Halimun
+  148 mnt  Galunggung
+
+Perkiraan berangkat dari Terminal Bekasi, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE GALUNGGUNG DAN BEKASI
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Terminal Bekasi
+    5 mnt  GOR Betos Cut Mutia
+    6 mnt  Rawa Baru Cut Mutia
+    8 mnt  Unisma
+   10 mnt  Sbr. Cut Mutia 3
+   13 mnt  Cut Mutia 5
+   14 mnt  Cut Mutia 6
+   18 mnt  Pekayon Ahmad Yani
+   18 mnt  Simpang Pekayon Ahmad Yani
+   21 mnt  Bekasi Barat
+   23 mnt  Mall Metropolitan
+   25 mnt  Jln. Villa Utama
+   26 mnt  Halte Grand
+   34 mnt  Jln. Chandrabaga
+   36 mnt  Jembatan Chandrabaga
+   42 mnt  Jln. Borobudur Malabar
+   99 mnt  Pedati Prumpung
+  104 mnt  Stasiun Jatinegara
+  108 mnt  Jatinegara
+  110 mnt  Kampung Melayu
+  117 mnt  Matraman Baru
+  125 mnt  Plaza St. Manggarai
+  128 mnt  Halte Manggarai Temporer 2
+  138 mnt  Pasar Rumput
+  142 mnt  Halimun
+  148 mnt  Galunggung
+  154 mnt  Halimun
+  158 mnt  Pasar Rumput
+  162 mnt  Halte Manggarai Temporer 1
+  166 mnt  Timur St. Manggarai
+  173 mnt  Matraman Baru
+  177 mnt  Stasiun Jatinegara
+  180 mnt  Flyover Jatinegara
+  236 mnt  Grand Kota Bintang
+  243 mnt  Ruko Jakasampurna
+  247 mnt  Jln. Satria Raya
+  250 mnt  Rumah Sakit Kayuringin Kalimalang
+  254 mnt  Jln. Lele Kayuringin
+  257 mnt  Mega Mall Bekasi
+  260 mnt  Sbr. Simpang Pekayon Ahmad Yani
+  263 mnt  Simpang Rw. Panjang Ahmad Yani
+  265 mnt  Cut Mutia 4
+  266 mnt  Sbr. Cut Mutia 5
+  268 mnt  Cut Mutia 3
+  270 mnt  Sbr. Unisma
+  272 mnt  Melati Cut Mutia
+  274 mnt  Sbr. GOR Betos Cut Mutia
+  277 mnt  Terminal Bekasi
+
+Perkiraan berangkat dari Terminal Bekasi, setiap hari:
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00
+
+
+4. KE KAMPUNG MELAYU
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Terminal Bekasi
+    5 mnt  GOR Betos Cut Mutia
+    6 mnt  Rawa Baru Cut Mutia
+    8 mnt  Unisma
+   10 mnt  Sbr. Cut Mutia 3
+   13 mnt  Cut Mutia 5
+   15 mnt  Cut Mutia 6
+   18 mnt  Pekayon Ahmad Yani
+   19 mnt  Simpang Pekayon Ahmad Yani
+   22 mnt  Bekasi Barat
+   23 mnt  Mall Metropolitan
+   25 mnt  Jln. Villa Utama
+   27 mnt  Halte Grand
+   34 mnt  Jln. Chandrabaga
+   36 mnt  Jembatan Chandrabaga
+   42 mnt  Jln. Borobudur Malabar
+   99 mnt  Pedati Prumpung
+  105 mnt  Stasiun Jatinegara
+  109 mnt  Jatinegara
+  111 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Terminal Bekasi, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+5. KE KAMPUNG MELAYU DAN BEKASI
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Terminal Bekasi
+    5 mnt  GOR Betos Cut Mutia
+    7 mnt  Rawa Baru Cut Mutia
+    8 mnt  Unisma
+   10 mnt  Sbr. Cut Mutia 3
+   13 mnt  Cut Mutia 5
+   15 mnt  Cut Mutia 6
+   18 mnt  Pekayon Ahmad Yani
+   19 mnt  Simpang Pekayon Ahmad Yani
+   22 mnt  Bekasi Barat
+   23 mnt  Mall Metropolitan
+   25 mnt  Jln. Villa Utama
+   27 mnt  Halte Grand
+   34 mnt  Jln. Chandrabaga
+   36 mnt  Jembatan Chandrabaga
+   42 mnt  Jln. Borobudur Malabar
+   99 mnt  Pedati Prumpung
+  104 mnt  Stasiun Jatinegara
+  109 mnt  Jatinegara
+  111 mnt  Kampung Melayu
+  121 mnt  Stasiun Jatinegara
+  124 mnt  Flyover Jatinegara
+  179 mnt  Grand Kota Bintang
+  186 mnt  Ruko Jakasampurna
+  190 mnt  Jln. Satria Raya
+  194 mnt  Rumah Sakit Kayuringin Kalimalang
+  197 mnt  Jln. Lele Kayuringin
+  201 mnt  Mega Mall Bekasi
+  204 mnt  Sbr. Simpang Pekayon Ahmad Yani
+  206 mnt  Simpang Rw. Panjang Ahmad Yani
+  208 mnt  Cut Mutia 4
+  209 mnt  Sbr. Cut Mutia 5
+  212 mnt  Cut Mutia 3
+  214 mnt  Sbr. Unisma
+  216 mnt  Melati Cut Mutia
+  218 mnt  Sbr. GOR Betos Cut Mutia
+  221 mnt  Terminal Bekasi
+
+Perkiraan berangkat dari Terminal Bekasi, setiap hari:
+  05 | 00 18 36 54
+  06 | 12 30 48
+  07 | 06 24 42
+  08 | 00 18 36 54
+  09 | 12 30 48
+  10 | 06 24 42
+  11 | 00 18 36 54
+  12 | 12 30 48
+  13 | 06 24 42
+  14 | 00 18 36 54
+  15 | 12 30 48
+  16 | 06 24 42
+  17 | 00 18 36 54
+  18 | 12 30 48
+  19 | 06 24 42
+  20 | 00 18 36 54
+  21 | 12 30 48

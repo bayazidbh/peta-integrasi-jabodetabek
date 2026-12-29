@@ -1,0 +1,212 @@
+BRT L13E: PURI BETA - FLYOVER KUNINGAN (EKSPRES)
+================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Puri Beta 2 ke Puri Beta 2 (CSW dan Puri Beta)
+   Hari kerja, 05.00-22.00, tiap sekitar 11 menit
+2. Puri Beta 2 ke Flyover Kuningan (Flyover Kuningan (Express))
+   Hari kerja, 05.00-22.00, tiap sekitar 3 menit
+3. Puri Beta 2 ke Puri Beta 2 (Flyover Kuningan dan Puri Beta (Express))
+   Hari kerja, 05.00-22.00, tiap sekitar 11 menit
+4. CSW 1 ke CSW 1 (Petukangan D'MASIV dan CSW)
+   Hari kerja, 05.00-22.00, tiap sekitar 6 menit
+5. Flyover Kuningan ke Puri Beta 2 (Puri Beta (Express))
+   Hari kerja, 05.00-22.00, tiap sekitar 4 menit
+
+
+1. KE CSW DAN PURI BETA
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   34 mnt  Velbak
+   42 mnt  CSW 1
+   43 mnt  CSW 1
+   50 mnt  Velbak
+   71 mnt  Petukangan D'MASIV
+   84 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, hari kerja:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+2. KE FLYOVER KUNINGAN (EXPRESS)
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   34 mnt  Velbak
+   42 mnt  CSW 1
+   62 mnt  Simpang Kuningan
+   66 mnt  Patra Kuningan
+   69 mnt  Kuningan
+   72 mnt  Rasuna Said
+   75 mnt  Karet Kuningan
+   77 mnt  Kuningan Madya
+   79 mnt  Setiabudi Integritas
+   84 mnt  Flyover Kuningan
+
+Perkiraan berangkat dari Puri Beta 2, hari kerja:
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00
+
+
+3. KE FLYOVER KUNINGAN DAN PURI BETA (EXPRESS)
+==============================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   34 mnt  Velbak
+   42 mnt  CSW 1
+   61 mnt  Simpang Kuningan
+   66 mnt  Patra Kuningan
+   68 mnt  Kuningan
+   72 mnt  Rasuna Said
+   75 mnt  Karet Kuningan
+   76 mnt  Kuningan Madya
+   79 mnt  Setiabudi Integritas
+   83 mnt  Flyover Kuningan
+   93 mnt  Setiabudi Integritas
+   95 mnt  Kuningan Madya
+   97 mnt  Karet Kuningan
+  100 mnt  Rasuna Said
+  104 mnt  Kuningan
+  106 mnt  Patra Kuningan
+  108 mnt  Underpass Kuningan
+  115 mnt  Tegal Mampang
+  132 mnt  CSW 1
+  139 mnt  Velbak
+  160 mnt  Petukangan D'MASIV
+  173 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, hari kerja:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+4. KE PETUKANGAN D'MASIV DAN CSW
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  CSW 1
+    7 mnt  Velbak
+   28 mnt  Petukangan D'MASIV
+   29 mnt  Petukangan D'MASIV
+   49 mnt  Velbak
+   57 mnt  CSW 1
+
+Perkiraan berangkat dari CSW 1, hari kerja:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+5. KE PURI BETA (EXPRESS)
+=========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Flyover Kuningan
+    9 mnt  Setiabudi Integritas
+   11 mnt  Kuningan Madya
+   13 mnt  Karet Kuningan
+   16 mnt  Rasuna Said
+   20 mnt  Kuningan
+   22 mnt  Patra Kuningan
+   24 mnt  Underpass Kuningan
+   31 mnt  Tegal Mampang
+   48 mnt  CSW 1
+   56 mnt  Velbak
+   76 mnt  Petukangan D'MASIV
+   89 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Flyover Kuningan, hari kerja:
+  05 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  06 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  07 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  08 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  09 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  10 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  11 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  12 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  13 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  14 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  15 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  16 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  17 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  18 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  19 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  20 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  21 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  22 | 00

@@ -1,0 +1,179 @@
+TRANSJABODETABEK S11: BSD - JELAMBAR
+====================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Jelambar 2 ke Serpong BSD (BSD)
+   Setiap hari, 05.00-06.00, tiap sekitar 60 menit
+2. Serpong BSD ke Jelambar 2 (Jelambar)
+   Setiap hari, 05.00-22.00, tiap sekitar 44 menit
+3. Serpong BSD ke Serpong BSD (Jelambar 2 dan BSD)
+   Setiap hari, 05.00-22.00, tiap sekitar 16 menit
+
+
+1. KE BSD
+=========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Jelambar 2
+    6 mnt  Univ. Trisakti
+    6 mnt  Univ. Tarumanegara
+    9 mnt  Gerbang Tol Tj. Duren
+   11 mnt  Jln. Gelong Baru Utara
+   30 mnt  Tol Kb. Jeruk 1
+   78 mnt  Rest Area Km 13 Jakarta Merak
+  104 mnt  Warung Mangga 2
+  108 mnt  Gading Serpong 2
+  109 mnt  Pakualam
+  112 mnt  Bhayangkara 2
+  114 mnt  Sutera Niaga 2
+  116 mnt  Bundaran Alam Sutera 2
+  119 mnt  Lotte Mart Serpong 2
+  121 mnt  Batalyon Kavaleri 2
+  123 mnt  SDN Pondok Jagung 2
+  125 mnt  RS Asshobirin 2
+  127 mnt  Les Belles Maisons 2
+  129 mnt  WTC Matahari 2
+  132 mnt  Melati Mas Residence 2
+  137 mnt  Sinarmas Land
+  139 mnt  BSD Plaza 2
+  142 mnt  ITC Serpong 2
+  145 mnt  Astek
+  147 mnt  Teraskota
+  151 mnt  Serpong BSD
+
+Perkiraan berangkat dari Jelambar 2, setiap hari:
+  05 | 00
+  06 | 00
+
+
+2. KE JELAMBAR
+==============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Serpong BSD
+    1 mnt  BSD City 1
+    3 mnt  Wisma BCA
+    6 mnt  Samsat BSD
+    8 mnt  ITC Serpong 1
+   12 mnt  Ruko BSD Sektor 7
+   13 mnt  BSD Plaza 1
+   18 mnt  Melati Mas Residence 1
+   21 mnt  WTC Matahari 1
+   23 mnt  Les Belles Maisons 1
+   26 mnt  RS Asshobirin 1
+   27 mnt  SDN Pondok Jagung 1
+   29 mnt  Batalyon Kavaleri 1
+   32 mnt  Lotte Mart Serpong 1
+   34 mnt  Bundaran Alam Sutera 1
+   36 mnt  Masjid At Taqwa
+   38 mnt  Bhayangkara 1
+   41 mnt  Pratama Abadi
+   43 mnt  Gading Serpong 1
+   46 mnt  Warung Mangga 1
+   49 mnt  Kb. Nanas
+   75 mnt  Rest Area Km 13 Merak Jakarta
+  125 mnt  Tol Kb. Jeruk 2
+  143 mnt  Taman Anggrek
+  146 mnt  UKRIDA
+  148 mnt  Univ. Tarumanegara 2
+  150 mnt  Jelambar 2
+
+Perkiraan berangkat dari Serpong BSD, setiap hari:
+  05 | 00 44
+  06 | 28
+  07 | 12 56
+  08 | 40
+  09 | 24
+  10 | 08 52
+  11 | 36
+  12 | 20
+  13 | 04 48
+  14 | 32
+  15 | 16
+  16 | 00 44
+  17 | 28
+  18 | 12 56
+  19 | 40
+  20 | 24
+  21 | 08 52
+
+
+3. KE JELAMBAR 2 DAN BSD
+========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Serpong BSD
+    1 mnt  BSD City 1
+    3 mnt  Wisma BCA
+    6 mnt  Samsat BSD
+    8 mnt  ITC Serpong 1
+   12 mnt  Ruko BSD Sektor 7
+   13 mnt  BSD Plaza 1
+   18 mnt  Melati Mas Residence 1
+   21 mnt  WTC Matahari 1
+   23 mnt  Les Belles Maisons 1
+   26 mnt  RS Asshobirin 1
+   27 mnt  SDN Pondok Jagung 1
+   29 mnt  Batalyon Kavaleri 1
+   32 mnt  Lotte Mart Serpong 1
+   34 mnt  Bundaran Alam Sutera 1
+   36 mnt  Masjid At Taqwa
+   38 mnt  Bhayangkara 1
+   41 mnt  Pratama Abadi
+   43 mnt  Gading Serpong 1
+   46 mnt  Warung Mangga 1
+   49 mnt  Kb. Nanas
+   75 mnt  Rest Area Km 13 Merak Jakarta
+  125 mnt  Tol Kb. Jeruk 2
+  143 mnt  Taman Anggrek
+  146 mnt  UKRIDA
+  148 mnt  Univ. Tarumanegara 2
+  150 mnt  Jelambar 2
+  156 mnt  Univ. Trisakti
+  157 mnt  Univ. Tarumanegara
+  159 mnt  Gerbang Tol Tj. Duren
+  161 mnt  Jln. Gelong Baru Utara
+  180 mnt  Tol Kb. Jeruk 1
+  229 mnt  Rest Area Km 13 Jakarta Merak
+  255 mnt  Warung Mangga 2
+  258 mnt  Gading Serpong 2
+  260 mnt  Pakualam
+  262 mnt  Bhayangkara 2
+  265 mnt  Sutera Niaga 2
+  267 mnt  Bundaran Alam Sutera 2
+  269 mnt  Lotte Mart Serpong 2
+  272 mnt  Batalyon Kavaleri 2
+  274 mnt  SDN Pondok Jagung 2
+  275 mnt  RS Asshobirin 2
+  278 mnt  Les Belles Maisons 2
+  280 mnt  WTC Matahari 2
+  283 mnt  Melati Mas Residence 2
+  287 mnt  Sinarmas Land
+  289 mnt  BSD Plaza 2
+  293 mnt  ITC Serpong 2
+  296 mnt  Astek
+  298 mnt  Teraskota
+  302 mnt  Serpong BSD
+
+Perkiraan berangkat dari Serpong BSD, setiap hari:
+  05 | 00 16 32 48
+  06 | 04 20 36 52
+  07 | 08 24 40 56
+  08 | 12 28 44
+  09 | 00 16 32 48
+  10 | 04 20 36 52
+  11 | 08 24 40 56
+  12 | 12 28 44
+  13 | 00 16 32 48
+  14 | 04 20 36 52
+  15 | 08 24 40 56
+  16 | 12 28 44
+  17 | 00 16 32 48
+  18 | 04 20 36 52
+  19 | 08 24 40 56
+  20 | 12 28 44
+  21 | 00 16 32 48

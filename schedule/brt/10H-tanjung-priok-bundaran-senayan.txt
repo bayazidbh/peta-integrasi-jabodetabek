@@ -1,0 +1,194 @@
+BRT 10H: TANJUNG PRIOK - BUNDARAN SENAYAN
+=========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Tanjung Priok ke Bundaran Senayan (Bundaran Senayan)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+2. Tanjung Priok ke Tanjung Priok (Bundaran Senayan dan Tanjung Priok)
+   Setiap hari, 05.00-22.00, tiap sekitar 23 menit
+3. Tanjung Priok ke Tanjung Priok (Petamburan dan Tanjung Priok)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+4. Bundaran Senayan ke Tanjung Priok (Tanjung Priok)
+   Setiap hari, 05.00-07.00, tiap sekitar 60 menit
+
+
+1. KE BUNDARAN SENAYAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tanjung Priok
+   31 mnt  Pademangan
+   33 mnt  Gunung Sahari
+   39 mnt  Jembatan Merah
+   47 mnt  Pasar Baru Timur
+   55 mnt  Juanda
+   56 mnt  Pecenongan
+   62 mnt  Petojo
+   66 mnt  Tarakan
+   72 mnt  Tomang Raya
+   78 mnt  Kota Bambu
+   80 mnt  Kemanggisan
+   87 mnt  Petamburan
+   95 mnt  Gerbang Pemuda
+  104 mnt  Senayan Bank Jakarta
+  107 mnt  Bundaran Senayan
+
+Perkiraan berangkat dari Tanjung Priok, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+2. KE BUNDARAN SENAYAN DAN TANJUNG PRIOK
+========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tanjung Priok
+   31 mnt  Pademangan
+   33 mnt  Gunung Sahari
+   39 mnt  Jembatan Merah
+   47 mnt  Pasar Baru Timur
+   55 mnt  Juanda
+   56 mnt  Pecenongan
+   62 mnt  Petojo
+   66 mnt  Tarakan
+   72 mnt  Tomang Raya
+   78 mnt  Kota Bambu
+   80 mnt  Kemanggisan
+   87 mnt  Petamburan
+   95 mnt  Gerbang Pemuda
+  104 mnt  Senayan Bank Jakarta
+  107 mnt  Bundaran Senayan
+  110 mnt  Bundaran Senayan
+  113 mnt  Senayan Bank Jakarta
+  120 mnt  Gerbang Pemuda
+  128 mnt  Petamburan
+  135 mnt  Kemanggisan
+  138 mnt  Kota Bambu
+  143 mnt  Tomang Raya
+  149 mnt  Tarakan
+  153 mnt  Petojo
+  160 mnt  Pecenongan
+  161 mnt  Juanda
+  166 mnt  Pasar Baru Timur
+  175 mnt  Jembatan Merah
+  180 mnt  Gunung Sahari
+  182 mnt  Pademangan
+  214 mnt  Tanjung Priok
+
+Perkiraan berangkat dari Tanjung Priok, setiap hari:
+  05 | 00 23 46
+  06 | 09 32 55
+  07 | 18 41
+  08 | 04 27 50
+  09 | 13 36 59
+  10 | 22 45
+  11 | 08 31 54
+  12 | 17 40
+  13 | 03 26 49
+  14 | 12 35 58
+  15 | 21 44
+  16 | 07 30 53
+  17 | 16 39
+  18 | 02 25 48
+  19 | 11 34 57
+  20 | 20 43
+  21 | 06 29 52
+
+
+3. KE PETAMBURAN DAN TANJUNG PRIOK
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tanjung Priok
+   31 mnt  Pademangan
+   33 mnt  Gunung Sahari
+   39 mnt  Jembatan Merah
+   47 mnt  Pasar Baru Timur
+   55 mnt  Juanda
+   56 mnt  Pecenongan
+   62 mnt  Petojo
+   66 mnt  Tarakan
+   72 mnt  Tomang Raya
+   78 mnt  Kota Bambu
+   80 mnt  Kemanggisan
+   87 mnt  Petamburan
+   92 mnt  Petamburan
+   99 mnt  Kemanggisan
+  102 mnt  Kota Bambu
+  107 mnt  Tomang Raya
+  113 mnt  Tarakan
+  117 mnt  Petojo
+  123 mnt  Pecenongan
+  125 mnt  Juanda
+  130 mnt  Pasar Baru Timur
+  139 mnt  Jembatan Merah
+  144 mnt  Gunung Sahari
+  146 mnt  Pademangan
+  177 mnt  Tanjung Priok
+
+Perkiraan berangkat dari Tanjung Priok, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE TANJUNG PRIOK
+===================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Bundaran Senayan
+    3 mnt  Senayan Bank Jakarta
+   10 mnt  Gerbang Pemuda
+   18 mnt  Petamburan
+   24 mnt  Kemanggisan
+   27 mnt  Kota Bambu
+   33 mnt  Tomang Raya
+   39 mnt  Tarakan
+   43 mnt  Petojo
+   49 mnt  Pecenongan
+   51 mnt  Juanda
+   56 mnt  Pasar Baru Timur
+   65 mnt  Jembatan Merah
+   70 mnt  Gunung Sahari
+   72 mnt  Pademangan
+  103 mnt  Tanjung Priok
+
+Perkiraan berangkat dari Bundaran Senayan, setiap hari:
+  05 | 00
+  06 | 00
+  07 | 00

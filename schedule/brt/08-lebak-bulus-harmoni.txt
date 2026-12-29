@@ -1,0 +1,723 @@
+BRT 8: LEBAK BULUS - HARMONI
+============================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Lebak Bulus ke Damai (Damai)
+   Setiap hari, 00.00-24.00, tiap sekitar 43 menit
+2. Pasar Baru ke Damai (Damai)
+   Setiap hari, 00.00-24.00, tiap sekitar 49 menit
+3. Pasar Baru ke Pasar Baru (Kebayoran dan Pasar Baru)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+4. Damai ke Lebak Bulus (Lebak Bulus)
+   Setiap hari, 00.00-24.00, tiap sekitar 51 menit
+5. Pasar Baru ke Lebak Bulus (Lebak Bulus)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+6. Pasar Baru ke Lebak Bulus (Lebak Bulus via Cideng)
+   Minggu dan hari libur, 00.00-24.00, tiap sekitar 5 menit
+7. Damai ke Pasar Baru (Pasar Baru)
+   Setiap hari, 00.00-24.00, tiap sekitar 41 menit
+8. Lebak Bulus ke Pasar Baru (Pasar Baru)
+   Setiap hari, 00.00-24.00, tiap sekitar 3 menit
+9. Lebak Bulus ke Pasar Baru (Pasar Baru via Cideng)
+   Minggu dan hari libur, 00.00-24.00, tiap sekitar 8 menit
+10. Pasar Baru ke Pasar Baru (Pondok Indah dan Pasar Baru)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+11. Lebak Bulus ke Lebak Bulus (Tanjung Duren dan Lebak Bulus)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+12. Lebak Bulus ke Lebak Bulus (Tomang dan Lebak Bulus)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+
+
+1. KE DAMAI
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    5 mnt  Pondok Pinang
+   12 mnt  Underpass Lebak Bulus
+   22 mnt  Pondok Indah
+   28 mnt  Tanah Kusir
+   30 mnt  Bungur
+   38 mnt  Kebayoran
+   41 mnt  Simprug
+   50 mnt  Permata Hijau
+   53 mnt  Arteri
+   57 mnt  Pos Pengumben
+   62 mnt  Kelapa Dua Sasak
+   68 mnt  Kebon Jeruk
+   72 mnt  Duri Kepa
+   78 mnt  Kedoya Panjang
+   84 mnt  Kedoya
+   95 mnt  Damai
+
+Perkiraan berangkat dari Lebak Bulus, setiap hari:
+  00 | 00 43
+  01 | 26
+  02 | 09 52
+  03 | 35
+  04 | 18
+  05 | 01 44
+  06 | 27
+  07 | 10 53
+  08 | 36
+  09 | 19
+  10 | 02 45
+  11 | 28
+  12 | 11 54
+  13 | 37
+  14 | 20
+  15 | 03 46
+  16 | 29
+  17 | 12 55
+  18 | 38
+  19 | 21
+  20 | 04 47
+  21 | 30
+  22 | 13 56
+  23 | 39
+
+
+2. KE DAMAI
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pasar Baru
+    4 mnt  Juanda
+    6 mnt  Pecenongan
+   12 mnt  Petojo
+   16 mnt  Tarakan
+   22 mnt  Tomang Raya
+   28 mnt  Tanjung Duren
+   34 mnt  Jelambar
+   40 mnt  Damai
+
+Perkiraan berangkat dari Pasar Baru, setiap hari:
+  00 | 00 49
+  01 | 38
+  02 | 27
+  03 | 16
+  04 | 05 54
+  05 | 43
+  06 | 32
+  07 | 21
+  08 | 10 59
+  09 | 48
+  10 | 37
+  11 | 26
+  12 | 15
+  13 | 04 53
+  14 | 42
+  15 | 31
+  16 | 20
+  17 | 09 58
+  18 | 47
+  19 | 36
+  20 | 25
+  21 | 14
+  22 | 03 52
+  23 | 41
+
+
+3. KE KEBAYORAN DAN PASAR BARU
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pasar Baru
+    4 mnt  Juanda
+    6 mnt  Pecenongan
+   12 mnt  Petojo
+   16 mnt  Tarakan
+   22 mnt  Tomang Raya
+   28 mnt  Tanjung Duren
+   34 mnt  Jelambar
+   40 mnt  Damai
+   51 mnt  Kedoya
+   56 mnt  Kedoya Panjang
+   62 mnt  Duri Kepa
+   67 mnt  Kebon Jeruk
+   73 mnt  Kelapa Dua Sasak
+   77 mnt  Pos Pengumben
+   81 mnt  Arteri
+   85 mnt  Permata Hijau
+   94 mnt  Simprug
+   97 mnt  Kebayoran
+   98 mnt  Kebayoran
+  101 mnt  Simprug
+  110 mnt  Permata Hijau
+  114 mnt  Arteri
+  118 mnt  Pos Pengumben
+  122 mnt  Kelapa Dua Sasak
+  128 mnt  Kebon Jeruk
+  133 mnt  Duri Kepa
+  139 mnt  Kedoya Panjang
+  144 mnt  Kedoya
+  155 mnt  Damai
+  161 mnt  Jelambar
+  163 mnt  Grogol Reformasi
+  168 mnt  Tanjung Duren
+  173 mnt  Tomang Raya
+  179 mnt  Tarakan
+  183 mnt  Petojo
+  190 mnt  Pecenongan
+  191 mnt  Juanda
+  193 mnt  Pasar Baru
+
+Perkiraan berangkat dari Pasar Baru, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+4. KE LEBAK BULUS
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Damai
+   10 mnt  Kedoya
+   16 mnt  Kedoya Panjang
+   22 mnt  Duri Kepa
+   27 mnt  Kebon Jeruk
+   33 mnt  Kelapa Dua Sasak
+   37 mnt  Pos Pengumben
+   41 mnt  Arteri
+   44 mnt  Permata Hijau
+   53 mnt  Simprug
+   57 mnt  Kebayoran
+   64 mnt  Bungur
+   72 mnt  Pondok Indah
+   83 mnt  Underpass Lebak Bulus
+   86 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Damai, setiap hari:
+  00 | 00 51
+  01 | 42
+  02 | 33
+  03 | 24
+  04 | 15
+  05 | 06 57
+  06 | 48
+  07 | 39
+  08 | 30
+  09 | 21
+  10 | 12
+  11 | 03 54
+  12 | 45
+  13 | 36
+  14 | 27
+  15 | 18
+  16 | 09
+  17 | 00 51
+  18 | 42
+  19 | 33
+  20 | 24
+  21 | 15
+  22 | 06 57
+  23 | 48
+
+
+5. KE LEBAK BULUS
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pasar Baru
+    4 mnt  Juanda
+    6 mnt  Pecenongan
+   12 mnt  Petojo
+   16 mnt  Tarakan
+   22 mnt  Tomang Raya
+   28 mnt  Tanjung Duren
+   34 mnt  Jelambar
+   40 mnt  Damai
+   51 mnt  Kedoya
+   56 mnt  Kedoya Panjang
+   62 mnt  Duri Kepa
+   67 mnt  Kebon Jeruk
+   73 mnt  Kelapa Dua Sasak
+   77 mnt  Pos Pengumben
+   81 mnt  Arteri
+   85 mnt  Permata Hijau
+   94 mnt  Simprug
+   97 mnt  Kebayoran
+  105 mnt  Bungur
+  107 mnt  Tanah Kusir
+  113 mnt  Pondok Indah
+  123 mnt  Underpass Lebak Bulus
+  127 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Pasar Baru, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+6. KE LEBAK BULUS VIA CIDENG
+============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pasar Baru
+    4 mnt  Juanda
+    6 mnt  Pecenongan
+   12 mnt  Petojo
+   25 mnt  Roxy
+   29 mnt  Grogol
+   31 mnt  Jelambar
+   37 mnt  Damai
+   48 mnt  Kedoya
+   53 mnt  Kedoya Panjang
+   59 mnt  Duri Kepa
+   64 mnt  Kebon Jeruk
+   70 mnt  Kelapa Dua Sasak
+   74 mnt  Pos Pengumben
+   78 mnt  Arteri
+   82 mnt  Permata Hijau
+   91 mnt  Simprug
+   94 mnt  Kebayoran
+  101 mnt  Bungur
+  104 mnt  Tanah Kusir
+  109 mnt  Pondok Indah
+  120 mnt  Underpass Lebak Bulus
+  124 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Pasar Baru, minggu dan hari libur:
+  00 | 00 05 10 15 20 25 30 35 40 45 50 55
+  01 | 00 05 10 15 20 25 30 35 40 45 50 55
+  02 | 00 05 10 15 20 25 30 35 40 45 50 55
+  03 | 00 05 10 15 20 25 30 35 40 45 50 55
+  04 | 00 05 10 15 20 25 30 35 40 45 50 55
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00 05 10 15 20 25 30 35 40 45 50 55
+  23 | 00 05 10 15 20 25 30 35 40 45 50 55
+
+
+7. KE PASAR BARU
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Damai
+   16 mnt  Jelambar
+   27 mnt  Grogol Reformasi
+   42 mnt  Tanjung Duren
+   57 mnt  Tomang Raya
+   73 mnt  Tarakan
+   86 mnt  Petojo
+  103 mnt  Pecenongan
+  114 mnt  Juanda
+  126 mnt  Pasar Baru
+
+Perkiraan berangkat dari Damai, setiap hari:
+  00 | 00 41
+  01 | 22
+  02 | 03 44
+  03 | 25
+  04 | 06 47
+  05 | 28
+  06 | 09 50
+  07 | 31
+  08 | 12 53
+  09 | 34
+  10 | 15 56
+  11 | 37
+  12 | 18 59
+  13 | 40
+  14 | 21
+  15 | 02 43
+  16 | 24
+  17 | 05 46
+  18 | 27
+  19 | 08 49
+  20 | 30
+  21 | 11 52
+  22 | 33
+  23 | 14 55
+
+
+8. KE PASAR BARU
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    5 mnt  Pondok Pinang
+   12 mnt  Underpass Lebak Bulus
+   22 mnt  Pondok Indah
+   28 mnt  Tanah Kusir
+   30 mnt  Bungur
+   38 mnt  Kebayoran
+   41 mnt  Simprug
+   50 mnt  Permata Hijau
+   54 mnt  Arteri
+   58 mnt  Pos Pengumben
+   62 mnt  Kelapa Dua Sasak
+   68 mnt  Kebon Jeruk
+   73 mnt  Duri Kepa
+   79 mnt  Kedoya Panjang
+   84 mnt  Kedoya
+   95 mnt  Damai
+  101 mnt  Jelambar
+  103 mnt  Grogol Reformasi
+  108 mnt  Tanjung Duren
+  113 mnt  Tomang Raya
+  119 mnt  Tarakan
+  123 mnt  Petojo
+  129 mnt  Pecenongan
+  131 mnt  Juanda
+  133 mnt  Pasar Baru
+
+Perkiraan berangkat dari Lebak Bulus, setiap hari:
+  00 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  01 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  02 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  03 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  04 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  23 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+
+
+9. KE PASAR BARU VIA CIDENG
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    5 mnt  Pondok Pinang
+   12 mnt  Underpass Lebak Bulus
+   22 mnt  Pondok Indah
+   28 mnt  Tanah Kusir
+   30 mnt  Bungur
+   38 mnt  Kebayoran
+   41 mnt  Simprug
+   50 mnt  Permata Hijau
+   54 mnt  Arteri
+   58 mnt  Pos Pengumben
+   62 mnt  Kelapa Dua Sasak
+   68 mnt  Kebon Jeruk
+   73 mnt  Duri Kepa
+   79 mnt  Kedoya Panjang
+   84 mnt  Kedoya
+   95 mnt  Damai
+  101 mnt  Jelambar
+  103 mnt  Grogol
+  107 mnt  Roxy
+  120 mnt  Petojo
+  126 mnt  Pecenongan
+  128 mnt  Juanda
+  130 mnt  Pasar Baru
+
+Perkiraan berangkat dari Lebak Bulus, minggu dan hari libur:
+  00 | 00 08 16 24 32 40 48 56
+  01 | 04 12 20 28 36 44 52
+  02 | 00 08 16 24 32 40 48 56
+  03 | 04 12 20 28 36 44 52
+  04 | 00 08 16 24 32 40 48 56
+  05 | 04 12 20 28 36 44 52
+  06 | 00 08 16 24 32 40 48 56
+  07 | 04 12 20 28 36 44 52
+  08 | 00 08 16 24 32 40 48 56
+  09 | 04 12 20 28 36 44 52
+  10 | 00 08 16 24 32 40 48 56
+  11 | 04 12 20 28 36 44 52
+  12 | 00 08 16 24 32 40 48 56
+  13 | 04 12 20 28 36 44 52
+  14 | 00 08 16 24 32 40 48 56
+  15 | 04 12 20 28 36 44 52
+  16 | 00 08 16 24 32 40 48 56
+  17 | 04 12 20 28 36 44 52
+  18 | 00 08 16 24 32 40 48 56
+  19 | 04 12 20 28 36 44 52
+  20 | 00 08 16 24 32 40 48 56
+  21 | 04 12 20 28 36 44 52
+  22 | 00 08 16 24 32 40 48 56
+  23 | 04 12 20 28 36 44 52
+
+
+10. KE PONDOK INDAH DAN PASAR BARU
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pasar Baru
+    4 mnt  Juanda
+    6 mnt  Pecenongan
+   12 mnt  Petojo
+   16 mnt  Tarakan
+   22 mnt  Tomang Raya
+   28 mnt  Tanjung Duren
+   34 mnt  Jelambar
+   40 mnt  Damai
+   51 mnt  Kedoya
+   56 mnt  Kedoya Panjang
+   62 mnt  Duri Kepa
+   67 mnt  Kebon Jeruk
+   73 mnt  Kelapa Dua Sasak
+   77 mnt  Pos Pengumben
+   81 mnt  Arteri
+   85 mnt  Permata Hijau
+   94 mnt  Simprug
+   97 mnt  Kebayoran
+  105 mnt  Bungur
+  107 mnt  Tanah Kusir
+  113 mnt  Pondok Indah
+  113 mnt  Pondok Indah
+  119 mnt  Tanah Kusir
+  122 mnt  Bungur
+  129 mnt  Kebayoran
+  132 mnt  Simprug
+  141 mnt  Permata Hijau
+  145 mnt  Arteri
+  149 mnt  Pos Pengumben
+  153 mnt  Kelapa Dua Sasak
+  159 mnt  Kebon Jeruk
+  164 mnt  Duri Kepa
+  170 mnt  Kedoya Panjang
+  175 mnt  Kedoya
+  186 mnt  Damai
+  192 mnt  Jelambar
+  194 mnt  Grogol Reformasi
+  199 mnt  Tanjung Duren
+  204 mnt  Tomang Raya
+  210 mnt  Tarakan
+  214 mnt  Petojo
+  221 mnt  Pecenongan
+  222 mnt  Juanda
+  225 mnt  Pasar Baru
+
+Perkiraan berangkat dari Pasar Baru, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+11. KE TANJUNG DUREN DAN LEBAK BULUS
+====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    5 mnt  Pondok Pinang
+   12 mnt  Underpass Lebak Bulus
+   22 mnt  Pondok Indah
+   28 mnt  Tanah Kusir
+   30 mnt  Bungur
+   38 mnt  Kebayoran
+   41 mnt  Simprug
+   50 mnt  Permata Hijau
+   53 mnt  Arteri
+   57 mnt  Pos Pengumben
+   62 mnt  Kelapa Dua Sasak
+   68 mnt  Kebon Jeruk
+   72 mnt  Duri Kepa
+   78 mnt  Kedoya Panjang
+   84 mnt  Kedoya
+  101 mnt  Jelambar
+  108 mnt  Tanjung Duren
+  113 mnt  Tanjung Duren
+  119 mnt  Jelambar
+  136 mnt  Kedoya
+  141 mnt  Kedoya Panjang
+  147 mnt  Duri Kepa
+  152 mnt  Kebon Jeruk
+  158 mnt  Kelapa Dua Sasak
+  162 mnt  Pos Pengumben
+  166 mnt  Arteri
+  170 mnt  Permata Hijau
+  179 mnt  Simprug
+  182 mnt  Kebayoran
+  189 mnt  Bungur
+  192 mnt  Tanah Kusir
+  198 mnt  Pondok Indah
+  208 mnt  Underpass Lebak Bulus
+  212 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Lebak Bulus, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+12. KE TOMANG DAN LEBAK BULUS
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Lebak Bulus
+    5 mnt  Pondok Pinang
+   12 mnt  Underpass Lebak Bulus
+   22 mnt  Pondok Indah
+   28 mnt  Tanah Kusir
+   30 mnt  Bungur
+   38 mnt  Kebayoran
+   41 mnt  Simprug
+   50 mnt  Permata Hijau
+   53 mnt  Arteri
+   58 mnt  Pos Pengumben
+   62 mnt  Kelapa Dua Sasak
+   68 mnt  Kebon Jeruk
+   73 mnt  Duri Kepa
+   79 mnt  Kedoya Panjang
+   84 mnt  Kedoya
+   95 mnt  Damai
+  101 mnt  Jelambar
+  103 mnt  Grogol Reformasi
+  108 mnt  Tanjung Duren
+  113 mnt  Tomang Raya
+  119 mnt  Tomang Raya
+  125 mnt  Tanjung Duren
+  131 mnt  Jelambar
+  138 mnt  Damai
+  148 mnt  Kedoya
+  154 mnt  Kedoya Panjang
+  160 mnt  Duri Kepa
+  165 mnt  Kebon Jeruk
+  171 mnt  Kelapa Dua Sasak
+  175 mnt  Pos Pengumben
+  179 mnt  Arteri
+  182 mnt  Permata Hijau
+  192 mnt  Simprug
+  195 mnt  Kebayoran
+  202 mnt  Bungur
+  205 mnt  Tanah Kusir
+  210 mnt  Pondok Indah
+  221 mnt  Underpass Lebak Bulus
+  225 mnt  Lebak Bulus
+
+Perkiraan berangkat dari Lebak Bulus, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40

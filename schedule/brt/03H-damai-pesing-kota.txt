@@ -1,0 +1,152 @@
+BRT 3H: DAMAI (PESING) - KOTA
+=============================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kota ke Damai (Damai)
+   Setiap hari, 05.00-06.00, tiap sekitar 20 menit
+2. Kota ke Damai (Damai)
+   Hari kerja, 05.00-22.00, tiap sekitar 20 menit
+3. Damai ke Kota (Kota)
+   Setiap hari, 05.00-22.00, tiap sekitar 30 menit
+4. Damai ke Kota (Kota)
+   Hari kerja, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE DAMAI
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kota
+    4 mnt  Glodok
+    7 mnt  Taman Sari
+   10 mnt  Mangga Besar
+   12 mnt  Sawah Besar
+   15 mnt  Harmoni
+   24 mnt  Petojo
+   37 mnt  Roxy
+   41 mnt  Grogol
+   43 mnt  Jelambar
+   49 mnt  Damai
+
+Perkiraan berangkat dari Kota, setiap hari:
+  05 | 00 20 40
+  06 | 00
+
+
+2. KE DAMAI
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kota
+    4 mnt  Glodok
+    7 mnt  Taman Sari
+   10 mnt  Mangga Besar
+   12 mnt  Sawah Besar
+   15 mnt  Harmoni
+   24 mnt  Petojo
+   37 mnt  Roxy
+   41 mnt  Grogol
+   43 mnt  Jelambar
+   49 mnt  Damai
+
+Perkiraan berangkat dari Kota, hari kerja:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE KOTA
+==========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Damai
+    6 mnt  Jelambar
+    8 mnt  Grogol
+   11 mnt  Roxy
+   25 mnt  Petojo
+   35 mnt  Harmoni
+   38 mnt  Sawah Besar
+   38 mnt  Mangga Besar
+   40 mnt  Taman Sari
+   43 mnt  Glodok
+   49 mnt  Kali Besar
+   50 mnt  Museum Sejarah Jakarta
+   54 mnt  Kota
+
+Perkiraan berangkat dari Damai, setiap hari:
+  05 | 00 30
+  06 | 00 30
+  07 | 00 30
+  08 | 00 30
+  09 | 00 30
+  10 | 00 30
+  11 | 00 30
+  12 | 00 30
+  13 | 00 30
+  14 | 00 30
+  15 | 00 30
+  16 | 00 30
+  17 | 00 30
+  18 | 00 30
+  19 | 00 30
+  20 | 00 30
+  21 | 00 30
+  22 | 00
+
+
+4. KE KOTA
+==========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Damai
+    6 mnt  Jelambar
+    8 mnt  Grogol
+   11 mnt  Roxy
+   25 mnt  Petojo
+   30 mnt  Harmoni
+   33 mnt  Sawah Besar
+   35 mnt  Mangga Besar
+   37 mnt  Taman Sari
+   40 mnt  Glodok
+   46 mnt  Kali Besar
+   47 mnt  Museum Sejarah Jakarta
+   51 mnt  Kota
+
+Perkiraan berangkat dari Damai, hari kerja:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

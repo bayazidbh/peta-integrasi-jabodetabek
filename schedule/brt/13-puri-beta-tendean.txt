@@ -1,0 +1,473 @@
+BRT 13: PURI BETA - TENDEAN
+===========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. CBD Ciledug ke CBD Ciledug (CSW dan CBD Ciledug)
+   Setiap hari, 00.00-24.00, tiap sekitar 12 menit
+2. Tegal Mampang ke CBD Ciledug (Ciledug)
+   Setiap hari, 00.00-24.00, tiap sekitar 22 menit
+3. Tegal Mampang ke Tegal Mampang (JORR dan Tendean)
+   Setiap hari, 00.00-24.00, tiap sekitar 55 menit
+4. Puri Beta 2 ke Puri Beta 2 (Rawa Barat dan Puri Beta)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+5. Puri Beta 1 ke Tegal Mampang (Tegal Mampang)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+6. CBD Ciledug ke CBD Ciledug (Tegal Mampang dan Ciledug)
+   Setiap hari, 00.00-24.00, tiap sekitar 13 menit
+7. Puri Beta 2 ke Puri Beta 2 (Tegal Mampang dan Puri Beta)
+   Setiap hari, 00.00-24.00, tiap sekitar 23 menit
+8. CBD Ciledug ke Tegal Mampang (Tegal Mampang)
+   Setiap hari, 07.00-09.00, tiap sekitar 6 menit
+9. Puri Beta 2 ke Rawa Barat (Rawa Barat)
+   Setiap hari, 08.00-11.00, tiap sekitar 30 menit
+10. Tegal Mampang ke Puri Beta 2 (Puri Beta)
+   Setiap hari, 16.00-17.00, tiap sekitar 4 menit
+
+
+1. KE CSW DAN CBD CILEDUG
+=========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  CBD Ciledug
+   10 mnt  Puri Beta 1
+   22 mnt  Petukangan D'MASIV
+   26 mnt  JORR
+   29 mnt  Swadarma ParagonCorp
+   32 mnt  Cipulir
+   35 mnt  Seskoal
+   39 mnt  Kebayoran Lama
+   43 mnt  Velbak
+   46 mnt  Mayestik
+   51 mnt  CSW 1
+   52 mnt  CSW 1
+   56 mnt  Mayestik
+   60 mnt  Velbak
+   64 mnt  Kebayoran Lama
+   68 mnt  Seskoal
+   71 mnt  Cipulir
+   73 mnt  Swadarma ParagonCorp
+   77 mnt  JORR
+   81 mnt  Petukangan D'MASIV
+  104 mnt  CBD Ciledug
+
+Perkiraan berangkat dari CBD Ciledug, setiap hari:
+  00 | 00 12 24 36 48
+  01 | 00 12 24 36 48
+  02 | 00 12 24 36 48
+  03 | 00 12 24 36 48
+  04 | 00 12 24 36 48
+  05 | 00 12 24 36 48
+  06 | 00 12 24 36 48
+  07 | 00 12 24 36 48
+  08 | 00 12 24 36 48
+  09 | 00 12 24 36 48
+  10 | 00 12 24 36 48
+  11 | 00 12 24 36 48
+  12 | 00 12 24 36 48
+  13 | 00 12 24 36 48
+  14 | 00 12 24 36 48
+  15 | 00 12 24 36 48
+  16 | 00 12 24 36 48
+  17 | 00 12 24 36 48
+  18 | 00 12 24 36 48
+  19 | 00 12 24 36 48
+  20 | 00 12 24 36 48
+  21 | 00 12 24 36 48
+  22 | 00 12 24 36 48
+  23 | 00 12 24 36 48
+
+
+2. KE CILEDUG
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tegal Mampang
+    8 mnt  Rawa Barat
+   12 mnt  Pasar Santa
+   17 mnt  CSW 1
+   22 mnt  Mayestik
+   25 mnt  Velbak
+   29 mnt  Kebayoran Lama
+   33 mnt  Seskoal
+   36 mnt  Cipulir
+   39 mnt  Swadarma ParagonCorp
+   42 mnt  JORR
+   46 mnt  Petukangan D'MASIV
+   69 mnt  CBD Ciledug
+
+Perkiraan berangkat dari Tegal Mampang, setiap hari:
+  00 | 00 22 44
+  01 | 06 28 50
+  02 | 12 34 56
+  03 | 18 40
+  04 | 02 24 46
+  05 | 08 30 52
+  06 | 14 36 58
+  07 | 20 42
+  08 | 04 26 48
+  09 | 10 32 54
+  10 | 16 38
+  11 | 00 22 44
+  12 | 06 28 50
+  13 | 12 34 56
+  14 | 18 40
+  15 | 02 24 46
+  16 | 08 30 52
+  17 | 14 36 58
+  18 | 20 42
+  19 | 04 26 48
+  20 | 10 32 54
+  21 | 16 38
+  22 | 00 22 44
+  23 | 06 28 50
+
+
+3. KE JORR DAN TENDEAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tegal Mampang
+    8 mnt  Rawa Barat
+   12 mnt  Pasar Santa
+   17 mnt  CSW 1
+   22 mnt  Mayestik
+   25 mnt  Velbak
+   29 mnt  Kebayoran Lama
+   33 mnt  Seskoal
+   36 mnt  Cipulir
+   39 mnt  Swadarma ParagonCorp
+   42 mnt  JORR
+   43 mnt  JORR
+   46 mnt  Swadarma ParagonCorp
+   49 mnt  Cipulir
+   52 mnt  Seskoal
+   56 mnt  Kebayoran Lama
+   60 mnt  Velbak
+   64 mnt  Mayestik
+   68 mnt  CSW 1
+   73 mnt  Pasar Santa
+   78 mnt  Rawa Barat
+   86 mnt  Tegal Mampang
+
+Perkiraan berangkat dari Tegal Mampang, setiap hari:
+  00 | 00 55
+  01 | 50
+  02 | 45
+  03 | 40
+  04 | 35
+  05 | 30
+  06 | 25
+  07 | 20
+  08 | 15
+  09 | 10
+  10 | 05
+  11 | 00 55
+  12 | 50
+  13 | 45
+  14 | 40
+  15 | 35
+  16 | 30
+  17 | 25
+  18 | 20
+  19 | 15
+  20 | 10
+  21 | 05
+  22 | 00 55
+  23 | 50
+
+
+4. KE RAWA BARAT DAN PURI BETA
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   21 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   35 mnt  Velbak
+   38 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+   53 mnt  Rawa Barat
+   58 mnt  Pasar Santa
+   63 mnt  CSW 1
+   67 mnt  Mayestik
+   71 mnt  Velbak
+   75 mnt  Kebayoran Lama
+   79 mnt  Seskoal
+   82 mnt  Cipulir
+   84 mnt  Swadarma ParagonCorp
+   88 mnt  JORR
+   92 mnt  Petukangan D'MASIV
+  105 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+5. KE TEGAL MAMPANG
+===================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 1
+   12 mnt  Petukangan D'MASIV
+   16 mnt  JORR
+   19 mnt  Swadarma ParagonCorp
+   22 mnt  Cipulir
+   25 mnt  Seskoal
+   29 mnt  Kebayoran Lama
+   33 mnt  Velbak
+   36 mnt  Mayestik
+   41 mnt  CSW 1
+   46 mnt  Pasar Santa
+   50 mnt  Rawa Barat
+   59 mnt  Tegal Mampang
+
+Perkiraan berangkat dari Puri Beta 1, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+6. KE TEGAL MAMPANG DAN CILEDUG
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  CBD Ciledug
+   14 mnt  Puri Beta 1
+   26 mnt  Petukangan D'MASIV
+   30 mnt  JORR
+   33 mnt  Swadarma ParagonCorp
+   36 mnt  Cipulir
+   39 mnt  Seskoal
+   43 mnt  Kebayoran Lama
+   47 mnt  Velbak
+   50 mnt  Mayestik
+   55 mnt  CSW 1
+   60 mnt  Pasar Santa
+   64 mnt  Rawa Barat
+   73 mnt  Tegal Mampang
+   73 mnt  Tegal Mampang
+   81 mnt  Rawa Barat
+   86 mnt  Pasar Santa
+   91 mnt  CSW 1
+   95 mnt  Mayestik
+   99 mnt  Velbak
+  103 mnt  Kebayoran Lama
+  107 mnt  Seskoal
+  110 mnt  Cipulir
+  112 mnt  Swadarma ParagonCorp
+  116 mnt  JORR
+  120 mnt  Petukangan D'MASIV
+  142 mnt  CBD Ciledug
+
+Perkiraan berangkat dari CBD Ciledug, setiap hari:
+  00 | 00 13 26 39 52
+  01 | 05 18 31 44 57
+  02 | 10 23 36 49
+  03 | 02 15 28 41 54
+  04 | 07 20 33 46 59
+  05 | 12 25 38 51
+  06 | 04 17 30 43 56
+  07 | 09 22 35 48
+  08 | 01 14 27 40 53
+  09 | 06 19 32 45 58
+  10 | 11 24 37 50
+  11 | 03 16 29 42 55
+  12 | 08 21 34 47
+  13 | 00 13 26 39 52
+  14 | 05 18 31 44 57
+  15 | 10 23 36 49
+  16 | 02 15 28 41 54
+  17 | 07 20 33 46 59
+  18 | 12 25 38 51
+  19 | 04 17 30 43 56
+  20 | 09 22 35 48
+  21 | 01 14 27 40 53
+  22 | 06 19 32 45 58
+  23 | 11 24 37 50
+
+
+7. KE TEGAL MAMPANG DAN PURI BETA
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   21 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   35 mnt  Velbak
+   38 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+   61 mnt  Tegal Mampang
+   61 mnt  Tegal Mampang
+   69 mnt  Rawa Barat
+   74 mnt  Pasar Santa
+   79 mnt  CSW 1
+   83 mnt  Mayestik
+   87 mnt  Velbak
+   91 mnt  Kebayoran Lama
+   95 mnt  Seskoal
+   98 mnt  Cipulir
+  101 mnt  Swadarma ParagonCorp
+  104 mnt  JORR
+  108 mnt  Petukangan D'MASIV
+  121 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, setiap hari:
+  00 | 00 23 46
+  01 | 09 32 55
+  02 | 18 41
+  03 | 04 27 50
+  04 | 13 36 59
+  05 | 22 45
+  06 | 08 31 54
+  07 | 17 40
+  08 | 03 26 49
+  09 | 12 35 58
+  10 | 21 44
+  11 | 07 30 53
+  12 | 16 39
+  13 | 02 25 48
+  14 | 11 34 57
+  15 | 20 43
+  16 | 06 29 52
+  17 | 15 38
+  18 | 01 24 47
+  19 | 10 33 56
+  20 | 19 42
+  21 | 05 28 51
+  22 | 14 37
+  23 | 00 23 46
+
+
+8. KE TEGAL MAMPANG
+===================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  CBD Ciledug
+   10 mnt  Puri Beta 1
+   22 mnt  Petukangan D'MASIV
+   26 mnt  JORR
+   29 mnt  Swadarma ParagonCorp
+   32 mnt  Cipulir
+   35 mnt  Seskoal
+   39 mnt  Kebayoran Lama
+   43 mnt  Velbak
+   46 mnt  Mayestik
+   51 mnt  CSW 1
+   56 mnt  Pasar Santa
+   61 mnt  Rawa Barat
+   69 mnt  Tegal Mampang
+
+Perkiraan berangkat dari CBD Ciledug, setiap hari:
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00
+
+
+9. KE RAWA BARAT
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   21 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   35 mnt  Velbak
+   38 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+
+Perkiraan berangkat dari Puri Beta 2, setiap hari:
+  08 | 00 30
+  09 | 00 30
+  10 | 00 30
+  11 | 00
+
+
+10. KE PURI BETA
+================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tegal Mampang
+    8 mnt  Rawa Barat
+   12 mnt  Pasar Santa
+   17 mnt  CSW 1
+   22 mnt  Mayestik
+   25 mnt  Velbak
+   29 mnt  Kebayoran Lama
+   33 mnt  Seskoal
+   36 mnt  Cipulir
+   39 mnt  Swadarma ParagonCorp
+   42 mnt  JORR
+   46 mnt  Petukangan D'MASIV
+   60 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Tegal Mampang, setiap hari:
+  16 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  17 | 00

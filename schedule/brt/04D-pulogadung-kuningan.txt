@@ -1,0 +1,81 @@
+BRT 4D: PULOGADUNG - KUNINGAN
+=============================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pulo Gadung ke Pulo Gadung (Kuningan dan Pulo Gadung)
+   Setiap hari, 05.00-22.00, tiap sekitar 15 menit
+
+
+1. KE KUNINGAN DAN PULO GADUNG
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    3 mnt  Pasar Pulo Gadung
+    6 mnt  Pemuda Merdeka
+    9 mnt  Layur
+   13 mnt  Pemuda Rawamangun
+   15 mnt  Velodrome
+   18 mnt  Kayu Jati
+   19 mnt  Rawamangun
+   23 mnt  Simpang Pramuka 2
+   26 mnt  Pramuka Sari
+   28 mnt  Utan Kayu
+   30 mnt  Pasar Genjing
+   35 mnt  Matraman
+   37 mnt  Tegalan
+   40 mnt  Kesatrian
+   51 mnt  Halte Manggarai Temporer 2
+   61 mnt  Pasar Rumput
+   65 mnt  Halimun
+   70 mnt  Setiabudi Integritas
+   72 mnt  Kuningan Madya
+   74 mnt  Karet Kuningan
+   77 mnt  Rasuna Said
+   80 mnt  Kuningan
+   83 mnt  Patra Kuningan
+   89 mnt  Patra Kuningan
+   92 mnt  Kuningan
+   95 mnt  Rasuna Said
+   98 mnt  Karet Kuningan
+  100 mnt  Kuningan Madya
+  112 mnt  Halimun
+  116 mnt  Pasar Rumput
+  120 mnt  Halte Manggarai Temporer 1
+  137 mnt  Flyover Pramuka
+  141 mnt  Pasar Genjing
+  143 mnt  Utan Kayu
+  146 mnt  Pramuka Sari
+  148 mnt  Simpang Pramuka 1
+  152 mnt  Rawamangun
+  154 mnt  Kayu Jati
+  156 mnt  Velodrome
+  158 mnt  Pemuda Rawamangun
+  162 mnt  Layur
+  165 mnt  Pemuda Merdeka
+  168 mnt  Pasar Pulo Gadung
+  174 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  05 | 00 15 30 45
+  06 | 00 15 30 45
+  07 | 00 15 30 45
+  08 | 00 15 30 45
+  09 | 00 15 30 45
+  10 | 00 15 30 45
+  11 | 00 15 30 45
+  12 | 00 15 30 45
+  13 | 00 15 30 45
+  14 | 00 15 30 45
+  15 | 00 15 30 45
+  16 | 00 15 30 45
+  17 | 00 15 30 45
+  18 | 00 15 30 45
+  19 | 00 15 30 45
+  20 | 00 15 30 45
+  21 | 00 15 30 45
+  22 | 00

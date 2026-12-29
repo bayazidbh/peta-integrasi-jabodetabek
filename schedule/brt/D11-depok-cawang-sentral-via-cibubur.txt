@@ -1,0 +1,244 @@
+TRANSJABODETABEK D11: DEPOK - CAWANG SENTRAL (VIA CIBUBUR)
+==========================================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Term. Depok Baru ke Term. Depok Baru (Cawang Sental dan Depok)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+2. Term. Depok Baru ke Cawang Sentral 2 (Cawang Sentral)
+   Setiap hari, 05.00-22.00, tiap sekitar 46 menit
+3. STIAMI 1 ke Term. Depok Baru (Cawang Sentral 1 Polypaint dan Term. Depok)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 6 menit
+4. STIAMI 1 ke STIAMI 2 (Cawang Sentral Polypaint 1 dan Stiami)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+5. Cawang Sentral 1 ke Term. Depok Baru (Depok)
+   Setiap hari, 05.00-22.00, tiap sekitar 40 menit
+
+
+1. KE CAWANG SENTAL DAN DEPOK
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Depok Baru
+    1 mnt  Term. Depok
+    4 mnt  D Mall
+    7 mnt  Kedondong
+   11 mnt  STIAMI 1
+   16 mnt  Moch Yusuf Raya 1
+   18 mnt  Sbr. Pesona Square
+   20 mnt  Sbr. Gg. Saminten
+   21 mnt  H. Moh Nail
+   23 mnt  Komplek Pelni
+   29 mnt  Ir H Djuanda
+   31 mnt  Pintu Tol Cijago
+   55 mnt  Cibubur Junction
+  119 mnt  Cawang Sentral 2
+  122 mnt  Cawang Sentral 1
+  185 mnt  Buperta Cibubur
+  212 mnt  Gas Alam
+  218 mnt  Jasa Warga
+  221 mnt  Gg. Saminten
+  224 mnt  Pesona Square
+  225 mnt  Moch Yusuf Raya 2
+  231 mnt  STIAMI 2
+  235 mnt  Pesona Khayangan
+  236 mnt  Gg. Beringin
+  238 mnt  ACE Hardware
+  239 mnt  STM Mandiri
+  243 mnt  Balai Kota Depok 2
+  248 mnt  Term. Depok Baru
+
+Perkiraan berangkat dari Term. Depok Baru, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE CAWANG SENTRAL
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Depok Baru
+    1 mnt  Term. Depok
+    4 mnt  D Mall
+    7 mnt  Kedondong
+   11 mnt  STIAMI 1
+   16 mnt  Moch Yusuf Raya 1
+   17 mnt  Sbr. Pesona Square
+   20 mnt  Sbr. Gg. Saminten
+   21 mnt  H. Moh Nail
+   23 mnt  Komplek Pelni
+   29 mnt  Ir H Djuanda
+   31 mnt  Pintu Tol Cijago
+   55 mnt  Cibubur Junction
+  118 mnt  Cawang Sentral 2
+
+Perkiraan berangkat dari Term. Depok Baru, setiap hari:
+  05 | 00 46
+  06 | 32
+  07 | 18
+  08 | 04 50
+  09 | 36
+  10 | 22
+  11 | 08 54
+  12 | 40
+  13 | 26
+  14 | 12 58
+  15 | 44
+  16 | 30
+  17 | 16
+  18 | 02 48
+  19 | 34
+  20 | 20
+  21 | 06 52
+
+
+3. KE CAWANG SENTRAL 1 POLYPAINT DAN TERM. DEPOK
+================================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  STIAMI 1
+    4 mnt  Moch Yusuf Raya 1
+    6 mnt  Sbr. Pesona Square
+    9 mnt  Sbr. Gg. Saminten
+   10 mnt  H. Moh Nail
+   12 mnt  Komplek Pelni
+   18 mnt  Ir H Djuanda
+   19 mnt  Pintu Tol Cijago
+   43 mnt  Cibubur Junction
+  107 mnt  Cawang Sentral 2
+  110 mnt  Cawang Sentral 1
+  173 mnt  Buperta Cibubur
+  200 mnt  Gas Alam
+  207 mnt  Jasa Warga
+  209 mnt  Gg. Saminten
+  213 mnt  Pesona Square
+  214 mnt  Moch Yusuf Raya 2
+  220 mnt  STIAMI 2
+  223 mnt  Pesona Khayangan
+  225 mnt  Gg. Beringin
+  227 mnt  ACE Hardware
+  228 mnt  STM Mandiri
+  231 mnt  Balai Kota Depok 2
+  236 mnt  Term. Depok Baru
+
+Perkiraan berangkat dari STIAMI 1, minggu dan hari libur:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+4. KE CAWANG SENTRAL POLYPAINT 1 DAN STIAMI
+===========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  STIAMI 1
+    4 mnt  Moch Yusuf Raya 1
+    6 mnt  Sbr. Pesona Square
+    9 mnt  Sbr. Gg. Saminten
+   10 mnt  H. Moh Nail
+   12 mnt  Komplek Pelni
+   18 mnt  Ir H Djuanda
+   19 mnt  Pintu Tol Cijago
+   43 mnt  Cibubur Junction
+  107 mnt  Cawang Sentral 2
+  110 mnt  Cawang Sentral 1
+  173 mnt  Buperta Cibubur
+  200 mnt  Gas Alam
+  207 mnt  Jasa Warga
+  209 mnt  Gg. Saminten
+  213 mnt  Pesona Square
+  214 mnt  Moch Yusuf Raya 2
+  220 mnt  STIAMI 2
+
+Perkiraan berangkat dari STIAMI 1, minggu dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+5. KE DEPOK
+===========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cawang Sentral 1
+   63 mnt  Buperta Cibubur
+   89 mnt  Gas Alam
+   96 mnt  Jasa Warga
+   99 mnt  Gg. Saminten
+  102 mnt  Pesona Square
+  103 mnt  Moch Yusuf Raya 2
+  109 mnt  STIAMI 2
+  113 mnt  Pesona Khayangan
+  114 mnt  Gg. Beringin
+  116 mnt  ACE Hardware
+  117 mnt  STM Mandiri
+  121 mnt  Balai Kota Depok 2
+  126 mnt  Term. Depok Baru
+
+Perkiraan berangkat dari Cawang Sentral 1, setiap hari:
+  05 | 00 40
+  06 | 20
+  07 | 00 40
+  08 | 20
+  09 | 00 40
+  10 | 20
+  11 | 00 40
+  12 | 20
+  13 | 00 40
+  14 | 20
+  15 | 00 40
+  16 | 20
+  17 | 00 40
+  18 | 20
+  19 | 00 40
+  20 | 20
+  21 | 00 40

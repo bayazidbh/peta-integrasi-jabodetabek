@@ -1,0 +1,467 @@
+BRT 3: KALIDERES - MONAS
+========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Kalideres ke Kalideres (Juanda dan Kalideres)
+   Minggu dan hari libur, 00.00-24.00, tiap sekitar 20 menit
+2. Juanda ke Kalideres (Kalideres)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+3. Kalideres ke Kalideres (Monas dan Kalideres)
+   Setiap hari, 00.00-24.00, tiap sekitar 8 menit
+4. Kalideres ke Monumen Nasional (Monas via Veteran)
+   Setiap hari, 00.00-24.00, tiap sekitar 13 menit
+5. Kalideres ke Kalideres (Petojo dan Kalideres via Setneg)
+   Setiap hari, 00.00-24.00, tiap sekitar 60 menit
+6. Monumen Nasional ke Monumen Nasional (Rawa Buaya dan Monas)
+   Setiap hari, 00.00-24.00, tiap sekitar 11 menit
+7. Kalideres ke Kalideres (Roxy dan Kalideres)
+   Minggu dan hari libur, 00.00-24.00, tiap sekitar 20 menit
+8. Monumen Nasional ke Monumen Nasional (Damai dan Monas)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+9. Monumen Nasional ke Kalideres (Kalideres via Veteran)
+   Setiap hari, 05.00-06.00, tiap sekitar 5 menit
+
+
+1. KE JUANDA DAN KALIDERES
+==========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   14 mnt  Jembatan Baru
+   18 mnt  Pulo Nangka
+   24 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   39 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol
+   51 mnt  Roxy
+   64 mnt  Petojo
+   71 mnt  Pecenongan
+   72 mnt  Juanda
+   73 mnt  Juanda
+   75 mnt  Pecenongan
+   81 mnt  Petojo
+   94 mnt  Roxy
+   98 mnt  Grogol
+  100 mnt  Jelambar
+  106 mnt  Damai
+  117 mnt  Taman Kota
+  121 mnt  Jembatan Gantung
+  127 mnt  Pulo Nangka
+  131 mnt  Jembatan Baru
+  134 mnt  Rawa Buaya
+  140 mnt  Pesakih
+  146 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, minggu dan hari libur:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+2. KE KALIDERES
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Juanda
+    1 mnt  Pecenongan
+    8 mnt  Petojo
+   21 mnt  Roxy
+   25 mnt  Grogol
+   26 mnt  Jelambar
+   33 mnt  Damai
+   43 mnt  Taman Kota
+   48 mnt  Jembatan Gantung
+   54 mnt  Pulo Nangka
+   58 mnt  Jembatan Baru
+   60 mnt  Rawa Buaya
+   64 mnt  Sumur Bor
+   66 mnt  Pesakih
+   72 mnt  Kalideres
+
+Perkiraan berangkat dari Juanda, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+3. KE MONAS DAN KALIDERES
+=========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   14 mnt  Jembatan Baru
+   18 mnt  Pulo Nangka
+   24 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   39 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol
+   51 mnt  Roxy
+   64 mnt  Petojo
+   75 mnt  Monumen Nasional
+   80 mnt  Monumen Nasional
+   88 mnt  Petojo
+  101 mnt  Roxy
+  104 mnt  Grogol
+  106 mnt  Jelambar
+  113 mnt  Damai
+  123 mnt  Taman Kota
+  127 mnt  Jembatan Gantung
+  133 mnt  Pulo Nangka
+  138 mnt  Jembatan Baru
+  140 mnt  Rawa Buaya
+  146 mnt  Pesakih
+  152 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, setiap hari:
+  00 | 00 08 16 24 32 40 48 56
+  01 | 04 12 20 28 36 44 52
+  02 | 00 08 16 24 32 40 48 56
+  03 | 04 12 20 28 36 44 52
+  04 | 00 08 16 24 32 40 48 56
+  05 | 04 12 20 28 36 44 52
+  06 | 00 08 16 24 32 40 48 56
+  07 | 04 12 20 28 36 44 52
+  08 | 00 08 16 24 32 40 48 56
+  09 | 04 12 20 28 36 44 52
+  10 | 00 08 16 24 32 40 48 56
+  11 | 04 12 20 28 36 44 52
+  12 | 00 08 16 24 32 40 48 56
+  13 | 04 12 20 28 36 44 52
+  14 | 00 08 16 24 32 40 48 56
+  15 | 04 12 20 28 36 44 52
+  16 | 00 08 16 24 32 40 48 56
+  17 | 04 12 20 28 36 44 52
+  18 | 00 08 16 24 32 40 48 56
+  19 | 04 12 20 28 36 44 52
+  20 | 00 08 16 24 32 40 48 56
+  21 | 04 12 20 28 36 44 52
+  22 | 00 08 16 24 32 40 48 56
+  23 | 04 12 20 28 36 44 52
+
+
+4. KE MONAS VIA VETERAN
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   14 mnt  Jembatan Baru
+   18 mnt  Pulo Nangka
+   24 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   39 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol
+   51 mnt  Roxy
+   64 mnt  Petojo
+   75 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Kalideres, setiap hari:
+  00 | 00 13 26 39 52
+  01 | 05 18 31 44 57
+  02 | 10 23 36 49
+  03 | 02 15 28 41 54
+  04 | 07 20 33 46 59
+  05 | 12 25 38 51
+  06 | 04 17 30 43 56
+  07 | 09 22 35 48
+  08 | 01 14 27 40 53
+  09 | 06 19 32 45 58
+  10 | 11 24 37 50
+  11 | 03 16 29 42 55
+  12 | 08 21 34 47
+  13 | 00 13 26 39 52
+  14 | 05 18 31 44 57
+  15 | 10 23 36 49
+  16 | 02 15 28 41 54
+  17 | 07 20 33 46 59
+  18 | 12 25 38 51
+  19 | 04 17 30 43 56
+  20 | 09 22 35 48
+  21 | 01 14 27 40 53
+  22 | 06 19 32 45 58
+  23 | 11 24 37 50
+
+
+5. KE PETOJO DAN KALIDERES VIA SETNEG
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   14 mnt  Jembatan Baru
+   18 mnt  Pulo Nangka
+   24 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   39 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol
+   51 mnt  Roxy
+   64 mnt  Petojo
+   74 mnt  Petojo
+   87 mnt  Roxy
+   91 mnt  Grogol
+   93 mnt  Jelambar
+   99 mnt  Damai
+  110 mnt  Taman Kota
+  114 mnt  Jembatan Gantung
+  120 mnt  Pulo Nangka
+  124 mnt  Jembatan Baru
+  127 mnt  Rawa Buaya
+  133 mnt  Pesakih
+  138 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, setiap hari:
+  00 | 00
+  01 | 00
+  02 | 00
+  03 | 00
+  04 | 00
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+  23 | 00
+
+
+6. KE RAWA BUAYA DAN MONAS
+==========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    7 mnt  Petojo
+   20 mnt  Roxy
+   24 mnt  Grogol
+   26 mnt  Jelambar
+   32 mnt  Damai
+   42 mnt  Taman Kota
+   47 mnt  Jembatan Gantung
+   53 mnt  Pulo Nangka
+   57 mnt  Jembatan Baru
+   59 mnt  Rawa Buaya
+   65 mnt  Rawa Buaya
+   67 mnt  Jembatan Baru
+   72 mnt  Pulo Nangka
+   78 mnt  Jembatan Gantung
+   82 mnt  Taman Kota
+   93 mnt  Damai
+   99 mnt  Jelambar
+  101 mnt  Grogol
+  104 mnt  Roxy
+  118 mnt  Petojo
+  128 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  00 | 00 11 22 33 44 55
+  01 | 06 17 28 39 50
+  02 | 01 12 23 34 45 56
+  03 | 07 18 29 40 51
+  04 | 02 13 24 35 46 57
+  05 | 08 19 30 41 52
+  06 | 03 14 25 36 47 58
+  07 | 09 20 31 42 53
+  08 | 04 15 26 37 48 59
+  09 | 10 21 32 43 54
+  10 | 05 16 27 38 49
+  11 | 00 11 22 33 44 55
+  12 | 06 17 28 39 50
+  13 | 01 12 23 34 45 56
+  14 | 07 18 29 40 51
+  15 | 02 13 24 35 46 57
+  16 | 08 19 30 41 52
+  17 | 03 14 25 36 47 58
+  18 | 09 20 31 42 53
+  19 | 04 15 26 37 48 59
+  20 | 10 21 32 43 54
+  21 | 05 16 27 38 49
+  22 | 00 11 22 33 44 55
+  23 | 06 17 28 39 50
+
+
+7. KE ROXY DAN KALIDERES
+========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   14 mnt  Jembatan Baru
+   18 mnt  Pulo Nangka
+   24 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   39 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol
+   51 mnt  Roxy
+   56 mnt  Roxy
+   60 mnt  Grogol
+   62 mnt  Jelambar
+   68 mnt  Damai
+   78 mnt  Taman Kota
+   83 mnt  Jembatan Gantung
+   89 mnt  Pulo Nangka
+   93 mnt  Jembatan Baru
+   95 mnt  Rawa Buaya
+  101 mnt  Pesakih
+  107 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, minggu dan hari libur:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+8. KE DAMAI DAN MONAS
+=====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    7 mnt  Petojo
+   20 mnt  Roxy
+   24 mnt  Grogol
+   26 mnt  Jelambar
+   32 mnt  Damai
+   58 mnt  Damai
+   65 mnt  Jelambar
+   66 mnt  Grogol
+   70 mnt  Roxy
+   83 mnt  Petojo
+   94 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+9. KE KALIDERES VIA VETERAN
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    7 mnt  Petojo
+   20 mnt  Roxy
+   24 mnt  Grogol
+   26 mnt  Jelambar
+   32 mnt  Damai
+   42 mnt  Taman Kota
+   47 mnt  Jembatan Gantung
+   53 mnt  Pulo Nangka
+   57 mnt  Jembatan Baru
+   59 mnt  Rawa Buaya
+   63 mnt  Sumur Bor
+   65 mnt  Pesakih
+   71 mnt  Kalideres
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00

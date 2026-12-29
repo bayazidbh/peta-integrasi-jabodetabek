@@ -1,0 +1,107 @@
+BRT 11: PULO GEBANG - PULOGADUNG
+================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pulo Gebang ke Kampung Melayu (Kampung Melayu)
+   Setiap hari, 00.00-24.00, tiap sekitar 7 menit
+2. Kampung Melayu ke Pulo Gebang (Pulo Gebang)
+   Setiap hari, 00.00-24.00, tiap sekitar 5 menit
+
+
+1. KE KAMPUNG MELAYU
+====================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gebang
+   15 mnt  Walikota Jakarta Timur
+   18 mnt  Penggilingan
+   25 mnt  Flyover Pondok Kopi
+   28 mnt  Simpang Buaran
+   32 mnt  Buaran
+   35 mnt  Kampung Sumur
+   40 mnt  Klender
+   42 mnt  Stasiun Klender
+   47 mnt  Cipinang
+   51 mnt  Flyover Cipinang
+   53 mnt  Pasar Enjo
+   56 mnt  Flyover Jatinegara
+   58 mnt  Stasiun Jatinegara
+   63 mnt  Jatinegara
+   65 mnt  Kampung Melayu
+
+Perkiraan berangkat dari Pulo Gebang, setiap hari:
+  00 | 00 07 14 21 28 35 42 49 56
+  01 | 03 10 17 24 31 38 45 52 59
+  02 | 06 13 20 27 34 41 48 55
+  03 | 02 09 16 23 30 37 44 51 58
+  04 | 05 12 19 26 33 40 47 54
+  05 | 01 08 15 22 29 36 43 50 57
+  06 | 04 11 18 25 32 39 46 53
+  07 | 00 07 14 21 28 35 42 49 56
+  08 | 03 10 17 24 31 38 45 52 59
+  09 | 06 13 20 27 34 41 48 55
+  10 | 02 09 16 23 30 37 44 51 58
+  11 | 05 12 19 26 33 40 47 54
+  12 | 01 08 15 22 29 36 43 50 57
+  13 | 04 11 18 25 32 39 46 53
+  14 | 00 07 14 21 28 35 42 49 56
+  15 | 03 10 17 24 31 38 45 52 59
+  16 | 06 13 20 27 34 41 48 55
+  17 | 02 09 16 23 30 37 44 51 58
+  18 | 05 12 19 26 33 40 47 54
+  19 | 01 08 15 22 29 36 43 50 57
+  20 | 04 11 18 25 32 39 46 53
+  21 | 00 07 14 21 28 35 42 49 56
+  22 | 03 10 17 24 31 38 45 52 59
+  23 | 06 13 20 27 34 41 48 55
+
+
+2. KE PULO GEBANG
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kampung Melayu
+   10 mnt  Stasiun Jatinegara
+   13 mnt  Flyover Jatinegara
+   16 mnt  Pasar Enjo
+   18 mnt  Flyover Cipinang
+   22 mnt  Cipinang
+   27 mnt  Stasiun Klender
+   29 mnt  Klender
+   34 mnt  Kampung Sumur
+   37 mnt  Buaran
+   40 mnt  Simpang Buaran
+   44 mnt  Flyover Pondok Kopi
+   50 mnt  Penggilingan
+   54 mnt  Walikota Jakarta Timur
+   61 mnt  Pulo Gebang
+
+Perkiraan berangkat dari Kampung Melayu, setiap hari:
+  00 | 00 05 10 15 20 25 30 35 40 45 50 55
+  01 | 00 05 10 15 20 25 30 35 40 45 50 55
+  02 | 00 05 10 15 20 25 30 35 40 45 50 55
+  03 | 00 05 10 15 20 25 30 35 40 45 50 55
+  04 | 00 05 10 15 20 25 30 35 40 45 50 55
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00 05 10 15 20 25 30 35 40 45 50 55
+  23 | 00 05 10 15 20 25 30 35 40 45 50 55

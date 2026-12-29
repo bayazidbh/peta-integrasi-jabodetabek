@@ -1,0 +1,297 @@
+BRT 2: PULOGADUNG - HARMONI
+===========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pulo Gadung ke Pulo Gadung (Monas dan Pulo Gadung)
+   Setiap hari, 00.00-24.00, tiap sekitar 6 menit
+2. Pulo Gadung ke Pulo Gadung (Monas dan Pulo Gadung)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+3. Pulo Gadung ke Monumen Nasional (Monas via Veteran)
+   Setiap hari, 00.00-24.00, tiap sekitar 15 menit
+4. Pulo Gadung ke Pulo Gadung (Pecenongan dan Pulo Gadung)
+   Setiap hari, 00.00-24.00, tiap sekitar 20 menit
+5. Monumen Nasional ke Pulo Gadung (Pulo Gadung)
+   Setiap hari, 05.00-06.00, tiap sekitar 3 menit
+
+
+1. KE MONAS DAN PULO GADUNG
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   42 mnt  Senen Raya
+   45 mnt  RSPAD
+   47 mnt  Pejambon
+   51 mnt  Gambir
+   53 mnt  Istiqlal
+   56 mnt  Juanda
+   58 mnt  Pecenongan
+   65 mnt  Monumen Nasional
+   69 mnt  Balai Kota
+   73 mnt  Gambir 2
+   78 mnt  Kwitang
+   81 mnt  Senen TOYOTA Rangga
+   88 mnt  Galur
+   90 mnt  Rawa Selatan
+   92 mnt  Pasar Cempaka Putih
+   95 mnt  Cempaka Baru
+   97 mnt  Sumur Batu
+  100 mnt  Cempaka Mas
+  104 mnt  Pedongkelan
+  108 mnt  Perintis Kemerdekaan
+  111 mnt  Pulo Mas
+  114 mnt  Bermis
+  121 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  00 | 00 06 12 18 24 30 36 42 48 54
+  01 | 00 06 12 18 24 30 36 42 48 54
+  02 | 00 06 12 18 24 30 36 42 48 54
+  03 | 00 06 12 18 24 30 36 42 48 54
+  04 | 00 06 12 18 24 30 36 42 48 54
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00 06 12 18 24 30 36 42 48 54
+  23 | 00 06 12 18 24 30 36 42 48 54
+
+
+2. KE MONAS DAN PULO GADUNG
+===========================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   42 mnt  Senen Raya
+   45 mnt  RSPAD
+   47 mnt  Pejambon
+   51 mnt  Gambir
+   53 mnt  Istiqlal
+   56 mnt  Juanda
+   58 mnt  Pecenongan
+   66 mnt  Monumen Nasional
+   72 mnt  Monumen Nasional
+   81 mnt  Pecenongan
+   82 mnt  Juanda
+   98 mnt  Kwitang
+  100 mnt  Senen TOYOTA Rangga
+  108 mnt  Galur
+  110 mnt  Rawa Selatan
+  112 mnt  Pasar Cempaka Putih
+  115 mnt  Cempaka Baru
+  117 mnt  Sumur Batu
+  120 mnt  Cempaka Mas
+  124 mnt  Pedongkelan
+  128 mnt  Perintis Kemerdekaan
+  130 mnt  Pulo Mas
+  134 mnt  Bermis
+  141 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+3. KE MONAS VIA VETERAN
+=======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    6 mnt  Bermis
+   10 mnt  Pulo Mas
+   12 mnt  Perintis Kemerdekaan
+   16 mnt  Pedongkelan
+   20 mnt  Cempaka Mas
+   23 mnt  Sumur Batu
+   25 mnt  Cempaka Baru
+   28 mnt  Pasar Cempaka Putih
+   30 mnt  Rawa Selatan
+   32 mnt  Galur
+   39 mnt  Senen TOYOTA Rangga
+   41 mnt  Senen Raya
+   44 mnt  RSPAD
+   46 mnt  Pejambon
+   50 mnt  Gambir
+   52 mnt  Istiqlal
+   55 mnt  Juanda
+   57 mnt  Pecenongan
+   62 mnt  Monumen Nasional
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  00 | 00 15 30 45
+  01 | 00 15 30 45
+  02 | 00 15 30 45
+  03 | 00 15 30 45
+  04 | 00 15 30 45
+  05 | 00 15 30 45
+  06 | 00 15 30 45
+  07 | 00 15 30 45
+  08 | 00 15 30 45
+  09 | 00 15 30 45
+  10 | 00 15 30 45
+  11 | 00 15 30 45
+  12 | 00 15 30 45
+  13 | 00 15 30 45
+  14 | 00 15 30 45
+  15 | 00 15 30 45
+  16 | 00 15 30 45
+  17 | 00 15 30 45
+  18 | 00 15 30 45
+  19 | 00 15 30 45
+  20 | 00 15 30 45
+  21 | 00 15 30 45
+  22 | 00 15 30 45
+  23 | 00 15 30 45
+
+
+4. KE PECENONGAN DAN PULO GADUNG
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   42 mnt  Senen Raya
+   45 mnt  RSPAD
+   47 mnt  Pejambon
+   51 mnt  Gambir
+   53 mnt  Istiqlal
+   56 mnt  Juanda
+   58 mnt  Pecenongan
+   60 mnt  Pecenongan
+   61 mnt  Juanda
+   77 mnt  Kwitang
+   80 mnt  Senen TOYOTA Rangga
+   87 mnt  Galur
+   89 mnt  Rawa Selatan
+   91 mnt  Pasar Cempaka Putih
+   94 mnt  Cempaka Baru
+   96 mnt  Sumur Batu
+   99 mnt  Cempaka Mas
+  103 mnt  Pedongkelan
+  107 mnt  Perintis Kemerdekaan
+  110 mnt  Pulo Mas
+  113 mnt  Bermis
+  120 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  00 | 00 20 40
+  01 | 00 20 40
+  02 | 00 20 40
+  03 | 00 20 40
+  04 | 00 20 40
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00 20 40
+  23 | 00 20 40
+
+
+5. KE PULO GADUNG
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Monumen Nasional
+    4 mnt  Balai Kota
+    7 mnt  Gambir 2
+   13 mnt  Kwitang
+   15 mnt  Senen TOYOTA Rangga
+   22 mnt  Galur
+   24 mnt  Rawa Selatan
+   27 mnt  Pasar Cempaka Putih
+   29 mnt  Cempaka Baru
+   32 mnt  Sumur Batu
+   35 mnt  Cempaka Mas
+   39 mnt  Pedongkelan
+   42 mnt  Perintis Kemerdekaan
+   45 mnt  Pulo Mas
+   49 mnt  Bermis
+   56 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Monumen Nasional, setiap hari:
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00

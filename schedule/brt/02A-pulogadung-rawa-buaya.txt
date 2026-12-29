@@ -1,0 +1,283 @@
+BRT 2A: PULOGADUNG - RAWA BUAYA
+===============================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Rawa Buaya ke Pulo Gadung (Pulo Gadung)
+   Setiap hari, 05.00-06.30, tiap sekitar 10 menit
+2. Pulo Gadung ke Pulo Gadung (Rawa Buaya dan Pulo Gadung)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+3. Pulo Gadung ke Pulo Gadung (Rawa Buaya dan Pulo Gadung)
+   Setiap hari, 05.00-22.00, tiap sekitar 9 menit
+4. Pulo Gadung ke Pulo Gadung (Rawa Buaya dan Pulo Gadung via Juanda)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE PULO GADUNG
+=================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Rawa Buaya
+    2 mnt  Jembatan Baru
+    6 mnt  Pulo Nangka
+   12 mnt  Jembatan Gantung
+   17 mnt  Taman Kota
+   27 mnt  Damai
+   33 mnt  Jelambar
+   35 mnt  Grogol
+   39 mnt  Roxy
+   52 mnt  Petojo
+   67 mnt  Balai Kota
+   70 mnt  Gambir 2
+   76 mnt  Kwitang
+   78 mnt  Senen TOYOTA Rangga
+   85 mnt  Galur
+   87 mnt  Rawa Selatan
+   90 mnt  Pasar Cempaka Putih
+   92 mnt  Cempaka Baru
+   94 mnt  Sumur Batu
+   98 mnt  Cempaka Mas
+  101 mnt  Pedongkelan
+  105 mnt  Perintis Kemerdekaan
+  108 mnt  Pulo Mas
+  112 mnt  Bermis
+  119 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Rawa Buaya, setiap hari:
+  05 | 00 10 20 30 40 50
+  06 | 00 10 20 30
+
+
+2. KE RAWA BUAYA DAN PULO GADUNG
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   43 mnt  Kwitang
+   51 mnt  Balai Kota
+   57 mnt  Gambir 2
+   60 mnt  Gambir
+   61 mnt  Istiqlal
+   65 mnt  Juanda
+   67 mnt  Pecenongan
+   73 mnt  Petojo
+   86 mnt  Roxy
+   90 mnt  Grogol
+   92 mnt  Jelambar
+   98 mnt  Damai
+  108 mnt  Taman Kota
+  113 mnt  Jembatan Gantung
+  119 mnt  Pulo Nangka
+  123 mnt  Jembatan Baru
+  125 mnt  Rawa Buaya
+  131 mnt  Rawa Buaya
+  133 mnt  Jembatan Baru
+  137 mnt  Pulo Nangka
+  143 mnt  Jembatan Gantung
+  148 mnt  Taman Kota
+  158 mnt  Damai
+  165 mnt  Jelambar
+  167 mnt  Grogol
+  170 mnt  Roxy
+  183 mnt  Petojo
+  190 mnt  Pecenongan
+  191 mnt  Juanda
+  207 mnt  Kwitang
+  210 mnt  Senen TOYOTA Rangga
+  217 mnt  Galur
+  219 mnt  Rawa Selatan
+  221 mnt  Pasar Cempaka Putih
+  224 mnt  Cempaka Baru
+  226 mnt  Sumur Batu
+  229 mnt  Cempaka Mas
+  233 mnt  Pedongkelan
+  237 mnt  Perintis Kemerdekaan
+  240 mnt  Pulo Mas
+  243 mnt  Bermis
+  250 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE RAWA BUAYA DAN PULO GADUNG
+================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   43 mnt  Kwitang
+   51 mnt  Balai Kota
+   62 mnt  Petojo
+   75 mnt  Roxy
+   79 mnt  Grogol
+   81 mnt  Jelambar
+   87 mnt  Damai
+   98 mnt  Taman Kota
+  102 mnt  Jembatan Gantung
+  108 mnt  Pulo Nangka
+  112 mnt  Jembatan Baru
+  115 mnt  Rawa Buaya
+  120 mnt  Rawa Buaya
+  123 mnt  Jembatan Baru
+  127 mnt  Pulo Nangka
+  133 mnt  Jembatan Gantung
+  137 mnt  Taman Kota
+  148 mnt  Damai
+  154 mnt  Jelambar
+  156 mnt  Grogol
+  160 mnt  Roxy
+  173 mnt  Petojo
+  187 mnt  Balai Kota
+  191 mnt  Gambir 2
+  196 mnt  Kwitang
+  199 mnt  Senen TOYOTA Rangga
+  206 mnt  Galur
+  208 mnt  Rawa Selatan
+  211 mnt  Pasar Cempaka Putih
+  213 mnt  Cempaka Baru
+  215 mnt  Sumur Batu
+  219 mnt  Cempaka Mas
+  222 mnt  Pedongkelan
+  226 mnt  Perintis Kemerdekaan
+  229 mnt  Pulo Mas
+  233 mnt  Bermis
+  239 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  05 | 00 09 18 27 36 45 54
+  06 | 03 12 21 30 39 48 57
+  07 | 06 15 24 33 42 51
+  08 | 00 09 18 27 36 45 54
+  09 | 03 12 21 30 39 48 57
+  10 | 06 15 24 33 42 51
+  11 | 00 09 18 27 36 45 54
+  12 | 03 12 21 30 39 48 57
+  13 | 06 15 24 33 42 51
+  14 | 00 09 18 27 36 45 54
+  15 | 03 12 21 30 39 48 57
+  16 | 06 15 24 33 42 51
+  17 | 00 09 18 27 36 45 54
+  18 | 03 12 21 30 39 48 57
+  19 | 06 15 24 33 42 51
+  20 | 00 09 18 27 36 45 54
+  21 | 03 12 21 30 39 48 57
+
+
+4. KE RAWA BUAYA DAN PULO GADUNG VIA JUANDA
+===========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pulo Gadung
+    7 mnt  Bermis
+   11 mnt  Pulo Mas
+   13 mnt  Perintis Kemerdekaan
+   17 mnt  Pedongkelan
+   21 mnt  Cempaka Mas
+   24 mnt  Sumur Batu
+   26 mnt  Cempaka Baru
+   29 mnt  Pasar Cempaka Putih
+   31 mnt  Rawa Selatan
+   33 mnt  Galur
+   40 mnt  Senen TOYOTA Rangga
+   43 mnt  Kwitang
+   51 mnt  Gambir
+   52 mnt  Istiqlal
+   56 mnt  Juanda
+   58 mnt  Pecenongan
+   64 mnt  Petojo
+   77 mnt  Roxy
+   81 mnt  Grogol
+   83 mnt  Jelambar
+   89 mnt  Damai
+   99 mnt  Taman Kota
+  104 mnt  Jembatan Gantung
+  110 mnt  Pulo Nangka
+  114 mnt  Jembatan Baru
+  116 mnt  Rawa Buaya
+  122 mnt  Rawa Buaya
+  125 mnt  Jembatan Baru
+  129 mnt  Pulo Nangka
+  135 mnt  Jembatan Gantung
+  139 mnt  Taman Kota
+  150 mnt  Damai
+  156 mnt  Jelambar
+  158 mnt  Grogol
+  162 mnt  Roxy
+  175 mnt  Petojo
+  181 mnt  Pecenongan
+  183 mnt  Juanda
+  198 mnt  Kwitang
+  201 mnt  Senen TOYOTA Rangga
+  208 mnt  Galur
+  210 mnt  Rawa Selatan
+  212 mnt  Pasar Cempaka Putih
+  215 mnt  Cempaka Baru
+  217 mnt  Sumur Batu
+  220 mnt  Cempaka Mas
+  224 mnt  Pedongkelan
+  228 mnt  Perintis Kemerdekaan
+  231 mnt  Pulo Mas
+  235 mnt  Bermis
+  241 mnt  Pulo Gadung
+
+Perkiraan berangkat dari Pulo Gadung, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

@@ -1,0 +1,106 @@
+BRT 13B: PURI BETA - PANCORAN
+=============================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Puri Beta 2 ke Puri Beta 2 (Pancoran dan Puri Beta)
+   Setiap hari, 05.00-22.00, tiap sekitar 5 menit
+2. Pancoran ke Puri Beta 2 (Puri Beta)
+   Setiap hari, 05.00-22.00, tiap sekitar 12 menit
+
+
+1. KE PANCORAN DAN PURI BETA
+============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   21 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   35 mnt  Velbak
+   38 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+   64 mnt  Pancoran
+   70 mnt  Pancoran
+   74 mnt  Tegal Mampang
+   82 mnt  Rawa Barat
+   86 mnt  Pasar Santa
+   91 mnt  CSW 1
+   96 mnt  Mayestik
+   99 mnt  Velbak
+  103 mnt  Kebayoran Lama
+  107 mnt  Seskoal
+  110 mnt  Cipulir
+  113 mnt  Swadarma ParagonCorp
+  116 mnt  JORR
+  120 mnt  Petukangan D'MASIV
+  134 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, setiap hari:
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00
+
+
+2. KE PURI BETA
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pancoran
+    3 mnt  Tegal Mampang
+   11 mnt  Rawa Barat
+   16 mnt  Pasar Santa
+   21 mnt  CSW 1
+   25 mnt  Mayestik
+   29 mnt  Velbak
+   33 mnt  Kebayoran Lama
+   37 mnt  Seskoal
+   40 mnt  Cipulir
+   42 mnt  Swadarma ParagonCorp
+   46 mnt  JORR
+   50 mnt  Petukangan D'MASIV
+   63 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Pancoran, setiap hari:
+  05 | 00 12 24 36 48
+  06 | 00 12 24 36 48
+  07 | 00 12 24 36 48
+  08 | 00 12 24 36 48
+  09 | 00 12 24 36 48
+  10 | 00 12 24 36 48
+  11 | 00 12 24 36 48
+  12 | 00 12 24 36 48
+  13 | 00 12 24 36 48
+  14 | 00 12 24 36 48
+  15 | 00 12 24 36 48
+  16 | 00 12 24 36 48
+  17 | 00 12 24 36 48
+  18 | 00 12 24 36 48
+  19 | 00 12 24 36 48
+  20 | 00 12 24 36 48
+  21 | 00 12 24 36 48
+  22 | 00

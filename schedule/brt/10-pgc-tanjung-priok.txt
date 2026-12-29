@@ -1,0 +1,330 @@
+BRT 10: PGC - TANJUNG PRIOK
+===========================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Tanjung Priok ke Tanjung Priok (Halim dan Tanjung Priok)
+   Setiap hari, 00.00-24.00, tiap sekitar 43 menit
+2. Tanjung Priok ke PGC (PGC)
+   Setiap hari, 00.00-24.00, tiap sekitar 3 menit
+3. PGC ke PGC (Sunter Kelapa Gading dan PGC)
+   Setiap hari, 00.00-24.00, tiap sekitar 8 menit
+4. PGC ke Tanjung Priok (Tanjung Priok)
+   Setiap hari, 00.00-24.00, tiap sekitar 3 menit
+5. PGC ke PGC (Walikota Jakarta Utara dan PGC)
+   Setiap hari, 00.00-24.00, tiap sekitar 25 menit
+
+
+1. KE HALIM DAN TANJUNG PRIOK
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tanjung Priok
+    5 mnt  Mambo
+    8 mnt  Koja
+   10 mnt  Walikota Jakarta Utara
+   15 mnt  Plumpang
+   23 mnt  Sunter Kelapa Gading
+   34 mnt  Kodamar
+   37 mnt  Simpang Cempaka
+   42 mnt  Cempaka Putih
+   43 mnt  Pulo Mas Bypass
+   49 mnt  Kayu Putih Rawasari
+   52 mnt  Pemuda Pramuka
+   54 mnt  Utan Kayu Rawamangun
+   59 mnt  Pisangan
+   64 mnt  Flyover Jatinegara
+   66 mnt  Pedati Prumpung
+   73 mnt  Kebon Nanas
+   77 mnt  Halim
+   78 mnt  Halim
+   82 mnt  Kebon Nanas
+   88 mnt  Pedati Prumpung
+   90 mnt  Flyover Jatinegara
+   96 mnt  Pisangan
+  100 mnt  Utan Kayu Rawamangun
+  103 mnt  Pemuda Pramuka
+  106 mnt  Kayu Putih Rawasari
+  111 mnt  Pulo Mas Bypass
+  113 mnt  Cempaka Putih
+  118 mnt  Simpang Cempaka
+  120 mnt  Kodamar
+  131 mnt  Sunter Kelapa Gading
+  139 mnt  Plumpang
+  144 mnt  Walikota Jakarta Utara
+  147 mnt  Koja
+  149 mnt  Mambo
+  157 mnt  Tanjung Priok
+
+Perkiraan berangkat dari Tanjung Priok, setiap hari:
+  00 | 00 43
+  01 | 26
+  02 | 09 52
+  03 | 35
+  04 | 18
+  05 | 01 44
+  06 | 27
+  07 | 10 53
+  08 | 36
+  09 | 19
+  10 | 02 45
+  11 | 28
+  12 | 11 54
+  13 | 37
+  14 | 20
+  15 | 03 46
+  16 | 29
+  17 | 12 55
+  18 | 38
+  19 | 21
+  20 | 04 47
+  21 | 30
+  22 | 13 56
+  23 | 39
+
+
+2. KE PGC
+=========
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Tanjung Priok
+    5 mnt  Mambo
+    8 mnt  Koja
+   10 mnt  Walikota Jakarta Utara
+   15 mnt  Plumpang
+   23 mnt  Sunter Kelapa Gading
+   34 mnt  Kodamar
+   37 mnt  Simpang Cempaka
+   42 mnt  Cempaka Putih
+   43 mnt  Pulo Mas Bypass
+   49 mnt  Kayu Putih Rawasari
+   52 mnt  Pemuda Pramuka
+   54 mnt  Utan Kayu Rawamangun
+   59 mnt  Pisangan
+   64 mnt  Flyover Jatinegara
+   66 mnt  Pedati Prumpung
+   73 mnt  Kebon Nanas
+   77 mnt  Halim
+   80 mnt  Simpang Cawang
+   83 mnt  Cawang Sentral
+   88 mnt  Cawang Cililitan
+   91 mnt  PGC
+
+Perkiraan berangkat dari Tanjung Priok, setiap hari:
+  00 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  01 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  02 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  03 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  04 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  23 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+
+
+3. KE SUNTER KELAPA GADING DAN PGC
+==================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  PGC
+    5 mnt  Cawang Cililitan
+    9 mnt  Cawang Sentral
+   12 mnt  Simpang Cawang
+   16 mnt  Halim
+   20 mnt  Kebon Nanas
+   26 mnt  Pedati Prumpung
+   29 mnt  Flyover Jatinegara
+   34 mnt  Pisangan
+   38 mnt  Utan Kayu Rawamangun
+   41 mnt  Pemuda Pramuka
+   44 mnt  Kayu Putih Rawasari
+   49 mnt  Pulo Mas Bypass
+   51 mnt  Cempaka Putih
+   56 mnt  Simpang Cempaka
+   58 mnt  Kodamar
+   69 mnt  Sunter Kelapa Gading
+   71 mnt  Sunter Kelapa Gading
+   82 mnt  Kodamar
+   84 mnt  Simpang Cempaka
+   89 mnt  Cempaka Putih
+   91 mnt  Pulo Mas Bypass
+   96 mnt  Kayu Putih Rawasari
+   99 mnt  Pemuda Pramuka
+  102 mnt  Utan Kayu Rawamangun
+  106 mnt  Pisangan
+  111 mnt  Flyover Jatinegara
+  114 mnt  Pedati Prumpung
+  120 mnt  Kebon Nanas
+  124 mnt  Halim
+  128 mnt  Simpang Cawang
+  131 mnt  Cawang Sentral
+  135 mnt  Cawang Cililitan
+  139 mnt  PGC
+
+Perkiraan berangkat dari PGC, setiap hari:
+  00 | 00 08 16 24 32 40 48 56
+  01 | 04 12 20 28 36 44 52
+  02 | 00 08 16 24 32 40 48 56
+  03 | 04 12 20 28 36 44 52
+  04 | 00 08 16 24 32 40 48 56
+  05 | 04 12 20 28 36 44 52
+  06 | 00 08 16 24 32 40 48 56
+  07 | 04 12 20 28 36 44 52
+  08 | 00 08 16 24 32 40 48 56
+  09 | 04 12 20 28 36 44 52
+  10 | 00 08 16 24 32 40 48 56
+  11 | 04 12 20 28 36 44 52
+  12 | 00 08 16 24 32 40 48 56
+  13 | 04 12 20 28 36 44 52
+  14 | 00 08 16 24 32 40 48 56
+  15 | 04 12 20 28 36 44 52
+  16 | 00 08 16 24 32 40 48 56
+  17 | 04 12 20 28 36 44 52
+  18 | 00 08 16 24 32 40 48 56
+  19 | 04 12 20 28 36 44 52
+  20 | 00 08 16 24 32 40 48 56
+  21 | 04 12 20 28 36 44 52
+  22 | 00 08 16 24 32 40 48 56
+  23 | 04 12 20 28 36 44 52
+
+
+4. KE TANJUNG PRIOK
+===================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  PGC
+    5 mnt  Cawang Cililitan
+    9 mnt  Cawang Sentral
+   12 mnt  Simpang Cawang
+   16 mnt  Halim
+   20 mnt  Kebon Nanas
+   26 mnt  Pedati Prumpung
+   29 mnt  Flyover Jatinegara
+   34 mnt  Pisangan
+   38 mnt  Utan Kayu Rawamangun
+   41 mnt  Pemuda Pramuka
+   44 mnt  Kayu Putih Rawasari
+   49 mnt  Pulo Mas Bypass
+   51 mnt  Cempaka Putih
+   56 mnt  Simpang Cempaka
+   58 mnt  Kodamar
+   69 mnt  Sunter Kelapa Gading
+   77 mnt  Plumpang
+   82 mnt  Walikota Jakarta Utara
+   85 mnt  Koja
+   87 mnt  Mambo
+   95 mnt  Tanjung Priok
+
+Perkiraan berangkat dari PGC, setiap hari:
+  00 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  01 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  02 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  03 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  04 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  05 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  06 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  07 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  08 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  09 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  10 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  11 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  12 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  13 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  14 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  15 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  16 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  17 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  18 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  19 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  20 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  21 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  22 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+  23 | 00 03 06 09 12 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57
+
+
+5. KE WALIKOTA JAKARTA UTARA DAN PGC
+====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  PGC
+    5 mnt  Cawang Cililitan
+    9 mnt  Cawang Sentral
+   12 mnt  Simpang Cawang
+   16 mnt  Halim
+   20 mnt  Kebon Nanas
+   26 mnt  Pedati Prumpung
+   29 mnt  Flyover Jatinegara
+   34 mnt  Pisangan
+   38 mnt  Utan Kayu Rawamangun
+   41 mnt  Pemuda Pramuka
+   44 mnt  Kayu Putih Rawasari
+   49 mnt  Pulo Mas Bypass
+   51 mnt  Cempaka Putih
+   56 mnt  Simpang Cempaka
+   58 mnt  Kodamar
+   69 mnt  Sunter Kelapa Gading
+   77 mnt  Plumpang
+   82 mnt  Walikota Jakarta Utara
+   85 mnt  Walikota Jakarta Utara
+   90 mnt  Plumpang
+  114 mnt  Sunter Kelapa Gading
+  125 mnt  Kodamar
+  127 mnt  Simpang Cempaka
+  132 mnt  Cempaka Putih
+  134 mnt  Pulo Mas Bypass
+  139 mnt  Kayu Putih Rawasari
+  142 mnt  Pemuda Pramuka
+  145 mnt  Utan Kayu Rawamangun
+  149 mnt  Pisangan
+  154 mnt  Flyover Jatinegara
+  157 mnt  Pedati Prumpung
+  163 mnt  Kebon Nanas
+  167 mnt  Halim
+  170 mnt  Simpang Cawang
+  174 mnt  Cawang Sentral
+  178 mnt  Cawang Cililitan
+  182 mnt  PGC
+
+Perkiraan berangkat dari PGC, setiap hari:
+  00 | 00 25 50
+  01 | 15 40
+  02 | 05 30 55
+  03 | 20 45
+  04 | 10 35
+  05 | 00 25 50
+  06 | 15 40
+  07 | 05 30 55
+  08 | 20 45
+  09 | 10 35
+  10 | 00 25 50
+  11 | 15 40
+  12 | 05 30 55
+  13 | 20 45
+  14 | 10 35
+  15 | 00 25 50
+  16 | 15 40
+  17 | 05 30 55
+  18 | 20 45
+  19 | 10 35
+  20 | 00 25 50
+  21 | 15 40
+  22 | 05 30 55
+  23 | 20 45

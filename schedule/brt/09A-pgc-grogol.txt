@@ -1,0 +1,164 @@
+BRT 9A: PGC - GROGOL
+====================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Grogol Reformasi ke Cililitan (Cililitan)
+   Setiap hari, 05.00-22.00, tiap sekitar 4 menit
+2. Cililitan ke Grogol Reformasi (Grogol)
+   Setiap hari, 05.00-22.00, tiap sekitar 5 menit
+3. Cililitan ke Cililitan (Kota Bambu dan Cililitan)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE CILILITAN
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Grogol Reformasi
+    5 mnt  Tanjung Duren
+   11 mnt  Kota Bambu
+   13 mnt  Kemanggisan
+   20 mnt  Petamburan
+   28 mnt  Gerbang Pemuda
+   32 mnt  Semanggi
+   36 mnt  Widya Chandra Telkomsel
+   40 mnt  Denpasar
+   44 mnt  Simpang Kuningan
+   46 mnt  Tegal Parang
+   50 mnt  Pancoran
+   53 mnt  Pancoran Tugu
+   58 mnt  Tebet Eco Park
+   61 mnt  Cikoko
+   64 mnt  Ciliwung
+   68 mnt  Cawang
+   77 mnt  Cawang Cililitan
+   80 mnt  Cililitan
+
+Perkiraan berangkat dari Grogol Reformasi, setiap hari:
+  05 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  06 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  07 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  08 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  09 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  10 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  11 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  12 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  13 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  14 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  15 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  16 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  17 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  18 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  19 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  20 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  21 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
+  22 | 00
+
+
+2. KE GROGOL
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+   11 mnt  Cawang
+   15 mnt  Ciliwung
+   18 mnt  Cikoko
+   21 mnt  Tebet Eco Park
+   26 mnt  Pancoran Tugu
+   29 mnt  Pancoran
+   33 mnt  Tegal Parang
+   35 mnt  Simpang Kuningan
+   39 mnt  Denpasar
+   43 mnt  Widya Chandra Telkomsel
+   47 mnt  Semanggi
+   51 mnt  Gerbang Pemuda
+   59 mnt  Petamburan
+   66 mnt  Kemanggisan
+   69 mnt  Kota Bambu
+   74 mnt  Tanjung Duren
+   80 mnt  Grogol Reformasi
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00
+
+
+3. KE KOTA BAMBU DAN CILILITAN
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Cililitan
+    3 mnt  Cawang Cililitan
+   11 mnt  Cawang
+   15 mnt  Ciliwung
+   18 mnt  Cikoko
+   21 mnt  Tebet Eco Park
+   26 mnt  Pancoran Tugu
+   29 mnt  Pancoran
+   33 mnt  Tegal Parang
+   35 mnt  Simpang Kuningan
+   39 mnt  Denpasar
+   43 mnt  Widya Chandra Telkomsel
+   47 mnt  Semanggi
+   51 mnt  Gerbang Pemuda
+   59 mnt  Petamburan
+   66 mnt  Kemanggisan
+   69 mnt  Kota Bambu
+   74 mnt  Kota Bambu
+   77 mnt  Kemanggisan
+   84 mnt  Petamburan
+   92 mnt  Gerbang Pemuda
+   96 mnt  Semanggi
+  100 mnt  Widya Chandra Telkomsel
+  104 mnt  Denpasar
+  108 mnt  Simpang Kuningan
+  110 mnt  Tegal Parang
+  114 mnt  Pancoran
+  117 mnt  Pancoran Tugu
+  121 mnt  Tebet Eco Park
+  124 mnt  Cikoko
+  127 mnt  Ciliwung
+  132 mnt  Cawang
+  140 mnt  Cawang Cililitan
+  143 mnt  Cililitan
+
+Perkiraan berangkat dari Cililitan, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
