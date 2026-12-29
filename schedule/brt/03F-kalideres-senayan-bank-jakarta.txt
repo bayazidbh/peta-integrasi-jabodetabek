@@ -1,0 +1,170 @@
+BRT 3F: KALIDERES - SENAYAN BANK JAKARTA
+========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Rawa Barat ke Kalideres (Kalideres)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 41 menit
+2. Kalideres ke Kalideres (Petamburan dan Kalideres)
+   Setiap hari, 05.00-22.00, tiap sekitar 20 menit
+3. Kalideres ke Kalideres (Senayan Bank Jakarta dan Kalideres)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+
+
+1. KE KALIDERES
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Rawa Barat
+   19 mnt  Senayan Bank Jakarta
+   26 mnt  Gerbang Pemuda
+   34 mnt  Petamburan
+   41 mnt  Kemanggisan
+   44 mnt  Kota Bambu
+   49 mnt  Tanjung Duren
+   55 mnt  Jelambar
+   62 mnt  Damai
+   72 mnt  Taman Kota
+   77 mnt  Jembatan Gantung
+   83 mnt  Pulo Nangka
+   87 mnt  Jembatan Baru
+   89 mnt  Rawa Buaya
+   93 mnt  Sumur Bor
+   95 mnt  Pesakih
+  101 mnt  Kalideres
+
+Perkiraan berangkat dari Rawa Barat, minggu dan hari libur:
+  05 | 00 41
+  06 | 22
+  07 | 03 44
+  08 | 25
+  09 | 06 47
+  10 | 28
+  11 | 09 50
+  12 | 31
+  13 | 12 53
+  14 | 34
+  15 | 15 56
+  16 | 37
+  17 | 18 59
+  18 | 40
+  19 | 21
+  20 | 02 43
+  21 | 24
+
+
+2. KE PETAMBURAN DAN KALIDERES
+==============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   15 mnt  Jembatan Baru
+   19 mnt  Pulo Nangka
+   25 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   40 mnt  Damai
+   46 mnt  Jelambar
+   48 mnt  Grogol Reformasi
+   53 mnt  Tanjung Duren
+   58 mnt  Kota Bambu
+   61 mnt  Kemanggisan
+   68 mnt  Petamburan
+   73 mnt  Petamburan
+   79 mnt  Kemanggisan
+   82 mnt  Kota Bambu
+   88 mnt  Tanjung Duren
+   94 mnt  Jelambar
+  100 mnt  Damai
+  111 mnt  Taman Kota
+  115 mnt  Jembatan Gantung
+  121 mnt  Pulo Nangka
+  125 mnt  Jembatan Baru
+  128 mnt  Rawa Buaya
+  131 mnt  Sumur Bor
+  134 mnt  Pesakih
+  139 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, setiap hari:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+3. KE SENAYAN BANK JAKARTA DAN KALIDERES
+========================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Kalideres
+    6 mnt  Pesakih
+    8 mnt  Sumur Bor
+   12 mnt  Rawa Buaya
+   15 mnt  Jembatan Baru
+   19 mnt  Pulo Nangka
+   25 mnt  Jembatan Gantung
+   29 mnt  Taman Kota
+   40 mnt  Damai
+   46 mnt  Jelambar
+   47 mnt  Grogol Reformasi
+   53 mnt  Tanjung Duren
+   58 mnt  Kota Bambu
+   61 mnt  Kemanggisan
+   68 mnt  Petamburan
+   76 mnt  Gerbang Pemuda
+   85 mnt  Senayan Bank Jakarta
+   93 mnt  Senayan Bank Jakarta
+  100 mnt  Gerbang Pemuda
+  108 mnt  Petamburan
+  114 mnt  Kemanggisan
+  117 mnt  Kota Bambu
+  123 mnt  Tanjung Duren
+  129 mnt  Jelambar
+  135 mnt  Damai
+  146 mnt  Taman Kota
+  150 mnt  Jembatan Gantung
+  156 mnt  Pulo Nangka
+  160 mnt  Jembatan Baru
+  163 mnt  Rawa Buaya
+  167 mnt  Sumur Bor
+  169 mnt  Pesakih
+  175 mnt  Kalideres
+
+Perkiraan berangkat dari Kalideres, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00

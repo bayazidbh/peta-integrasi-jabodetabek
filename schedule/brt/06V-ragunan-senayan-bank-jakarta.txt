@@ -1,0 +1,217 @@
+BRT 6V: RAGUNAN - SENAYAN BANK JAKARTA
+======================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Ragunan ke Ragunan (Kejaksaan Agung dan Ragunan)
+   Setiap hari, 05.00-22.00, tiap sekitar 11 menit
+2. Rawa Barat ke Ragunan (Ragunan)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 6 menit
+3. Ragunan ke Ragunan (Senayan BANK Jakarta dan Ragunan)
+   Setiap hari, 05.00-22.00, tiap sekitar 11 menit
+4. Ragunan ke Ragunan (Tegal Mampang dan Ragunan)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 41 menit
+
+
+1. KE KEJAKSAAN AGUNG DAN RAGUNAN
+=================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+   10 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   32 mnt  Duren Tiga
+   37 mnt  Mampang Prapatan
+   45 mnt  Tegal Mampang
+   53 mnt  Rawa Barat
+   57 mnt  Pasar Santa
+   62 mnt  Kejaksaan Agung
+   64 mnt  Asean
+   68 mnt  Pasar Santa
+   73 mnt  Rawa Barat
+   82 mnt  Tegal Mampang
+   86 mnt  Mampang Prapatan
+   91 mnt  Duren Tiga
+   93 mnt  Warung Buncit
+   96 mnt  Warung Jati
+  103 mnt  Buncit Indah
+  105 mnt  Pejaten
+  109 mnt  Jati Padang
+  113 mnt  Jati Barat
+  115 mnt  Simpang Ragunan Ar-Raudhah
+  122 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+2. KE RAGUNAN
+=============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Rawa Barat
+   31 mnt  Senayan Bank Jakarta
+   34 mnt  Bundaran Senayan
+   39 mnt  Masjid Agung
+   41 mnt  Asean
+   46 mnt  Pasar Santa
+   51 mnt  Rawa Barat
+   59 mnt  Tegal Mampang
+   63 mnt  Mampang Prapatan
+   68 mnt  Duren Tiga
+   71 mnt  Warung Buncit
+   74 mnt  Warung Jati
+   81 mnt  Buncit Indah
+   83 mnt  Pejaten
+   87 mnt  Jati Padang
+   91 mnt  Jati Barat
+   93 mnt  Simpang Ragunan Ar-Raudhah
+   99 mnt  Ragunan
+
+Perkiraan berangkat dari Rawa Barat, minggu dan hari libur:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+3. KE SENAYAN BANK JAKARTA DAN RAGUNAN
+======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+   10 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   32 mnt  Duren Tiga
+   37 mnt  Mampang Prapatan
+   45 mnt  Tegal Mampang
+   53 mnt  Rawa Barat
+   57 mnt  Pasar Santa
+   64 mnt  Masjid Agung
+   69 mnt  Bundaran Senayan
+   73 mnt  Senayan Bank Jakarta
+   84 mnt  Senayan Bank Jakarta
+   88 mnt  Bundaran Senayan
+   93 mnt  Masjid Agung
+   95 mnt  Asean
+   99 mnt  Pasar Santa
+  104 mnt  Rawa Barat
+  113 mnt  Tegal Mampang
+  117 mnt  Mampang Prapatan
+  122 mnt  Duren Tiga
+  124 mnt  Warung Buncit
+  127 mnt  Warung Jati
+  134 mnt  Buncit Indah
+  136 mnt  Pejaten
+  140 mnt  Jati Padang
+  144 mnt  Jati Barat
+  146 mnt  Simpang Ragunan Ar-Raudhah
+  153 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, setiap hari:
+  05 | 00 11 22 33 44 55
+  06 | 06 17 28 39 50
+  07 | 01 12 23 34 45 56
+  08 | 07 18 29 40 51
+  09 | 02 13 24 35 46 57
+  10 | 08 19 30 41 52
+  11 | 03 14 25 36 47 58
+  12 | 09 20 31 42 53
+  13 | 04 15 26 37 48 59
+  14 | 10 21 32 43 54
+  15 | 05 16 27 38 49
+  16 | 00 11 22 33 44 55
+  17 | 06 17 28 39 50
+  18 | 01 12 23 34 45 56
+  19 | 07 18 29 40 51
+  20 | 02 13 24 35 46 57
+  21 | 08 19 30 41 52
+
+
+4. KE TEGAL MAMPANG DAN RAGUNAN
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Ragunan
+    7 mnt  Simpang Ragunan Ar-Raudhah
+   10 mnt  Jati Barat
+   13 mnt  Jati Padang
+   17 mnt  Pejaten
+   19 mnt  Buncit Indah
+   26 mnt  Warung Jati
+   29 mnt  Warung Buncit
+   32 mnt  Duren Tiga
+   37 mnt  Mampang Prapatan
+   45 mnt  Tegal Mampang
+   49 mnt  Mampang Prapatan
+   54 mnt  Duren Tiga
+   57 mnt  Warung Buncit
+   60 mnt  Warung Jati
+   66 mnt  Buncit Indah
+   69 mnt  Pejaten
+   73 mnt  Jati Padang
+   76 mnt  Jati Barat
+   78 mnt  Simpang Ragunan Ar-Raudhah
+   85 mnt  Ragunan
+
+Perkiraan berangkat dari Ragunan, minggu dan hari libur:
+  05 | 00 41
+  06 | 22
+  07 | 03 44
+  08 | 25
+  09 | 06 47
+  10 | 28
+  11 | 09 50
+  12 | 31
+  13 | 12 53
+  14 | 34
+  15 | 15 56
+  16 | 37
+  17 | 18 59
+  18 | 40
+  19 | 21
+  20 | 02 43
+  21 | 24
