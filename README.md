@@ -38,7 +38,7 @@ together with the lines that are planned or under construction. The interface is
 | Choose individual lines or the background | Tap **Layer** |
 | Save an offline copy | **Layer** > **Simpan untuk offline** |
 
-Keyboard: `/` search, `+` `-` zoom, `0` reset, arrow keys to move, `Esc` to close.
+Keyboard: `/` search, `+` `-` zoom, `0` reset, arrow keys to move, `Esc` to close, `Ctrl+Z` and `Ctrl+Y` to undo and redo route changes.
 
 Dashed lines are planned or under construction, and their alignments are approximate. Timetables are not real-time;
 bus times, marked ±, are estimated from service intervals. A transfer is marked as tight when it is under 5 minutes. On weekday
