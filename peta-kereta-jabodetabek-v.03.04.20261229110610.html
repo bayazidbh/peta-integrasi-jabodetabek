@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
-<title>Peta Jaringan Transportasi Rel &amp; Bus Jabodetabek v.03.03.20261224093445</title>
+<title>Peta Jaringan Transportasi Rel &amp; Bus Jabodetabek v.03.04.20261229110610</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <style>
 html,body{height:100%;margin:0;overflow:hidden;background:#222;font:13px/1.4 system-ui,sans-serif}
@@ -48,7 +48,7 @@ svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-sele
 <div id="zb"><button id="zi" aria-label="Perbesar">+</button><button id="zo" aria-label="Perkecil">−</button><button id="zr" aria-label="Reset" style="font-size:16px">⟲</button></div>
 <div id="in">Memuat gambar latar…</div><div id="at">Latar: Esri (World Imagery / World Street Map), Maxar, Earthstar Geographics</div>
 <script>
-const W=2200,H=1561,LON0=105.85,LON1=107.55,LAT0=-5.9,LAT1=-7.1;
+const W=2200,H=1682,LON0=105.85,LON1=107.55,LAT0=-5.8,LAT1=-7.1;
 const Z2=2.0,Z3=5.0,ZD2=1.4,ZDOT=3.0,ZMAX=40; // ambang zoom (1 = peta penuh): label transit, label stasiun biasa, titik transit, titik stasiun biasa. Stasiun akhir selalu tampil; label yang bertabrakan otomatis disembunyikan
 const X=o=>(o-LON0)/(LON1-LON0)*W,Y=a=>(a-LAT0)/(LAT1-LAT0)*H;
 const BB=LON0+','+LAT1+','+LON1+','+LAT0;
@@ -252,7 +252,7 @@ function openP(p){const s=p.style.display==='block';closeP();p.style.display=s?'
 bt.onclick=()=>openP(pn);bp.onclick=()=>openP(pp);
 ['brt','mrt','lrt','krl'].forEach(c=>{const b=document.createElement('button');b.className='q';b.dataset.q=c;b.innerHTML=CATS[c][1]+'<small>'+(c==='brt'?'BRT':CATS[c][0].split(' ')[0])+'</small>';b.title=CATS[c][0];
  b.onclick=()=>{const any=LINES.some(l=>l.cat===c&&l.on);LINES.forEach(l=>{if(l.cat===c)l.on=!any});sync()};qk.appendChild(b)});
-let h='<h4>Versi v.03.03.20261224093445</h4><h4>Latar</h4>';
+let h='<h4>Versi v.03.04.20261229110610</h4><h4>Latar</h4>';
 for(const k in BASE)h+=`<label><input type="radio" name="b" value="${k}" ${k==='sat'?'checked':''}>${BASE[k].n}</label><small>Gambar sendiri (bbox sama): <input type="file" accept="image/*" data-b="${k}" style="max-width:100%"></small>`;
 for(const c in CATS){h+=`<h4>${CATS[c][1]} ${CATS[c][0]}<span><button data-all="${c}">Semua</button><button data-none="${c}">Kosong</button></span></h4>`;
  LINES.filter(l=>l.cat===c).forEach(l=>{const pl=l.st!=='op',sw=pl?`repeating-linear-gradient(90deg,${l.c} 0 5px,transparent 5px 8px)`:l.sub==='bx'?`repeating-linear-gradient(90deg,${l.c} 0 2px,transparent 2px 5px)`:l.c;

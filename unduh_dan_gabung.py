@@ -13,12 +13,12 @@ Opsi:
   --html NAMA.html  nama file HTML sumber (default: versi tertinggi di folder ini)
 
 Kalau tidak mau menggabung sendiri, unggah sat.jpg dan map.jpg ke chat Claude.
-Batas peta harus sama dengan peta: 105.85,-7.1,107.55,-5.9 (lon/lat), ukuran 2200x1561.
+Batas peta harus sama dengan peta: 105.85,-7.1,107.55,-5.8 (lon/lat), ukuran 2200x1682.
 """
 import argparse, base64, os, re, sys, time, urllib.request
 
-BBOX = "105.85,-7.1,107.55,-5.9"
-SIZE = "2200,1561"
+BBOX = "105.85,-7.1,107.55,-5.8"
+SIZE = "2200,1682"
 BASE = "https://server.arcgisonline.com/ArcGIS/rest/services/{svc}/MapServer/export"
 QS = "?bbox={bbox}&bboxSR=4326&imageSR=4326&size={size}&format=jpg&f=image"
 JOBS = {  # berkas -> layanan (urutan = cadangan)
