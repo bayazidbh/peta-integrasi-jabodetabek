@@ -240,6 +240,13 @@ html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
 /* while the browser toolbars are showing, a swipe on the map also scrolls the page, which hides them */
 .doc body:not(.st){min-height:300lvh}
 .doc.chrome-ui #m{touch-action:pan-x pan-y}
+#pull{position:fixed;z-index:39;left:50%;top:calc(66px + var(--st));display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;background:var(--surface);color:var(--ink);font-size:14px;box-shadow:var(--shadow);pointer-events:none;opacity:0;visibility:hidden;transform:translate(-50%,-10px);transition:opacity .18s,transform .18s,visibility .18s}
+#pull svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transform:rotate(calc(var(--d,0)*270deg))}
+#pull.show{opacity:1;visibility:visible;transform:translate(-50%,calc(var(--d,0)*26px));transition:opacity .18s,visibility .18s}
+#pull.ready{font-weight:600}
+#pull.busy svg{animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#pull.busy svg{animation:none}}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -343,7 +350,7 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
 <section class="panel" id="layers" role="dialog" aria-label="Layer" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Layer</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
 <section class="panel" id="presets" role="dialog" aria-label="Preset" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Preset</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
 <div id="ask" role="alertdialog" aria-labelledby="askt" hidden><span id="askt">Belum ada moda yang dipilih. Tampilkan semua jalur rencana?</span><div><button data-a="0">Tutup</button><button data-a="1">Tampilkan</button></div></div>
-<div id="toast" role="status" aria-live="polite"></div>
+<div id="toast" role="status" aria-live="polite"></div><div id="pull" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.300 6.200M20 4.500V11h-6.500"/></svg><span>Tarik untuk refresh</span></div>
 <script>
 const W=2200,H=1682,LON0=105.85,LON1=107.55,LAT0=-5.8,LAT1=-7.1;
 const Z2=2.0,Z3=5.0,ZD2=1.4,ZDOT=3.0,ZMAX=120; // label/dot thresholds in effective zoom (1 = whole map on a 1366 px screen)
@@ -648,9 +655,24 @@ addEventListener('keydown',e=>{if(LEFT==='trip'&&(e.ctrlKey||e.metaKey)&&/^[zy]$
 // Toolbars: Chrome hands the swipe to the page scroll (pointercancel), so the map follows the raw touches for the rest of it.
 const lv=document.body.appendChild(Object.assign(document.createElement('i'),{className:'lvh'}));let fol=null;
 const bars=()=>{const on=!wide()&&innerHeight<lv.offsetHeight-2;document.documentElement.classList.toggle('chrome-ui',on);if(on&&!LEFT&&!fol&&scrollY)scrollTo(0,0)};
-svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide())fol={v:{...vb}}});
-svg.addEventListener('touchmove',e=>{const t=e.touches[0];if(!fol||e.touches.length>1)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:true});
-for(const n of['touchend','touchcancel'])svg.addEventListener(n,()=>{fol=null;setTimeout(bars,400)},{passive:true});
+svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide()&&!fol)fol={v:{...vb}}});
+// Some browsers let a pinch zoom the whole page even when the site forbids it (accessibility setting "force enable zoom").
+// Two fingers on the map belong to the map; a page that is already zoomed stays under browser control so it can be zoomed back.
+const paged=()=>!!window.visualViewport&&visualViewport.scale>1.02;
+// Pull down to refresh: only from the north edge of the map, with no panel open and no route that a reload would lose.
+const PULL=110,pl=$('pull');let pull=null;
+const north=()=>!LEFT&&!POP&&!paged()&&!TP.from&&!TP.to&&!TP.legs.length&&clampBox({...vb,y:vb.y-1}).y>vb.y-.001;
+const pullTo=d=>{const on=d>14;pl.classList.toggle('show',on);pl.classList.toggle('ready',d>=PULL);if(on){hush();pl.style.setProperty('--d',Math.min(d,PULL*1.25)/PULL);pl.lastElementChild.textContent=d>=PULL?'Lepas untuk refresh':'Tarik untuk refresh'}};
+const grip=e=>{const[a,b]=e.touches;return[(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)]};
+svg.addEventListener('touchstart',e=>{const t=e.touches[0];if(fol)fol.x=fol.g=undefined;
+ if(e.touches.length>1){if(e.cancelable&&!paged())e.preventDefault();pull=null;pullTo(0)}else pull=north()?{x:t.clientX,y:t.clientY,d:0}:null},{passive:false});
+svg.addEventListener('touchmove',e=>{const t=e.touches[0];
+ if(e.touches.length>1){if(paged())return;if(e.cancelable)e.preventDefault();if(!fol)return;
+  const g=grip(e),o=fol.g;fol.g=g;if(o){cancelAnimationFrame(anim);vb=clampBox({...vb,x:vb.x-(g[0]-o[0])*vb.w/r.width,y:vb.y-(g[1]-o[1])*vb.h/r.height});if(g[2]>0)zoom(o[2]/g[2],g[0],g[1]);fol.v={...vb}}return}
+ if(pull){const dx=Math.abs(t.clientX-pull.x);pull.d=t.clientY-pull.y;if(pull.d<-10||(dx>24&&dx>pull.d)){pull=null;pullTo(0)}else pullTo(pull.d)}
+ if(!fol)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:false});
+for(const n of['touchend','touchcancel'])svg.addEventListener(n,e=>{if(fol)fol.x=fol.g=undefined;if(e.touches.length)return;
+ if(pull&&pull.d>=PULL&&n==='touchend'){pl.classList.add('busy');pl.lastElementChild.textContent='Memuat ulang';location.reload()}else pullTo(0);pull=null;fol=null;setTimeout(bars,400)},{passive:true});
 addEventListener('resize',bars);
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -740,7 +762,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.02.20261229182838. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.03.20261229223231. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
