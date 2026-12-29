@@ -247,6 +247,7 @@ html.doc,.doc body{height:auto;overflow:visible}.doc body{display:flow-root}
 #pull.busy svg{animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#pull.busy svg{animation:none}}
+#shy{position:fixed;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px;pointer-events:none}
 /* presets */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .pgrid button{display:grid;grid-template-columns:34px 1fr;gap:1px 10px;align-items:center;text-align:left;padding:10px;border:1.5px solid var(--line);border-radius:12px;min-height:66px}
@@ -659,21 +660,29 @@ svg.addEventListener('pointercancel',e=>{if(e.pointerType==='touch'&&!wide()&&!f
 // Some browsers let a pinch zoom the whole page even when the site forbids it (accessibility setting "force enable zoom").
 // Two fingers on the map belong to the map; a page that is already zoomed stays under browser control so it can be zoomed back.
 const paged=()=>!!window.visualViewport&&visualViewport.scale>1.02;
+// Bring the toolbars back. Pages have no call for this, but Chromium keeps its toolbars shown while a text field has focus,
+// so an invisible field without a keyboard takes the focus for a moment. The view settles again once the map is shorter.
+const shy=Object.assign(document.createElement('input'),{id:'shy',tabIndex:-1,autocomplete:'off'});shy.setAttribute('inputmode','none');shy.setAttribute('aria-hidden','true');document.body.appendChild(shy);
+let shyT=0,settle=null;
+const reveal=again=>{if(!/Android/i.test(navigator.userAgent)||wide()||LEFT||document.documentElement.classList.contains('chrome-ui'))return;
+ settle=again||(()=>animate(clampBox(vb),160));shy.focus({preventScroll:true});clearTimeout(shyT);shyT=setTimeout(()=>{shy.blur();settle=null},900)};
+const far=()=>clampBox(box(vb.w*1.05)).w<=vb.w*1.001; // zoomed out as far as the map goes
+const reset=()=>{home();reveal(()=>home(200))};
 // Pull down to refresh: only from the north edge of the map, with no panel open and no route that a reload would lose.
-const PULL=110,pl=$('pull');let pull=null;
+const PULL=110,pl=$('pull');let pull=null,nip=null;
 const north=()=>!LEFT&&!POP&&!paged()&&!TP.from&&!TP.to&&!TP.legs.length&&clampBox({...vb,y:vb.y-1}).y>vb.y-.001;
 const pullTo=d=>{const on=d>14;pl.classList.toggle('show',on);pl.classList.toggle('ready',d>=PULL);if(on){hush();pl.style.setProperty('--d',Math.min(d,PULL*1.25)/PULL);pl.lastElementChild.textContent=d>=PULL?'Lepas untuk refresh':'Tarik untuk refresh'}};
 const grip=e=>{const[a,b]=e.touches;return[(a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2,Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)]};
 svg.addEventListener('touchstart',e=>{const t=e.touches[0];if(fol)fol.x=fol.g=undefined;
- if(e.touches.length>1){if(e.cancelable&&!paged())e.preventDefault();pull=null;pullTo(0)}else pull=north()?{x:t.clientX,y:t.clientY,d:0}:null},{passive:false});
+ if(e.touches.length>1){if(e.cancelable&&!paged())e.preventDefault();pull=null;pullTo(0);nip=e.touches.length===2&&far()&&!paged()?{d:grip(e)[2],k:1}:null}else pull=north()?{x:t.clientX,y:t.clientY,d:0}:null},{passive:false});
 svg.addEventListener('touchmove',e=>{const t=e.touches[0];
- if(e.touches.length>1){if(paged())return;if(e.cancelable)e.preventDefault();if(!fol)return;
+ if(e.touches.length>1){if(paged())return;if(e.cancelable)e.preventDefault();if(nip)nip.k=grip(e)[2]/nip.d;if(!fol)return;
   const g=grip(e),o=fol.g;fol.g=g;if(o){cancelAnimationFrame(anim);vb=clampBox({...vb,x:vb.x-(g[0]-o[0])*vb.w/r.width,y:vb.y-(g[1]-o[1])*vb.h/r.height});if(g[2]>0)zoom(o[2]/g[2],g[0],g[1]);fol.v={...vb}}return}
  if(pull){const dx=Math.abs(t.clientX-pull.x);pull.d=t.clientY-pull.y;if(pull.d<-10||(dx>24&&dx>pull.d)){pull=null;pullTo(0)}else pullTo(pull.d)}
  if(!fol)return;if(fol.x!==undefined){fol.v=clampBox({...fol.v,x:fol.v.x-(t.clientX-fol.x)*vb.w/r.width,y:fol.v.y-(t.clientY-fol.y)*vb.h/r.height});animate(fol.v,150)}fol.x=t.clientX;fol.y=t.clientY},{passive:false});
-for(const n of['touchend','touchcancel'])svg.addEventListener(n,e=>{if(fol)fol.x=fol.g=undefined;if(e.touches.length)return;
+for(const n of['touchend','touchcancel'])svg.addEventListener(n,e=>{if(fol)fol.x=fol.g=undefined;if(e.touches.length)return;if(nip&&nip.k<.85&&n==='touchend')reveal();nip=null;
  if(pull&&pull.d>=PULL&&n==='touchend'){pl.classList.add('busy');pl.lastElementChild.textContent='Memuat ulang';location.reload()}else pullTo(0);pull=null;fol=null;setTimeout(bars,400)},{passive:true});
-addEventListener('resize',bars);
+addEventListener('resize',()=>{bars();if(settle&&document.documentElement.classList.contains('chrome-ui'))settle()});
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ICON={krl:'<rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M9.5 17 8 21M14.5 17l1.5 4M8.8 13.600h.01M15.2 13.600h.01"/>',lrt:'<path d="M9 2.500h6M12 2.500V6M10 17l-1.5 4M14 17l1.5 4M6 12h12"/><rect x="6" y="6" width="12" height="11" rx="3.5"/>',mrt:'<path d="M3 21V11a9 9 0 0 1 18 0v10M8 12.500h8M10 18l-1 3M14 18l1 3"/><rect x="8" y="7.5" width="8" height="10.5" rx="2.5"/>',brt:'<rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16M12 4v7"/><circle cx="8" cy="18.5" r="1.8"/><circle cx="16" cy="18.5" r="1.8"/>',plan:'<circle cx="5" cy="18.5" r="2.3"/><circle cx="19" cy="5.5" r="2.3"/><path d="M7.2 16.5 17 7.3" stroke-dasharray="2.8 3"/>',
@@ -723,7 +732,7 @@ document.querySelectorAll('.panel').forEach(p=>{let y0=null,s0=0,dy=0;const L=is
  h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)}});
 // ===== Dock =====
 $('zoom').innerHTML=[['zi','plus','Zoom in'],['zo','minus','Zoom out'],['zr','home','Kembali ke Jabodetabek']].map(([i,n,t])=>`<button id="${i}" aria-label="${t}" title="${t}">${icon(n)}</button>`).join('');
-$('zi').onclick=()=>zoom(.5,...mid(),220);$('zo').onclick=()=>zoom(2,...mid(),220);$('zr').onclick=()=>home();
+$('zi').onclick=()=>zoom(.5,...mid(),220);$('zo').onclick=()=>{if(far())reveal();else zoom(2,...mid(),220)};$('zr').onclick=reset;
 $('act').innerHTML=[['presets','Preset'],['layers','Layer']].map(([i,t])=>`<button id="b-${i}" aria-expanded="false" aria-controls="${i}">${icon(i)}${t}</button>`).join('');
 $('b-presets').onclick=()=>openPanel('presets');$('b-layers').onclick=()=>openPanel('layers');
 // Mode buttons pick the modes; Rencana adds the planned and under-construction lines of the picked modes.
@@ -762,7 +771,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.03.20261229223231. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.07.03.20261229225316. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
