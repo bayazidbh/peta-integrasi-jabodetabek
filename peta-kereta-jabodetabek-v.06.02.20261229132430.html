@@ -59,6 +59,9 @@ button{cursor:pointer;background:none;border:0;padding:0}
 #at a{color:inherit}[data-bg=map] #at{color:#2b3640;text-shadow:0 0 3px #fff,0 0 2px #fff}
 #toast{position:fixed;z-index:40;left:50%;top:calc(70px + var(--st));transform:translate(-50%,-8px);width:max-content;max-width:min(420px,calc(100vw - 32px));padding:9px 14px;border-radius:10px;background:#1c2733;color:#fff;font-size:14px;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;pointer-events:none}
 #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+#ask{position:fixed;z-index:12;left:10px;right:10px;bottom:calc(var(--dock) + 14px + var(--sb));padding:14px 8px 6px 16px;border-radius:14px;background:var(--surface);box-shadow:var(--shadow);line-height:1.35}
+#ask div{display:flex;justify-content:flex-end;gap:2px;margin-top:4px}
+#ask button{min-height:44px;padding:0 14px;border-radius:10px;font-weight:650;color:var(--muted)}#ask button[data-a="1"]{color:var(--accent)}
 /* panels: bottom sheets on phones, side panel and popovers on larger screens */
 .panel{position:fixed;z-index:30;left:0;right:0;bottom:0;display:flex;flex-direction:column;background:var(--surface);border-radius:18px 18px 0 0;box-shadow:var(--shadow);visibility:hidden;transform:translateY(102%);transition:transform .24s cubic-bezier(.2,.8,.2,1),visibility .24s,height .2s;outline:0}
 .panel.open{visibility:visible;transform:none}
@@ -149,6 +152,7 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
  #station,#station.full{left:16px;right:auto;width:380px;top:calc(74px + var(--st));bottom:16px;height:auto}
  #layers,#presets{left:auto;right:16px;bottom:calc(var(--dock) + 12px);width:400px;max-height:calc(100dvh - var(--dock) - 28px)}
  #presets{width:460px}
+ #ask{left:auto;right:16px;width:400px}
 }
 @media(orientation:landscape) and (max-height:520px){#search,#station,#station.full{width:320px}body.st #zoom{margin-left:336px}#zoom button{height:34px}#station{top:calc(68px + var(--st));bottom:8px}}
 @media(min-width:760px) and (max-width:1080px),(orientation:landscape) and (max-height:520px){body.st .right{flex-direction:column}body.st #at{margin-left:396px}body.st .act button{height:42px}body.st #act{height:50px}}
@@ -171,6 +175,7 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
 </section>
 <section class="panel" id="layers" role="dialog" aria-label="Layer" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Layer</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
 <section class="panel" id="presets" role="dialog" aria-label="Preset" tabindex="-1"><div class="grab"></div><div class="hd"><h2>Preset</h2><button class="x" data-close aria-label="Tutup"></button></div><div class="bd"></div></section>
+<div id="ask" role="alertdialog" aria-labelledby="askt" hidden><span id="askt">Belum ada moda yang dipilih. Tampilkan semua jalur rencana?</span><div><button data-a="0">Tutup</button><button data-a="1">Tampilkan</button></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 const W=2200,H=1682,LON0=105.85,LON1=107.55,LAT0=-5.8,LAT1=-7.1;
@@ -440,6 +445,7 @@ function zoom(f,cx,cy,ms=0){const ux=vb.x+(cx-r.left)*vb.w/r.width,uy=vb.y+(cy-r
 const mid=()=>{const i=insets();return[r.left+i.l+(r.width-i.l)/2,r.top+i.t+(r.height-i.t-i.b)/2]};
 addEventListener('resize',()=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,u=vb.w/r.width;r=svg.getBoundingClientRect();const b=box(u*r.width);vb={...b,x:cx-b.w/2,y:cy-b.h/2};dockVar();apply()});
 const dockVar=()=>document.documentElement.style.setProperty('--dock',$('dock').offsetHeight+'px');
+if(window.ResizeObserver)new ResizeObserver(dockVar).observe($('dock'));
 // ===== Gestures: drag, pinch, wheel, tap, double tap =====
 const P={};let mv=0,tapT=0,tapAt=null;
 svg.addEventListener('pointerdown',e=>{cancelAnimationFrame(anim);svg.setPointerCapture(e.pointerId);if(!Object.keys(P).length)mv=0;P[e.pointerId]=[e.clientX,e.clientY];svg.classList.add('drag');if(document.activeElement&&document.activeElement.matches('input'))document.activeElement.blur()});
@@ -454,7 +460,7 @@ const up=e=>{const was=P[e.pointerId];delete P[e.pointerId];if(!Object.keys(P).l
 svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
 svg.addEventListener('wheel',e=>{e.preventDefault();cancelAnimationFrame(anim);const d=e.deltaY*(e.deltaMode===1?30:1);zoom(Math.exp(Math.max(-120,Math.min(120,d))*(e.ctrlKey?.01:.0018)),e.clientX,e.clientY)},{passive:false});
 svg.addEventListener('keydown',e=>{const s=vb.w*.12,k={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[e.key];if(k){e.preventDefault();animate(clampBox({...vb,x:vb.x+k[0],y:vb.y+k[1]}),160)}});
-addEventListener('keydown',e=>{if(e.key==='Escape'){if(open_)closePanel();return}if(e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(asking)answer(false);else if(open_)closePanel();return}if(e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.key==='+'||e.key==='=')zoom(.6,...mid(),200);else if(e.key==='-')zoom(1.65,...mid(),200);else if(e.key==='0')home();else if(e.key==='/'){e.preventDefault();$('sq').focus()}});
 // ===== Interface building blocks =====
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -487,12 +493,18 @@ $('zoom').innerHTML=[['zi','plus','Perbesar'],['zo','minus','Perkecil'],['zr','h
 $('zi').onclick=()=>zoom(.5,...mid(),220);$('zo').onclick=()=>zoom(2,...mid(),220);$('zr').onclick=()=>home();
 $('act').innerHTML=[['presets','Preset'],['layers','Layer']].map(([i,t])=>`<button id="b-${i}" aria-expanded="false" aria-controls="${i}">${icon(i)}${t}</button>`).join('');
 $('b-presets').onclick=()=>openPanel('presets');$('b-layers').onclick=()=>openPanel('layers');
-// Mode buttons drive operating lines; Rencana drives planned/under-construction lines (planned buses only while BRT is on).
-const QK=[['krl','KRL','KRL dan KA lokal yang beroperasi'],['lrt','LRT','LRT yang beroperasi'],['mrt','MRT','MRT yang beroperasi'],['brt','BRT','BRT dan TransJabodetabek yang beroperasi'],['plan','Rencana','Jalur rencana dan konstruksi']];
+// Mode buttons pick the modes; Rencana adds the planned and under-construction lines of the picked modes.
+const QK=[['krl','KRL','KRL dan KA lokal yang beroperasi'],['lrt','LRT','LRT yang beroperasi'],['mrt','MRT','MRT yang beroperasi'],['brt','BRT','BRT dan TransJabodetabek yang beroperasi'],['plan','Rencana','Tampilkan juga jalur rencana dan konstruksi dari moda yang dipilih']];
 const inQ=(l,q)=>q==='plan'?l.st!=='op':l.cat===q&&l.st==='op',qOn=q=>LINES.some(l=>l.on&&inQ(l,q));
-function setMode(q,on){const plan=qOn('plan'),brt=qOn('brt');LINES.forEach(l=>{if(inQ(l,q))l.on=on&&(q!=='plan'||l.cat!=='brt'||brt);else if(q==='brt'&&l.cat==='brt')l.on=on&&plan})}
+const MODES=['krl','lrt','mrt','brt'],anyMode=()=>MODES.some(qOn);
+let asking=false; // Rencana is on but no mode is picked, so the user is asked what to show
+function setMode(q,on){const plan=asking||qOn('plan'),none=!anyMode();
+ if(q==='plan'){asking=on&&none;LINES.forEach(l=>{if(l.st!=='op')l.on=on&&qOn(l.cat)});return}
+ LINES.forEach(l=>{if(l.cat===q)l.on=on&&(l.st==='op'||plan);else if(none&&l.st!=='op')l.on=false});asking=plan&&!anyMode()}
+function answer(all){asking=false;if(all)LINES.forEach(l=>{if(l.st!=='op')l.on=true});sync();$('modes').querySelector('[data-q=plan]').focus({preventScroll:true})}
+$('ask').addEventListener('click',e=>{const b=e.target.closest('button');if(b)answer(b.dataset.a==='1')});
 $('modes').innerHTML=QK.map(([q,n,t])=>`<button data-q="${q}" title="${t}">${icon(q)}${n}</button>`).join('');
-$('modes').onclick=e=>{const b=e.target.closest('button');if(b){setMode(b.dataset.q,!qOn(b.dataset.q));sync()}};
+$('modes').onclick=e=>{const b=e.target.closest('button');if(b){setMode(b.dataset.q,b.dataset.q==='plan'&&asking?false:!qOn(b.dataset.q));sync()}};
 // ===== Presets =====
 const PRE=[['Sehari-hari',[['Kereta','KRL, LRT, MRT',l=>l.cat!=='brt'&&l.st==='op'],['Kereta + BRT','Ditambah koridor busway utama',l=>l.st==='op'&&(l.cat!=='brt'||l.sub==='b24')],['Bus','BRT dan TransJabodetabek',l=>l.st==='op'&&l.cat==='brt'],['Semua moda','Semua yang beroperasi',l=>l.st==='op']]],
  ['Kebutuhan khusus',[['Komuter','KRL, KA lokal, TransJabodetabek',l=>l.st==='op'&&(l.cat==='krl'||l.sub==='tj')],['24 jam','Koridor BRT malam hari',l=>l.sub==='b24']]],
@@ -502,7 +514,7 @@ const PALL=PRE.flatMap(g=>g[1]);
 const thumb=f=>{const L=LINES.filter(f),pick=[];for(const l of[...L.filter(l=>l.st!=='op'),...L]){const k=l.c+(l.st!=='op');if(!pick.some(p=>p.c===l.c))pick.push(l);if(pick.length===4)break}
  return `<svg viewBox="0 0 34 34" aria-hidden="true">${pick.map((l,i)=>{const y=17+(i-(pick.length-1)/2)*8;return `<path d="M2 ${y}h10l10 ${i%2?-3:3}h10" fill="none" stroke="${l.c}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"${l.st!=='op'?' stroke-dasharray="4 6"':''}/>`}).join('')}</svg>`};
 $('presets').querySelector('.bd').innerHTML=PRE.map(([g,L])=>`<h3>${g}</h3><div class="pgrid">${L.map(p=>`<button data-p="${PALL.indexOf(p)}">${thumb(p[2])}<b>${p[0]}</b><small>${p[1]}</small></button>`).join('')}</div>`).join('');
-$('presets').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=PALL[b.dataset.p];LINES.forEach(l=>l.on=!!p[2](l));sync();if(!wide()){closePanel('presets');toast('Preset '+p[0]+' dipakai')}});
+$('presets').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=PALL[b.dataset.p];asking=false;LINES.forEach(l=>l.on=!!p[2](l));sync();if(!wide()){closePanel('presets');toast('Preset '+p[0]+' dipakai')}});
 // ===== Layers =====
 const sw=l=>`<svg viewBox="0 0 26 8" aria-hidden="true"><path d="M2 4h22" stroke="${l.c}" stroke-width="5" stroke-linecap="${l.sub==='bx'?'round':'butt'}"${l.st!=='op'?' stroke-dasharray="6 3.5"':l.sub==='bx'?' stroke-dasharray=".1 7"':''}/></svg>`;
 const SVC={k1:['CKR'],k2:['RKS'],k3:['TNG'],k4:['BGR'],k6:['TPK'],k7:['BST'],ns1:['MRT'],lj1:['LRTJ'],lj2:['LRTJ'],lb1:['LRTC'],lb2:['LRTB'],km:['MER'],kw:['WAL','JTL'],kp:['PGR']};
@@ -515,18 +527,18 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Peta dimuat makin rinci saat diperbesar, sampai batas ini. Pilih Hemat untuk mengurangi pemakaian data. Satelit pada tingkat Maksimal perlu internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Unduh peta sebagai satu file HTML yang bisa dibuka tanpa internet.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">berkas teks</a>.</p><p class="note">Versi v.06.01.20261229130358. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">berkas teks</a>.</p><p class="note">Versi v.06.02.20261229132430. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
-LP.addEventListener('change',e=>{const d=e.target.dataset,on=e.target.checked;if(d.l)LN[d.l].on=on;else if(d.s)LINES.forEach(l=>{if(l.sub===d.s&&l.st==='op')l.on=on});else if(d.g)setMode(d.g,on);sync()});
+LP.addEventListener('change',e=>{const d=e.target.dataset,on=e.target.checked;if(d.l)LN[d.l].on=on;else if(d.s)LINES.forEach(l=>{if(l.sub===d.s&&l.st==='op')l.on=on});else if(d.g==='plan')LINES.forEach(l=>{if(l.st!=='op')l.on=on});else if(d.g)setMode(d.g,on);asking=false;sync()});
 const tri=(i,L)=>{const n=L.filter(l=>l.on).length;i.checked=n===L.length;i.indeterminate=n>0&&n<L.length;return n};
 function ui(){LP.querySelectorAll('[data-l]').forEach(i=>i.checked=LN[i.dataset.l].on);LP.querySelectorAll('[data-s]').forEach(i=>tri(i,LINES.filter(l=>l.sub===i.dataset.s&&l.st==='op')));
  LP.querySelectorAll('[data-g]').forEach(i=>{const L=LINES.filter(l=>inQ(l,i.dataset.g)),n=tri(i,L);LP.querySelector(`[data-n=${i.dataset.g}]`).textContent=n+' dari '+L.length});
  LP.querySelectorAll('[data-base]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.base===cur));LP.querySelectorAll('[data-lv]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.lv===MAXL));
- $('modes').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',qOn(b.dataset.q)));
+ $('modes').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',qOn(b.dataset.q)||(b.dataset.q==='plan'&&asking)));
  $('presets').querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',LINES.every(l=>!!l.on===!!PALL[b.dataset.p][2](l))))}
-function sync(){retier();LINES.forEach(l=>{l.g.style.display=l.on?'':'none'});ui();apply()}
+function sync(){$('ask').hidden=!asking;retier();LINES.forEach(l=>{l.g.style.display=l.on?'':'none'});ui();apply()}
 // ===== Backgrounds =====
 const cache={},at=$('at');let cur='sat',satOK=false;
 function show(k,u,a){if(cur!==k)return;if(u)bg.setAttribute('href',u);else bg.removeAttribute('href');satOK=k==='sat'&&!!u;document.body.dataset.bg=satOK?'sat':'map';vg.style.display=satOK?'none':'';apply()}

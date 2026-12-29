@@ -29,7 +29,7 @@ together with the lines that are planned or under construction. The interface is
 | Plan a trip | Tap the origin station, open **Rute**, then pick a destination |
 | Check another day or time | Tap **Ubah waktu** in the station panel |
 | Show or hide a mode | Tap **KRL**, **LRT**, **MRT** or **BRT** |
-| Show planned lines | Tap **Rencana** |
+| Show planned lines of the selected modes | Tap **Rencana** |
 | Switch to a ready-made view | Tap **Preset** |
 | Choose individual lines or the background | Tap **Layer** |
 | Save an offline copy | **Layer** > **Simpan untuk offline** |
