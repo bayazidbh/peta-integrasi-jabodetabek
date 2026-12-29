@@ -11,11 +11,26 @@ VARIAN RUTE
 2. Terminal Bekasi ke Galunggung (Galunggung)
    Setiap hari, 05.00-22.00, tiap sekitar 20 menit
 3. Terminal Bekasi ke Terminal Bekasi (Galunggung dan Bekasi)
-   Setiap hari, 05.00-22.00, tiap sekitar 5 menit
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
 4. Terminal Bekasi ke Kampung Melayu (Kampung Melayu)
-   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 10 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 10 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
 5. Terminal Bekasi ke Terminal Bekasi (Kampung Melayu dan Bekasi)
-   Setiap hari, 05.00-22.00, tiap sekitar 18 menit
+   Hari kerja, 05.00-05.59, tiap sekitar 20 menit
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+   Hari kerja, 06.00-08.59, tiap sekitar 18 menit
+   Hari kerja, 09.00-15.59, tiap sekitar 20 menit
+   Hari kerja, 16.00-19.59, tiap sekitar 18 menit
+   Hari kerja, 20.00-22.00, tiap sekitar 20 menit
 
 
 1. KE BEKASI
@@ -23,28 +38,28 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Galunggung
-    5 mnt  Halimun
-   10 mnt  Pasar Rumput
-   13 mnt  Halte Manggarai Temporer 1
-   18 mnt  Timur St. Manggarai
-   25 mnt  Matraman Baru
-   29 mnt  Stasiun Jatinegara
-   32 mnt  Flyover Jatinegara
-   88 mnt  Grand Kota Bintang
-   94 mnt  Ruko Jakasampurna
-   98 mnt  Jln. Satria Raya
-  102 mnt  Rumah Sakit Kayuringin Kalimalang
-  105 mnt  Jln. Lele Kayuringin
-  108 mnt  Mega Mall Bekasi
-  112 mnt  Sbr. Simpang Pekayon Ahmad Yani
-  114 mnt  Simpang Rw. Panjang Ahmad Yani
-  116 mnt  Cut Mutia 4
-  117 mnt  Sbr. Cut Mutia 5
-  120 mnt  Cut Mutia 3
-  122 mnt  Sbr. Unisma
-  123 mnt  Melati Cut Mutia
-  126 mnt  Sbr. GOR Betos Cut Mutia
-  129 mnt  Terminal Bekasi
+    3 mnt  Halimun
+    7 mnt  Pasar Rumput
+   10 mnt  Halte Manggarai Temporer 1
+   13 mnt  Timur St. Manggarai
+   17 mnt  Matraman Baru
+   20 mnt  Stasiun Jatinegara
+   23 mnt  Flyover Jatinegara
+   42 mnt  Grand Kota Bintang
+   46 mnt  Ruko Jakasampurna
+   49 mnt  Jln. Satria Raya
+   52 mnt  Rumah Sakit Kayuringin Kalimalang
+   55 mnt  Jln. Lele Kayuringin
+   58 mnt  Mega Mall Bekasi
+   61 mnt  Sbr. Simpang Pekayon Ahmad Yani
+   63 mnt  Simpang Rw. Panjang Ahmad Yani
+   65 mnt  Cut Mutia 4
+   66 mnt  Sbr. Cut Mutia 5
+   68 mnt  Cut Mutia 3
+   70 mnt  Sbr. Unisma
+   71 mnt  Melati Cut Mutia
+   74 mnt  Sbr. GOR Betos Cut Mutia
+   77 mnt  Terminal Bekasi
 
 Perkiraan berangkat dari Galunggung, setiap hari:
   05 | 00 42
@@ -71,31 +86,31 @@ Perkiraan berangkat dari Galunggung, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Terminal Bekasi
-    5 mnt  GOR Betos Cut Mutia
-    6 mnt  Rawa Baru Cut Mutia
-    8 mnt  Unisma
-   10 mnt  Sbr. Cut Mutia 3
-   13 mnt  Cut Mutia 5
-   15 mnt  Cut Mutia 6
-   18 mnt  Pekayon Ahmad Yani
-   19 mnt  Simpang Pekayon Ahmad Yani
-   22 mnt  Bekasi Barat
-   23 mnt  Mall Metropolitan
-   25 mnt  Jln. Villa Utama
-   27 mnt  Halte Grand
-   34 mnt  Jln. Chandrabaga
-   36 mnt  Jembatan Chandrabaga
-   42 mnt  Jln. Borobudur Malabar
-   99 mnt  Pedati Prumpung
-  104 mnt  Stasiun Jatinegara
-  108 mnt  Jatinegara
-  110 mnt  Kampung Melayu
-  117 mnt  Matraman Baru
-  125 mnt  Plaza St. Manggarai
-  128 mnt  Halte Manggarai Temporer 2
-  138 mnt  Pasar Rumput
-  142 mnt  Halimun
-  148 mnt  Galunggung
+    3 mnt  GOR Betos Cut Mutia
+    4 mnt  Rawa Baru Cut Mutia
+    6 mnt  Unisma
+    8 mnt  Sbr. Cut Mutia 3
+   11 mnt  Cut Mutia 5
+   13 mnt  Cut Mutia 6
+   16 mnt  Pekayon Ahmad Yani
+   17 mnt  Simpang Pekayon Ahmad Yani
+   19 mnt  Bekasi Barat
+   20 mnt  Mall Metropolitan
+   22 mnt  Jln. Villa Utama
+   24 mnt  Halte Grand
+   29 mnt  Jln. Chandrabaga
+   31 mnt  Jembatan Chandrabaga
+   35 mnt  Jln. Borobudur Malabar
+   54 mnt  Pedati Prumpung
+   58 mnt  Stasiun Jatinegara
+   61 mnt  Jatinegara
+   63 mnt  Kampung Melayu
+   67 mnt  Matraman Baru
+   72 mnt  Plaza St. Manggarai
+   74 mnt  Halte Manggarai Temporer 2
+   80 mnt  Pasar Rumput
+   83 mnt  Halimun
+   87 mnt  Galunggung
 
 Perkiraan berangkat dari Terminal Bekasi, setiap hari:
   05 | 00 20 40
@@ -123,72 +138,100 @@ Perkiraan berangkat dari Terminal Bekasi, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Terminal Bekasi
-    5 mnt  GOR Betos Cut Mutia
-    6 mnt  Rawa Baru Cut Mutia
-    8 mnt  Unisma
-   10 mnt  Sbr. Cut Mutia 3
-   13 mnt  Cut Mutia 5
-   14 mnt  Cut Mutia 6
-   18 mnt  Pekayon Ahmad Yani
-   18 mnt  Simpang Pekayon Ahmad Yani
-   21 mnt  Bekasi Barat
-   23 mnt  Mall Metropolitan
-   25 mnt  Jln. Villa Utama
-   26 mnt  Halte Grand
-   34 mnt  Jln. Chandrabaga
-   36 mnt  Jembatan Chandrabaga
-   42 mnt  Jln. Borobudur Malabar
-   99 mnt  Pedati Prumpung
-  104 mnt  Stasiun Jatinegara
-  108 mnt  Jatinegara
-  110 mnt  Kampung Melayu
-  117 mnt  Matraman Baru
-  125 mnt  Plaza St. Manggarai
-  128 mnt  Halte Manggarai Temporer 2
-  138 mnt  Pasar Rumput
-  142 mnt  Halimun
-  148 mnt  Galunggung
-  154 mnt  Halimun
-  158 mnt  Pasar Rumput
-  162 mnt  Halte Manggarai Temporer 1
-  166 mnt  Timur St. Manggarai
-  173 mnt  Matraman Baru
-  177 mnt  Stasiun Jatinegara
-  180 mnt  Flyover Jatinegara
-  236 mnt  Grand Kota Bintang
-  243 mnt  Ruko Jakasampurna
-  247 mnt  Jln. Satria Raya
-  250 mnt  Rumah Sakit Kayuringin Kalimalang
-  254 mnt  Jln. Lele Kayuringin
-  257 mnt  Mega Mall Bekasi
-  260 mnt  Sbr. Simpang Pekayon Ahmad Yani
-  263 mnt  Simpang Rw. Panjang Ahmad Yani
-  265 mnt  Cut Mutia 4
-  266 mnt  Sbr. Cut Mutia 5
-  268 mnt  Cut Mutia 3
-  270 mnt  Sbr. Unisma
-  272 mnt  Melati Cut Mutia
-  274 mnt  Sbr. GOR Betos Cut Mutia
-  277 mnt  Terminal Bekasi
+    3 mnt  GOR Betos Cut Mutia
+    4 mnt  Rawa Baru Cut Mutia
+    6 mnt  Unisma
+    8 mnt  Sbr. Cut Mutia 3
+   11 mnt  Cut Mutia 5
+   12 mnt  Cut Mutia 6
+   15 mnt  Pekayon Ahmad Yani
+   15 mnt  Simpang Pekayon Ahmad Yani
+   18 mnt  Bekasi Barat
+   20 mnt  Mall Metropolitan
+   22 mnt  Jln. Villa Utama
+   23 mnt  Halte Grand
+   28 mnt  Jln. Chandrabaga
+   30 mnt  Jembatan Chandrabaga
+   33 mnt  Jln. Borobudur Malabar
+   53 mnt  Pedati Prumpung
+   56 mnt  Stasiun Jatinegara
+   60 mnt  Jatinegara
+   62 mnt  Kampung Melayu
+   66 mnt  Matraman Baru
+   71 mnt  Plaza St. Manggarai
+   73 mnt  Halte Manggarai Temporer 2
+   79 mnt  Pasar Rumput
+   82 mnt  Halimun
+   86 mnt  Galunggung
+   90 mnt  Halimun
+   93 mnt  Pasar Rumput
+   96 mnt  Halte Manggarai Temporer 1
+   99 mnt  Timur St. Manggarai
+  103 mnt  Matraman Baru
+  106 mnt  Stasiun Jatinegara
+  109 mnt  Flyover Jatinegara
+  128 mnt  Grand Kota Bintang
+  132 mnt  Ruko Jakasampurna
+  136 mnt  Jln. Satria Raya
+  138 mnt  Rumah Sakit Kayuringin Kalimalang
+  141 mnt  Jln. Lele Kayuringin
+  144 mnt  Mega Mall Bekasi
+  146 mnt  Sbr. Simpang Pekayon Ahmad Yani
+  149 mnt  Simpang Rw. Panjang Ahmad Yani
+  151 mnt  Cut Mutia 4
+  152 mnt  Sbr. Cut Mutia 5
+  154 mnt  Cut Mutia 3
+  156 mnt  Sbr. Unisma
+  158 mnt  Melati Cut Mutia
+  160 mnt  Sbr. GOR Betos Cut Mutia
+  163 mnt  Terminal Bekasi
 
-Perkiraan berangkat dari Terminal Bekasi, setiap hari:
-  05 | 00 05 10 15 20 25 30 35 40 45 50 55
-  06 | 00 05 10 15 20 25 30 35 40 45 50 55
-  07 | 00 05 10 15 20 25 30 35 40 45 50 55
-  08 | 00 05 10 15 20 25 30 35 40 45 50 55
-  09 | 00 05 10 15 20 25 30 35 40 45 50 55
-  10 | 00 05 10 15 20 25 30 35 40 45 50 55
-  11 | 00 05 10 15 20 25 30 35 40 45 50 55
-  12 | 00 05 10 15 20 25 30 35 40 45 50 55
-  13 | 00 05 10 15 20 25 30 35 40 45 50 55
-  14 | 00 05 10 15 20 25 30 35 40 45 50 55
-  15 | 00 05 10 15 20 25 30 35 40 45 50 55
-  16 | 00 05 10 15 20 25 30 35 40 45 50 55
-  17 | 00 05 10 15 20 25 30 35 40 45 50 55
-  18 | 00 05 10 15 20 25 30 35 40 45 50 55
-  19 | 00 05 10 15 20 25 30 35 40 45 50 55
-  20 | 00 05 10 15 20 25 30 35 40 45 50 55
-  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
   22 | 00
 
 
@@ -197,44 +240,72 @@ Perkiraan berangkat dari Terminal Bekasi, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Terminal Bekasi
-    5 mnt  GOR Betos Cut Mutia
-    6 mnt  Rawa Baru Cut Mutia
-    8 mnt  Unisma
-   10 mnt  Sbr. Cut Mutia 3
-   13 mnt  Cut Mutia 5
-   15 mnt  Cut Mutia 6
-   18 mnt  Pekayon Ahmad Yani
-   19 mnt  Simpang Pekayon Ahmad Yani
-   22 mnt  Bekasi Barat
-   23 mnt  Mall Metropolitan
-   25 mnt  Jln. Villa Utama
-   27 mnt  Halte Grand
-   34 mnt  Jln. Chandrabaga
-   36 mnt  Jembatan Chandrabaga
-   42 mnt  Jln. Borobudur Malabar
-   99 mnt  Pedati Prumpung
-  105 mnt  Stasiun Jatinegara
-  109 mnt  Jatinegara
-  111 mnt  Kampung Melayu
+    3 mnt  GOR Betos Cut Mutia
+    4 mnt  Rawa Baru Cut Mutia
+    6 mnt  Unisma
+    8 mnt  Sbr. Cut Mutia 3
+   11 mnt  Cut Mutia 5
+   13 mnt  Cut Mutia 6
+   16 mnt  Pekayon Ahmad Yani
+   17 mnt  Simpang Pekayon Ahmad Yani
+   19 mnt  Bekasi Barat
+   20 mnt  Mall Metropolitan
+   22 mnt  Jln. Villa Utama
+   24 mnt  Halte Grand
+   29 mnt  Jln. Chandrabaga
+   31 mnt  Jembatan Chandrabaga
+   35 mnt  Jln. Borobudur Malabar
+   54 mnt  Pedati Prumpung
+   58 mnt  Stasiun Jatinegara
+   61 mnt  Jatinegara
+   63 mnt  Kampung Melayu
 
-Perkiraan berangkat dari Terminal Bekasi, setiap hari:
-  05 | 00 06 12 18 24 30 36 42 48 54
-  06 | 00 06 12 18 24 30 36 42 48 54
-  07 | 00 06 12 18 24 30 36 42 48 54
-  08 | 00 06 12 18 24 30 36 42 48 54
-  09 | 00 06 12 18 24 30 36 42 48 54
-  10 | 00 06 12 18 24 30 36 42 48 54
-  11 | 00 06 12 18 24 30 36 42 48 54
-  12 | 00 06 12 18 24 30 36 42 48 54
-  13 | 00 06 12 18 24 30 36 42 48 54
-  14 | 00 06 12 18 24 30 36 42 48 54
-  15 | 00 06 12 18 24 30 36 42 48 54
-  16 | 00 06 12 18 24 30 36 42 48 54
-  17 | 00 06 12 18 24 30 36 42 48 54
-  18 | 00 06 12 18 24 30 36 42 48 54
-  19 | 00 06 12 18 24 30 36 42 48 54
-  20 | 00 06 12 18 24 30 36 42 48 54
-  21 | 00 06 12 18 24 30 36 42 48 54
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  06 | 00 10 20 30 40 50
+  07 | 00 10 20 30 40 50
+  08 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  16 | 00 10 20 30 40 50
+  17 | 00 10 20 30 40 50
+  18 | 00 10 20 30 40 50
+  19 | 00 10 20 30 40 50
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
   22 | 00
 
 
@@ -243,58 +314,87 @@ Perkiraan berangkat dari Terminal Bekasi, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Terminal Bekasi
-    5 mnt  GOR Betos Cut Mutia
-    7 mnt  Rawa Baru Cut Mutia
-    8 mnt  Unisma
-   10 mnt  Sbr. Cut Mutia 3
-   13 mnt  Cut Mutia 5
-   15 mnt  Cut Mutia 6
-   18 mnt  Pekayon Ahmad Yani
-   19 mnt  Simpang Pekayon Ahmad Yani
-   22 mnt  Bekasi Barat
-   23 mnt  Mall Metropolitan
-   25 mnt  Jln. Villa Utama
-   27 mnt  Halte Grand
-   34 mnt  Jln. Chandrabaga
-   36 mnt  Jembatan Chandrabaga
-   42 mnt  Jln. Borobudur Malabar
-   99 mnt  Pedati Prumpung
-  104 mnt  Stasiun Jatinegara
-  109 mnt  Jatinegara
-  111 mnt  Kampung Melayu
-  121 mnt  Stasiun Jatinegara
-  124 mnt  Flyover Jatinegara
-  179 mnt  Grand Kota Bintang
-  186 mnt  Ruko Jakasampurna
-  190 mnt  Jln. Satria Raya
-  194 mnt  Rumah Sakit Kayuringin Kalimalang
-  197 mnt  Jln. Lele Kayuringin
-  201 mnt  Mega Mall Bekasi
-  204 mnt  Sbr. Simpang Pekayon Ahmad Yani
-  206 mnt  Simpang Rw. Panjang Ahmad Yani
-  208 mnt  Cut Mutia 4
-  209 mnt  Sbr. Cut Mutia 5
-  212 mnt  Cut Mutia 3
-  214 mnt  Sbr. Unisma
-  216 mnt  Melati Cut Mutia
-  218 mnt  Sbr. GOR Betos Cut Mutia
-  221 mnt  Terminal Bekasi
+    3 mnt  GOR Betos Cut Mutia
+    5 mnt  Rawa Baru Cut Mutia
+    6 mnt  Unisma
+    8 mnt  Sbr. Cut Mutia 3
+   11 mnt  Cut Mutia 5
+   13 mnt  Cut Mutia 6
+   16 mnt  Pekayon Ahmad Yani
+   17 mnt  Simpang Pekayon Ahmad Yani
+   19 mnt  Bekasi Barat
+   20 mnt  Mall Metropolitan
+   22 mnt  Jln. Villa Utama
+   24 mnt  Halte Grand
+   29 mnt  Jln. Chandrabaga
+   31 mnt  Jembatan Chandrabaga
+   35 mnt  Jln. Borobudur Malabar
+   54 mnt  Pedati Prumpung
+   58 mnt  Stasiun Jatinegara
+   61 mnt  Jatinegara
+   63 mnt  Kampung Melayu
+   69 mnt  Stasiun Jatinegara
+   71 mnt  Flyover Jatinegara
+   90 mnt  Grand Kota Bintang
+   95 mnt  Ruko Jakasampurna
+   98 mnt  Jln. Satria Raya
+  101 mnt  Rumah Sakit Kayuringin Kalimalang
+  103 mnt  Jln. Lele Kayuringin
+  106 mnt  Mega Mall Bekasi
+  109 mnt  Sbr. Simpang Pekayon Ahmad Yani
+  111 mnt  Simpang Rw. Panjang Ahmad Yani
+  113 mnt  Cut Mutia 4
+  114 mnt  Sbr. Cut Mutia 5
+  117 mnt  Cut Mutia 3
+  119 mnt  Sbr. Unisma
+  121 mnt  Melati Cut Mutia
+  123 mnt  Sbr. GOR Betos Cut Mutia
+  125 mnt  Terminal Bekasi
 
-Perkiraan berangkat dari Terminal Bekasi, setiap hari:
-  05 | 00 18 36 54
-  06 | 12 30 48
-  07 | 06 24 42
-  08 | 00 18 36 54
-  09 | 12 30 48
-  10 | 06 24 42
-  11 | 00 18 36 54
-  12 | 12 30 48
-  13 | 06 24 42
-  14 | 00 18 36 54
-  15 | 12 30 48
-  16 | 06 24 42
-  17 | 00 18 36 54
-  18 | 12 30 48
-  19 | 06 24 42
-  20 | 00 18 36 54
-  21 | 12 30 48
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  05 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  06 | 00 18 36 54
+  07 | 12 30 48
+  08 | 06 24 42
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  16 | 00 18 36 54
+  17 | 12 30 48
+  18 | 06 24 42
+  19 | 00 18 36 54
+
+Perkiraan berangkat dari Terminal Bekasi, hari kerja:
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00

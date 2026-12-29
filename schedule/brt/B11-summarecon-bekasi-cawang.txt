@@ -23,13 +23,13 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Summarecon Bekasi
-   11 mnt  RS Mitra Keluarga 1
-   14 mnt  Kayuringin 1
-   17 mnt  Mega Mall Bekasi
-   20 mnt  Bekasi Barat
-   46 mnt  Jatibening 1
-   84 mnt  Pool Taksi Cawang
-   92 mnt  BNN 2
+    6 mnt  RS Mitra Keluarga 1
+    9 mnt  Kayuringin 1
+   11 mnt  Mega Mall Bekasi
+   14 mnt  Bekasi Barat
+   25 mnt  Jatibening 1
+   39 mnt  Pool Taksi Cawang
+   44 mnt  BNN 2
 
 Perkiraan berangkat dari Summarecon Bekasi, setiap hari:
   05 | 00 21 42
@@ -56,12 +56,12 @@ Perkiraan berangkat dari Summarecon Bekasi, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Tol Barat 2
-   26 mnt  Jatibening 1
-   64 mnt  Pool Taksi Cawang
-   72 mnt  BNN 2
-  112 mnt  Jatibening 2
-  140 mnt  Mega Mall Bekasi
-  143 mnt  Tol Barat 2
+   11 mnt  Jatibening 1
+   25 mnt  Pool Taksi Cawang
+   30 mnt  BNN 2
+   44 mnt  Jatibening 2
+   56 mnt  Mega Mall Bekasi
+   58 mnt  Tol Barat 2
 
 Perkiraan berangkat dari Tol Barat 2, minggu dan hari libur:
   05 | 00 20 40
@@ -89,14 +89,14 @@ Perkiraan berangkat dari Tol Barat 2, minggu dan hari libur:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Tol Barat 2
-   26 mnt  Jatibening 1
-   64 mnt  Pool Taksi Cawang
-   72 mnt  BNN 2
-  112 mnt  Jatibening 2
-  141 mnt  Kayuringin 2
-  143 mnt  RS Mitra Keluarga 2
-  152 mnt  Bandar Djakarta Bekasi
-  157 mnt  Summarecon Bekasi
+   11 mnt  Jatibening 1
+   25 mnt  Pool Taksi Cawang
+   30 mnt  BNN 2
+   44 mnt  Jatibening 2
+   56 mnt  Kayuringin 2
+   58 mnt  RS Mitra Keluarga 2
+   63 mnt  Bandar Djakarta Bekasi
+   67 mnt  Summarecon Bekasi
 
 Perkiraan berangkat dari Tol Barat 2, minggu dan hari libur:
   05 | 00 20 40
@@ -124,18 +124,18 @@ Perkiraan berangkat dari Tol Barat 2, minggu dan hari libur:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Summarecon Bekasi
-   11 mnt  RS Mitra Keluarga 1
-   14 mnt  Kayuringin 1
-   17 mnt  Mega Mall Bekasi
-   20 mnt  Tol Barat 2
-   46 mnt  Jatibening 1
-   84 mnt  Pool Taksi Cawang
-   92 mnt  BNN 2
-  132 mnt  Jatibening 2
-  161 mnt  Kayuringin 2
-  164 mnt  RS Mitra Keluarga 2
-  172 mnt  Bandar Djakarta Bekasi
-  177 mnt  Summarecon Bekasi
+    6 mnt  RS Mitra Keluarga 1
+    9 mnt  Kayuringin 1
+   11 mnt  Mega Mall Bekasi
+   14 mnt  Tol Barat 2
+   25 mnt  Jatibening 1
+   39 mnt  Pool Taksi Cawang
+   44 mnt  BNN 2
+   58 mnt  Jatibening 2
+   70 mnt  Kayuringin 2
+   72 mnt  RS Mitra Keluarga 2
+   77 mnt  Bandar Djakarta Bekasi
+   81 mnt  Summarecon Bekasi
 
 Perkiraan berangkat dari Summarecon Bekasi, setiap hari:
   05 | 00
@@ -163,11 +163,11 @@ Perkiraan berangkat dari Summarecon Bekasi, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  BNN 2
-   40 mnt  Jatibening 2
-   68 mnt  Kayuringin 2
-   71 mnt  RS Mitra Keluarga 2
-   80 mnt  Bandar Djakarta Bekasi
-   85 mnt  Summarecon Bekasi
+   15 mnt  Jatibening 2
+   26 mnt  Kayuringin 2
+   29 mnt  RS Mitra Keluarga 2
+   34 mnt  Bandar Djakarta Bekasi
+   37 mnt  Summarecon Bekasi
 
 Perkiraan berangkat dari BNN 2, setiap hari:
   05 | 00 20

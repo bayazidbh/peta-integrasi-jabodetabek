@@ -1,0 +1,40 @@
+name: Deploy testing page
+# Pages serves main only, so the newest page of this branch is copied to testing/ there.
+on:
+  push:
+    branches: [testing]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: deploy-testing
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - name: Prepare the page
+        run: |
+          page=$(ls peta-kereta-jabodetabek-v.*.html | sort | tail -1)
+          sed '0,/<meta charset="utf-8">/s//<meta charset="utf-8"><meta name="robots" content="noindex">/' "$page" > /tmp/index.html
+          echo "PAGE=$page" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Copy to main
+        run: |
+          mkdir -p testing && cp /tmp/index.html testing/index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add testing
+          git diff --cached --quiet && exit 0
+          git commit -qm "Update testing page"
+          for i in 1 2 3; do git push && break; git pull -q --rebase; done
+      - name: Rebuild Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages will be rebuilt on the next push"

@@ -19,31 +19,31 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Jelambar 2
-    6 mnt  Univ. Trisakti
-    6 mnt  Univ. Tarumanegara
-    9 mnt  Gerbang Tol Tj. Duren
-   11 mnt  Jln. Gelong Baru Utara
-   30 mnt  Tol Kb. Jeruk 1
-   78 mnt  Rest Area Km 13 Jakarta Merak
-  104 mnt  Warung Mangga 2
-  108 mnt  Gading Serpong 2
-  109 mnt  Pakualam
-  112 mnt  Bhayangkara 2
-  114 mnt  Sutera Niaga 2
-  116 mnt  Bundaran Alam Sutera 2
-  119 mnt  Lotte Mart Serpong 2
-  121 mnt  Batalyon Kavaleri 2
-  123 mnt  SDN Pondok Jagung 2
-  125 mnt  RS Asshobirin 2
-  127 mnt  Les Belles Maisons 2
-  129 mnt  WTC Matahari 2
-  132 mnt  Melati Mas Residence 2
-  137 mnt  Sinarmas Land
-  139 mnt  BSD Plaza 2
-  142 mnt  ITC Serpong 2
-  145 mnt  Astek
-  147 mnt  Teraskota
-  151 mnt  Serpong BSD
+    4 mnt  Univ. Trisakti
+    4 mnt  Univ. Tarumanegara
+    7 mnt  Gerbang Tol Tj. Duren
+    9 mnt  Jln. Gelong Baru Utara
+   17 mnt  Tol Kb. Jeruk 1
+   34 mnt  Rest Area Km 13 Jakarta Merak
+   45 mnt  Warung Mangga 2
+   48 mnt  Gading Serpong 2
+   49 mnt  Pakualam
+   52 mnt  Bhayangkara 2
+   54 mnt  Sutera Niaga 2
+   56 mnt  Bundaran Alam Sutera 2
+   58 mnt  Lotte Mart Serpong 2
+   60 mnt  Batalyon Kavaleri 2
+   62 mnt  SDN Pondok Jagung 2
+   64 mnt  RS Asshobirin 2
+   66 mnt  Les Belles Maisons 2
+   68 mnt  WTC Matahari 2
+   71 mnt  Melati Mas Residence 2
+   74 mnt  Sinarmas Land
+   76 mnt  BSD Plaza 2
+   79 mnt  ITC Serpong 2
+   82 mnt  Astek
+   84 mnt  Teraskota
+   87 mnt  Serpong BSD
 
 Perkiraan berangkat dari Jelambar 2, setiap hari:
   05 | 00
@@ -59,28 +59,28 @@ Halte dan waktu tempuh dari halte pertama:
     3 mnt  Wisma BCA
     6 mnt  Samsat BSD
     8 mnt  ITC Serpong 1
-   12 mnt  Ruko BSD Sektor 7
-   13 mnt  BSD Plaza 1
-   18 mnt  Melati Mas Residence 1
-   21 mnt  WTC Matahari 1
-   23 mnt  Les Belles Maisons 1
-   26 mnt  RS Asshobirin 1
-   27 mnt  SDN Pondok Jagung 1
-   29 mnt  Batalyon Kavaleri 1
-   32 mnt  Lotte Mart Serpong 1
-   34 mnt  Bundaran Alam Sutera 1
-   36 mnt  Masjid At Taqwa
-   38 mnt  Bhayangkara 1
-   41 mnt  Pratama Abadi
-   43 mnt  Gading Serpong 1
-   46 mnt  Warung Mangga 1
-   49 mnt  Kb. Nanas
-   75 mnt  Rest Area Km 13 Merak Jakarta
-  125 mnt  Tol Kb. Jeruk 2
-  143 mnt  Taman Anggrek
-  146 mnt  UKRIDA
-  148 mnt  Univ. Tarumanegara 2
-  150 mnt  Jelambar 2
+   11 mnt  Ruko BSD Sektor 7
+   12 mnt  BSD Plaza 1
+   15 mnt  Melati Mas Residence 1
+   18 mnt  WTC Matahari 1
+   20 mnt  Les Belles Maisons 1
+   22 mnt  RS Asshobirin 1
+   23 mnt  SDN Pondok Jagung 1
+   25 mnt  Batalyon Kavaleri 1
+   28 mnt  Lotte Mart Serpong 1
+   30 mnt  Bundaran Alam Sutera 1
+   32 mnt  Masjid At Taqwa
+   34 mnt  Bhayangkara 1
+   37 mnt  Pratama Abadi
+   39 mnt  Gading Serpong 1
+   41 mnt  Warung Mangga 1
+   44 mnt  Kb. Nanas
+   55 mnt  Rest Area Km 13 Merak Jakarta
+   72 mnt  Tol Kb. Jeruk 2
+   81 mnt  Taman Anggrek
+   83 mnt  UKRIDA
+   85 mnt  Univ. Tarumanegara 2
+   87 mnt  Jelambar 2
 
 Perkiraan berangkat dari Serpong BSD, setiap hari:
   05 | 00 44
@@ -111,53 +111,53 @@ Halte dan waktu tempuh dari halte pertama:
     3 mnt  Wisma BCA
     6 mnt  Samsat BSD
     8 mnt  ITC Serpong 1
-   12 mnt  Ruko BSD Sektor 7
-   13 mnt  BSD Plaza 1
-   18 mnt  Melati Mas Residence 1
-   21 mnt  WTC Matahari 1
-   23 mnt  Les Belles Maisons 1
-   26 mnt  RS Asshobirin 1
-   27 mnt  SDN Pondok Jagung 1
-   29 mnt  Batalyon Kavaleri 1
-   32 mnt  Lotte Mart Serpong 1
-   34 mnt  Bundaran Alam Sutera 1
-   36 mnt  Masjid At Taqwa
-   38 mnt  Bhayangkara 1
-   41 mnt  Pratama Abadi
-   43 mnt  Gading Serpong 1
-   46 mnt  Warung Mangga 1
-   49 mnt  Kb. Nanas
-   75 mnt  Rest Area Km 13 Merak Jakarta
-  125 mnt  Tol Kb. Jeruk 2
-  143 mnt  Taman Anggrek
-  146 mnt  UKRIDA
-  148 mnt  Univ. Tarumanegara 2
-  150 mnt  Jelambar 2
-  156 mnt  Univ. Trisakti
-  157 mnt  Univ. Tarumanegara
-  159 mnt  Gerbang Tol Tj. Duren
-  161 mnt  Jln. Gelong Baru Utara
-  180 mnt  Tol Kb. Jeruk 1
-  229 mnt  Rest Area Km 13 Jakarta Merak
-  255 mnt  Warung Mangga 2
-  258 mnt  Gading Serpong 2
-  260 mnt  Pakualam
-  262 mnt  Bhayangkara 2
-  265 mnt  Sutera Niaga 2
-  267 mnt  Bundaran Alam Sutera 2
-  269 mnt  Lotte Mart Serpong 2
-  272 mnt  Batalyon Kavaleri 2
-  274 mnt  SDN Pondok Jagung 2
-  275 mnt  RS Asshobirin 2
-  278 mnt  Les Belles Maisons 2
-  280 mnt  WTC Matahari 2
-  283 mnt  Melati Mas Residence 2
-  287 mnt  Sinarmas Land
-  289 mnt  BSD Plaza 2
-  293 mnt  ITC Serpong 2
-  296 mnt  Astek
-  298 mnt  Teraskota
-  302 mnt  Serpong BSD
+   11 mnt  Ruko BSD Sektor 7
+   12 mnt  BSD Plaza 1
+   15 mnt  Melati Mas Residence 1
+   18 mnt  WTC Matahari 1
+   20 mnt  Les Belles Maisons 1
+   22 mnt  RS Asshobirin 1
+   23 mnt  SDN Pondok Jagung 1
+   25 mnt  Batalyon Kavaleri 1
+   28 mnt  Lotte Mart Serpong 1
+   30 mnt  Bundaran Alam Sutera 1
+   32 mnt  Masjid At Taqwa
+   34 mnt  Bhayangkara 1
+   37 mnt  Pratama Abadi
+   39 mnt  Gading Serpong 1
+   41 mnt  Warung Mangga 1
+   44 mnt  Kb. Nanas
+   55 mnt  Rest Area Km 13 Merak Jakarta
+   72 mnt  Tol Kb. Jeruk 2
+   81 mnt  Taman Anggrek
+   83 mnt  UKRIDA
+   85 mnt  Univ. Tarumanegara 2
+   87 mnt  Jelambar 2
+   91 mnt  Univ. Trisakti
+   92 mnt  Univ. Tarumanegara
+   94 mnt  Gerbang Tol Tj. Duren
+   96 mnt  Jln. Gelong Baru Utara
+  105 mnt  Tol Kb. Jeruk 1
+  122 mnt  Rest Area Km 13 Jakarta Merak
+  133 mnt  Warung Mangga 2
+  136 mnt  Gading Serpong 2
+  138 mnt  Pakualam
+  140 mnt  Bhayangkara 2
+  142 mnt  Sutera Niaga 2
+  144 mnt  Bundaran Alam Sutera 2
+  146 mnt  Lotte Mart Serpong 2
+  149 mnt  Batalyon Kavaleri 2
+  151 mnt  SDN Pondok Jagung 2
+  152 mnt  RS Asshobirin 2
+  154 mnt  Les Belles Maisons 2
+  156 mnt  WTC Matahari 2
+  159 mnt  Melati Mas Residence 2
+  162 mnt  Sinarmas Land
+  164 mnt  BSD Plaza 2
+  167 mnt  ITC Serpong 2
+  170 mnt  Astek
+  172 mnt  Teraskota
+  175 mnt  Serpong BSD
 
 Perkiraan berangkat dari Serpong BSD, setiap hari:
   05 | 00 16 32 48

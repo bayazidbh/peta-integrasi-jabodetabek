@@ -1,0 +1,170 @@
+TRANSJABODETABEK T12: PORIS PLAWAD - JUANDA
+===========================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Term. Poris Plawad ke Juanda Istiqlal (Juanda)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+2. Term. Poris Plawad ke Term. Poris Plawad (Juanda dan Poris Plawad)
+   Setiap hari, 05.00-22.00, tiap sekitar 46 menit
+3. Juanda Istiqlal ke Term. Poris Plawad (Poris Plawad)
+   Setiap hari, 05.00-22.00, tiap sekitar 5 menit
+
+
+1. KE JUANDA
+============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Poris Plawad
+    2 mnt  Taman Royal
+    5 mnt  Benteng Betawi
+    8 mnt  Pengayoman
+    9 mnt  St. Tanah Tinggi 1
+   11 mnt  Kehakiman
+   12 mnt  Kb. Kangkung
+   16 mnt  SDN Sukasari Enam 1
+   19 mnt  Tangerang City Mall 1
+   23 mnt  Kota Ayodhya
+   26 mnt  Transmart MH Thamrin 1
+   30 mnt  Jln. Kb. Nanas 1
+   41 mnt  Rest Area Km 13 Merak Jakarta
+   58 mnt  Tol Kb. Jeruk 2
+   67 mnt  Tomang Mandala 1
+   71 mnt  RSUD Tarakan 2
+   74 mnt  Petojo 2
+   77 mnt  KPPU
+   78 mnt  SD Santa Maria Gambir
+   79 mnt  Pecenongan 1
+   81 mnt  Pintu Air Juanda
+   83 mnt  Juanda Istiqlal
+
+Perkiraan berangkat dari Term. Poris Plawad, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+2. KE JUANDA DAN PORIS PLAWAD
+=============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Term. Poris Plawad
+    2 mnt  Taman Royal
+    5 mnt  Benteng Betawi
+    8 mnt  Pengayoman
+    9 mnt  St. Tanah Tinggi 1
+   11 mnt  Kehakiman
+   12 mnt  Kb. Kangkung
+   16 mnt  SDN Sukasari Enam 1
+   19 mnt  Tangerang City Mall 1
+   23 mnt  Kota Ayodhya
+   26 mnt  Transmart MH Thamrin 1
+   30 mnt  Jln. Kb. Nanas 1
+   41 mnt  Rest Area Km 13 Merak Jakarta
+   58 mnt  Tol Kb. Jeruk 2
+   67 mnt  Tomang Mandala 1
+   71 mnt  RSUD Tarakan 2
+   74 mnt  Petojo 2
+   77 mnt  KPPU
+   78 mnt  SD Santa Maria Gambir
+   79 mnt  Pecenongan 1
+   81 mnt  Pintu Air Juanda
+   83 mnt  Juanda Istiqlal
+   85 mnt  Pecenongan 2
+   88 mnt  Sbr. Duta Merlin
+   90 mnt  Petojo 1
+   91 mnt  Simpang Dinkes
+   94 mnt  RSUD Tarakan 3
+   98 mnt  Tomang Raya 2
+  107 mnt  Tol Kb. Jeruk 1
+  124 mnt  Rest Area Km 13 Jakarta Merak
+  136 mnt  Jln. Kb. Nanas 2
+  139 mnt  Transmart MH Thamrin 2
+  142 mnt  SDN Cikokol
+  147 mnt  Tangerang City 2
+  151 mnt  SDN Sukasari Enam 2
+  154 mnt  Mall Bale Kota
+  157 mnt  St. Tanah Tinggi 2
+  161 mnt  Jln. Supriyadi
+  166 mnt  Term. Poris Plawad
+
+Perkiraan berangkat dari Term. Poris Plawad, setiap hari:
+  05 | 00 46
+  06 | 32
+  07 | 18
+  08 | 04 50
+  09 | 36
+  10 | 22
+  11 | 08 54
+  12 | 40
+  13 | 26
+  14 | 12 58
+  15 | 44
+  16 | 30
+  17 | 16
+  18 | 02 48
+  19 | 34
+  20 | 20
+  21 | 06 52
+
+
+3. KE PORIS PLAWAD
+==================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Juanda Istiqlal
+    2 mnt  Pecenongan 2
+    5 mnt  Sbr. Duta Merlin
+    7 mnt  Petojo 1
+    8 mnt  Simpang Dinkes
+   11 mnt  RSUD Tarakan 3
+   15 mnt  Tomang Raya 2
+   24 mnt  Tol Kb. Jeruk 1
+   41 mnt  Rest Area Km 13 Jakarta Merak
+   53 mnt  Jln. Kb. Nanas 2
+   56 mnt  Transmart MH Thamrin 2
+   59 mnt  SDN Cikokol
+   64 mnt  Tangerang City 2
+   68 mnt  SDN Sukasari Enam 2
+   71 mnt  Mall Bale Kota
+   74 mnt  St. Tanah Tinggi 2
+   78 mnt  Jln. Supriyadi
+   83 mnt  Term. Poris Plawad
+
+Perkiraan berangkat dari Juanda Istiqlal, setiap hari:
+  05 | 00 05 10 15 20 25 30 35 40 45 50 55
+  06 | 00 05 10 15 20 25 30 35 40 45 50 55
+  07 | 00 05 10 15 20 25 30 35 40 45 50 55
+  08 | 00 05 10 15 20 25 30 35 40 45 50 55
+  09 | 00 05 10 15 20 25 30 35 40 45 50 55
+  10 | 00 05 10 15 20 25 30 35 40 45 50 55
+  11 | 00 05 10 15 20 25 30 35 40 45 50 55
+  12 | 00 05 10 15 20 25 30 35 40 45 50 55
+  13 | 00 05 10 15 20 25 30 35 40 45 50 55
+  14 | 00 05 10 15 20 25 30 35 40 45 50 55
+  15 | 00 05 10 15 20 25 30 35 40 45 50 55
+  16 | 00 05 10 15 20 25 30 35 40 45 50 55
+  17 | 00 05 10 15 20 25 30 35 40 45 50 55
+  18 | 00 05 10 15 20 25 30 35 40 45 50 55
+  19 | 00 05 10 15 20 25 30 35 40 45 50 55
+  20 | 00 05 10 15 20 25 30 35 40 45 50 55
+  21 | 00 05 10 15 20 25 30 35 40 45 50 55
+  22 | 00

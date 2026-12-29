@@ -25,21 +25,21 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Akses Bawah Flyover Slipi
-    6 mnt  Slipi Kemanggisan 1
-    9 mnt  RS Harapan Kita 1
-   27 mnt  Tol Kb. Jeruk 1
-   75 mnt  Rest Area Km 13 Jakarta Merak
-  112 mnt  Islamic
-  116 mnt  Plaza Europa
-  117 mnt  Palem Semi 2
-  121 mnt  Palem Semi 1
-  123 mnt  Pinangsia
-  124 mnt  Cyberpark Karawaci
-  156 mnt  Rest Area Km 13 Merak Jakarta
-  206 mnt  Tol Kb. Jeruk 2
-  225 mnt  RS Harapan Kita 2
-  228 mnt  Slipi Kemanggisan 2
-  234 mnt  Akses Bawah Flyover Slipi
+    4 mnt  Slipi Kemanggisan 1
+    7 mnt  RS Harapan Kita 1
+   15 mnt  Tol Kb. Jeruk 1
+   32 mnt  Rest Area Km 13 Jakarta Merak
+   46 mnt  Islamic
+   49 mnt  Plaza Europa
+   50 mnt  Palem Semi 2
+   53 mnt  Palem Semi 1
+   55 mnt  Pinangsia
+   56 mnt  Cyberpark Karawaci
+   68 mnt  Rest Area Km 13 Merak Jakarta
+   86 mnt  Tol Kb. Jeruk 2
+   95 mnt  RS Harapan Kita 2
+   97 mnt  Slipi Kemanggisan 2
+  101 mnt  Akses Bawah Flyover Slipi
 
 Perkiraan berangkat dari Akses Bawah Flyover Slipi, setiap hari:
   05 | 00 26 52
@@ -68,11 +68,11 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Palem Semi 1
     1 mnt  Pinangsia
     3 mnt  Cyberpark Karawaci
-   35 mnt  Rest Area Km 13 Merak Jakarta
-   84 mnt  Tol Kb. Jeruk 2
-  104 mnt  RS Harapan Kita 2
-  107 mnt  Slipi Kemanggisan 2
-  113 mnt  Akses Bawah Flyover Slipi
+   15 mnt  Rest Area Km 13 Merak Jakarta
+   33 mnt  Tol Kb. Jeruk 2
+   42 mnt  RS Harapan Kita 2
+   44 mnt  Slipi Kemanggisan 2
+   48 mnt  Akses Bawah Flyover Slipi
 
 Perkiraan berangkat dari Palem Semi 1, setiap hari:
   05 | 00 36
@@ -101,26 +101,26 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Term. Poris Plawad
     2 mnt  Taman Royal
     5 mnt  Benteng Betawi
-    9 mnt  Pengayoman
-   10 mnt  St. Tanah Tinggi 1
-   11 mnt  Kehakiman
-   13 mnt  Kb. Kangkung
-   19 mnt  SDN Sukasari Enam 1
-   23 mnt  Tangerang City Mall 1
-   29 mnt  Jln. Baru 1
-   33 mnt  Victoria Park 1
-   34 mnt  Jln. Industri 1
-   38 mnt  Masjid Baiturrahman 1
-   40 mnt  Komplek Pemda 1
-   42 mnt  Hotel Olive 1
-   43 mnt  Palem Semi 1
-   45 mnt  Pinangsia
-   46 mnt  Cyberpark Karawaci
-   79 mnt  Rest Area Km 13 Merak Jakarta
-  128 mnt  Tol Kb. Jeruk 2
-  148 mnt  RS Harapan Kita 2
-  151 mnt  Slipi Kemanggisan 2
-  157 mnt  Akses Bawah Flyover Slipi
+    8 mnt  Pengayoman
+    9 mnt  St. Tanah Tinggi 1
+   10 mnt  Kehakiman
+   12 mnt  Kb. Kangkung
+   16 mnt  SDN Sukasari Enam 1
+   19 mnt  Tangerang City Mall 1
+   23 mnt  Jln. Baru 1
+   26 mnt  Victoria Park 1
+   27 mnt  Jln. Industri 1
+   30 mnt  Masjid Baiturrahman 1
+   32 mnt  Komplek Pemda 1
+   34 mnt  Hotel Olive 1
+   35 mnt  Palem Semi 1
+   37 mnt  Pinangsia
+   38 mnt  Cyberpark Karawaci
+   50 mnt  Rest Area Km 13 Merak Jakarta
+   68 mnt  Tol Kb. Jeruk 2
+   77 mnt  RS Harapan Kita 2
+   79 mnt  Slipi Kemanggisan 2
+   83 mnt  Akses Bawah Flyover Slipi
 
 Perkiraan berangkat dari Term. Poris Plawad, setiap hari:
   05 | 00 39
@@ -149,19 +149,19 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Palem Semi 1
     1 mnt  Pinangsia
     3 mnt  Cyberpark Karawaci
-   35 mnt  Rest Area Km 13 Merak Jakarta
-   84 mnt  Tol Kb. Jeruk 2
-  104 mnt  RS Harapan Kita 2
-  107 mnt  Slipi Kemanggisan 2
-  113 mnt  Akses Bawah Flyover Slipi
-  119 mnt  Slipi Kemanggisan 1
-  122 mnt  RS Harapan Kita 1
-  140 mnt  Tol Kb. Jeruk 1
-  188 mnt  Rest Area Km 13 Jakarta Merak
-  225 mnt  Islamic
-  229 mnt  Plaza Europa
-  230 mnt  Palem Semi 2
-  234 mnt  Palem Semi 1
+   15 mnt  Rest Area Km 13 Merak Jakarta
+   33 mnt  Tol Kb. Jeruk 2
+   42 mnt  RS Harapan Kita 2
+   44 mnt  Slipi Kemanggisan 2
+   48 mnt  Akses Bawah Flyover Slipi
+   52 mnt  Slipi Kemanggisan 1
+   55 mnt  RS Harapan Kita 1
+   63 mnt  Tol Kb. Jeruk 1
+   80 mnt  Rest Area Km 13 Jakarta Merak
+   94 mnt  Islamic
+   97 mnt  Plaza Europa
+   98 mnt  Palem Semi 2
+  101 mnt  Palem Semi 1
 
 Perkiraan berangkat dari Palem Semi 1, setiap hari:
   05 | 00 04 08 12 16 20 24 28 32 36 40 44 48 52 56
@@ -178,46 +178,46 @@ Halte dan waktu tempuh dari halte pertama:
     0 mnt  Term. Poris Plawad
     2 mnt  Taman Royal
     5 mnt  Benteng Betawi
-    9 mnt  Pengayoman
-   10 mnt  St. Tanah Tinggi 1
-   11 mnt  Kehakiman
-   13 mnt  Kb. Kangkung
-   19 mnt  SDN Sukasari Enam 1
-   23 mnt  Tangerang City Mall 1
-   29 mnt  Jln. Baru 1
-   33 mnt  Victoria Park 1
-   35 mnt  Jln. Industri 1
-   38 mnt  Masjid Baiturrahman 1
-   40 mnt  Komplek Pemda 1
-   42 mnt  Hotel Olive 1
-   43 mnt  Palem Semi 1
-   45 mnt  Pinangsia
-   46 mnt  Cyberpark Karawaci
-   79 mnt  Rest Area Km 13 Merak Jakarta
-  128 mnt  Tol Kb. Jeruk 2
-  148 mnt  RS Harapan Kita 2
-  150 mnt  Slipi Kemanggisan 2
-  156 mnt  Akses Bawah Flyover Slipi
-  162 mnt  Slipi Kemanggisan 1
-  165 mnt  RS Harapan Kita 1
-  184 mnt  Tol Kb. Jeruk 1
-  232 mnt  Rest Area Km 13 Jakarta Merak
-  269 mnt  Islamic
-  273 mnt  Plaza Europa
-  274 mnt  Palem Semi 2
-  277 mnt  Jln. Palem Jepang Baru
-  279 mnt  Hotel Olive 2
-  281 mnt  Komplek Pemda 2
-  283 mnt  Masjid Baiturrahman 2
-  286 mnt  Jln. Industri 2
-  290 mnt  Victoria Park 2
-  292 mnt  Rukan Teuku Umar
-  297 mnt  Tangerang City 2
-  302 mnt  SDN Sukasari Enam 2
-  307 mnt  Mall Bale Kota
-  310 mnt  St. Tanah Tinggi 2
-  316 mnt  Jln. Supriyadi
-  325 mnt  Term. Poris Plawad
+    8 mnt  Pengayoman
+    9 mnt  St. Tanah Tinggi 1
+   10 mnt  Kehakiman
+   12 mnt  Kb. Kangkung
+   16 mnt  SDN Sukasari Enam 1
+   19 mnt  Tangerang City Mall 1
+   23 mnt  Jln. Baru 1
+   26 mnt  Victoria Park 1
+   28 mnt  Jln. Industri 1
+   30 mnt  Masjid Baiturrahman 1
+   32 mnt  Komplek Pemda 1
+   34 mnt  Hotel Olive 1
+   35 mnt  Palem Semi 1
+   37 mnt  Pinangsia
+   38 mnt  Cyberpark Karawaci
+   51 mnt  Rest Area Km 13 Merak Jakarta
+   68 mnt  Tol Kb. Jeruk 2
+   77 mnt  RS Harapan Kita 2
+   79 mnt  Slipi Kemanggisan 2
+   83 mnt  Akses Bawah Flyover Slipi
+   87 mnt  Slipi Kemanggisan 1
+   90 mnt  RS Harapan Kita 1
+   98 mnt  Tol Kb. Jeruk 1
+  115 mnt  Rest Area Km 13 Jakarta Merak
+  129 mnt  Islamic
+  132 mnt  Plaza Europa
+  133 mnt  Palem Semi 2
+  136 mnt  Jln. Palem Jepang Baru
+  138 mnt  Hotel Olive 2
+  140 mnt  Komplek Pemda 2
+  142 mnt  Masjid Baiturrahman 2
+  145 mnt  Jln. Industri 2
+  148 mnt  Victoria Park 2
+  150 mnt  Rukan Teuku Umar
+  153 mnt  Tangerang City 2
+  157 mnt  SDN Sukasari Enam 2
+  160 mnt  Mall Bale Kota
+  163 mnt  St. Tanah Tinggi 2
+  167 mnt  Jln. Supriyadi
+  172 mnt  Term. Poris Plawad
 
 Perkiraan berangkat dari Term. Poris Plawad, setiap hari:
   05 | 00 15 30 45
@@ -245,26 +245,26 @@ Perkiraan berangkat dari Term. Poris Plawad, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Akses Bawah Flyover Slipi
-    6 mnt  Slipi Kemanggisan 1
-    9 mnt  RS Harapan Kita 1
-   27 mnt  Tol Kb. Jeruk 1
-   75 mnt  Rest Area Km 13 Jakarta Merak
-  112 mnt  Islamic
-  116 mnt  Plaza Europa
-  117 mnt  Palem Semi 2
-  120 mnt  Jln. Palem Jepang Baru
-  122 mnt  Hotel Olive 2
-  125 mnt  Komplek Pemda 2
-  126 mnt  Masjid Baiturrahman 2
-  130 mnt  Jln. Industri 2
-  133 mnt  Victoria Park 2
-  135 mnt  Rukan Teuku Umar
-  141 mnt  Tangerang City 2
-  146 mnt  SDN Sukasari Enam 2
-  150 mnt  Mall Bale Kota
-  154 mnt  St. Tanah Tinggi 2
-  159 mnt  Jln. Supriyadi
-  168 mnt  Term. Poris Plawad
+    4 mnt  Slipi Kemanggisan 1
+    7 mnt  RS Harapan Kita 1
+   15 mnt  Tol Kb. Jeruk 1
+   32 mnt  Rest Area Km 13 Jakarta Merak
+   46 mnt  Islamic
+   49 mnt  Plaza Europa
+   50 mnt  Palem Semi 2
+   53 mnt  Jln. Palem Jepang Baru
+   55 mnt  Hotel Olive 2
+   57 mnt  Komplek Pemda 2
+   58 mnt  Masjid Baiturrahman 2
+   61 mnt  Jln. Industri 2
+   64 mnt  Victoria Park 2
+   66 mnt  Rukan Teuku Umar
+   70 mnt  Tangerang City 2
+   73 mnt  SDN Sukasari Enam 2
+   76 mnt  Mall Bale Kota
+   79 mnt  St. Tanah Tinggi 2
+   83 mnt  Jln. Supriyadi
+   88 mnt  Term. Poris Plawad
 
 Perkiraan berangkat dari Akses Bawah Flyover Slipi, setiap hari:
   05 | 00 55

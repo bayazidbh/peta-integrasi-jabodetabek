@@ -19,36 +19,36 @@ VARIAN RUTE
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Univ. Indonesia
-    6 mnt  Universitas Pancasila 2
-    7 mnt  Universitas Pancasila
-    9 mnt  Sbr. SMAN 38
-   11 mnt  Jagakarsa St. Lenteng Agung
-   12 mnt  St. Lenteng Agung 2
-   14 mnt  Masjid Jami Al Mubarok
-   17 mnt  Kampus IISIP
-   19 mnt  Masjid Jami Al-Sofwa
-   20 mnt  Joe
-   22 mnt  Masjid Arrohmah
-   25 mnt  Lenteng Agung Barat
-   26 mnt  St. Tj. Barat 2
-   30 mnt  Baung
-   32 mnt  Phe Tower Kebagusan
-   35 mnt  Plaza Oleos
-   36 mnt  Kebagusan Raya
-   38 mnt  Kementan
-   39 mnt  Kementan 2
-   40 mnt  Masjid Ar-Raudhah
-   43 mnt  Ampera 2
-   45 mnt  Jaha
-   47 mnt  KPP Pratama Cilandak
-   50 mnt  JGC Indonesia
-   53 mnt  Fatmawati 1
-   55 mnt  St. MRT Fatmawati
-   57 mnt  Gg. Ampera BMW Astra
-   59 mnt  Jln. Kaimun Jaya
-   60 mnt  RS Siloam
-   65 mnt  Poins Square
-   66 mnt  St. MRT Lebak Bulus
+    4 mnt  Universitas Pancasila 2
+    5 mnt  Universitas Pancasila
+    7 mnt  Sbr. SMAN 38
+    9 mnt  Jagakarsa St. Lenteng Agung
+   10 mnt  St. Lenteng Agung 2
+   12 mnt  Masjid Jami Al Mubarok
+   15 mnt  Kampus IISIP
+   17 mnt  Masjid Jami Al-Sofwa
+   18 mnt  Joe
+   20 mnt  Masjid Arrohmah
+   22 mnt  Lenteng Agung Barat
+   23 mnt  St. Tj. Barat 2
+   26 mnt  Baung
+   28 mnt  Phe Tower Kebagusan
+   31 mnt  Plaza Oleos
+   32 mnt  Kebagusan Raya
+   34 mnt  Kementan
+   35 mnt  Kementan 2
+   36 mnt  Masjid Ar-Raudhah
+   38 mnt  Ampera 2
+   40 mnt  Jaha
+   42 mnt  KPP Pratama Cilandak
+   45 mnt  JGC Indonesia
+   48 mnt  Fatmawati 1
+   50 mnt  St. MRT Fatmawati
+   52 mnt  Gg. Ampera BMW Astra
+   54 mnt  Jln. Kaimun Jaya
+   55 mnt  RS Siloam
+   58 mnt  Poins Square
+   59 mnt  St. MRT Lebak Bulus
 
 Perkiraan berangkat dari Univ. Indonesia, setiap hari:
   05 | 00 06 12 18 24 30 36 42 48 54
@@ -76,76 +76,76 @@ Perkiraan berangkat dari Univ. Indonesia, setiap hari:
 
 Halte dan waktu tempuh dari halte pertama:
     0 mnt  Univ. Indonesia
-    6 mnt  Universitas Pancasila 2
-    7 mnt  Universitas Pancasila
-    9 mnt  Sbr. SMAN 38
-   11 mnt  Jagakarsa St. Lenteng Agung
-   12 mnt  St. Lenteng Agung 2
-   14 mnt  Masjid Jami Al Mubarok
-   17 mnt  Kampus IISIP
-   19 mnt  Masjid Jami Al-Sofwa
-   20 mnt  Joe
-   22 mnt  Masjid Arrohmah
-   25 mnt  Lenteng Agung Barat
-   26 mnt  St. Tj. Barat 2
-   30 mnt  Baung
-   33 mnt  Phe Tower Kebagusan
-   35 mnt  Plaza Oleos
-   36 mnt  Kebagusan Raya
-   38 mnt  Kementan
-   39 mnt  Kementan 2
-   40 mnt  Masjid Ar-Raudhah
-   43 mnt  Ampera 2
-   45 mnt  Jaha
-   47 mnt  KPP Pratama Cilandak
-   51 mnt  JGC Indonesia
-   53 mnt  Fatmawati 1
-   55 mnt  St. MRT Fatmawati
-   57 mnt  Gg. Ampera BMW Astra
-   59 mnt  Jln. Kaimun Jaya
-   61 mnt  RS Siloam
-   66 mnt  Poins Square
-   67 mnt  St. MRT Lebak Bulus
-   71 mnt  Selapa Polri
-   73 mnt  MTsN 3 Jakarta
-   74 mnt  RA Kartini
-   79 mnt  Gelanggang TB Simatupang
-   83 mnt  Beverly Tower
-   85 mnt  Prasetya Mulya
-   86 mnt  Gereja St. Stefanus
-   89 mnt  Fatmawati 2
-   91 mnt  Cilandak Town Square
-   92 mnt  Cilandak Tengah
-   96 mnt  Ratu Prabu
-   98 mnt  Al Mahbubiyah
-   99 mnt  Cilandak
-  101 mnt  Ampera 1
-  104 mnt  Jatipadang Raya
-  109 mnt  Jln. Jatipadang Poncol
-  110 mnt  Jln. Mujair Raya
-  112 mnt  Jln. Gabus Raya
-  117 mnt  Jln. H. Saidi
-  118 mnt  Jln. Nangka 1
-  120 mnt  Jln. Muara 1
-  121 mnt  ACC Simatupang
-  123 mnt  Telkomsel Jln. Nangka
-  123 mnt  Jln. Nangka Raya
-  128 mnt  St. Tj. Barat 1
-  129 mnt  Tj. Mas Raya
-  130 mnt  H. Alwi
-  131 mnt  Poltek Bunda Kandung
-  134 mnt  Gg. Kancil I Lenteng Agung
-  135 mnt  SPBU Jln. Guru
-  137 mnt  Lenteng Agung
-  138 mnt  Taman Lenteng Agung
-  142 mnt  St. Lenteng Agung 1
-  143 mnt  Wijaya Kusuma
-  145 mnt  SMAN 38
-  147 mnt  Gg. Ikhlas
-  150 mnt  SMAN 109
-  153 mnt  Syibi
-  155 mnt  STT NF
-  162 mnt  Univ. Indonesia
+    4 mnt  Universitas Pancasila 2
+    5 mnt  Universitas Pancasila
+    7 mnt  Sbr. SMAN 38
+    9 mnt  Jagakarsa St. Lenteng Agung
+   10 mnt  St. Lenteng Agung 2
+   12 mnt  Masjid Jami Al Mubarok
+   15 mnt  Kampus IISIP
+   17 mnt  Masjid Jami Al-Sofwa
+   18 mnt  Joe
+   20 mnt  Masjid Arrohmah
+   22 mnt  Lenteng Agung Barat
+   23 mnt  St. Tj. Barat 2
+   26 mnt  Baung
+   29 mnt  Phe Tower Kebagusan
+   31 mnt  Plaza Oleos
+   32 mnt  Kebagusan Raya
+   34 mnt  Kementan
+   35 mnt  Kementan 2
+   36 mnt  Masjid Ar-Raudhah
+   38 mnt  Ampera 2
+   40 mnt  Jaha
+   42 mnt  KPP Pratama Cilandak
+   45 mnt  JGC Indonesia
+   47 mnt  Fatmawati 1
+   49 mnt  St. MRT Fatmawati
+   51 mnt  Gg. Ampera BMW Astra
+   53 mnt  Jln. Kaimun Jaya
+   55 mnt  RS Siloam
+   59 mnt  Poins Square
+   60 mnt  St. MRT Lebak Bulus
+   63 mnt  Selapa Polri
+   65 mnt  MTsN 3 Jakarta
+   66 mnt  RA Kartini
+   70 mnt  Gelanggang TB Simatupang
+   73 mnt  Beverly Tower
+   75 mnt  Prasetya Mulya
+   76 mnt  Gereja St. Stefanus
+   78 mnt  Fatmawati 2
+   80 mnt  Cilandak Town Square
+   81 mnt  Cilandak Tengah
+   84 mnt  Ratu Prabu
+   86 mnt  Al Mahbubiyah
+   87 mnt  Cilandak
+   89 mnt  Ampera 1
+   92 mnt  Jatipadang Raya
+   95 mnt  Jln. Jatipadang Poncol
+   96 mnt  Jln. Mujair Raya
+   98 mnt  Jln. Gabus Raya
+  102 mnt  Jln. H. Saidi
+  103 mnt  Jln. Nangka 1
+  105 mnt  Jln. Muara 1
+  106 mnt  ACC Simatupang
+  108 mnt  Telkomsel Jln. Nangka
+  108 mnt  Jln. Nangka Raya
+  111 mnt  St. Tj. Barat 1
+  112 mnt  Tj. Mas Raya
+  113 mnt  H. Alwi
+  114 mnt  Poltek Bunda Kandung
+  117 mnt  Gg. Kancil I Lenteng Agung
+  118 mnt  SPBU Jln. Guru
+  120 mnt  Lenteng Agung
+  121 mnt  Taman Lenteng Agung
+  124 mnt  St. Lenteng Agung 1
+  125 mnt  Wijaya Kusuma
+  127 mnt  SMAN 38
+  129 mnt  Gg. Ikhlas
+  132 mnt  SMAN 109
+  134 mnt  Syibi
+  136 mnt  STT NF
+  141 mnt  Univ. Indonesia
 
 Perkiraan berangkat dari Univ. Indonesia, setiap hari:
   05 | 00 11 22 33 44 55
@@ -175,43 +175,43 @@ Halte dan waktu tempuh dari halte pertama:
     3 mnt  Selapa Polri
     5 mnt  MTsN 3 Jakarta
     6 mnt  RA Kartini
-   11 mnt  Gelanggang TB Simatupang
-   16 mnt  Beverly Tower
-   17 mnt  Prasetya Mulya
-   19 mnt  Gereja St. Stefanus
-   21 mnt  Fatmawati 2
-   23 mnt  Cilandak Town Square
-   24 mnt  Cilandak Tengah
-   28 mnt  Ratu Prabu
-   30 mnt  Al Mahbubiyah
-   32 mnt  Cilandak
-   33 mnt  Ampera 1
-   36 mnt  Jatipadang Raya
-   41 mnt  Jln. Jatipadang Poncol
-   42 mnt  Jln. Mujair Raya
-   44 mnt  Jln. Gabus Raya
-   49 mnt  Jln. H. Saidi
-   50 mnt  Jln. Nangka 1
-   52 mnt  Jln. Muara 1
-   53 mnt  ACC Simatupang
-   55 mnt  Telkomsel Jln. Nangka
-   56 mnt  Jln. Nangka Raya
-   60 mnt  St. Tj. Barat 1
-   61 mnt  Tj. Mas Raya
-   62 mnt  H. Alwi
-   63 mnt  Poltek Bunda Kandung
-   66 mnt  Gg. Kancil I Lenteng Agung
-   67 mnt  SPBU Jln. Guru
-   69 mnt  Lenteng Agung
-   70 mnt  Taman Lenteng Agung
-   75 mnt  St. Lenteng Agung 1
-   76 mnt  Wijaya Kusuma
-   78 mnt  SMAN 38
-   79 mnt  Gg. Ikhlas
-   83 mnt  SMAN 109
-   86 mnt  Syibi
-   87 mnt  STT NF
-   94 mnt  Univ. Indonesia
+    9 mnt  Gelanggang TB Simatupang
+   13 mnt  Beverly Tower
+   14 mnt  Prasetya Mulya
+   16 mnt  Gereja St. Stefanus
+   18 mnt  Fatmawati 2
+   20 mnt  Cilandak Town Square
+   21 mnt  Cilandak Tengah
+   24 mnt  Ratu Prabu
+   26 mnt  Al Mahbubiyah
+   28 mnt  Cilandak
+   29 mnt  Ampera 1
+   31 mnt  Jatipadang Raya
+   35 mnt  Jln. Jatipadang Poncol
+   36 mnt  Jln. Mujair Raya
+   38 mnt  Jln. Gabus Raya
+   41 mnt  Jln. H. Saidi
+   42 mnt  Jln. Nangka 1
+   44 mnt  Jln. Muara 1
+   45 mnt  ACC Simatupang
+   47 mnt  Telkomsel Jln. Nangka
+   48 mnt  Jln. Nangka Raya
+   51 mnt  St. Tj. Barat 1
+   52 mnt  Tj. Mas Raya
+   53 mnt  H. Alwi
+   54 mnt  Poltek Bunda Kandung
+   57 mnt  Gg. Kancil I Lenteng Agung
+   58 mnt  SPBU Jln. Guru
+   60 mnt  Lenteng Agung
+   61 mnt  Taman Lenteng Agung
+   64 mnt  St. Lenteng Agung 1
+   65 mnt  Wijaya Kusuma
+   67 mnt  SMAN 38
+   68 mnt  Gg. Ikhlas
+   71 mnt  SMAN 109
+   74 mnt  Syibi
+   75 mnt  STT NF
+   79 mnt  Univ. Indonesia
 
 Perkiraan berangkat dari St. MRT Lebak Bulus, setiap hari:
   05 | 00 10 20 30 40 50

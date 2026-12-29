@@ -1,0 +1,155 @@
+BRT 9C: PINANG RANTI - BUNDARAN SENAYAN
+=======================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pinang Ranti ke Pinang Ranti (Bundaran Senayan dan Pinang Ranti)
+   Setiap hari, 05.00-22.00, tiap sekitar 6 menit
+2. Bundaran Senayan ke Pinang Ranti (Pinang Ranti)
+   Setiap hari, 05.00-22.00, tiap sekitar 54 menit
+3. Rawa Barat ke Pinang Ranti (Pinang Ranti)
+   Minggu dan hari libur, 05.00-22.00, tiap sekitar 6 menit
+
+
+1. KE BUNDARAN SENAYAN DAN PINANG RANTI
+=======================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Cawang
+   36 mnt  Ciliwung
+   39 mnt  Cikoko
+   42 mnt  Tebet Eco Park
+   47 mnt  Pancoran Tugu
+   50 mnt  Pancoran
+   55 mnt  Tegal Parang
+   56 mnt  Simpang Kuningan
+   60 mnt  Denpasar
+   64 mnt  Widya Chandra Telkomsel
+   72 mnt  Senayan Bank Jakarta
+   76 mnt  Bundaran Senayan
+   78 mnt  Bundaran Senayan
+   82 mnt  Senayan Bank Jakarta
+   88 mnt  Semanggi
+   92 mnt  Widya Chandra Telkomsel
+   96 mnt  Denpasar
+  100 mnt  Simpang Kuningan
+  102 mnt  Tegal Parang
+  106 mnt  Pancoran
+  110 mnt  Pancoran Tugu
+  114 mnt  Tebet Eco Park
+  117 mnt  Cikoko
+  120 mnt  Ciliwung
+  124 mnt  Cawang
+  128 mnt  Cawang Sentral
+  151 mnt  Makasar
+  154 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pinang Ranti, setiap hari:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00
+
+
+2. KE PINANG RANTI
+==================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Bundaran Senayan
+    3 mnt  Senayan Bank Jakarta
+   10 mnt  Semanggi
+   14 mnt  Widya Chandra Telkomsel
+   18 mnt  Denpasar
+   22 mnt  Simpang Kuningan
+   24 mnt  Tegal Parang
+   28 mnt  Pancoran
+   31 mnt  Pancoran Tugu
+   36 mnt  Tebet Eco Park
+   39 mnt  Cikoko
+   42 mnt  Ciliwung
+   46 mnt  Cawang
+   50 mnt  Cawang Sentral
+   73 mnt  Makasar
+   76 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Bundaran Senayan, setiap hari:
+  05 | 00 54
+  06 | 48
+  07 | 42
+  08 | 36
+  09 | 30
+  10 | 24
+  11 | 18
+  12 | 12
+  13 | 06
+  14 | 00 54
+  15 | 48
+  16 | 42
+  17 | 36
+  18 | 30
+  19 | 24
+  20 | 18
+  21 | 12
+
+
+3. KE PINANG RANTI
+==================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Rawa Barat
+   16 mnt  Bundaran Senayan
+   19 mnt  Senayan Bank Jakarta
+   26 mnt  Semanggi
+   30 mnt  Widya Chandra Telkomsel
+   34 mnt  Denpasar
+   38 mnt  Simpang Kuningan
+   40 mnt  Tegal Parang
+   44 mnt  Pancoran
+   47 mnt  Pancoran Tugu
+   52 mnt  Tebet Eco Park
+   55 mnt  Cikoko
+   58 mnt  Ciliwung
+   62 mnt  Cawang
+   66 mnt  Cawang Sentral
+   89 mnt  Makasar
+   92 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Rawa Barat, minggu dan hari libur:
+  05 | 00 06 12 18 24 30 36 42 48 54
+  06 | 00 06 12 18 24 30 36 42 48 54
+  07 | 00 06 12 18 24 30 36 42 48 54
+  08 | 00 06 12 18 24 30 36 42 48 54
+  09 | 00 06 12 18 24 30 36 42 48 54
+  10 | 00 06 12 18 24 30 36 42 48 54
+  11 | 00 06 12 18 24 30 36 42 48 54
+  12 | 00 06 12 18 24 30 36 42 48 54
+  13 | 00 06 12 18 24 30 36 42 48 54
+  14 | 00 06 12 18 24 30 36 42 48 54
+  15 | 00 06 12 18 24 30 36 42 48 54
+  16 | 00 06 12 18 24 30 36 42 48 54
+  17 | 00 06 12 18 24 30 36 42 48 54
+  18 | 00 06 12 18 24 30 36 42 48 54
+  19 | 00 06 12 18 24 30 36 42 48 54
+  20 | 00 06 12 18 24 30 36 42 48 54
+  21 | 00 06 12 18 24 30 36 42 48 54
+  22 | 00

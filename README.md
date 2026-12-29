@@ -1,64 +1,109 @@
+<p align="right"><kbd>&nbsp;<b>ID | Bahasa Indonesia</b>&nbsp;</kbd> <kbd>&nbsp;<a href="README.en.md">EN | English</a>&nbsp;</kbd></p>
+
 # Peta Integrasi Jabodetabek
 
-An interactive map of trains and buses in Greater Jakarta: KRL, local trains, LRT, MRT, BRT and TransJabodetabek,
-together with the lines that are planned or under construction. The interface is in Indonesian.
+Peta interaktif transportasi umum Jabodetabek: KRL, KA lokal, LRT, MRT, BRT, sampai TransJabodetabek, termasuk jalur yang
+masih direncanakan atau sedang dibangun. Bisa juga dipakai buat cek jadwal dan cari rute.
 
-**[Open the map](https://bayazidbh.github.io/peta-integrasi-jabodetabek/)**
+**[Buka petanya di sini](https://bayazidbh.github.io/peta-integrasi-jabodetabek/)**
 
-<p><img src="docs/desktop.png" alt="The map on a desktop with the Manggarai station panel open" width="72%"> <img src="docs/phone.png" alt="The same station on a phone" width="22%"></p>
+<p><img src="docs/desktop.png" alt="Rute dari Cibitung ke Tangerang di desktop" width="57%"> <img src="docs/phone.png" alt="Rute yang sama di HP" width="17%"> <img src="docs/phone-line.png" alt="Halaman jalur KRL Tangerang di HP" width="17%"></p>
 
-## Features
+## Fitur
 
-- Operating and planned lines on one map; operating rail lines follow the real tracks
-- Next departures and arrivals for each station, with the stops and times of every trip
-- Timetables for every operating line, also available as [text files](schedule/)
-- Trip search between two stations, including rail transfers
-- Station and stop finder
-- Satellite and road map backgrounds that get sharper as you zoom in
-- Works on phones, tablets and desktops, in light and dark mode
-- Can be saved as a single HTML file that works offline
+**Rute**
 
-## Using the map
+- Cari rute gabungan kereta dan bus, lengkap dengan transit dan jalan kakinya
+- Bisa pilih mau **Berangkat** jam berapa, atau harus **Sampai** jam berapa
+- Bisa susun rute sendiri: pilih keretanya, turun di mana, lalu lanjut naik apa
+- Ada warning kalau transitnya mepet, plus opsi keberangkatan berikutnya
+- Estimasi bus dibuat lebih longgar di jam sibuk
+- Undo dan redo kalau berubah pikiran
 
-| To do this | Do this |
+**Jalur dan stasiun**
+
+- Tiap jalur punya halaman sendiri: arah, jam berangkat, daftar stasiun atau halte, dan jalur lain untuk transit
+- Jadwal berangkat dan tiba di semua stasiun dan halte
+- Jadwal semua jalur yang sudah beroperasi juga ada dalam bentuk [file teks](schedule/)
+
+**Peta**
+
+- Jalur yang sudah beroperasi dan yang masih rencana ada di satu peta; jalur kereta yang sudah beroperasi mengikuti rel aslinya
+- Rute atau jalur yang dipilih di-highlight, sisanya diredupkan
+- Warna jalur mengikuti warna resmi kalau memang ada
+- Background bisa satelit atau peta jalan, dan makin detail saat di-zoom
+- Nyaman dipakai di HP, tablet, dan desktop, dengan light mode dan dark mode
+- Bisa disimpan jadi satu file HTML untuk dibuka offline
+
+## Cara pakai
+
+Di HP, tab **Peta**, **Rute**, dan **Jalur** ada di bagian bawah layar. Di desktop, tombol **Rute** dan **Jalur** ada di
+sebelah search bar dan akan membuka panel samping.
+
+| Mau apa? | Caranya |
 |---|---|
-| Move and zoom | Drag; pinch, scroll or double-tap; or use the + and − buttons |
-| Return to the Greater Jakarta view | Tap the frame button below − |
-| Find a station or stop | Type its name in the search bar |
-| See a timetable | Tap a station, then choose **Berangkat** (departures) or **Tiba** (arrivals) |
-| Plan a trip | Tap the origin station, open **Rute**, then pick a destination |
-| Check another day or time | Tap **Ubah waktu** in the station panel |
-| Show or hide a mode | Tap **KRL**, **LRT**, **MRT** or **BRT** |
-| Show planned lines of the selected modes | Tap **Rencana** |
-| Switch to a ready-made view | Tap **Preset** |
-| Choose individual lines or the background | Tap **Layer** |
-| Save an offline copy | **Layer** > **Simpan untuk offline** |
+| Cari rute | Buka **Rute**, lalu isi **Dari** dan **Ke** |
+| Cari rute dari stasiun tertentu | Tap stasiunnya, lalu pilih **Rute dari sini** atau **Rute ke sini** |
+| Atur jam berangkat atau jam sampai | Di **Rute**, pilih **Berangkat** atau **Sampai**, lalu atur hari dan jamnya |
+| Naik kereta saja atau bus saja | Di **Rute**, ganti **Semua moda** |
+| Susun rute sendiri | Di **Rute**, tap **Susun sendiri per kereta**, atau tap salah satu jam di panel stasiun |
+| Undo atau redo | Tap ikon panah di kanan atas halaman **Rute** |
+| Lihat detail satu jalur | Buka **Jalur**, lalu cari atau pilih jalurnya |
+| Lihat jadwal di stasiun | Tap stasiunnya, lalu pilih **Berangkat** atau **Tiba** |
+| Cek jadwal di hari atau jam lain | Tap tombol dengan ikon jam |
+| Cari stasiun atau halte | Ketik namanya di search bar |
+| Tampilkan atau sembunyikan moda | Tap **KRL**, **LRT**, **MRT**, atau **BRT** |
+| Lihat jalur yang masih rencana | Nyalakan **Rencana**; yang muncul mengikuti moda yang aktif |
+| Pakai tampilan siap pakai | Tap **Preset** |
+| Pilih jalur satu per satu atau ganti background | Tap **Layer** |
+| Geser dan zoom | Drag untuk geser; pinch, scroll, double tap, atau tombol + dan − untuk zoom |
+| Balik ke tampilan awal | Tap tombol di bawah − |
+| Simpan untuk offline | **Layer** > **Simpan untuk offline** |
 
-Keyboard: `/` search, `+` `-` zoom, `0` reset, arrow keys to move, `Esc` to close.
+Shortcut keyboard: `/` untuk search, `+` dan `-` untuk zoom, `0` untuk reset, tombol panah untuk geser, `Esc` untuk menutup,
+`Ctrl+Z` dan `Ctrl+Y` untuk undo dan redo rute.
 
-Dashed lines are planned or under construction, and their alignments are approximate. Timetables are not real-time;
-bus times, marked ±, are estimated from service intervals. Check the operator's app before you travel.
+## Soal jadwal dan estimasi
 
-## Credits
+- **Jadwalnya bukan real-time.** Tetap cek aplikasi operator sebelum berangkat.
+- **Bus:** jam dengan tanda ± adalah estimasi dari jarak waktu antarbus, bukan jadwal pasti.
+- **TransJabodetabek:** waktu tempuh di jalan tol dihitung ulang, karena di data aslinya terlalu lama. Hasilnya dicocokkan dengan
+  waktu tempuh yang diberitakan untuk B51, D41, P11, dan T31.
+- **Transit mepet:** transit di bawah 5 menit diberi tanda ⚠️. Tanda ini juga muncul kalau waktunya hampir habis untuk jalan kaki.
+- **Jalan kaki:** dihitung dari jarak garis lurus antarstasiun, jadi aslinya bisa lebih lama.
+- **Jam sibuk:** di hari kerja pukul 06.00–09.00 dan 16.00–20.00, bus dianggap bisa telat sampai 20% di jalur BRT dan 50%
+  untuk TransJabodetabek. Ini cuma asumsi, bukan data lalu lintas.
+- **Jalur rencana:** garisnya putus-putus dan posisinya masih perkiraan. Stasiunnya baru bisa dipilih di **Rute** kalau
+  **Rencana** menyala, dan jadwalnya memang belum ada.
 
-Timetables
+## Sumber data
 
-- KRL and airport train: [RiHuuang/JadwalKereta](https://github.com/RiHuuang/JadwalKereta) (GAPEKA 2026)
-- Merak, Walahar and Jatiluhur: GAPEKA 2026 tables on [168railway](https://168railway.com/gapeka-2026/krl)
+Jadwal
+
+- KRL dan KA Bandara: [RiHuuang/JadwalKereta](https://github.com/RiHuuang/JadwalKereta) (GAPEKA 2026)
+- Merak, Walahar, dan Jatiluhur: tabel GAPEKA 2026 di [168railway](https://168railway.com/gapeka-2026/krl)
 - KA Pangrango: [BTHunter](https://bthunter.live/jadwal-kereta/pangrango) (GAPEKA 2026)
 - LRT Jakarta: [ModaHub](https://modahub.petakpeta.com/rute/lrtj/LRT_JAKARTA/kelapa-gading-manggarai)
-- MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, MIT License
-- LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
-- Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
+- MRT: [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d), © 2026 Rifqi Fadhlurrakhman, Lisensi MIT
+- LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, Lisensi MIT
+- Transjakarta: salinan GTFS dari [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
+- Jarak waktu bus B25, B51, D41, dan S61 di jam ramai dan sepi mengikuti pemberitaan saat rutenya diluncurkan
 
-Maps
+Warna jalur
 
-- Roads, tracks and places: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, via [Geofabrik](https://download.geofabrik.de)
-- Satellite images: [EOxCloudless](https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-- Most detailed satellite level: Esri World Imagery, streamed from Esri
-- Simplified fallback map: [Natural Earth](https://www.naturalearthdata.com)
+- KRL, MRT, dan LRT: pedoman wayfinding DKI Jakarta (Kepgub 31/2022), dari salinan di
+  [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d)
+- Bus: GTFS Transjakarta
+- KA Bandara, Merak, Walahar, Jatiluhur, Pangrango, dan jalur MRT rencana selain Utara–Selatan: warna pilihan sendiri
 
-## Licence
+Peta
 
-The source code is © 2026 Bayazid B. Halim, licensed under the [GNU GPL v3.0 or later](LICENSE).
-Map and timetable data are not covered by it and keep the licences of their sources above.
+- Jalan, rel, dan nama tempat: © kontributor [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, lewat [Geofabrik](https://download.geofabrik.de)
+- Citra satelit: [EOxCloudless](https://cloudless.eox.at) oleh EOX IT Services GmbH (memuat data Copernicus Sentinel 2024 yang dimodifikasi), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- Satelit di level zoom paling detail: Esri World Imagery, di-load langsung dari Esri
+- Peta cadangan (versi simpel): [Natural Earth](https://www.naturalearthdata.com)
+
+## Lisensi
+
+Source code © 2026 Bayazid B. Halim, dengan lisensi [GNU GPL v3.0 atau versi setelahnya](LICENSE).
+Data peta dan jadwal tidak termasuk; lisensinya mengikuti sumber masing-masing di atas.

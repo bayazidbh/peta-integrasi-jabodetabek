@@ -1,0 +1,44 @@
+BRT 9N: PINANG RANTI - SIMPANG CAWANG
+=====================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Pinang Ranti ke Pinang Ranti (Simpang Cawang dan Pinang Ranti)
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 17 menit
+
+
+1. KE SIMPANG CAWANG DAN PINANG RANTI
+=====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Pinang Ranti
+    3 mnt  Makasar
+   28 mnt  Cawang Sentral
+   32 mnt  Simpang Cawang
+   36 mnt  Simpang Cawang
+   40 mnt  Cawang Sentral
+   62 mnt  Makasar
+   65 mnt  Pinang Ranti
+
+Perkiraan berangkat dari Pinang Ranti, sabtu, minggu, dan hari libur:
+  05 | 00 17 34 51
+  06 | 08 25 42 59
+  07 | 16 33 50
+  08 | 07 24 41 58
+  09 | 15 32 49
+  10 | 06 23 40 57
+  11 | 14 31 48
+  12 | 05 22 39 56
+  13 | 13 30 47
+  14 | 04 21 38 55
+  15 | 12 29 46
+  16 | 03 20 37 54
+  17 | 11 28 45
+  18 | 02 19 36 53
+  19 | 10 27 44
+  20 | 01 18 35 52
+  21 | 09 26 43
+  22 | 00

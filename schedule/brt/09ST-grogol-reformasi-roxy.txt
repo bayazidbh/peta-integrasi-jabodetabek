@@ -1,0 +1,43 @@
+BRT 9ST: GROGOL REFORMASI - ROXY
+================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Grogol Reformasi ke Grogol Reformasi (Roxy dan Grogol Reformasi)
+   Setiap hari, 05.00-22.00, tiap sekitar 15 menit
+
+
+1. KE ROXY DAN GROGOL REFORMASI
+===============================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Grogol Reformasi
+    5 mnt  Tanjung Duren
+   10 mnt  Tanjung Duren
+   16 mnt  Grogol Reformasi
+   17 mnt  Grogol
+   21 mnt  Roxy
+   41 mnt  Grogol Reformasi
+
+Perkiraan berangkat dari Grogol Reformasi, setiap hari:
+  05 | 00 15 30 45
+  06 | 00 15 30 45
+  07 | 00 15 30 45
+  08 | 00 15 30 45
+  09 | 00 15 30 45
+  10 | 00 15 30 45
+  11 | 00 15 30 45
+  12 | 00 15 30 45
+  13 | 00 15 30 45
+  14 | 00 15 30 45
+  15 | 00 15 30 45
+  16 | 00 15 30 45
+  17 | 00 15 30 45
+  18 | 00 15 30 45
+  19 | 00 15 30 45
+  20 | 00 15 30 45
+  21 | 00 15 30 45
+  22 | 00

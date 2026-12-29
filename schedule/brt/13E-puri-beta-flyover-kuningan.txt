@@ -1,0 +1,243 @@
+BRT 13E: PURI BETA - FLYOVER KUNINGAN
+=====================================
+
+Sumber      : GTFS Transjakarta, Desember 2026
+Jam         : WIB. Semua jam adalah PERKIRAAN dari selang waktu antarbus, bukan jadwal pasti.
+
+VARIAN RUTE
+
+1. Puri Beta 2 ke Flyover Kuningan (Flyover Kuningan)
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+2. Puri Beta 2 ke Petukangan D'MASIV (Flyover Kuningan dan Petukangan D'MASIV)
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 60 menit
+3. Puri Beta 2 ke Puri Beta 2 (Flyover Kuningan dan Puri Beta)
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+4. Flyover Kuningan ke Puri Beta 2 (Puri Beta)
+   Sabtu, Minggu, dan hari libur, 05.00-22.00, tiap sekitar 20 menit
+
+
+1. KE FLYOVER KUNINGAN
+======================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   22 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   32 mnt  Kebayoran Lama
+   39 mnt  Velbak
+   42 mnt  Mayestik
+   47 mnt  CSW 1
+   52 mnt  Pasar Santa
+   56 mnt  Rawa Barat
+   67 mnt  Simpang Kuningan
+   71 mnt  Patra Kuningan
+   73 mnt  Kuningan
+   77 mnt  Rasuna Said
+   80 mnt  Karet Kuningan
+   82 mnt  Kuningan Madya
+   84 mnt  Setiabudi Integritas
+   88 mnt  Flyover Kuningan
+
+Perkiraan berangkat dari Puri Beta 2, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+2. KE FLYOVER KUNINGAN DAN PETUKANGAN D'MASIV
+=============================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   22 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   36 mnt  Velbak
+   39 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+   63 mnt  Simpang Kuningan
+   67 mnt  Patra Kuningan
+   69 mnt  Kuningan
+   73 mnt  Rasuna Said
+   76 mnt  Karet Kuningan
+   78 mnt  Kuningan Madya
+   80 mnt  Setiabudi Integritas
+   85 mnt  Flyover Kuningan
+   96 mnt  Setiabudi Integritas
+   98 mnt  Kuningan Madya
+  100 mnt  Karet Kuningan
+  103 mnt  Rasuna Said
+  107 mnt  Kuningan
+  109 mnt  Patra Kuningan
+  111 mnt  Underpass Kuningan
+  118 mnt  Tegal Mampang
+  126 mnt  Rawa Barat
+  130 mnt  Pasar Santa
+  135 mnt  CSW 1
+  140 mnt  Mayestik
+  143 mnt  Velbak
+  147 mnt  Kebayoran Lama
+  151 mnt  Seskoal
+  154 mnt  Cipulir
+  157 mnt  Swadarma ParagonCorp
+  160 mnt  JORR
+  164 mnt  Petukangan D'MASIV
+
+Perkiraan berangkat dari Puri Beta 2, sabtu, minggu, dan hari libur:
+  05 | 00
+  06 | 00
+  07 | 00
+  08 | 00
+  09 | 00
+  10 | 00
+  11 | 00
+  12 | 00
+  13 | 00
+  14 | 00
+  15 | 00
+  16 | 00
+  17 | 00
+  18 | 00
+  19 | 00
+  20 | 00
+  21 | 00
+  22 | 00
+
+
+3. KE FLYOVER KUNINGAN DAN PURI BETA
+====================================
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Puri Beta 2
+    2 mnt  Puri Beta 1
+   14 mnt  Petukangan D'MASIV
+   18 mnt  JORR
+   22 mnt  Swadarma ParagonCorp
+   24 mnt  Cipulir
+   27 mnt  Seskoal
+   31 mnt  Kebayoran Lama
+   36 mnt  Velbak
+   39 mnt  Mayestik
+   43 mnt  CSW 1
+   48 mnt  Pasar Santa
+   53 mnt  Rawa Barat
+   63 mnt  Simpang Kuningan
+   67 mnt  Patra Kuningan
+   69 mnt  Kuningan
+   73 mnt  Rasuna Said
+   76 mnt  Karet Kuningan
+   78 mnt  Kuningan Madya
+   80 mnt  Setiabudi Integritas
+   85 mnt  Flyover Kuningan
+   96 mnt  Setiabudi Integritas
+   98 mnt  Kuningan Madya
+  100 mnt  Karet Kuningan
+  103 mnt  Rasuna Said
+  107 mnt  Kuningan
+  109 mnt  Patra Kuningan
+  111 mnt  Underpass Kuningan
+  118 mnt  Tegal Mampang
+  126 mnt  Rawa Barat
+  130 mnt  Pasar Santa
+  135 mnt  CSW 1
+  140 mnt  Mayestik
+  143 mnt  Velbak
+  147 mnt  Kebayoran Lama
+  151 mnt  Seskoal
+  154 mnt  Cipulir
+  157 mnt  Swadarma ParagonCorp
+  160 mnt  JORR
+  164 mnt  Petukangan D'MASIV
+  177 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Puri Beta 2, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
+
+
+4. KE PURI BETA
+===============
+
+Halte dan waktu tempuh dari halte pertama:
+    0 mnt  Flyover Kuningan
+    9 mnt  Setiabudi Integritas
+   12 mnt  Kuningan Madya
+   13 mnt  Karet Kuningan
+   16 mnt  Rasuna Said
+   20 mnt  Kuningan
+   23 mnt  Patra Kuningan
+   25 mnt  Underpass Kuningan
+   31 mnt  Tegal Mampang
+   39 mnt  Rawa Barat
+   44 mnt  Pasar Santa
+   49 mnt  CSW 1
+   53 mnt  Mayestik
+   56 mnt  Velbak
+   61 mnt  Kebayoran Lama
+   64 mnt  Seskoal
+   68 mnt  Cipulir
+   70 mnt  Swadarma ParagonCorp
+   74 mnt  JORR
+   78 mnt  Petukangan D'MASIV
+   91 mnt  Puri Beta 2
+
+Perkiraan berangkat dari Flyover Kuningan, sabtu, minggu, dan hari libur:
+  05 | 00 20 40
+  06 | 00 20 40
+  07 | 00 20 40
+  08 | 00 20 40
+  09 | 00 20 40
+  10 | 00 20 40
+  11 | 00 20 40
+  12 | 00 20 40
+  13 | 00 20 40
+  14 | 00 20 40
+  15 | 00 20 40
+  16 | 00 20 40
+  17 | 00 20 40
+  18 | 00 20 40
+  19 | 00 20 40
+  20 | 00 20 40
+  21 | 00 20 40
+  22 | 00
