@@ -29,6 +29,7 @@ together with the lines that are planned or under construction. The interface is
 | Find a station or stop | Type its name in the search bar |
 | See a timetable | Tap a station, then choose **Berangkat** (departures) or **Tiba** (arrivals) |
 | Plan a trip | Open **Rute**, then fill in the origin and destination |
+| Plan by departure or arrival time | In **Rute**, choose **Berangkat** (leave after) or **Sampai** (arrive by), then set the day and time |
 | Build a trip yourself | In **Rute**, tap **Susun sendiri per kereta**, or tap a departure in the station panel |
 | Browse the lines | Open **Jalur** |
 | Check another day or time | Tap the button with the clock |

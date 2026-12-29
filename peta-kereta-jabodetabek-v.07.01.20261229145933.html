@@ -147,11 +147,15 @@ body[data-left=trip] #chip,body[data-left=jalur] #chip,body[data-left=trip] #sea
 .od .field::before{content:attr(data-lab);width:34px;color:var(--muted);font-size:13.5px}
 .od input{font-weight:600}.od input::placeholder{font-weight:400}
 .od .opts{position:absolute;z-index:4;left:0;right:0;top:100%}.od .combo{position:static}
-.opt2{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
-.opt2 .when{flex:1 1 180px;margin:0}
+.opt2{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;margin-top:8px}
+.opt2 .when{flex:1 1 180px;margin:0}.opt2 .when[open]{flex-basis:100%}
 .when>summary{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-weight:600}
 .when>summary .ic{width:18px;height:18px}
-.opt2 select{height:44px;padding:0 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-weight:600;font-size:15px;max-width:150px}
+.when>div{padding:8px 0 4px}.when>div select,.when>div input{width:100%;padding:0 8px;font-size:16px}
+.opt2>select{height:44px;padding:0 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-weight:600;font-size:15px;max-width:150px}
+#ttime{margin-bottom:6px}
+.tg{display:flex;align-items:center;gap:7px;margin:0 0 8px;color:var(--muted);font-size:14px;line-height:1.35}.tg span{flex:1}.tg.warn{color:var(--amber)}.tg .ic{width:18px;height:18px}.vh+.tg{margin-top:6px}
+.sl .lt8 time{color:var(--amber)}
 .jr{width:100%;display:grid;gap:8px;padding:13px 0;border-top:1px solid var(--line);text-align:left}
 .jr:first-child{border-top:0}
 .jr>span{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.jr>.a{justify-content:space-between;align-items:baseline;flex-wrap:nowrap}
@@ -289,8 +293,8 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
   <div id="res" class="board" aria-live="polite"></div></div>
 </section>
 <section class="panel" id="trip" role="dialog" aria-label="Rute" tabindex="-1"><div class="lt"></div><div class="grab"></div><div class="ph"></div><div class="bd">
- <div id="tform"><div class="od"><div><div class="combo" id="frb"></div><div class="combo" id="tob"></div></div><button class="x" id="swap" aria-label="Tukar asal dan tujuan"></button></div>
- <div class="opt2"><select id="md" aria-label="Moda"><option value="all">Semua moda</option><option value="rail">Kereta saja</option><option value="bus">Bus saja</option></select><details class="when"></details></div></div>
+ <div id="tform"><div class="od"><div><div class="combo" id="frb"></div><div class="combo" id="tob"></div></div><button class="x" id="swap" aria-label="Tukar asal dan tujuan"></button></div></div>
+ <div id="ttime"><div class="seg" id="by" role="group" aria-label="Waktu dihitung dari"></div><div class="opt2"><select id="md" aria-label="Moda"><option value="all">Semua moda</option><option value="rail">Kereta saja</option><option value="bus">Bus saja</option></select><details class="when" id="twhen"></details></div></div>
  <div id="tout" aria-live="polite"></div></div></section>
 <section class="panel" id="jalur" role="dialog" aria-label="Jalur" tabindex="-1"><div class="lt"></div><div class="grab"></div><div id="lq"></div><div id="cats" class="cats" role="group" aria-label="Kategori"></div><div class="ph"></div><div class="bd"><div id="jout"></div><details class="when" id="jwhen"></details></div></section>
 <div id="scrim" hidden></div>
@@ -674,7 +678,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Peta dimuat makin rinci saat diperbesar, sampai batas ini. Pilih Hemat untuk mengurangi pemakaian data. Satelit pada tingkat Maksimal perlu internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Unduh peta sebagai satu file HTML yang bisa dibuka tanpa internet.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">berkas teks</a>.</p><p class="note">Versi v.07.01.20261229145309. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/schedule" target="_blank" rel="noopener">berkas teks</a>.</p><p class="note">Versi v.07.01.20261229145933. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
@@ -717,15 +721,17 @@ const grow=ids=>{const o=new Set(ids);ids.forEach(i=>ST.forEach((s,j)=>{if(Math.
 // some Cikarang line trains share a destination but run on opposite sides of the loop
 const via=(p,i)=>{if(code(p)!=='CKR')return'';const R=PT[p][1].slice(i).map(sn);return R.includes('Pasar Senen')?' lewat Pasar Senen':R.includes('Sudirman')&&last(R)!=='Manggarai'?' lewat Manggarai':''};
 // clock: follows the current time in Jakarta until the user picks another one
-let live=true,TD=1,TM=0;const WHEN=[];
+let live=true,TD=1,TM=0,ARR=false,AT=null; // ARR: plan by arrival, AT: arrive no later than this
+const WHEN=[];
 const DAYS={1:'Hari kerja',2:'Sabtu',4:'Minggu / libur'},day=()=>TD,now=()=>TM;
 function tick(){const w=new Date(Date.now()+7*36e5);if(live){TD=[4,1,1,1,1,1,2][w.getUTCDay()];TM=w.getUTCHours()*60+w.getUTCMinutes()}
- WHEN.forEach(d=>{const[s,t]=d.querySelectorAll('select,input');s.value=TD;if(document.activeElement!==t)t.value=pad(Math.floor(TM/60))+':'+pad(TM%60);d.querySelector('span').textContent=(live?'Sekarang, ':DAYS[TD]+', ')+hm(TM)})}
+ WHEN.forEach(d=>{const a=byArr(d),m=a?AT:TM,[s,t]=d.querySelectorAll('select,input');s.value=TD;if(document.activeElement!==t)t.value=pad(Math.floor(m/60)%24)+':'+pad(m%60);d.querySelector('span').textContent=(live?a?'Hari ini, ':'Sekarang, ':DAYS[TD]+', ')+hm(m);d.querySelector('button').textContent=a?'Pakai hari ini':'Pakai waktu sekarang'})}
+const byArr=d=>ARR&&d.id==='twhen';
 document.querySelectorAll('.when').forEach(d=>{d.innerHTML=`<summary>${icon('clock')}<span></span></summary><div><select aria-label="Hari">${Object.entries(DAYS).map(([k,t])=>`<option value="${k}">${t}</option>`).join('')}</select><input type="time" aria-label="Jam"><button class="txt">Pakai waktu sekarang</button></div>`;WHEN.push(d);
- d.addEventListener('change',()=>{const[s,t]=d.querySelectorAll('select,input'),[a,b]=t.value.split(':');live=false;TD=+s.value;TM=(+a)*60+(+b)||0;refresh()});
+ d.addEventListener('change',()=>{const[s,t]=d.querySelectorAll('select,input'),[a,b]=t.value.split(':');const m=(+a)*60+(+b)||0;if(byArr(d)){if(+s.value!==TD)live=false;AT=m}else{live=false;TM=m}TD=+s.value;WANT=5;refresh()});
  d.querySelector('button').onclick=()=>{live=true;d.open=false;refresh()}});
 const dur=(m,u=' mnt')=>m<120?m+u:Math.floor(m/60)+' jam'+(m%60?' '+m%60+u:'');
-const wait=t=>live&&t-now()<90?(t-now()<1?'sekarang':t-now()+' mnt'):'';
+const wait=t=>live&&t>=now()&&t-now()<90?(t-now()<1?'sekarang':t-now()+' mnt'):'';
 // every run of a pattern on one day, sorted by start time: p pattern, S starts, N train numbers, H headways, D destination
 const RUNS={};
 function runs(d=day()){if(RUNS[d])return RUNS[d];const M=new Map(),put=(p,s,no,h,head)=>{let v=M.get(p);if(!v)M.set(p,v={p,L:[],D:head||sn(last(PT[p][1]))});v.L.push([s,no,h])};
@@ -760,15 +766,20 @@ function rounds(A,B,t0,safe){const n=ST.length,arr=new Float64Array(n).fill(1e9)
   if(end){const J=[];for(let l=end;l;l=l.prev)J.unshift(l);out.push(J)}
   if(!cur.size)break;rdy=R;par=np}
  return out}
-function plan(A,B,want){const T=now(),K=new Map();let t=T,R=[];
- for(let n=0;n<70;n++){const O=[...rounds(A,B,t,false),...rounds(A,B,t,true)];if(!O.length)break;
-  O.forEach(J=>{const k=J.map(l=>[l.p,l.s,l.i,l.j]).join('|');if(!K.has(k)){const X=links(J);K.set(k,{J,X,n:J.length,dep:J[0].dep,arr:last(J).arr,bad:X.some(x=>x.tight)?1:0,sig:J.every(l=>bus(l.p))?J.map(l=>code(l.p)+l.b).join():k})}});
-  t=Math.min(...O.map(J=>J[0].dep))+1;
-  // keep a journey unless another one is at least as good, or clearly simpler for a few extra minutes
-  const L=[...K.values()],fast=Math.min(...L.map(q=>q.arr-q.dep)),seen=new Set();
-  R=L.filter((r,x)=>r.arr-r.dep<=fast*1.7+15&&!L.some((q,y)=>x!==y&&q.bad<=r.bad&&(q.n<r.n?q.dep>=r.dep-3&&q.arr<=r.arr+6*(r.n-q.n):q.n===r.n&&q.dep>=r.dep&&q.arr<=r.arr&&(q.dep>r.dep||q.arr<r.arr||q.bad<r.bad||y<x))))
-   .sort((a,b)=>a.dep-b.dep||a.arr-b.arr).filter(r=>!seen.has(r.sig)&&seen.add(r.sig));
-  if(R.length>want&&t>R[want-1].dep)break}
+const addTo=(K,O,T=1e9)=>O.forEach(J=>{if(last(J).arr>T)return;const k=J.map(l=>[l.p,l.s,l.i,l.j]).join('|');if(!K.has(k)){const X=links(J);K.set(k,{J,X,n:J.length,dep:J[0].dep,arr:last(J).arr,over:late(last(J))>T,bad:X.some(x=>x.tight)||late(last(J))>T?1:0,sig:J.every(l=>bus(l.p))?J.map(l=>code(l.p)+l.b).join():k})}});
+// keep a journey unless another one is at least as good, or clearly simpler for a few extra minutes
+function best(K,d=1){const L=[...K.values()],fast=Math.min(...L.map(q=>q.arr-q.dep)),seen=new Set();
+ return L.filter((r,x)=>r.arr-r.dep<=fast*1.7+15&&!L.some((q,y)=>x!==y&&q.bad<=r.bad&&(q.n<r.n?q.dep>=r.dep-3&&q.arr<=r.arr+6*(r.n-q.n):q.n===r.n&&q.dep>=r.dep&&q.arr<=r.arr&&(q.dep>r.dep||q.arr<r.arr||q.bad<r.bad||y<x))))
+  .sort((a,b)=>d*(a.dep-b.dep||a.arr-b.arr)).filter(r=>!seen.has(r.sig)&&seen.add(r.sig))}
+const both=(A,B,t)=>[...rounds(A,B,t,false),...rounds(A,B,t,true)];
+function plan(A,B,want){const K=new Map();let t=now(),R=[];
+ for(let n=0;n<70;n++){const O=both(A,B,t);if(!O.length)break;addTo(K,O);t=Math.min(...O.map(J=>J[0].dep))+1;R=best(K);if(R.length>want&&t>R[want-1].dep)break}
+ return{L:R.slice(0,want),more:R.length>want}}
+// arrive by T: find the latest useful start, then look further back until there are enough choices; latest first
+function planArr(A,B,T,want){const K=new Map(),ok=t=>rounds(A,B,t,false).some(J=>last(J).arr<=T);let a=Math.max(0,T-960),b=T,R=[];if(!ok(a))return{L:[],more:false};const floor=a;
+ while(b-a>1){const m=a+b>>1;ok(m)?a=m:b=m}
+ for(let e=a,n=0;e>=floor&&n<14;n++){for(let t=Math.max(floor,e-40);t<=e;){const O=both(A,B,t);if(!O.length)break;addTo(K,O,T);t=Math.min(...O.map(J=>J[0].dep))+1}
+  R=K.size?best(K,-1):[];if(R.length>want)break;e-=41}
  return{L:R.slice(0,want),more:R.length>want}}
 // the next vehicle of the same line that also serves both stops of leg N
 function nextRun(N,t,B=N.b){let o=null;for(const v of runs()){if(code(v.p)!==code(N.p))continue;const Q=PT[v.p],i=Q[1].indexOf(N.a),j=Q[1].indexOf(B,i+1);if(i<0||j<0)continue;const x=lower(v.S,t-Q[3][i]);
@@ -780,12 +791,14 @@ const SIDX=[];C.forEach(c=>{const by=new Map();c.mem.forEach(([l,n])=>{const k=n
   const m=[...new Set(R.map(l=>l.cat==='krl'?(/^k[1-6]$/.test(l.id)?'KRL':l.id==='k7'?'KA Bandara':'KA lokal'):l.cat.toUpperCase()))],b=op.filter(l=>l.cat==='brt').map(l=>l.nm.split(':')[0].replace(/^BRT |^TransJabodetabek /,''));
   if(b.length)m.push('BRT '+b.slice(0,5).join(', ')+(b.length>5?', …':''));if(e.o===2)m.push('Rencana '+[...new Set(e.L.map(l=>l.cat.toUpperCase()))].join(', '));e.sub=m.join(', ');SIDX.push(e)})});
 const hasK=e=>e.L.some(l=>l.cat==='krl'&&l.st==='op')?1:0;
-function lookup(q){const k=nk(q);if(!k)return[];const R=[];for(const e of SIDX){const i=e.k.indexOf(k);if(i<0)continue;R.push([(e.k===k?0:i===0?1:nk(e.n.split(/\s+/).slice(-1)[0]).startsWith(k)?2:3)*10+e.o,e])}
+// stops that only exist on planned lines are offered to the planner only while Rencana is on
+const planOn=()=>asking||qOn('plan');
+function lookup(q,op){const k=nk(q);if(!k)return[];const R=[];for(const e of SIDX){if(op&&e.o===2)continue;const i=e.k.indexOf(k);if(i<0)continue;R.push([(e.k===k?0:i===0?1:nk(e.n.split(/\s+/).slice(-1)[0]).startsWith(k)?2:3)*10+e.o,e])}
  return R.sort((a,b)=>a[0]-b[0]||a[1].n.length-b[1].n.length||hasK(b[1])-hasK(a[1])||b[1].L.length-a[1].L.length||a[1].n.localeCompare(b[1].n)).slice(0,20).map(x=>x[1])}
 function combo(root,id,label,onPick,onClear,lab=''){root.innerHTML=`<div class="field"${lab?` data-lab="${lab}"`:''}>${icon('search')}<input id="${id}" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="${label}" aria-label="${lab?lab+' ':''}${label}" role="combobox" aria-expanded="false" aria-controls="${id}-l" aria-autocomplete="list"><button hidden aria-label="Hapus">${icon('close')}</button></div><ul class="opts" id="${id}-l" role="listbox" hidden></ul>`;
  const inp=root.querySelector('input'),ul=root.querySelector('ul'),x=root.querySelector('button');let R=[],a=0;
  const hide=()=>{ul.hidden=true;inp.setAttribute('aria-expanded',false);inp.removeAttribute('aria-activedescendant')},mark=()=>{[...ul.children].forEach((li,i)=>li.setAttribute('aria-selected',i===a));const li=ul.children[a];if(li&&R.length){inp.setAttribute('aria-activedescendant',li.id);li.scrollIntoView({block:'nearest'})}};
- const draw=()=>{x.hidden=!inp.value;if(!nk(inp.value)){hide();return}R=lookup(inp.value);a=0;ul.innerHTML=R.map((e,i)=>`<li role="option" id="${id}-${i}" data-i="${i}"><span class="bars">${[...new Set(e.L.map(l=>l.c))].slice(0,3).map(c=>`<i style="background:${c}"></i>`).join('')}</span><span>${esc(e.n)}</span><small>${esc(e.sub)}</small></li>`).join('')||'<li class="none">Tidak ada stasiun atau halte dengan nama itu.</li>';ul.hidden=false;ul.scrollTop=0;inp.setAttribute('aria-expanded',true);mark()};
+ const draw=()=>{x.hidden=!inp.value;if(!nk(inp.value)){hide();return}const op=!!lab&&!planOn();R=lookup(inp.value,op);a=0;ul.innerHTML=R.map((e,i)=>`<li role="option" id="${id}-${i}" data-i="${i}"><span class="bars">${[...new Set(e.L.filter(l=>!op||l.st==='op').map(l=>l.c))].slice(0,3).map(c=>`<i style="background:${c}"></i>`).join('')}</span><span>${esc(e.n)}</span><small>${esc(e.sub)}</small></li>`).join('')||`<li class="none">${op&&lookup(inp.value).length?'Titik ini masih rencana. Nyalakan Rencana di Peta untuk menampilkannya.':'Tidak ada stasiun atau halte dengan nama itu.'}</li>`;ul.hidden=false;ul.scrollTop=0;inp.setAttribute('aria-expanded',true);mark()};
  const pick=e=>{if(!e)return;inp.value=e.n;x.hidden=false;hide();inp.blur();onPick(e)};
  inp.addEventListener('input',draw);inp.addEventListener('focus',()=>{hush();inp.select();if(inp.value)draw()});inp.addEventListener('blur',()=>setTimeout(hide,160));
  inp.addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(R.length){a=(a+(e.key==='ArrowDown'?1:-1)+R.length)%R.length;mark()}}else if(e.key==='Enter'){e.preventDefault();if(!ul.hidden)pick(R[a])}else if(e.key==='Escape'&&!ul.hidden){e.stopPropagation();hide()}});
@@ -834,65 +847,71 @@ const ids=o=>{const S=grow(o.c.sid);[...S].forEach(s=>near(s).forEach(x=>{if(nk(
 const frUI=combo($('frb'),'fr','stasiun atau halte',e=>{TP.from=e;WANT=5;renderTrip()},()=>{TP.from=null;renderTrip()},'Dari'),toUI=combo($('tob'),'to','stasiun atau halte',e=>{TP.to=e;WANT=5;renderTrip()},()=>{TP.to=null;renderTrip()},'Ke');
 const syncForm=()=>{frUI(TP.from?TP.from.n:'');toUI(TP.to?TP.to.n:'')};
 $('swap').innerHTML=icon('swap');$('swap').onclick=()=>{[TP.from,TP.to]=[TP.to,TP.from];syncForm();WANT=5;renderTrip()};
+$('by').innerHTML=['Berangkat','Sampai'].map((t,i)=>`<button data-a="${i}">${t}</button>`).join('');
+$('by').onclick=e=>{const b=e.target.closest('button');if(!b||(b.dataset.a==='1')===ARR)return;ARR=!ARR;if(ARR&&AT===null)AT=Math.min(1410,Math.ceil((TM+90)/30)*30);$('twhen').open=ARR;WANT=5;renderTrip()};
+// one line that states the chosen time on every later step
+const timeLine=(x='',w)=>`<p class="tg${w?' warn':''}">${icon(w?'warn':'clock')}<span>${ARR?`Sampai sebelum ${hm(AT)}`:`Berangkat mulai ${hm(now())}`}, ${DAYS[TD].toLowerCase()}${x}</span><button class="txt" data-do="time">Ubah</button></p>`;
 $('md').onchange=e=>{MODE=e.target.value;WANT=5;renderTrip()};
 function go(o){STK.push({step:TP.step,legs:TP.legs,pend:TP.pend});Object.assign(TP,o);allDir=false;openG=-1;$('tout').parentNode.scrollTop=0;updHL(1);renderTrip()}
 function backTrip(){const o=STK.pop();if(!o)return false;if(o.step==='station'){TP.legs=[];TP.pend=null;TP.step='form';record();openStation(o.c,false,o.n);updHL();return true}Object.assign(TP,o);allDir=false;openG=-1;updHL(1);renderTrip();return true}
 function tripTitle(){const L=TP.legs;return sn(L[0].a)+' ke '+sn(last(L).b)}
-function renderTrip(){tick();const s=TP.step,H=$('trip').querySelector('.ph');$('tform').hidden=s!=='form';
+function renderTrip(){tick();const s=TP.step,H=$('trip').querySelector('.ph');$('tform').hidden=s!=='form';$('ttime').hidden=!(s==='form'||(s==='conn'&&!TP.legs.length));$('md').hidden=s!=='form';$('by').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.a==='1')===ARR));
  const t=s==='form'?'Rute':s==='stops'?'Turun di mana?':s==='sum'?tripTitle():TP.legs.length?`Tiba di ${sn(last(TP.legs).b)} ${bus(last(TP.legs).p)?'±':''}${hm(last(TP.legs).arr)}`:'Naik apa dari '+TP.from.n+'?';
  ({form:renderForm,conn:renderConn,stops:renderStopsOf,sum:renderSum})[s]();record();
  H.innerHTML=(STK.length?`<button class="x" data-back aria-label="Kembali">${icon('back')}</button>`:'')+`<h2>${esc(t)}</h2><span class="tl"><button class="x" data-u="-1" aria-label="Urungkan" title="Urungkan"${HI>0?'':' disabled'}>${icon('undo')}</button><button class="x" data-u="1" aria-label="Ulangi" title="Ulangi"${HI<HST.length-1?'':' disabled'}>${icon('redo')}</button><button class="x ex" data-exit aria-label="Tutup rute">${icon('close')}</button></span>`;
  H.classList.remove('w');if(H.querySelector('h2').offsetHeight>32)H.classList.add('w')} // long titles move to their own line
 // undo history: every change to the route, including going back a step
 let HST=[],HI=-1,OVER=false;
-const snap=()=>({TP:{...TP},STK:[...STK],MODE,live,TD,TM}),snapKey=h=>JSON.stringify([h.TP.from&&h.TP.from.n,h.TP.to&&h.TP.to.n,h.TP.step,h.TP.legs.map(l=>[l.p,l.s,l.i,l.j]),h.TP.pend&&[h.TP.pend.p,h.TP.pend.s,h.TP.pend.i],h.MODE,h.live?0:[h.TD,h.TM]]);
+const snap=()=>({TP:{...TP},STK:[...STK],MODE,live,TD,TM,ARR,AT}),snapKey=h=>JSON.stringify([h.TP.from&&h.TP.from.n,h.TP.to&&h.TP.to.n,h.TP.step,h.TP.legs.map(l=>[l.p,l.s,l.i,l.j]),h.TP.pend&&[h.TP.pend.p,h.TP.pend.s,h.TP.pend.i],h.MODE,h.live?0:[h.TD,h.TM],h.ARR&&h.AT]);
 function record(){const h=snap();if(HI>=0&&snapKey(HST[HI])===snapKey(h)){HST[HI]=h;return}HST=HST.slice(0,HI+1);HST.push(h);if(HST.length>60)HST.shift();HI=HST.length-1}
-function undo(d){if(!HST[HI+d])return;HI+=d;const h=HST[HI];TP={...h.TP};STK=[...h.STK];({MODE,live,TD,TM}=h);$('md').value=MODE;allDir=false;openG=-1;WANT=5;syncForm();$('tout').parentNode.scrollTop=0;updHL(1);renderTrip()}
+function undo(d){if(!HST[HI+d])return;HI+=d;const h=HST[HI];TP={...h.TP};STK=[...h.STK];({MODE,live,TD,TM,ARR,AT}=h);$('md').value=MODE;allDir=false;openG=-1;WANT=5;syncForm();$('tout').parentNode.scrollTop=0;updHL(1);renderTrip()}
 // leaving the overlay drops an unfinished route; a finished one stays on the map
 function exitTrip(){if(TP.step!=='sum'){TP.legs=[];TP.pend=null;TP.step='form';STK=[];record()}closePanel('trip')}
 const bdg=(J,s)=>J.map(l=>badge(code(l.p),s)).join(icon('next'));
 function renderForm(){const o=$('tout');RES=[];if(!TP.from||!TP.to){o.innerHTML=TP.from?'<button class="txt" data-do="build">Susun sendiri per kereta</button>':empty('Isi asal dan tujuan untuk mencari rute. Rute juga bisa disusun sendiri, kereta demi kereta, setelah asal diisi.');return}
  const A=ids(TP.from),B=TO();if(!A.size||!B.size){o.innerHTML=empty(`Belum ada jadwal untuk ${esc((A.size?TP.to:TP.from).n)}. Jalurnya masih rencana, atau operatornya belum membuka data.`);return}
  if([...A].some(s=>B.has(s))){o.innerHTML=empty('Asal dan tujuan berada di tempat yang sama.');return}
- const R=plan(A,B,WANT);RES=R.L;
- o.innerHTML=RES.map((q,n)=>{const f=q.J[0],a=bus(f.p)?'±':'',b=q.J.every(l=>bus(l.p)),T=q.X.findIndex(x=>x.miss),t=T>=0?T:q.X.findIndex(x=>x.tight),at=k=>esc(sn(q.J[k].b)),w=wait(q.dep);
-  const note=t>=0?(q.X[t].miss?`Bisa ketinggalan sambungan di ${at(t)}`:q.X[t].gap<TIGHT?`Transit hanya ${q.X[t].gap} menit di ${at(t)}`:`Transit mepet di ${at(t)}, ${q.X[t].gap} menit termasuk jalan kaki`):q.n===1?(toFirst(q.J)?'Naik di '+esc(sn(f.a))+', t':'Langsung, t')+'urun di '+at(0)+(b?`, tiap ±${f.h} menit`:''):q.n===2?`Transit ${q.X[0].gap} menit di ${at(0)}`:`${q.n-1} transit: ${q.X.map((_,k)=>at(k)).join(', ')}`;
-  return `<button class="jr" data-j="${n}"><span class="a"><b>${a}${hm(q.dep)} – ${bus(last(q.J).p)?'±':''}${hm(q.arr)}</b><span>${dur(q.arr-q.dep)}</span></span><span>${bdg(q.J)}</span><span class="n${t>=0?' warn':''}">${t>=0?icon('warn'):''}<span>${note}${w?`, berangkat ${w==='sekarang'?w:w+' lagi'}`:''}</span></span></button>`}).join('')
-  ||empty('Tidak ada rute lagi setelah jam ini'+(MODE==='all'?'':' dengan moda yang dipilih')+'. Coba ubah waktunya'+(MODE==='all'?'.':' atau pilih semua moda.'));
- o.innerHTML+=(R.more?'<button class="txt" data-do="more">Tampilkan jam berikutnya</button><br>':'')+'<button class="txt" data-do="build">Susun sendiri per kereta</button>'}
+ const R=ARR?planArr(A,B,AT,WANT):plan(A,B,WANT);RES=R.L;
+ o.innerHTML=RES.map((q,n)=>{const f=q.J[0],a=bus(f.p)?'±':'',b=q.J.every(l=>bus(l.p)),T=q.X.findIndex(x=>x.miss),t=T>=0?T:q.X.findIndex(x=>x.tight),at=k=>esc(sn(q.J[k].b)),w=ARR?'':wait(q.dep),gone=ARR&&live&&q.dep<now(),early=AT-q.arr;
+  const note=t>=0?(q.X[t].miss?`Bisa ketinggalan sambungan di ${at(t)}`:q.X[t].gap<TIGHT?`Transit hanya ${q.X[t].gap} menit di ${at(t)}`:`Transit mepet di ${at(t)}, ${q.X[t].gap} menit termasuk jalan kaki`):q.n===1?(toFirst(q.J)?'Naik di '+esc(sn(f.a))+', t':nk(sn(q.J[0].b))===nk(TP.to.n)?'Langsung':'Langsung, t')+(!toFirst(q.J)&&nk(sn(q.J[0].b))===nk(TP.to.n)?'':'urun di '+at(0))+(b?`, tiap ±${f.h} menit`:''):q.n===2?`Transit ${q.X[0].gap} menit di ${at(0)}`:`${q.n-1} transit: ${q.X.map((_,k)=>at(k)).join(', ')}`;
+  return `<button class="jr" data-j="${n}"><span class="a"><b>${a}${hm(q.dep)} – ${bus(last(q.J).p)?'±':''}${hm(q.arr)}</b><span>${dur(q.arr-q.dep)}</span></span><span>${bdg(q.J)}</span><span class="n${t>=0||q.over?' warn':''}">${t>=0||q.over?icon('warn'):''}<span>${note}${w?`, berangkat ${w==='sekarang'?w:w+' lagi'}`:''}${ARR?`. ${q.over?`Di jam sibuk bisa lewat dari ${hm(AT)}`:early?`Tiba ${dur(early,' menit')} lebih awal`:'Tiba tepat waktu'}${gone?', tetapi jam berangkatnya sudah lewat hari ini':''}`:''}</span></span></button>`}).join('')
+  ||empty((ARR?`Tidak ada rute yang tiba sebelum ${hm(AT)}`:'Tidak ada rute lagi setelah jam ini')+(MODE==='all'?'':' dengan moda yang dipilih')+'. Coba ubah waktunya'+(MODE==='all'?'.':' atau pilih semua moda.'));
+ o.innerHTML+=(R.more?`<button class="txt" data-do="more">${ARR?'Tampilkan jam sebelumnya':'Tampilkan jam berikutnya'}</button><br>`:'')+'<button class="txt" data-do="build">Susun sendiri per kereta</button>'}
 // lines that can be boarded at a stop or a short walk away
 const ATS=new Map();let AT0=null;
 function linesAt(s){if(!AT0){AT0=ST.map(()=>new Set());PT.forEach(p=>p[1].forEach((x,i)=>{if(i<p[1].length-1)AT0[x].add(p[0])}))}
  if(!ATS.has(s)){const o=new Set(AT0[s]);near(s).forEach(n=>AT0[n].forEach(k=>o.add(k)));ATS.set(s,[...o].sort((a,b)=>rank(a)-rank(b)))}return ATS.get(s)}
 const xfers=(s,k)=>linesAt(s).filter(c=>c!==k),many=(L,s)=>`<span class="bgs">${L.slice(0,4).map(k=>badge(k,s)).join('')}${L.length>4?`<small>+${L.length-4}</small>`:''}</span>`;
-function renderStopsOf(){const e=TP.pend,p=e.p,Q=PT[p],a=bus(p)?'±':'',B=TO(),k=code(p);let h=`<div class="vh">${badge(k)}<span class="g"><b>${esc(cnm(p))} ke ${esc(e.D+via(p,e.i))}</b><small>${bus(p)?`tiap ±${e.h} menit`:runNo(p,e.no)}, dari ${esc(sn(Q[1][e.i]))}</small></span><time>${a}${hm(e.s+Q[3][e.i])}</time></div><p class="note">Ikon menunjukkan jalur lain yang bisa disambung.</p><ul class="sl" style="--c:${col(p)}">`;
- const row=(j,c,X)=>`<li><button class="${c}" data-s="${j}"><time>${hm(e.s+Q[2][j])}</time><i class="d"></i><span class="nm">${esc(sn(Q[1][j]))}</span>${X.length?many(X,'s'):''}</button></li>`;
+function renderStopsOf(){const e=TP.pend,p=e.p,Q=PT[p],a=bus(p)?'±':'',B=TO(),k=code(p);let h=`<div class="vh">${badge(k)}<span class="g"><b>${esc(cnm(p))} ke ${esc(e.D+via(p,e.i))}</b><small>${bus(p)?`tiap ±${e.h} menit`:runNo(p,e.no)}, dari ${esc(sn(Q[1][e.i]))}</small></span><time>${a}${hm(e.s+Q[3][e.i])}</time></div>${timeLine()}<p class="note">Ikon menunjukkan jalur lain yang bisa disambung.</p><ul class="sl" style="--c:${col(p)}">`;
+ const row=(j,c,X)=>`<li><button class="${c}${ARR&&e.s+Q[2][j]>AT?' lt8':''}" data-s="${j}"><time>${hm(e.s+Q[2][j])}</time><i class="d"></i><span class="nm">${esc(sn(Q[1][j]))}</span>${X.length?many(X,'s'):''}</button></li>`;
  for(let i=e.i+1,g=[];i<Q[1].length;i++){const X=xfers(Q[1][i],k),t=B.has(Q[1][i]),end=i===Q[1].length-1;if(!X.length&&!t&&!end){g.push(i)}
   if((X.length||t||end)&&g.length||0){h+=g.length<2?row(g[0],'mut',[]):`<li><details><summary><time>${hm(e.s+Q[2][g[0]])}</time><i class="d"></i><span class="nm">${esc(sn(Q[1][g[0]]))} sampai ${esc(sn(Q[1][last(g)]))}</span>${icon('down')}</summary><ul>${g.map(j=>row(j,'mut',[])).join('')}</ul></details></li>`;g=[]}
   if(X.length||t||end)h+=row(i,'tx'+(t?' to':''),X)}
  $('tout').innerHTML=h+'</ul>'}
+// first departures to offer: from the chosen time, or early enough to meet the arrival target
+function startT(){if(!ARR)return now();if(TP.to){const R=planArr(ids(TP.from),TO(),AT,3).L;if(R.length)return last(R).dep}return Math.max(0,AT-120)}
 // every onward option after the last leg, or from the origin when there is no leg yet
 function onward(){const L=last(TP.legs),B=TO(),G=new Map(),D=L?L.b:null,W=new Map();if(L)[D,...near(D)].forEach(s=>W.set(s,walkT(D,s)));else ids(TP.from).forEach(s=>W.set(s,0));
- const seen=L?new Set(PT[L.p][1].slice(0,L.j)):new Set();
- runs().forEach(v=>{const Q=PT[v.p];let i=-1;for(let j=0;j<Q[1].length-1;j++)if(W.has(Q[1][j])&&(i<0||W.get(Q[1][j])<W.get(Q[1][i])))i=j;if(i<0)return;const w=W.get(Q[1][i]),t=(L?L.arr:now())+w;
+ const first=L?0:startT(),seen=L?new Set(PT[L.p][1].slice(0,L.j)):new Set();
+ runs().forEach(v=>{const Q=PT[v.p];let i=-1;for(let j=0;j<Q[1].length-1;j++)if(W.has(Q[1][j])&&(i<0||W.get(Q[1][j])<W.get(Q[1][i])))i=j;if(i<0)return;const w=W.get(Q[1][i]),t=(L?L.arr:first)+w;
   const dest=v.D+via(v.p,i),k=code(v.p)+'|'+dest;let g=G.get(k);if(!g)G.set(k,g={p:v.p,dest,bus:bus(v.p),w,L:[]});
   if(L&&code(v.p)===code(L.p)&&seen.has(Q[1][i+1]))g.back=1;if(B.size&&Q[1].some((s,j)=>j>i&&B.has(s)))g.hit=1;
   for(let x=lower(v.S,t-Q[3][i]);x<v.S.length;x++){if(L&&v.p===L.p&&v.S[x]===L.s)continue;g.L.push({p:v.p,s:v.S[x],i,no:v.N[x],h:v.H[x],D:v.D,t:v.S[x]+Q[3][i]})}});
  return [...G.values()].filter(g=>g.L.length).map(g=>{g.L.sort((a,b)=>a.t-b.t);if(g.bus)g.L=g.L.filter((e,n,A)=>!n||e.t!==A[n-1].t);return g}).sort((a,b)=>!!b.hit-!!a.hit||!!a.back-!!b.back||a.bus-b.bus||a.L[0].t-b.L[0].t)}
 function renderConn(){const L=last(TP.legs);CON=onward();const N=allDir?CON.length:Math.min(CON.length,6);
  const st=e=>L?link(L,mkLeg(e.p,e.s,e.i,e.i+1,e.no,e.h,e.D)):{};
- const up=L?late(L)-L.arr:0;
- $('tout').innerHTML=(L?`<p class="note">Lanjut naik apa? Jamnya mengikuti perkiraan tiba Anda${up?`. Ini jam sibuk, bus bisa tiba sampai ${hm(L.arr+up)}`:''}.</p>`:'')+
+ const up=L?late(L)-L.arr:0,B0=TO(),hitT=(g,B)=>{const e=g.L[0],P=PT[e.p],t=e.s+P[2][P[1].findIndex((s,j)=>j>e.i&&B.has(s))];return `Sampai tujuan ${g.bus?'±':''}${hm(t)}${ARR&&t>AT?', lewat target':''}`};
+ $('tout').innerHTML=(L?timeLine(ARR&&L.arr>AT?', sudah lewat':'',ARR&&L.arr>AT)+`<p class="note">Lanjut naik apa? Jamnya mengikuti perkiraan tiba Anda${up?`. Ini jam sibuk, bus bisa tiba sampai ${hm(L.arr+up)}`:''}.</p>`:'')+
  CON.slice(0,N).map((g,n)=>{const all=openG===n,A=g.L.slice(0,all?80:3),X=A.map(st),q=X[0],nx=g.L.find(e=>!st(e).tight);
-  return `<section class="cn" data-n="${n}"><h3>${badge(code(g.p))}<span>${esc(cnm(g.p))} ke ${esc(g.dest)}<small>${[g.hit?'Sampai tujuan':'',g.w?`Jalan kaki ±${g.w} menit ke ${esc(sn(PT[g.L[0].p][1][g.L[0].i]))}`:'',g.bus?`tiap ±${g.L[0].h} menit`:''].filter(Boolean).join(', ')}</small></span></h3>
+  return `<section class="cn" data-n="${n}"><h3>${badge(code(g.p))}<span>${esc(cnm(g.p))} ke ${esc(g.dest)}<small>${[g.hit?hitT(g,B0):'',g.w?`Jalan kaki ±${g.w} menit ke ${esc(sn(PT[g.L[0].p][1][g.L[0].i]))}`:'',g.bus?`tiap ±${g.L[0].h} menit`:''].filter(Boolean).join(', ')}</small></span></h3>
   <div class="chips">${A.map((e,i)=>`<button data-r="${i}"${X[i].tight?' class="warn"':''}><b>${g.bus?'±':''}${hm(e.t)}</b><small>${X[i].tight?icon('warn'):''}${L?X[i].gap+' mnt':wait(e.t)||(g.bus?'':'KA '+esc(e.no)).slice(0,14)}</small></button>`).join('')}${!all&&g.L.length>3?'<button class="all" data-more>Jam lain</button>':''}</div>
   ${q.tight?`<p class="hint">${icon('warn')}<span>${hm(g.L[0].t)} ${q.miss&&up?'bisa terlewat kalau bus telat':'mepet'}. ${nx?`Yang lebih aman ${hm(nx.t)}.`:'Tidak ada keberangkatan sesudahnya.'}</span></p>`:''}</section>`}).join('')+
  (CON.length?'':empty('Tidak ada keberangkatan lagi setelah jam ini.'))+(CON.length>N?`<button class="txt" data-do="dirs">Tampilkan ${CON.length-N} arah lain</button>`:'')+(L?`<div class="two"><button class="big" data-do="end">Selesai di ${esc(sn(L.b))}</button></div>`:'')}
 function renderSum(){const J=TP.legs,X=links(J),f=J[0],e=last(J),pm=l=>bus(l.p)?'±':'';
- $('tout').innerHTML=`<p class="sum"><b>${pm(f)}${hm(f.dep)} – ${pm(e)}${hm(e.arr)}</b><span>${dur(e.arr-f.dep,' menit')}, ${J.length>1?J.length-1+' transit':'langsung'}</span></p>`+((z=>z>0&&z<99?`<p class="xf" style="padding:0;margin-top:0">${icon('walk')}<span>Jalan kaki ±${z} menit dari ${esc(TP.from.n)} ke ${esc(sn(f.a))}</span></p>`:'')(toFirst(J)))+J.map((l,k)=>{const Q=PT[l.p],u=late(l),n=l.j-l.i,b=bus(l.p),x=X[k];
+ $('tout').innerHTML=`<p class="sum"><b>${pm(f)}${hm(f.dep)} – ${pm(e)}${hm(e.arr)}</b><span>${dur(e.arr-f.dep,' menit')}, ${J.length>1?J.length-1+' transit':'langsung'}</span></p>`+(()=>{const d=AT-e.arr,o=ARR&&late(e)>AT;return timeLine(!ARR?'':d<0?`. Tiba ${dur(-d,' menit')} terlambat`:o?'. Di jam sibuk bisa terlambat':d?`. Tiba ${dur(d,' menit')} lebih awal`:'. Tiba tepat waktu',o||(ARR&&d<0))})()+((z=>z>0&&z<99?`<p class="xf" style="padding:0;margin-top:0">${icon('walk')}<span>Jalan kaki ±${z} menit dari ${esc(TP.from.n)} ke ${esc(sn(f.a))}</span></p>`:'')(toFirst(J)))+J.map((l,k)=>{const Q=PT[l.p],u=late(l),n=l.j-l.i,b=bus(l.p),x=X[k];
   let h=`<div class="lg" style="--c:${col(l.p)}"><time>${pm(l)}${hm(l.dep)}</time><b>${esc(sn(l.a))}</b><div>${badge(code(l.p))}<span>${esc(cnm(l.p))} ke ${esc(l.D+via(l.p,l.i))}<small>${b?`tiap ±${l.h} menit${u>l.arr?', jam sibuk':''}`:runNo(l.p,l.no)}</small></span></div>${n>1?`<details><summary>${n-1} pemberhentian di antaranya</summary><ul class="stops" style="--c:${col(l.p)}">${Q[1].slice(l.i+1,l.j).map((s,z)=>`<li><span>${esc(sn(s))}</span><span>${pm(l)}${hm(l.s+Q[2][l.i+1+z])}</span></li>`).join('')}</ul></details>`:''}<time>${u>l.arr?hm(l.arr)+'–<br>'+hm(u):pm(l)+hm(l.arr)}</time><b>${esc(sn(l.b))}</b></div>`;
   if(x){const N=J[k+1],w=x.walk?`Jalan kaki ±${x.walk} menit ke ${esc(sn(N.a))}. `:'';
-   if(x.tight){const R=relax(J,k+1),r=R&&R[k+1];h+=`<section class="xc"><h3>${icon('warn')}${x.miss?'Bisa ketinggalan':`Transit ${x.gap} menit, mepet`}</h3><p>${w}${x.up>l.arr?`Ini jam sibuk, jadi Anda bisa baru sampai ${hm(x.up+x.walk)}, sedangkan ${esc(cnm(N.p))} berangkat ${hm(N.dep)}.`:r?`Kalau ${esc(cnm(l.p))} telat, pilihan berikutnya ${hm(r.dep)} dan tiba ${hm(last(R).arr)}.`:'Tidak ada keberangkatan berikutnya hari ini.'}</p>${r?`<button data-alt="${k+1}">Pakai ${hm(r.dep)}, tiba ${hm(last(R).arr)}</button>`:''}</section>`}
+   if(x.tight){const R=relax(J,k+1),r=R&&R[k+1];h+=`<section class="xc"><h3>${icon('warn')}${x.miss?'Bisa ketinggalan':`Transit ${x.gap} menit, mepet`}</h3><p>${w}${x.up>l.arr?`Ini jam sibuk, jadi Anda bisa baru sampai ${hm(x.up+x.walk)}, sedangkan ${esc(cnm(N.p))} berangkat ${hm(N.dep)}.`:r?`Kalau ${esc(cnm(l.p))} telat, pilihan berikutnya ${hm(r.dep)} dan tiba ${hm(last(R).arr)}${ARR&&last(R).arr>AT?', lewat dari target':''}.`:'Tidak ada keberangkatan berikutnya hari ini.'}</p>${r?`<button data-alt="${k+1}">Pakai ${hm(r.dep)}, tiba ${hm(last(R).arr)}</button>`:''}</section>`}
    else h+=`<p class="xf">${icon(x.walk?'walk':'clock')}<span>${w}Transit ${x.gap} menit</span></p>`}
   return h}).join('')+`<div class="two">${wide()?'':`<button class="big" data-do="map">Lihat di peta</button>`}<button class="big o" data-do="add">Tambah sambungan</button></div><p class="note">Berdasarkan jadwal, bukan posisi kendaraan saat ini.</p>`}
 $('trip').addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
@@ -903,7 +922,7 @@ $('trip').addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
  if(b=q('[data-r]')){const v=CON[b.closest('[data-n]').dataset.n].L[b.dataset.r],B=TO(),j=B.size?PT[v.p][1].findIndex((s,j)=>j>v.i&&B.has(s)):-1;
   if(j>0)go({legs:[...TP.legs,mkLeg(v.p,v.s,v.i,j,v.no,v.h,v.D)],pend:null,step:'sum'});else go({pend:v,step:'stops'});return}
  if(b=q('[data-alt]')){TP.legs=relax(TP.legs,+b.dataset.alt);updHL();renderTrip();return}
- if(b=q('[data-do]'))({more(){WANT+=5;renderTrip()},build(){go({step:'conn',legs:[],pend:null})},dirs(){allDir=true;renderConn()},end(){go({step:'sum'})},add(){TP.to=null;toUI('');go({step:'conn'})},map(){closePanel('trip');updHL(1)}})[b.dataset.do]()});
+ if(b=q('[data-do]'))({more(){WANT+=5;renderTrip()},build(){go({step:'conn',legs:[],pend:null})},time(){const L=TP.legs,at=s=>({n:sn(s),c:SC().get(s)});if(L.length){if(!TP.from)TP.from=at(L[0].a);if(!TP.to&&TP.step==='sum')TP.to=at(last(L).b)}syncForm();go({step:'form',legs:[],pend:null});$('twhen').open=true},dirs(){allDir=true;renderConn()},end(){go({step:'sum'})},add(){TP.to=null;toUI('');go({step:'conn'})},map(){closePanel('trip');updHL(1)}})[b.dataset.do]()});
 // ===== Line list and line pages =====
 const OPS=[['KAI Commuter',['BST','BGR','CKR','MER','RKS','TNG','TPK','WAL','JTL']],['KAI',['PGR']],['MRT Jakarta',['MRT']],['LRT Jabodebek',['LRTB','LRTC']],['LRT Jakarta',['LRTJ']],['Transjakarta, koridor utama',LINES.filter(l=>l.st==='op'&&l.sub==='b24').map(l=>l.id)],['Transjakarta, rute BRT lain',LINES.filter(l=>l.st==='op'&&l.sub==='bx').map(l=>l.id)],['TransJabodetabek',LINES.filter(l=>l.st==='op'&&l.sub==='tj').map(l=>l.id)]];
 const catOf=k=>k==='MRT'?'mrt':/^LRT/.test(k)?'lrt':RAILS[k]?'krl':'brt',CATN=[['all','Semua'],['krl','KRL &amp; KA'],['mrt','MRT'],['lrt','LRT'],['brt','Bus']];
