@@ -1,0 +1,23 @@
+name: Perbarui citra satelit
+on: workflow_dispatch
+permissions:
+  contents: write
+  pages: write
+jobs:
+  unduh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 unduh_dan_gabung.py --hanya-unduh
+      - name: Commit citra
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f assets
+          git diff --cached --quiet && exit 0
+          git commit -m "Citra satelit Sentinel-2 cloudless 2024 (EOX)"
+          git push
+      - name: Bangun ulang Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Pages perlu dibangun ulang lewat push berikutnya"
