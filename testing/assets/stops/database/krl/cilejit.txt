@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Cilejit
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Hanif Al Husaini
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Cilejit_06.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Stasiun_Cilejit_06.jpg/960px-Stasiun_Cilejit_06.jpg
 
 Ringkasan:
+Stasiun Cilejit (CJT) merupakan stasiun kereta api kelas III/kecil yang terletak di perbatasan antara desa Batok, Tenjo, Bogor dengan desa Sukamanah, Jambe, Tangerang. Walaupun diberi nama Cilejit, stasiun ini tidak terletak di Desa Gintung Cilejet, Kecamatan Parung Panjang, tetapi terletak di sebelah barat desa tersebut. Stasiun yang terletak pada ketinggian +53 meter ini hanya melayani KRL Commuter Line.

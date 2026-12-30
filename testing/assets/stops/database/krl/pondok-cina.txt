@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pondok Cina
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Reyjukebox
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pondok_Cina_Station_new_entrance.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pondok_Cina_Station_new_entrance.jpg/960px-Pondok_Cina_Station_new_entrance.jpg
 
 Ringkasan:
+Stasiun Pondok Cina (POC), sering disingkat sebagai Stasiun Pocin, merupakan stasiun kereta api kelas II yang terletak di Kelurahan Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat. Stasiun yang terletak pada ketinggian +74 meter ini hanya melayani kereta api komuter Commuter Line. Stasiun Pondok Cina merupakan salah satu stasiun yang dekat dengan Universitas Indonesia dan Universitas Gunadarma.

@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pasar Senen
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Gaudi Renanda
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pasar_Senen_Station_facade.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pasar_Senen_Station_facade.jpg/960px-Pasar_Senen_Station_facade.jpg
 
 Ringkasan:
+Stasiun Pasar Senen (PSE) (juga disebut sebagai Stasiun Senen atau Jakarta Pasar Senen) adalah stasiun kereta api kelas besar tipe A yang terletak di Senen, Senen, Jakarta Pusat, tepatnya di wilayah ramai dekat Gelanggang Remaja Jakarta Pusat dan pusat perbelanjaan Pasar Senen; termasuk dalam pengelolaan Daerah Operasi I Jakarta serta KAI Commuter pada ketinggian +4,7 m dan salah satu dari tiga stasiun utama di Provinsi DKI Jakarta.

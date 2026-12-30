@@ -10,9 +10,11 @@ Jalur          : KRL Lin Tangerang
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Bojong Indah
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/bojong-indah.jpg
+Kredit gambar  : Cal1407 at Indonesian Wikipedia
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:BOI_04.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BOI_04.jpg/960px-BOI_04.jpg
 
 Ringkasan:
+Stasiun Bojong Indah (BOI) adalah stasiun kereta api kelas III/kecil yang terletak di Rawa Buaya, Cengkareng, Jakarta Barat. Stasiun yang terketak pada ketinggian +6 meter ini hanya melayani rute KRL Commuter Line. Stasiun ini berlokasi dekat dengan sejumlah kompleks perumahan. Hanya ada satu layanan kereta api yang berhenti di sini, yaitu KRL Lin Tangerang.

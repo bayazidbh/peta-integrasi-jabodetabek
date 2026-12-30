@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Jati Mulya
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Jati_Mulya_LRT_Station_Perspektif.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Jati_Mulya_LRT_Station_Perspektif.jpg/960px-Jati_Mulya_LRT_Station_Perspektif.jpg
 
 Ringkasan:
+Stasiun LRT Jati Mulya merupakan stasiun LRT kelas besar tipe A yang terletak di Jalan Cempaka-Margahayu, Jatimulya, Tambun Selatan, Kabupaten Bekasi. Stasiun yang terletak pada ketinggian +37,780 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani rute Lin Bekasi dengan tujuan Stasiun Dukuh Atas Bank Syariah Indonesia.

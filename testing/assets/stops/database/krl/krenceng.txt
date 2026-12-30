@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Krenceng
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Muhammad Rizky Pratama
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_krenceng_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stasiun_krenceng_2021.jpg/960px-Stasiun_krenceng_2021.jpg
 
 Ringkasan:
+Stasiun Krenceng (KEN) merupakan stasiun kereta api kelas III/kecil yang terletak di Kebonsari, Citangkil, Cilegon. Stasiun yang terletak pada ketinggian +17 meter ini termasuk dalam pengelolaan KAI Commuter dengan jarak 139,1 km arah timur laut dari Kampung Bandan. Hanya ada satu kereta api yang melayani angkutan penumpang di stasiun ini, yaitu Commuter Line Merak.

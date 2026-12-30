@@ -10,9 +10,11 @@ Jalur          : KA Pangrango
 Operator       : Kereta Api Indonesia
 Dibuka         :
 Wikipedia      : Stasiun Bogor Paledang
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/bogor-paledang.jpg
+Kredit gambar  : Kiann2
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Konstruksi_Stasiun_Bogor_Paledang_3.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Konstruksi_Stasiun_Bogor_Paledang_3.jpg/960px-Konstruksi_Stasiun_Bogor_Paledang_3.jpg
 
 Ringkasan:
+Stasiun Bogor Paledang (BOP) adalah stasiun kereta api kelas III/kecil yang terletak di Paledang, Bogor Tengah, Kota Bogor, Jawa Barat. Stasiun yang terletak pada ketinggian +246 meter ini termasuk dalam Daerah Operasi I Jakarta. Stasiun ini merupakan stasiun baru yang dibangun pada tahun 2012 dan diresmikan pada tanggal 9 November 2013 bersamaan dengan pengoperasian kereta api Pangrango.

@@ -2,7 +2,7 @@ Nama           : Pramuka
 Nama lain      :
 Moda           : LRT
 Kode           : S-08
-Kota           :
+Kota           : Jakarta Pusat, DKI Jakarta
 Alamat         :
 Koordinat      : -6.19203, 106.87071
 Ketinggian     :
@@ -14,5 +14,7 @@ Gambar         :
 Kredit gambar  :
 Lisensi gambar :
 Halaman gambar :
+Gambar online  :
 
 Ringkasan:
+Stasiun LRT Pramuka (PKA) adalah stasiun LRT Jakarta di Lin Selatan yang berlokasi di Rawasari, Cempaka Putih, Jakarta Pusat dan beroperasi perdana pada November 2026. Stasiun ini terletak di antara Stasiun Matraman dan Stasiun Rawamangun. Nama stasiun ini berasal dari nama jalan tempat stasiun berada.

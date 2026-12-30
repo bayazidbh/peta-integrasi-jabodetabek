@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Fatmawati
+Wikipedia      : Stasiun MRT Fatmawati Indomaret
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Lima_Em_Railfans
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Inside_the_elevated_MRT_Jakarta_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Inside_the_elevated_MRT_Jakarta_Station.jpg/960px-Inside_the_elevated_MRT_Jakarta_Station.jpg
 
 Ringkasan:
+Stasiun MRT Fatmawati Indomaret (FTM) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Cilandak Barat, Cilandak, Jakarta Selatan dan berada di sisi selatan Jalan Tol Lingkar Luar Jakarta. Stasiun ini hanya memiliki dua jalur kereta api yang keduanya merupakan sepur lurus dan tidak memiliki wesel.

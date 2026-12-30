@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Cicayur
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Jauhsekali
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Cicayur_160525_1.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Stasiun_Cicayur_160525_1.jpg/960px-Stasiun_Cicayur_160525_1.jpg
 
 Ringkasan:
+Stasiun Cicayur (CC) merupakan stasiun kereta api kelas III/kecil yang terletak di Cisauk, Kecamatan Cisauk, Tangerang pada ketinggian +47 m. Stasiun ini hanya melayani KRL Commuter Line. Nama stasiun ini diambil dari kampung tempat stasiun ini berada yaitu Kampung Cicayur di perbatasan Kecamatan Cisauk dengan Kecamatan Pagedangan.

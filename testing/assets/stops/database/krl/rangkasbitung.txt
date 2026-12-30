@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Rangkasbitung
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : A2613
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Rangkasbitung_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Stasiun_Rangkasbitung_2024.jpg/960px-Stasiun_Rangkasbitung_2024.jpg
 
 Ringkasan:
+Stasiun Rangkasbitung (RK), atau lebih dikenal masyarakat setempat dengan bentuk singkatnya Stasiun Rangkas, adalah stasiun kereta api kelas besar tipe A yang terletak di Muara Ciujung Timur, Rangkasbitung, Lebak. Stasiun yang terletak pada ketinggian +22 meter ini termasuk dalam pengelolaan KAI Commuter dan merupakan stasiun utama di Provinsi Banten dengan jarak 80,9 km arah timur laut dari Kampung Bandan.

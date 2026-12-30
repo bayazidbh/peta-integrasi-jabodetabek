@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Ciliwung
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : RasyaAbhirama13
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Ciliwung_LRT_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ciliwung_LRT_Station.jpg/960px-Ciliwung_LRT_Station.jpg
 
 Ringkasan:
+Stasiun LRT Ciliwung (CIL) merupakan stasiun LRT yang terletak di Jalan Letjen M.T. Haryono, Cawang, Kramat Jati, Jakarta Timur. Stasiun yang terletak pada ketinggian +36,340 meter ini termasuk dalam Divisi LRT Jabodebek dan melayani Lin Cibubur dan Lin Bekasi LRT Jabodebek. Nama stasiun ini berasal dari Kali Ciliwung yang berada di dekatnya.

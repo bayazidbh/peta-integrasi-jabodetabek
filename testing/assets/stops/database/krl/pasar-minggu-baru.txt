@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pasar Minggu Baru
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sersan Mayor Kururu
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pasar_Minggu_Baru_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Pasar_Minggu_Baru_Station.jpg/960px-Pasar_Minggu_Baru_Station.jpg
 
 Ringkasan:
+Stasiun Pasar Minggu Baru (PSMB) merupakan stasiun kereta api kelas II yang terletak di perbatasan antara Pejaten Timur, Pasar Minggu, dan Rawajati, Pancoran, Jakarta Selatan. Stasiun yang terletak pada ketingian +37 m ini hanya melayani KRL Commuter Line. Stasiun ini diapit oleh Jalan Rawajati Barat dan Jalan Rawajati Timur.

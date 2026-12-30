@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Cilebut
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : RXerself
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Cilebut_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Cilebut_Station.jpg/960px-Cilebut_Station.jpg
 
 Ringkasan:
+Stasiun Cilebut (CLT) merupakan stasiun kereta api yang terletak di Desa Cilebut Timur, Kecamatan Sukaraja, Kabupaten Bogor, Jawa Barat. Stasiun yang terletak pada ketinggian +171 m ini hanya melayani KRL Commuter Line dengan jarak 47,1 km arah selatan dari Jakarta Kota. Stasiun ini berada di 2 desa, yaitu desa Cilebut Barat dan desa Cilebut Timur.

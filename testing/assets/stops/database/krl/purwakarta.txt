@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Purwakarta
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Mirani Pramitasari
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_KA_Purwakarta_(5).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Stasiun_KA_Purwakarta_%285%29.jpg/960px-Stasiun_KA_Purwakarta_%285%29.jpg
 
 Ringkasan:
+Stasiun Purwakarta (PWK) adalah stasiun kereta api kelas I yang terletak di Nagritengah, Purwakarta, Purwakarta. Stasiun yang terletak pada ketinggian +84 meter ini merupakan stasiun yang berada di dalam pengelolaan Daerah Operasi 2 Bandung dan KAI Commuter. Petak jalur yang menuju ke arah Stasiun Ciganea masih berupa jalur tunggal, sedangkan yang menuju ke arah Stasiun Cibungur sudah berupa jalur ganda.

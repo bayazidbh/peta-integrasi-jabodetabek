@@ -10,9 +10,11 @@ Jalur          : KRL Lin Cikarang; KA Bandara Soekarno-Hatta
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun BNI City
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/bni-city.jpg
+Kredit gambar  : Rizal Febri Ardiansyah
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:StasiunBNICity.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/StasiunBNICity.jpg/960px-StasiunBNICity.jpg
 
 Ringkasan:
+Stasiun BNI City atau Stasiun Sudirman Baru (SUDB) adalah stasiun kereta api kelas II yang terletak di Jalan Tanjung Karang nomor 1, Kebon Melati, Tanah Abang, Jakarta Pusat; terletak pada ketinggian +6 meter; melayani pemberhentian Commuter Line Bandara Soekarno-Hatta dan Commuter Line Cikarang.

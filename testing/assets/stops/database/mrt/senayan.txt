@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Senayan
+Wikipedia      : Stasiun MRT Senayan Mastercard
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Rintojiang
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:%E5%8F%B2%E7%B4%8D%E5%BB%B6%E7%AB%99.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E5%8F%B2%E7%B4%8D%E5%BB%B6%E7%AB%99.jpg/960px-%E5%8F%B2%E7%B4%8D%E5%BB%B6%E7%AB%99.jpg
 
 Ringkasan:
+Stasiun MRT Senayan Mastercard (SNY) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Senayan, Kebayoran Baru, Jakarta Selatan dan dibangun di bawah Jalan Jenderal Sudirman. Stasiun ini merupakan stasiun bawah tanah paling selatan untuk fase pertama proyek MRT Jakarta sebelum memasuki jalur layang.

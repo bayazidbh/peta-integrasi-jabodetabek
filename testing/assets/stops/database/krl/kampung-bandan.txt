@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Kampung Bandan
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Affandy Murad
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Kampung_Bandan_KPB_fasad_depan_2020-12-14.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Stasiun_Kampung_Bandan_KPB_fasad_depan_2020-12-14.jpg/960px-Stasiun_Kampung_Bandan_KPB_fasad_depan_2020-12-14.jpg
 
 Ringkasan:
+Stasiun Kampung Bandan (KPB) adalah stasiun kereta api kelas II yang terletak di Ancol, Pademangan, Jakarta Utara. Stasiun ini berada di belakang WTC Mangga Dua serta merupakan stasiun ujung dari kereta api komuter Commuter Line Cikarang yang menghubungkan Jabodetabek bagian timur seperti DKI Jakarta dengan Kota Bekasi, Jawa Barat dengan jarak 1,3 km arah timur dari Jakarta Kota.

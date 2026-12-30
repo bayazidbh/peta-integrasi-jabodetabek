@@ -10,9 +10,11 @@ Jalur          : KRL Lin Tanjung Priok
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Ancol
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/ancol.jpg
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Front_side_of_Ancol_railway_station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Front_side_of_Ancol_railway_station.jpg/960px-Front_side_of_Ancol_railway_station.jpg
 
 Ringkasan:
+Stasiun Ancol (AC) adalah stasiun kereta api kelas III/kecil yang terletak di Pademangan Barat, Pademangan, Jakarta Utara, tepatnya pada jalur KRL Commuter Line jalur Tanjung Priuk yang dimulai dari Stasiun Jakarta Kota hingga Stasiun Tanjung Priok. Stasiun Ancol yang terletak pada ketinggian +3 meter ini hanya melayani KRL Commuter Line. Stasiun ini terletak tidak jauh dari Seaworld dan Taman Impian Jaya Ancol.

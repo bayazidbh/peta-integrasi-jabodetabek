@@ -11,8 +11,10 @@ Operator       : LRT Jakarta
 Dibuka         : 1 Desember 2019
 Wikipedia      : Stasiun LRT Equestrian
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tampak_Luar_Stasiun_LRT_Equestrian_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tampak_Luar_Stasiun_LRT_Equestrian_2024.jpg/960px-Tampak_Luar_Stasiun_LRT_Equestrian_2024.jpg
 
 Ringkasan:
+Stasiun LRT Equestrian (EQT) adalah stasiun LRT Jakarta di Lin Selatan yang terletak di Kayu Putih, Pulo Gadung, Jakarta Timur dan mulai beroperasi secara komersial pada tahun 2019. Stasiun ini terletak setelah Stasiun LRT Velodrome dan sebelum Stasiun LRT Pulomas Persija. Nama stasiun ini berasal dari gelanggang pacuan kuda internasional yang ada di sisi barat laut stasiun.

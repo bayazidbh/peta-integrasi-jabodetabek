@@ -11,8 +11,10 @@ Operator       : Kereta Api Indonesia
 Dibuka         :
 Wikipedia      : Stasiun Sukabumi
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : NFarras
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Sukabumi_Station_on_a_Cloudy_Day_(2022).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sukabumi_Station_on_a_Cloudy_Day_%282022%29.jpg/960px-Sukabumi_Station_on_a_Cloudy_Day_%282022%29.jpg
 
 Ringkasan:
+Stasiun Sukabumi (SI) (bahasa Sunda: ᮞᮨᮒᮒ᮪ᮞᮤᮇᮔ᮪ ᮞᮥᮊᮘᮥᮙᮤ, translit. Setatsion Sukabumi) merupakan stasiun kereta api kelas II yang terletak di Gunungparang, Cikole, Sukabumi.

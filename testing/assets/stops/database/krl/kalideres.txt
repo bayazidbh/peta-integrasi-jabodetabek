@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Kalideres
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Enperfectify World
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Kalideres_Station,_August_2024_(1).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kalideres_Station%2C_August_2024_%281%29.jpg/960px-Kalideres_Station%2C_August_2024_%281%29.jpg
 
 Ringkasan:
+Stasiun Kalideres (KDS) adalah stasiun kereta api kelas III/kecil yang terletak di Semanan, Kalideres, Jakarta Barat. Stasiun yang terletak pada ketinggian +7 meter ini hanya melayani rute KRL Commuter Line. Stasiun ini adalah stasiun kereta api yang lokasinya paling barat di DKI Jakarta. Hanya ada satu layanan kereta api yang berhenti di stasiun ini, yaitu KRL Lin Tangerang.

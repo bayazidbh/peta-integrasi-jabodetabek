@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Walantaka
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Andra Radithya
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bangunan_utama_Stasiun_Walantaka.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bangunan_utama_Stasiun_Walantaka.jpg/960px-Bangunan_utama_Stasiun_Walantaka.jpg
 
 Ringkasan:
+Stasiun Walantaka (WLT) adalah stasiun kereta api kelas III/kecil yang terletak di Tegalsari, Walantaka, Serang, Banten. Stasiun yang terletak pada ketinggian +25 meter ini termasuk dalam Daerah Operasi I Jakarta serta merupakan stasiun kereta api yang lokasinya paling timur di Kota Serang dengan jarak 106 km arah timur laut dari Kampung Bandan.

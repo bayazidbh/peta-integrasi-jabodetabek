@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Tebet
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Mercyvano
+Lisensi gambar : CC0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Tebet_pintu_barat_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Stasiun_Tebet_pintu_barat_2024.jpg/960px-Stasiun_Tebet_pintu_barat_2024.jpg
 
 Ringkasan:
+Stasiun Tebet (TEB) merupakan stasiun kereta api kelas II yang terletak di Jalan Tebet Raya, pada perbatasan antara kelurahan Tebet Timur dan Kebon Baru, kecamatan Tebet, Jakarta Selatan. Stasiun yang terletak pada ketinggian +17 meter ini hanya melayani rute KRL Commuter Line.

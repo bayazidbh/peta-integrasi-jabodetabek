@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pondok Ranji
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Hall_Stasiun_Pondok_Ranji_diperbesar.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Hall_Stasiun_Pondok_Ranji_diperbesar.jpg/960px-Hall_Stasiun_Pondok_Ranji_diperbesar.jpg
 
 Ringkasan:
+Stasiun Pondok Ranji (PDJ) merupakan stasiun kereta api kelas II yang terletak di Rengas, Ciputat Timur, Tangerang Selatan dengan jarak 21,3 km sebelah timur laut dari Kampung Bandan. Walaupun diberi nama Pondok Ranji, stasiun ini secara administratif tidak masuk ke dalam wilayah Kelurahan Pondok Ranji, tetapi terletak di sebelah timur kelurahan Pondok Ranji itu sendiri.

@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Serang
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Newgabrielmiolo77W
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:SG2023.JPG
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SG2023.JPG/960px-SG2023.JPG
 
 Ringkasan:
+Stasiun Serang (SG) merupakan stasiun kereta api kelas I yang terletak di Jalan Ki Tapa nomor 2, Cimuncang, Serang, Serang, Banten. Stasiun yang terletak pada ketinggian +17 m ini termasuk dalam Daerah Operasi I Jakarta dengan jarak 114,7 km arah timur laut dari Kampung Bandan. Hanya ada satu kereta api yang melayani penumpang di stasiun ini, yaitu KA Commuter Line Merak.

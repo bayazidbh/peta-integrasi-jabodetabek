@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Rawa Buaya
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Hanif Al Husaini
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Rawa_Buaya_01.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Stasiun_Rawa_Buaya_01.jpg/960px-Stasiun_Rawa_Buaya_01.jpg
 
 Ringkasan:
+Stasiun Rawa Buaya (RW) merupakan sebuah stasiun kereta api kelas III/kecil yang terletak di Duri Kosambi, Cengkareng, Jakarta Barat. Stasiun yang terletak pada ketinggian +6 meter ini melayani perjalanan KAI Commuter (kereta komuter (Commuter Line Tangerang) dan kereta bandara (Commuter Line Bandara Soekarno-Hatta)).

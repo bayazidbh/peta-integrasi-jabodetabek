@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Kampung Rambutan
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sumberjaya2014
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:StasiunLRTKPR_12-09-23.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/StasiunLRTKPR_12-09-23.jpg/960px-StasiunLRTKPR_12-09-23.jpg
 
 Ringkasan:
+Stasiun LRT Kampung Rambutan (KAM) merupakan stasiun LRT yang terletak di Jalan Bungur, Rambutan, Ciracas, Jakarta Timur. Stasiun yang terletak pada ketinggian +57,909 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani Lin Cibubur LRT Jabodebek. Nama stasiun ini diambil dari Terminal Kampung Rambutan yang berada di samping terminal bus dari stasiun ini.

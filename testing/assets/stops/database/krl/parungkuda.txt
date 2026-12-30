@@ -11,8 +11,10 @@ Operator       : Kereta Api Indonesia
 Dibuka         :
 Wikipedia      : Stasiun Parungkuda
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : HzbhUlskdkkh alt
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:StParungkuda.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/StParungkuda.jpg/960px-StParungkuda.jpg
 
 Ringkasan:
+Stasiun Parungkuda (PRK) adalah stasiun kereta api kelas III/kecil yang terletak di Parungkuda, Parungkuda, Sukabumi. Stasiun yang terletak pada ketinggian +396 meter ini termasuk dalam Daerah Operasi I Jakarta dengan 89 km arah selatan dari Jakarta Kota. Stasiun ini memiliki tiga jalur kereta api dengan jalur 2 merupakan sepur lurus. Stasiun ini terletak tepat di selatan perlintasan sebidang Jalan Parakansalak.

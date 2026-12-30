@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Cilegon
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Cilegon_railway_station_front_side.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cilegon_railway_station_front_side.jpg/960px-Cilegon_railway_station_front_side.jpg
 
 Ringkasan:
+Stasiun Cilegon (CLG) adalah stasiun kereta api kelas II yang terletak di Jombang Wetan, Jombang, Cilegon. Stasiun yang terletak pada ketinggian +14 meter ini termasuk dalam pengelolaan KAI Commuter dan letaknya berdekatan dengan Masjid Nurul Ikhlas dengan jarak 135½ km arah timur laut dari Kampung Bandan. Hanya ada satu kereta api yang melayani angkutan penumpang di stasiun ini, yaitu Commuter Line Merak.

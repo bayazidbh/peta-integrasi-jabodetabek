@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Taman Kota
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Enperfectify World
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Taman_Kota_Station_entrance,_February_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Taman_Kota_Station_entrance%2C_February_2024.jpg/960px-Taman_Kota_Station_entrance%2C_February_2024.jpg
 
 Ringkasan:
+Stasiun Taman Kota (TKO) (dahulu bernama Stasiun Kembangan (KN)) adalah stasiun kereta api kelas III/kecil yang terletak di Kembangan Utara, Kembangan, Jakarta Barat. Stasiun yang terletak pada ketinggian +12 meter ini hanya melayani rute KRL Commuter Line. Nama stasiun ini berasal dari komplek perumahan tempat stasiun ini berada. Stasiun ini mempunyai 2 jalur kereta api dengan keduanya merupakan sepur lurus.

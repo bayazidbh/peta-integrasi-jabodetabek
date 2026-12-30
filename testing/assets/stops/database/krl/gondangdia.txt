@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Gondangdia
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Gondangdia_railway_station_enterance.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gondangdia_railway_station_enterance.jpg/960px-Gondangdia_railway_station_enterance.jpg
 
 Ringkasan:
+Stasiun Gondangdia (GDD) adalah stasiun kereta api kelas II yang terletak di Kebon Sirih, Menteng, Jakarta Pusat, DKI Jakarta. Meskipun diberi nama Gondangdia, stasiun ini sebenarnya tidak terletak di Kelurahan Gondangdia, tetapi terletak agak sedikit ke utara dari Kelurahan Gondangdia itu sendiri. Stasiun yang terletak pada ketinggian +17 meter ini hanya melayani rute KRL Commuter Line.

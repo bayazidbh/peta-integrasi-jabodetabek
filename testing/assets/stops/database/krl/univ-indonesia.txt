@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Universitas Indonesia
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Alif Mikail
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Universitas_Indonesia.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Stasiun_Universitas_Indonesia.jpg/960px-Stasiun_Universitas_Indonesia.jpg
 
 Ringkasan:
+Stasiun Universitas Indonesia, atau Stasiun UI, merupakan stasiun kereta api kelas I yang terletak di Kelurahan Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat dengan jarak 27,1 km arah selatan dari Jakarta Kota.

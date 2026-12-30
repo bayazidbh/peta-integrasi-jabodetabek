@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Depok
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : TyewongX
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://id.wikipedia.org/wiki/Berkas:Stasiun_Depok_2022.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/id/thumb/b/bb/Stasiun_Depok_2022.jpg/960px-Stasiun_Depok_2022.jpg
 
 Ringkasan:
+Stasiun Depok (DP) merupakan stasiun kereta api kelas besar tipe A yang terletak di Jalan Stasiun Depok Lama, Kelurahan Depok, Kecamatan Pancoran Mas, Kota Depok, Jawa Barat. Stasiun yang terletak pada ketinggian +93 meter ini hanya melayani layanan kereta api komuter Commuter Line dengan jarak 32½ km arah selatan dari Jakarta Kota.

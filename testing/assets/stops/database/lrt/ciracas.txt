@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Ciracas
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : RasyaAbhirama13
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Ciracas_LRT_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ciracas_LRT_Station.jpg/960px-Ciracas_LRT_Station.jpg
 
 Ringkasan:
+Stasiun LRT Ciracas (CRC) merupakan stasiun LRT yang terletak di Jalan Cikago, Ciracas, Ciracas, Jakarta Timur. Stasiun yang terletak pada ketinggian +63,400 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani Lin Cibubur LRT Jabodebek.

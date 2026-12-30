@@ -2,7 +2,7 @@ Nama           : Matraman
 Nama lain      :
 Moda           : LRT
 Kode           : S-09
-Kota           :
+Kota           : Jakarta Timur, DKI Jakarta
 Alamat         :
 Koordinat      : -6.19517, 106.85989
 Ketinggian     :
@@ -11,8 +11,10 @@ Operator       : LRT Jakarta
 Dibuka         : 28 Desember 2026
 Wikipedia      : Stasiun LRT Matraman
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Cilangkahan2account
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRTJ_Matraman.png
+Gambar online  : https://upload.wikimedia.org/wikipedia/commons/7/70/Stasiun_LRTJ_Matraman.png
 
 Ringkasan:
+Stasiun LRT Matraman (MAT) adalah stasiun LRT Jakarta di Lin Selatan yang terletak di Utan Kayu Utara, Matraman, Jakarta Timur dan mulai beroperasi sejak 28 Desember 2026. Stasiun ini terletak di antara Stasiun Proklamasi dan Stasiun Pramuka serta direncanakan akan melayani pertukaran penumpang dengan Koridor 4 Transjakarta di Halte Pasar Genjing dan KRL Commuter Line Lin Bekasi di Stasiun Kramat.

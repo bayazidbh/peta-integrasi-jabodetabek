@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Citeras
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Muhammad Rizky Pratama
+Lisensi gambar : CC BY 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiunciteras2019.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stasiunciteras2019.jpg/960px-Stasiunciteras2019.jpg
 
 Ringkasan:
+Stasiun Citeras (CTR) merupakan stasiun kereta api kelas III/kecil yang terletak di Mekarsari, Rangkasbitung, Lebak. Stasiun yang terletak pada ketinggian +48 meter ini hanya melayani rute KRL Commuter Line dengan jarak 71,1 km arah timur laut dari Kampung Bandan. Stasiun ini berada di Jalan Raya Rangkasbitung-Cikande yang tepat jalur relnya berada di tengah perbatasan antara Kabupaten Lebak dengan Kabupaten Serang.

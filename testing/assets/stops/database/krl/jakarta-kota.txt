@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Jakarta Kota
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Affandy Murad
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Jakarta_Kota_JAKK_fasad_belakang_2020-12-14.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stasiun_Jakarta_Kota_JAKK_fasad_belakang_2020-12-14.jpg/960px-Stasiun_Jakarta_Kota_JAKK_fasad_belakang_2020-12-14.jpg
 
 Ringkasan:
+Stasiun Jakarta Kota (JAKK) adalah stasiun kereta api kelas besar tipe A yang terletak di kawasan Kota Tua Jakarta, Pinangsia, Taman Sari, Jakarta Barat. Stasiun yang terletak pada ketinggian +4 meter ini termasuk dalam Daerah Operasi I Jakarta, dan merupakan satu dari sedikit stasiun di Indonesia yang bertipe stasiun terminus (ujung) yang tidak memiliki jalur lanjutan lagi.

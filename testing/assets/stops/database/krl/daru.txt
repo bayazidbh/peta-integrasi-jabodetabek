@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Daru
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Ronniecoln Loudtiago
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bangunan_utama_Stasiun_Daru,_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bangunan_utama_Stasiun_Daru%2C_2021.jpg/960px-Bangunan_utama_Stasiun_Daru%2C_2021.jpg
 
 Ringkasan:
+Stasiun Daru (DAR) merupakan stasiun kereta api kelas III/kecil yang terletak di Daru, Jambe, Tangerang dengan jarak 52,4 km sebelah timur laut dari Kampung Bandan. Stasiun yang terletak pada ketinggian +50 meter ini hanya melayani rute KRL Commuter Line. Hanya satu perjalanan KRL Commuter Line yang berhenti di stasiun ini, yaitu KRL Commuter Line Tanah Abang–Rangkasbitung.

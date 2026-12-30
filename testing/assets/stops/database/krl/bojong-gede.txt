@@ -10,9 +10,11 @@ Jalur          : KRL Lin Bogor
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Bojonggede
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/bojong-gede.jpg
+Kredit gambar  : Sersan Mayor Kururu
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bojong_Gede_Station.JPG
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bojong_Gede_Station.JPG/960px-Bojong_Gede_Station.JPG
 
 Ringkasan:
+Stasiun Bojonggede (BJD) merupakan stasiun kereta api kelas besar tipe C yang terletak di Desa Bojonggede, Kecamatan Bojonggede, Kabupaten Bogor, Jawa Barat. Stasiun yang terletak pada ketinggian +140 meter ini hanya melayani layanan KRL Commuter Line.
