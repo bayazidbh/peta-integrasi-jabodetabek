@@ -1,0 +1,20 @@
+Nama           : Pondok Cina
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : PCN
+Kota           : Kota Depok, Jawa Barat
+Alamat         : Jalan Stasiun Pondok Cina No. 1
+Koordinat      : -6.36905, 106.83206
+Ketinggian     : +74 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Pondok Cina
+Gambar         :
+Kredit gambar  : Reyjukebox
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pondok_Cina_Station_new_entrance.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Pondok_Cina_Station_new_entrance.jpg/960px-Pondok_Cina_Station_new_entrance.jpg
+
+Ringkasan:
+Stasiun Pondok Cina (POC), sering disingkat sebagai Stasiun Pocin, merupakan stasiun kereta api kelas II yang terletak di Kelurahan Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat. Stasiun yang terletak pada ketinggian +74 meter ini hanya melayani kereta api komuter Commuter Line. Stasiun Pondok Cina merupakan salah satu stasiun yang dekat dengan Universitas Indonesia dan Universitas Gunadarma.

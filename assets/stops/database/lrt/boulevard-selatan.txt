@@ -1,0 +1,20 @@
+Nama           : Boulevard Selatan
+Nama lain      :
+Moda           : LRT
+Kode           : S-03
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.16920, 106.89988
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Boulevard Selatan
+Gambar         :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_Boulevard_Selatan_(Desember_2024)_01.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Stasiun_LRT_Boulevard_Selatan_%28Desember_2024%29_01.jpg/960px-Stasiun_LRT_Boulevard_Selatan_%28Desember_2024%29_01.jpg
+
+Ringkasan:
+Stasiun LRT Boulevard Selatan (BVS) adalah stasiun LRT Jakarta di Lin Selatan yang berada di Kelapa Gading Timur, Kelapa Gading, Jakarta Utara dan mulai beroperasi secara komersial pada tahun 2019. Stasiun ini terletak di antara Stasiun Pulomas Persija dan Stasiun Boulevard Utara Summarecon Mall . Nama stasiun ini menukil dari nama jalan tempat stasiun berada, membedakannya dengan Stasiun Boulevard Utara.

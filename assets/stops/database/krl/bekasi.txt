@@ -1,0 +1,20 @@
+Nama           : Bekasi
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BKS
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         :
+Koordinat      : -6.23607, 106.99884
+Ketinggian     : +19 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Bekasi
+Gambar         : krl/bekasi.jpg
+Kredit gambar  : RasyaAbhirama13
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Bekasi_2023.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Stasiun_Bekasi_2023.jpg/960px-Stasiun_Bekasi_2023.jpg
+
+Ringkasan:
+Stasiun Bekasi (BKS), atau yang juga dikenal sebagai "Stasiun Bekasi Kota", adalah stasiun kereta api kelas besar tipe A yang terletak di Marga Mulya, Bekasi Utara, Kota Bekasi, Jawa Barat; pada ketinggian +19 meter, termasuk dalam pengelolaan Daerah Operasi I Jakarta dan KAI Commuter dengan jarak 26,3 km arah timur dari Jakarta Kota.

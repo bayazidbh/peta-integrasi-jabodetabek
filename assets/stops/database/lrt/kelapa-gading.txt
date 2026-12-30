@@ -1,0 +1,20 @@
+Nama           : Kelapa Gading
+Nama lama      : Pegangsaan Dua
+Moda           : LRT
+Kode           : S-01
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.15704, 106.91413
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Kelapa Gading
+Gambar         :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Gedung_Stasiun_LRT_Pegangsaan_Dua_(2024).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gedung_Stasiun_LRT_Pegangsaan_Dua_%282024%29.jpg/960px-Gedung_Stasiun_LRT_Pegangsaan_Dua_%282024%29.jpg
+
+Ringkasan:
+Stasiun LRT Kelapa Gading (KPG) adalah stasiun LRT Jakarta yang melayani Lin Selatan yang terletak di Pegangsaan Dua, Kelapa Gading, Jakarta Utara. Stasiun ini beroperasi penuh sebagai Stasiun Pegangsaan Dua pada akhir tahun 2019 dan berganti nama pada Juli 2026 untuk membedakannya dengan Stasiun Proklamasi yang baru dibangun di Lin Selatan fase 1B. Di stasiun LRT ini juga terdapat depo untuk kereta LRT.

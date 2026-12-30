@@ -1,0 +1,20 @@
+Nama           : TMII
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         : Jalan Taman Mini I
+Koordinat      : -6.29291, 106.88054
+Ketinggian     :
+Jalur          : LRT Cibubur
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT TMII
+Gambar         :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_TMII_(2025).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Stasiun_LRT_TMII_%282025%29.jpg/960px-Stasiun_LRT_TMII_%282025%29.jpg
+
+Ringkasan:
+Stasiun LRT TMII (TMI) atau sering disebut juga Taman Mini merupakan stasiun LRT yang terletak di Jalan Mabes Hankam, Pinang Ranti, Makasar, Jakarta Timur. Stasiun ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani Lin Cibubur LRT Jabodebek. Nama stasiun ini diambil dari Taman Mini Indonesia Indah yang berada di tenggara stasiun.

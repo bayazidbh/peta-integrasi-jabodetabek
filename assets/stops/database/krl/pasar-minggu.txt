@@ -1,0 +1,20 @@
+Nama           : Pasar Minggu
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : PSM
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         : Jalan Raya Pasar Minggu
+Koordinat      : -6.28333, 106.84485
+Ketinggian     : +36 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Pasar Minggu
+Gambar         :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Blok_Nama_Stasiun_Pasar_Minggu.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Blok_Nama_Stasiun_Pasar_Minggu.jpg/960px-Blok_Nama_Stasiun_Pasar_Minggu.jpg
+
+Ringkasan:
+Stasiun Pasar Minggu (PSM) merupakan stasiun kereta api kelas I yang terletak di Kelurahan Pejaten Timur, Kecamatan Pasar Minggu, Kota Jakarta Selatan. Stasiun yang terletak pada ketinggian +36 meter ini hanya melayani rute KRL Commuter Line dengan jarak 18,3 km arah selatan dari Jakarta Kota. Letaknya berada di dekat pusat perbelanjaan Ramayana dan Borobudur.

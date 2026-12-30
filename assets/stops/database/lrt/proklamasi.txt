@@ -1,0 +1,20 @@
+Nama           : Proklamasi
+Nama lain      :
+Moda           : LRT
+Kode           : S-10
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         :
+Koordinat      : -6.20211, 106.85025
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 28 Desember 2026
+Wikipedia      : Stasiun LRT Proklamasi
+Gambar         :
+Kredit gambar  : Cilangkahan2account
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRTJ_Proklamasi.png
+Gambar online  : https://upload.wikimedia.org/wikipedia/commons/6/6d/Stasiun_LRTJ_Proklamasi.png
+
+Ringkasan:
+Stasiun LRT Proklamasi (PKM) adalah stasiun LRT Jakarta di Lin Selatan yang terletak di Pegangsaan, Menteng, Jakarta Pusat dan telah beroperasi sejak 28 Desember 2026. Stasiun ini terletak di antara Stasiun Manggarai dan Stasiun Matraman dan direncanakan akan melayani pertukaran penumpang dengan Koridor 4 Transjakarta di Halte Flyover Pramuka dan Koridor 5 Transjakarta di Halte Matraman.

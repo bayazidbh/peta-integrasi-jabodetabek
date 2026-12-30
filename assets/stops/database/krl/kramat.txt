@@ -1,0 +1,20 @@
+Nama           : Kramat
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : KMT
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         : Jalan Pramuka Jati
+Koordinat      : -6.19364, 106.85649
+Ketinggian     : +10 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Kramat
+Gambar         :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Akses_masuk_Stasiun_Kramat.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Akses_masuk_Stasiun_Kramat.jpg/960px-Akses_masuk_Stasiun_Kramat.jpg
+
+Ringkasan:
+Stasiun Kramat (KMT) merupakan stasiun kereta api kelas III/kecil yang terletak di Jalan Percetakan Negara III, Paseban, Senen, Jakarta Pusat, tidak jauh dari Salemba Gang Tengah. Stasiun yang terletak pada ketinggian +10 m ini termasuk dalam Daerah Operasi I Jakarta dan melayani rute KRL Commuter Line.

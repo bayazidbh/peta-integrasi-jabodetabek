@@ -1,0 +1,20 @@
+Nama           : Harjamukti
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Kota Depok, Jawa Barat
+Alamat         :
+Koordinat      : -6.37389, 106.89569
+Ketinggian     :
+Jalur          : LRT Cibubur
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Harjamukti
+Gambar         :
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:North_Entrance_Harjamukti_LRT_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/North_Entrance_Harjamukti_LRT_Station.jpg/960px-North_Entrance_Harjamukti_LRT_Station.jpg
+
+Ringkasan:
+Stasiun LRT Harjamukti (HAR) merupakan stasiun LRT yang terletak di Jalan Taman Bunga Wiladatika, Harjamukti, Cimanggis, Depok, Jawa Barat. Stasiun yang terletak pada ketinggian +90,500 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani Lin Cibubur LRT Jabodebek.

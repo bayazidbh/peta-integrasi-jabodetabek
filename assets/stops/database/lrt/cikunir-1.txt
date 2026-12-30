@@ -1,0 +1,20 @@
+Nama           : Cikunir 1
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         : Jalan Caman Raya
+Koordinat      : -6.25662, 106.95188
+Ketinggian     :
+Jalur          : LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Cikunir 1
+Gambar         :
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Cikunir_1_LRT_Station_entrance.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cikunir_1_LRT_Station_entrance.jpg/960px-Cikunir_1_LRT_Station_entrance.jpg
+
+Ringkasan:
+Stasiun LRT Cikunir 1 adalah sebuah stasiun LRT yang terletak di Jalan Caman Raya, Jatibening, Pondokgede, Kota Bekasi. Stasiun yang terletak pada ketinggian +38,510 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani rute Lin Bekasi LRT Jabodebek.

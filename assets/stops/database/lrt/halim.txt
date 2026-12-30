@@ -1,0 +1,20 @@
+Nama           : Halim
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         :
+Koordinat      : -6.24585, 106.88728
+Ketinggian     :
+Jalur          : LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun Halim
+Gambar         :
+Kredit gambar  : NFarras for Transport for Bandung
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Halim_High-speed_Train_Station_(2023).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Halim_High-speed_Train_Station_%282023%29.jpg/960px-Halim_High-speed_Train_Station_%282023%29.jpg
+
+Ringkasan:
+Stasiun Halim adalah kompleks stasiun kereta api yang terletak di Jalan Akses Stasiun Halim, Halim Perdanakusuma, Makasar, Jakarta Timur. Stasiun ini berada di samping Jalan Tol Jakarta—Cikampek, dan sebelah utara dari Pangkalan TNI AU Halim Perdanakusuma. Kompleks ini mencakup dua stasiun: Stasiun KCIC Halim yang melayani kereta cepat Whoosh, dan Stasiun LRT Jabodebek Halim yang melayani Lin Bekasi.

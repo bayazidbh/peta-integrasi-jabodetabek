@@ -1,0 +1,20 @@
+Nama           : Pondok Jati
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : POK
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         : Jalan Stasiun Pondok Jati
+Koordinat      : -6.20913, 106.86233
+Ketinggian     : +14 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Pondok Jati
+Gambar         :
+Kredit gambar  : Afrogindahood
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pondok_Jati_Station_01.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pondok_Jati_Station_01.jpg/960px-Pondok_Jati_Station_01.jpg
+
+Ringkasan:
+Stasiun Pondok Jati (POK) adalah stasiun kereta api kelas III/kecil yang terletak di Palmeriam, Matraman, Jakarta Timur. Stasiun yang terletak pada ketinggian +14 m ini hanya melayani rute KRL Commuter Line. Stasiun Pondok Jati terletak pada jalur KRL Commuter Line jalur Lingkar Kota yang mengelilingi tengah kota Jakarta.

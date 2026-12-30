@@ -1,0 +1,20 @@
+Nama           : Mangga Besar
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : MGB
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         : Jalan Karang Anyar RT 013/RW 01
+Koordinat      : -6.14980, 106.82701
+Ketinggian     : +14 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Mangga Besar
+Gambar         :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Mangga_Besar_depan.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Stasiun_Mangga_Besar_depan.jpg/960px-Stasiun_Mangga_Besar_depan.jpg
+
+Ringkasan:
+Stasiun Mangga Besar (MGB) merupakan stasiun kereta api kelas II yang terletak di Jalan Karang Anyar, Karang Anyar, Sawah Besar, Jakarta Pusat. Stasiun yang terletak pada ketinggian +14 meter ini hanya melayani rute KRL Commuter Line.

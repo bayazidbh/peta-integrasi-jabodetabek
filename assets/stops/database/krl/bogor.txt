@@ -1,0 +1,20 @@
+Nama           : Bogor
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BOO
+Kota           : Kota Bogor, Jawa Barat
+Alamat         :
+Koordinat      : -6.59405, 106.79074
+Ketinggian     :
+Jalur          : KRL Lin Bogor; KA Bandara Soekarno-Hatta
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Bogor
+Gambar         : krl/bogor.jpg
+Kredit gambar  : Afrogindahood
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bogor_Station_Portico_2022.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Bogor_Station_Portico_2022.jpg/960px-Bogor_Station_Portico_2022.jpg
+
+Ringkasan:
+Stasiun Bogor (BOO), pada masa kolonial Belanda bernama Station Buitenzorg, adalah stasiun kereta api kelas besar tipe A yang terletak di Jalan Nyi Raja Permas, Cibogor, Bogor Tengah, Kota Bogor. Stasiun yang terletak pada ketinggian +246 meter ini termasuk dalam Daerah Operasi I Jakarta serta menjadi stasiun paling selatan dalam pengelolaan KAI Commuter di Jabodetabek.

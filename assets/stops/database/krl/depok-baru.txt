@@ -1,0 +1,20 @@
+Nama           : Depok Baru
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : DPB
+Kota           : Kota Depok, Jawa Barat
+Alamat         :
+Koordinat      : -6.39112, 106.82161
+Ketinggian     : +93 m
+Jalur          : KRL Lin Bogor; KA Bandara Soekarno-Hatta
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Depok Baru
+Gambar         :
+Kredit gambar  : Mayang Krisna
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Depok.jpg
+Gambar online  : https://upload.wikimedia.org/wikipedia/commons/a/a4/Depok.jpg
+
+Ringkasan:
+Stasiun Depok Baru (DPB) atau dikenal dengan Stasiun Margonda dan Stadebar merupakan stasiun kereta api kelas I yang terletak di Jalan Stasiun Depok Baru, Depok, Pancoran Mas, Depok. Stasiun yang terletak pada ketinggian +93 m ini melayani kereta api komuter Commuter Line dengan 31 km arah selatan dari Jakarta Kota.

@@ -1,0 +1,20 @@
+Nama           : Tanjung Priok
+Nama lain      : Tanjung Priuk
+Moda           : KRL dan KA
+Kode           : TPK
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         : Jalan Enggano
+Koordinat      : -6.11107, 106.88097
+Ketinggian     : +4 m
+Jalur          : KRL Lin Tanjung Priok
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Tanjung Priok
+Gambar         :
+Kredit gambar  : TyewongX
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://id.wikipedia.org/wiki/Berkas:Stasiun_Tanjung_Priok_2022.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/id/thumb/9/93/Stasiun_Tanjung_Priok_2022.jpg/960px-Stasiun_Tanjung_Priok_2022.jpg
+
+Ringkasan:
+Stasiun Tanjung Priok (TPK) adalah stasiun kereta api kelas II yang terletak di seberang Pelabuhan Tanjung Priok, Jakarta Utara. Stasiun yang terletak pada ketinggian +4 meter dan termasuk ke dalam Daerah Operasi I Jakarta dan menjadi stasiun paling utara dalam pengelolaan KAI Commuter. Stasiun ini melayani layanan kereta api komuter Commuter Line dan kereta api barang angkutan peti kemas/kontainer.

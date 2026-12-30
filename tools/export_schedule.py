@@ -2,7 +2,7 @@
 # Copyright (C) 2026 Bayazid B. Halim
 # SPDX-License-Identifier: GPL-3.0-or-later
 """
-Write the timetable embedded in the latest map to schedule/{mode}/{code-and-route}.txt.
+Write the timetable embedded in the latest map to assets/schedule/{mode}/{code-and-route}.txt.
 
   python tools/export_schedule.py
 """
@@ -135,12 +135,12 @@ def main():
     src = max(glob.glob("peta-kereta-jabodetabek-v.*.html"))
     html = open(src, encoding="utf-8").read()
     d = json.JSONDecoder().raw_decode(html[html.index("const SCH=") + 10:])[0]
-    shutil.rmtree("schedule", ignore_errors=True)
+    shutil.rmtree("assets/schedule", ignore_errors=True)
     index = collections.defaultdict(list)
 
     def save(folder, name, title, text):
-        os.makedirs("schedule/" + folder, exist_ok=True)
-        with open("schedule/%s/%s.txt" % (folder, name), "w", encoding="utf-8") as f:
+        os.makedirs("assets/schedule/" + folder, exist_ok=True)
+        with open("assets/schedule/%s/%s.txt" % (folder, name), "w", encoding="utf-8") as f:
             f.write(text)
         index[folder].append((name, title))
 
@@ -159,7 +159,7 @@ def main():
         buses.append(((title.startswith("Trans"), num[1] == "", int(num[1] or 0), num[2]), (num[1].zfill(2) if num[1] else "") + num[2] + "-" + slug(route.replace("\u2013", " ")), title, code))
     for _, name, title, code in sorted(buses):
         save("brt", name, title.replace("\u2013", " - "), bus_file(d, title.replace("\u2013", " - "), code))
-    with open("schedule/README.md", "w", encoding="utf-8") as f:
+    with open("assets/schedule/README.md", "w", encoding="utf-8") as f:
         f.write("# Jadwal\n\nJadwal yang sama dengan yang ada di peta, dalam bentuk teks. Dibuat otomatis oleh `tools/export_schedule.py`.\nBukan data real-time; periksa aplikasi operator sebelum berangkat.\n")
         for folder, label in (("krl", "KRL dan KA lokal"), ("mrt", "MRT"), ("lrt", "LRT"), ("brt", "BRT dan TransJabodetabek (jam perkiraan)")):
             f.write("\n## %s\n\n" % label + "".join("- [%s](%s/%s.txt)\n" % (t, folder, n) for n, t in index[folder]))

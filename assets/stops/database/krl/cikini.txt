@@ -1,0 +1,20 @@
+Nama           : Cikini
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : CKI
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         : Jalan Pegangsaan Barat
+Koordinat      : -6.19854, 106.84123
+Ketinggian     : +20 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Cikini
+Gambar         :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Cikini_aerial_view.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Stasiun_Cikini_aerial_view.jpg/960px-Stasiun_Cikini_aerial_view.jpg
+
+Ringkasan:
+Stasiun Cikini (CKI) merupakan stasiun kereta api kelas II yang terletak di Jalan Cikini Raya, Cikini, Menteng, Jakarta Pusat. Stasiun yang terletak pada ketinggian +20 m ini hanya melayani rute KRL Commuter Line. Pada lantai bawah stasiun, dahulu terdapat kios-kios dan lapak-lapak pedagang, yang kemudian dibersihkan dan dialihfungsikan menjadi kantor Daerah Operasi I Jakarta.

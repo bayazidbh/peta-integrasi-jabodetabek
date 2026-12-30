@@ -1,0 +1,20 @@
+Nama           : Bundaran HI
+Nama lain      :
+Moda           : MRT
+Kode           : BHI
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         : Jalan M.H. Thamrin
+Koordinat      : -6.19188, 106.82304
+Ketinggian     :
+Jalur          : MRT Utara–Selatan
+Operator       : MRT Jakarta
+Dibuka         : 24 Maret 2019
+Wikipedia      : Stasiun MRT Bundaran HI Bank Jakarta
+Gambar         :
+Kredit gambar  : RasyaAbhirama13
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bundaran_HI_Bank_DKI_MRT_Station_Entrance_A.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bundaran_HI_Bank_DKI_MRT_Station_Entrance_A.jpg/960px-Bundaran_HI_Bank_DKI_MRT_Station_Entrance_A.jpg
+
+Ringkasan:
+Stasiun MRT Bundaran HI Bank Jakarta (BHI) adalah sebuah stasiun moda raya terpadu yang menjadi terminus utara fase 1 Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Gondangdia, Menteng, Jakarta Pusat dan dibangun di bawah Jalan M.H. Thamrin. Pengguna MRT Jakarta dapat melanjutkan perjalanan dengan layanan Koridor 1 Transjakarta dari stasiun ini melalui Halte Bundaran HI yang terletak di atasnya.

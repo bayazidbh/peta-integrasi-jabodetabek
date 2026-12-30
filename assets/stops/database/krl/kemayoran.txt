@@ -1,0 +1,20 @@
+Nama           : Kemayoran
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : KMO
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         : Jalan Garuda, Kemayoran
+Koordinat      : -6.16169, 106.84146
+Ketinggian     : +4 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Kemayoran
+Gambar         :
+Kredit gambar  : Syaifan Bahtiar Nirwansyah
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bagian_Depan_Stasiun_Kemayoran.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bagian_Depan_Stasiun_Kemayoran.jpg/960px-Bagian_Depan_Stasiun_Kemayoran.jpg
+
+Ringkasan:
+Stasiun Kemayoran (KMO) adalah stasiun kereta api kelas II yang terletak di perbatasan antara Gunung Sahari Selatan, Kemayoran, dan Gunung Sahari Utara, Sawah Besar, Jakarta Pusat. Stasiun yang terletak pada ketinggian +4 m ini hanya melayani Commuter Line Cikarang dengan jarak 5 km arah selatan dari Jakarta Kota.

@@ -1,0 +1,20 @@
+Nama           : Jatibening Baru
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         :
+Koordinat      : -6.25774, 106.92792
+Ketinggian     :
+Jalur          : LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Jati Bening Baru
+Gambar         :
+Kredit gambar  : Affandy Murad
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_Jabodebek_Jati_Bening_Baru_18_01_2025.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Stasiun_LRT_Jabodebek_Jati_Bening_Baru_18_01_2025.jpg/960px-Stasiun_LRT_Jabodebek_Jati_Bening_Baru_18_01_2025.jpg
+
+Ringkasan:
+Stasiun LRT Jati Bening Baru merupakan stasiun LRT yang terletak di Jalan Kapin Raya, Jatibening Baru, Pondokgede, Bekasi. Stasiun yang terletak pada ketinggian +37,000 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani rute Lin Bekasi LRT Jabodebek.

@@ -1,0 +1,20 @@
+Nama           : Klender
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : KLD
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         : Jalan Bekasi Timur
+Koordinat      : -6.21337, 106.89941
+Ketinggian     : +10 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Klender
+Gambar         :
+Kredit gambar  : NFarras
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Klender_Railway_Station_(2022).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Klender_Railway_Station_%282022%29.jpg/960px-Klender_Railway_Station_%282022%29.jpg
+
+Ringkasan:
+Stasiun Klender (KLD) adalah stasiun kereta api kelas III/kecil yang terletak di Jalan Haji Darip Raya Jatinegara Kaum, Pulo Gadung, Jakarta Timur. Stasiun yang terletak pada ketinggian +10 m ini hanya melayani perjalanan KRL Commuter Line. Walaupun diberi nama Klender, stasiun ini tidak terletak di Kelurahan Klender, Duren Sawit, Jakarta Timur, tetapi terletak di sebelah utara Kelurahan Klender itu sendiri.

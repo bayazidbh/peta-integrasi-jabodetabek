@@ -1,0 +1,20 @@
+Nama           : Batutulis
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BTT
+Kota           : Kota Bogor, Jawa Barat
+Alamat         : Jalan Saleh Danasasmita RW 07
+Koordinat      : -6.62612, 106.80972
+Ketinggian     : +299 m
+Jalur          : KA Pangrango
+Operator       : Kereta Api Indonesia
+Dibuka         :
+Wikipedia      : Stasiun Batutulis
+Gambar         : krl/batutulis.jpg
+Kredit gambar  : ArdWar
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Batutulis_Station_panorama_2025.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Batutulis_Station_panorama_2025.jpg/960px-Batutulis_Station_panorama_2025.jpg
+
+Ringkasan:
+Stasiun Batutulis (BTT) merupakan stasiun kereta api kelas III/kecil yang terletak di Lawanggintung, Bogor Selatan, Kota Bogor, Jawa Barat. Walaupun diberi nama Batutulis, stasiun ini tidak terletak di wilayah Kelurahan Batutulis, tetapi terletak di sebelah timur kelurahan tersebut dan berbatasan di stasiun ini.

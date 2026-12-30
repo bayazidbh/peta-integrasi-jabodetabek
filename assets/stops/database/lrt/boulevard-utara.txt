@@ -1,0 +1,20 @@
+Nama           : Boulevard Utara
+Nama lain      :
+Moda           : LRT
+Kode           : S-02
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.15942, 106.90599
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Boulevard Utara Summarecon Mall
+Gambar         :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tampak_Samping_Stasiun_LRT_Boulevard_Utara_Summarecon_Mall_(2025).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tampak_Samping_Stasiun_LRT_Boulevard_Utara_Summarecon_Mall_%282025%29.jpg/960px-Tampak_Samping_Stasiun_LRT_Boulevard_Utara_Summarecon_Mall_%282025%29.jpg
+
+Ringkasan:
+Stasiun LRT Boulevard Utara Summarecon Mall (BVU) adalah stasiun LRT Jakarta di Lin Selatan yang terletak di Kelapa Gading Timur, Kelapa Gading, Jakarta Utara. Stasiun ini beroperasi penuh secara komersial pada akhir tahun 2019 dan berlokasi di antara Stasiun Boulevard Selatan dan Stasiun Kelapa Gading.

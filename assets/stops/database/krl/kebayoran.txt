@@ -1,0 +1,20 @@
+Nama           : Kebayoran
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : KBY
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         :
+Koordinat      : -6.23723, 106.78253
+Ketinggian     :
+Jalur          : KRL Lin Rangkasbitung
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Kebayoran
+Gambar         :
+Kredit gambar  : Andra Radithya
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:StasiunKBY2023.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/StasiunKBY2023.jpg/960px-StasiunKBY2023.jpg
+
+Ringkasan:
+Stasiun Kebayoran (KBY) (atau bisa menyebutnya sebagai Stasiun Kebayoran Lama) adalah stasiun kereta api kelas II yang terletak di areal dekat pasar Kebayoran Lama, Jakarta Selatan yang berjarak 15,1 km sebelah timur laut dari Kampung Bandan.

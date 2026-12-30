@@ -1,0 +1,20 @@
+Nama           : Cakung
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : CUK
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         : Jalan Raya Stasiun Cakung Pulogebang, Cakung
+Koordinat      : -6.21900, 106.95249
+Ketinggian     : +18 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Cakung
+Gambar         :
+Kredit gambar  : NFarras
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:South_Gate_of_Cakung_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/South_Gate_of_Cakung_Station.jpg/960px-South_Gate_of_Cakung_Station.jpg
+
+Ringkasan:
+Stasiun Cakung (CUK) adalah sebuah stasiun kereta api kelas I di antara perbatasan Kelurahan Pulogebang, Cakung, Jakarta Timur dan Bintara, Bekasi Barat, Bekasi, Jawa Barat. Stasiun yang terletak pada ketinggian +18 m ini hanya melayani rute KRL Commuter Line dengan jarak 20,9 km arah timur dari Jakarta Kota.

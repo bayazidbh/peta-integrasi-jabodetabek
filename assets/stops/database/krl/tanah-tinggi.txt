@@ -1,0 +1,20 @@
+Nama           : Tanah Tinggi
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : TTI
+Kota           : Kota Tangerang, Banten
+Alamat         :
+Koordinat      : -6.17518, 106.64671
+Ketinggian     : +3 m
+Jalur          : KRL Lin Tangerang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Tanah Tinggi
+Gambar         :
+Kredit gambar  : Braverious (Raihan Hadianto)
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Tanah_Tinggi_2020.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Stasiun_Tanah_Tinggi_2020.jpg/960px-Stasiun_Tanah_Tinggi_2020.jpg
+
+Ringkasan:
+Stasiun Tanah Tinggi (THI, Sebelumnya TTI) adalah stasiun kereta api kelas III/kecil yang terletak di Tanah Tinggi, Tangerang, Tangerang. Stasiun yang terletak pada ketinggian +11 meter ini hanya melayani KRL Commuter Line. Hanya ada satu layanan kereta api yang berhenti di stasiun ini yaitu KRL Lin Tangerang. Mulanya stasiun ini merupakan halte kecil yang melayani KRD Tangerang.

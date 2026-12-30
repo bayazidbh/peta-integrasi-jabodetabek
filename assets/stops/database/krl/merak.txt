@@ -1,0 +1,20 @@
+Nama           : Merak
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : MER
+Kota           : Kota Cilegon, Banten
+Alamat         :
+Koordinat      : -5.93020, 105.99677
+Ketinggian     : +3 m
+Jalur          : Commuter Line Merak
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Merak
+Gambar         :
+Kredit gambar  : A2613
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Merak_Depan.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Stasiun_Merak_Depan.jpg/960px-Stasiun_Merak_Depan.jpg
+
+Ringkasan:
+Stasiun Merak (MER) merupakan stasiun kereta api kelas II yang terletak di kompleks Pelabuhan Merak, Tamansari, Pulomerak, Cilegon. Stasiun yang terletak pada ketinggian +3 meter ini merupakan stasiun kereta api aktif paling barat di Pulau Jawa yang melayani penumpang dan dikelola oleh KAI Commuter dengan jarak 148,3 km arah timur laut dari Kampung Bandan.

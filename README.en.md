@@ -25,11 +25,12 @@ operating line. The interface is in Indonesian.
 
 - A page for every line, with its directions, departures, stops and connecting lines
 - Departures and arrivals for every station and stop
-- Timetables for every operating line, also available as [text files](schedule/)
+- Timetables for every operating line, also available as [text files](assets/schedule/)
+- Short facts and a photo for every station, and a button to Google Maps; the data is in the [station database](assets/stops/)
 
 **Map**
 
-- Operating and planned lines on one map; operating rail lines follow the real tracks
+- Operating and planned lines on one map; operating lines follow the real tracks and roads
 - The chosen route or line is highlighted, and the rest of the network is dimmed
 - Lines use their official colours where these exist
 - Satellite and road map backgrounds that get sharper as you zoom in
@@ -51,6 +52,8 @@ On phones, the **Peta** (map), **Rute** (routes) and **Jalur** (lines) tabs are 
 | Undo or redo a change | Tap the curved arrows at the top right of the **Rute** page |
 | See one line | Open **Jalur**, then pick or search for the line |
 | See a station's timetable | Tap the station, then choose **Berangkat** (departures) or **Tiba** (arrivals) |
+| See facts and a photo of a station | Tap the station, then tap **(i)** |
+| Open the location in Google Maps | Tap the station or stop, then tap the pin |
 | Check another day or time | Tap the button with the clock |
 | Find a station or stop | Type its name in the search bar |
 | Show or hide a mode | Tap **KRL**, **LRT**, **MRT** or **BRT** |
@@ -91,6 +94,13 @@ Timetables
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, MIT License
 - Transjakarta: GTFS copy from [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
 - Service intervals of B25, B51, D41 and S61 follow news reports from when the routes were launched
+
+Station details
+
+- Position, code, address and elevation: © OpenStreetMap contributors (ODbL), from a copy in
+  [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d)
+- Summaries: Indonesian Wikipedia, CC BY-SA 4.0
+- Photos: Wikimedia Commons; the photographer and licence are shown under each photo
 
 Line colours
 

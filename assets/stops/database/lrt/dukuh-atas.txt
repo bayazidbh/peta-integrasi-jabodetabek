@@ -1,0 +1,20 @@
+Nama           : Dukuh Atas
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         :
+Koordinat      : -6.20485, 106.82552
+Ketinggian     :
+Jalur          : LRT Cibubur
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Dukuh Atas Bank Syariah Indonesia
+Gambar         :
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Dukuh_Atas_LRT_Station_from_street_view.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Dukuh_Atas_LRT_Station_from_street_view.jpg/960px-Dukuh_Atas_LRT_Station_from_street_view.jpg
+
+Ringkasan:
+Stasiun LRT Dukuh Atas Bank Syariah Indonesia (DKA) merupakan stasiun LRT yang terletak di Jalan Setiabudi Tengah, Kelurahan Setiabudi, Setiabudi, Jakarta Selatan. Stasiun yang terletak pada ketinggian +27,900 meter ini termasuk dalam Divisi LRT Jabodebek dan melayani Lin Cibubur dan Lin Bekasi LRT Jabodebek.

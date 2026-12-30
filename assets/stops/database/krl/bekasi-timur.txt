@@ -1,0 +1,20 @@
+Nama           : Bekasi Timur
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BKST
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         :
+Koordinat      : -6.24684, 107.01809
+Ketinggian     : +19 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Bekasi Timur
+Gambar         : krl/bekasi-timur.jpg
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bekasi_Timur_Station,_2023.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bekasi_Timur_Station%2C_2023.jpg/960px-Bekasi_Timur_Station%2C_2023.jpg
+
+Ringkasan:
+Stasiun Bekasi Timur (BKST) adalah stasiun kereta api kelas III/kecil yang terletak di Duren Jaya, Bekasi Timur, Bekasi. Stasiun yang terletak pada ketinggian +19 meter ini hanya melayani rute KRL Commuter Line.
