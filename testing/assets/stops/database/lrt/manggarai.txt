@@ -1,0 +1,18 @@
+Nama           : Manggarai
+Nama lain      :
+Moda           : LRT
+Kode           : S-11
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         :
+Koordinat      : -6.20868, 106.84567
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 28 Desember 2026
+Wikipedia      : Stasiun Manggarai
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

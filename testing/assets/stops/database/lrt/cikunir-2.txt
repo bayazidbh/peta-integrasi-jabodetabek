@@ -1,0 +1,18 @@
+Nama           : Cikunir 2
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         : Jalan Batu Mulia
+Koordinat      : -6.25468, 106.96318
+Ketinggian     :
+Jalur          : LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Cikunir 2
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

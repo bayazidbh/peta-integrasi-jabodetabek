@@ -1,0 +1,18 @@
+Nama           : Jakarta Kota
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : JAKK
+Kota           : Jakarta Barat, DKI Jakarta
+Alamat         : Jalan Lada
+Koordinat      : -6.13780, 106.81483
+Ketinggian     : +4 m
+Jalur          : KRL Lin Bogor; KRL Lin Tanjung Priok
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Jakarta Kota
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

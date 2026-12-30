@@ -1,0 +1,18 @@
+Nama           : Cawang
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         :
+Koordinat      : -6.24353, 106.85856
+Ketinggian     :
+Jalur          : LRT Cibubur; LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Cawang
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

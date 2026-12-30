@@ -1,0 +1,18 @@
+Nama           : Pegangsaan Dua
+Nama lain      : Kelapa Gading (nama sejak 2026)
+Moda           : LRT
+Kode           : S-01
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.15704, 106.91413
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Kelapa Gading
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

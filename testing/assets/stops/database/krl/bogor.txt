@@ -1,0 +1,18 @@
+Nama           : Bogor
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BOO
+Kota           : Kota Bogor, Jawa Barat
+Alamat         :
+Koordinat      : -6.59405, 106.79074
+Ketinggian     :
+Jalur          : KRL Lin Bogor; KA Bandara Soekarno-Hatta
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Bogor
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

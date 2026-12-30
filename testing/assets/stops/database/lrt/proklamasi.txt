@@ -1,0 +1,18 @@
+Nama           : Proklamasi
+Nama lain      :
+Moda           : LRT
+Kode           : S-10
+Kota           : Jakarta Pusat, DKI Jakarta
+Alamat         :
+Koordinat      : -6.20211, 106.85025
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 28 Desember 2026
+Wikipedia      : Stasiun LRT Proklamasi
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

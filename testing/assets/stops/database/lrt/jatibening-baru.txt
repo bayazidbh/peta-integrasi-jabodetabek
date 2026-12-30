@@ -1,0 +1,18 @@
+Nama           : Jatibening Baru
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         :
+Koordinat      : -6.25774, 106.92792
+Ketinggian     :
+Jalur          : LRT Bekasi
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Jati Bening Baru
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:
