@@ -22,15 +22,18 @@ jobs:
           page=$(ls peta-kereta-jabodetabek-v.*.html | sort | tail -1)
           sed '0,/<meta charset="utf-8">/s//<meta charset="utf-8"><meta name="robots" content="noindex">/' "$page" > /tmp/index.html
           echo "PAGE=$page" >> "$GITHUB_ENV"
+          [ -d assets/stops ] && cp -r assets/stops /tmp/stops || true
       - uses: actions/checkout@v5
         with:
           ref: main
       - name: Copy to main
         run: |
           mkdir -p testing && cp /tmp/index.html testing/index.html
+          # station pictures may differ from main; the page reads them next to itself
+          rm -rf testing/assets && [ -d /tmp/stops ] && mkdir -p testing/assets && cp -r /tmp/stops testing/assets/stops || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add testing
+          git add -A testing
           git diff --cached --quiet && exit 0
           git commit -qm "Update testing page"
           for i in 1 2 3; do git push && break; git pull -q --rebase; done

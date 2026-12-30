@@ -1,0 +1,18 @@
+Nama           : Pramuka
+Nama lain      :
+Moda           : LRT
+Kode           : S-08
+Kota           :
+Alamat         :
+Koordinat      : -6.19203, 106.87071
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 28 Desember 2026
+Wikipedia      : Stasiun LRT Pramuka
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

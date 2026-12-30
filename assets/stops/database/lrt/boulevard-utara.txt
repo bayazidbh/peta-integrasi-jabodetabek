@@ -1,0 +1,18 @@
+Nama           : Boulevard Utara
+Nama lain      :
+Moda           : LRT
+Kode           : S-02
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.15942, 106.90599
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Boulevard Utara Summarecon Mall
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

@@ -1,0 +1,18 @@
+Nama           : Pasar Minggu
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : PSM
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         : Jalan Raya Pasar Minggu
+Koordinat      : -6.28333, 106.84485
+Ketinggian     : +36 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Pasar Minggu
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

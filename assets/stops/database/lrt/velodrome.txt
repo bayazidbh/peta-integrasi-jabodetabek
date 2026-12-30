@@ -1,0 +1,18 @@
+Nama           : Velodrome
+Nama lain      :
+Moda           : LRT
+Kode           : S-06
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         :
+Koordinat      : -6.19204, 106.89117
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Velodrome
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

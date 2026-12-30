@@ -1,0 +1,18 @@
+Nama           : JIS
+Nama lain      : Jakarta International Stadium
+Moda           : KRL dan KA
+Kode           : JIS
+Kota           : Jakarta Utara, DKI Jakarta
+Alamat         :
+Koordinat      : -6.12280, 106.86135
+Ketinggian     :
+Jalur          : KRL Lin Tanjung Priok
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Jakarta International Stadium
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

@@ -1,0 +1,18 @@
+Nama           : Taman Kota
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : TKO
+Kota           : Jakarta Barat, DKI Jakarta
+Alamat         : Jalan Raya Taman Kota
+Koordinat      : -6.15863, 106.75657
+Ketinggian     :
+Jalur          : KRL Lin Tangerang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Taman Kota
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

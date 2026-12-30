@@ -1,0 +1,18 @@
+Nama           : Equestrian
+Nama lain      :
+Moda           : LRT
+Kode           : S-05
+Kota           : Jakarta Timur, DKI Jakarta
+Alamat         :
+Koordinat      : -6.18355, 106.89137
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 1 Desember 2019
+Wikipedia      : Stasiun LRT Equestrian
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

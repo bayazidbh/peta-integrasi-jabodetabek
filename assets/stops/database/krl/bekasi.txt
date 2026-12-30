@@ -1,0 +1,18 @@
+Nama           : Bekasi
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : BKS
+Kota           : Kota Bekasi, Jawa Barat
+Alamat         :
+Koordinat      : -6.23607, 106.99884
+Ketinggian     : +19 m
+Jalur          : KRL Lin Cikarang
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Bekasi
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

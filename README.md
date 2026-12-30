@@ -24,11 +24,12 @@ masih direncanakan atau sedang dibangun. Bisa juga dipakai buat cek jadwal dan c
 
 - Tiap jalur punya halaman sendiri: arah, jam berangkat, daftar stasiun atau halte, dan jalur lain untuk transit
 - Jadwal berangkat dan tiba di semua stasiun dan halte
-- Jadwal semua jalur yang sudah beroperasi juga ada dalam bentuk [file teks](schedule/)
+- Jadwal semua jalur yang sudah beroperasi juga ada dalam bentuk [file teks](assets/schedule/)
+- Info singkat dan foto tiap stasiun, plus tombol ke Google Maps; datanya ada di [database stasiun](assets/stops/)
 
 **Peta**
 
-- Jalur yang sudah beroperasi dan yang masih rencana ada di satu peta; jalur kereta yang sudah beroperasi mengikuti rel aslinya
+- Jalur yang sudah beroperasi dan yang masih rencana ada di satu peta; jalur yang sudah beroperasi mengikuti rel dan jalan aslinya
 - Rute atau jalur yang dipilih di-highlight, sisanya diredupkan
 - Warna jalur mengikuti warna resmi kalau memang ada
 - Background bisa satelit atau peta jalan, dan makin detail saat di-zoom
@@ -50,6 +51,8 @@ sebelah search bar dan akan membuka panel samping.
 | Undo atau redo | Tap ikon panah di kanan atas halaman **Rute** |
 | Lihat detail satu jalur | Buka **Jalur**, lalu cari atau pilih jalurnya |
 | Lihat jadwal di stasiun | Tap stasiunnya, lalu pilih **Berangkat** atau **Tiba** |
+| Lihat info dan foto stasiun | Tap stasiunnya, lalu tap **(i)** |
+| Buka lokasinya di Google Maps | Tap stasiun atau haltenya, lalu tap ikon pin |
 | Cek jadwal di hari atau jam lain | Tap tombol dengan ikon jam |
 | Cari stasiun atau halte | Ketik namanya di search bar |
 | Tampilkan atau sembunyikan moda | Tap **KRL**, **LRT**, **MRT**, atau **BRT** |
@@ -90,6 +93,13 @@ Jadwal
 - LRT Jabodebek: [gtfs-lrt-jabodebek](https://github.com/MuhammadNafishZaldinanda/gtfs-lrt-jabodebek), © 2026 Muhammad Nafish Zaldinanda, Lisensi MIT
 - Transjakarta: salinan GTFS dari [darren7753/Jakarta-Public-Transport-Dashboard](https://github.com/darren7753/Jakarta-Public-Transport-Dashboard)
 - Jarak waktu bus B25, B51, D41, dan S61 di jam ramai dan sepi mengikuti pemberitaan saat rutenya diluncurkan
+
+Info stasiun
+
+- Posisi, kode, alamat, dan ketinggian: © kontributor OpenStreetMap (ODbL), dari salinan di
+  [rifqifdr/jakarta-transit-3d](https://github.com/rifqifdr/jakarta-transit-3d)
+- Ringkasan: Wikipedia bahasa Indonesia, CC BY-SA 4.0
+- Foto: Wikimedia Commons; nama fotografer dan lisensinya tertulis di bawah tiap foto
 
 Warna jalur
 

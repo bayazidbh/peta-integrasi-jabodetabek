@@ -1,0 +1,18 @@
+Nama           : Kuningan
+Nama lain      :
+Moda           : LRT
+Kode           :
+Kota           : Jakarta Selatan, DKI Jakarta
+Alamat         :
+Koordinat      : -6.22878, 106.83322
+Ketinggian     :
+Jalur          : LRT Cibubur
+Operator       : KAI Divisi LRT Jabodebek
+Dibuka         : 28 Agustus 2023
+Wikipedia      : Stasiun LRT Kuningan
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

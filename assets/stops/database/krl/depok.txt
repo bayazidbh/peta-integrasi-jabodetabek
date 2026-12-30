@@ -1,0 +1,18 @@
+Nama           : Depok
+Nama lain      :
+Moda           : KRL dan KA
+Kode           : DP
+Kota           : Kota Depok, Jawa Barat
+Alamat         :
+Koordinat      : -6.40481, 106.81698
+Ketinggian     : +93 m
+Jalur          : KRL Lin Bogor
+Operator       : KAI Commuter
+Dibuka         :
+Wikipedia      : Stasiun Depok
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:

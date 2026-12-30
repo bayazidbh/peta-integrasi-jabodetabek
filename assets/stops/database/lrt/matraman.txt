@@ -1,0 +1,18 @@
+Nama           : Matraman
+Nama lain      :
+Moda           : LRT
+Kode           : S-09
+Kota           :
+Alamat         :
+Koordinat      : -6.19517, 106.85989
+Ketinggian     :
+Jalur          : LRT Jakarta
+Operator       : LRT Jakarta
+Dibuka         : 28 Desember 2026
+Wikipedia      : Stasiun LRT Matraman
+Gambar         :
+Kredit gambar  :
+Lisensi gambar :
+Halaman gambar :
+
+Ringkasan:
