@@ -26,7 +26,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 /* map */
 #m{width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;outline:0}
-#m.drag{cursor:grabbing}[data-c]{cursor:pointer}
+@media(hover:hover){#m.drag{cursor:grabbing}}[data-c]{cursor:pointer}
 .lbl{paint-order:stroke;stroke-width:.28em;stroke-linejoin:round;pointer-events:none;font-weight:600}
 [data-bg=sat] .lbl{fill:#fff;stroke:#000c}[data-bg=map] .lbl{fill:#141c24;stroke:#fffe}
 .t1 .lbl{font-weight:800}
@@ -343,6 +343,7 @@ input[type=checkbox]:indeterminate::after{content:"";width:10px;height:2.6px;bac
 #info dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:12px 0 0}#info dt{color:var(--muted)}#info dd{margin:0}
 #info .seg{background:var(--surface);margin-bottom:12px}#info .wk{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:12px;border:1px solid var(--line);border-radius:10px;font-weight:600;color:var(--accent);text-decoration:none}#info .wk .ic{width:18px;height:18px}
 #old{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:2px}#old:empty{display:none}
+#m{overflow:visible;will-change:transform;transform-origin:0 0}
 </style></head><body data-bg="sat">
 <svg id="m" xmlns="http://www.w3.org/2000/svg" tabindex="0" role="application" aria-label="Peta jaringan kereta dan bus Jabodetabek"></svg>
 <div id="search" class="combo" role="search"><div id="sbox"></div><div id="qb"></div></div>
@@ -534,8 +535,8 @@ const tg=el('g',{id:'tiles'}),gd=el('rect',{id:'dim',x:-W,y:-H*3,width:W*3,heigh
 const fam=l=>l.cat==='brt'?'brt':/^(ew|ns|lj|lb)\d/.test(l.id)?l.id.slice(0,2):l.id==='k7'?'k4':/^k[rp]/.test(l.id)?'kp':l.id;
 // a hub (C) groups what belongs together; each named stop in it keeps its own exact position (c.sub)
 const apart=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])*110600;
-function add(l,s,term){if(s.n==='~')return;const la=s.p[0],lo=s.p[1],B=l.cat==='brt',k=nk(s.n),box=(c,R)=>Math.abs(c.la-la)<R&&Math.abs(c.lo-lo)<R;
- let c=B?C.find(c=>c.sub.has('brt'+k)&&box(c,.0032))||C.find(c=>c.rail&&box(c,.002))||C.find(c=>!c.rail&&apart([c.la,c.lo],s.p)<45):C.find(c=>box(c,.0035));
+function add(l,s,term){if(s.n==='~')return;const la=s.p[0],lo=s.p[1],B=l.cat==='brt',k=nk(s.n),bk='brt'+k,box=(c,R)=>Math.abs(c.la-la)<R&&Math.abs(c.lo-lo)<R;
+ let c=B?C.find(c=>box(c,.0032)&&c.sub.has(bk))||C.find(c=>c.rail&&box(c,.002))||C.find(c=>!c.rail&&box(c,.0005)&&apart([c.la,c.lo],s.p)<45):C.find(c=>box(c,.0035));
  if(!c){c={la,lo,nm:[],bnm:[],ln:new Set(),fam:new Set(),sid:new Set(),mem:[],sub:new Map(),rail:!B,term:0,cnt:0,col:l.c};C.push(c)}
  if(B){if(!c.bnm.includes(s.n))c.bnm.push(s.n)}else{if(!c.nm.includes(s.n))c.nm.push(s.n);c.fam.add(fam(l));c.cnt++;if(term)c.term=1}
  const real=!B&&TRACK[l.id]&&TRACK[l.id].st[s.n],op=l.st==='op';if(real&&!c.fix){c.la=la;c.lo=lo;c.fix=1} // operating stops win over approximate planned ones
@@ -603,18 +604,24 @@ function drawV(g,o,n,b){el('rect',{x:b[0],y:b[1],width:b[2],height:b[3],fill:'#b
 function put(id,k,n,b,load){let t=TL.get(id);if(t){t.use=++TL.k;return}t={k,n,b,use:++TL.k,g:el('g',{},LG[k][n])};TL.set(id,t);load(t,()=>{t.g.remove();TL.delete(id)})}
 TL.k=0;
 function grid(k,n,I,key,ext,load){const w=W/I.c,h=H/I.r;
- for(let y=Math.max(0,Math.floor(vb.y/h));y<I.r&&y*h<vb.y+vb.h;y++)for(let x=Math.max(0,Math.floor(vb.x/w));x<I.c&&x*w<vb.x+vb.w;x++){const nm=x+'_'+y;if(I.h.has(nm))put(key+n+'/'+nm,k,n,[x*w,y*h,w,h],(t,bad)=>load(t,key+n+'/'+nm+ext,bad))}}
-const img=(t,u,bad,ok)=>{const e=el('image',{x:t.b[0],y:t.b[1],width:t.b[2],height:t.b[3],preserveAspectRatio:'none'},t.g);e.addEventListener('error',()=>{bad();ok&&ok(0)});e.addEventListener('load',()=>ok&&ok(1));e.setAttribute('href',u)};
-function tiles(){const k=cur==='sat'?'s':'v',n=level(k);
- for(const a of 'sv')for(const i in LG[a])LG[a][i].style.display=a===k&&i<=n?'':'none';
+ const mx=vb.w*.3,my=vb.h*.2;for(let y=Math.max(0,Math.floor((vb.y-my)/h));y<I.r&&y*h<vb.y+vb.h+my;y++)for(let x=Math.max(0,Math.floor((vb.x-mx)/w));x<I.c&&x*w<vb.x+vb.w+mx;x++){const nm=x+'_'+y;if(I.h.has(nm))put(key+n+'/'+nm,k,n,[x*w,y*h,w,h],(t,bad)=>load(t,key+n+'/'+nm+ext,bad))}}
+const QU=[];let qr=0;const nextPic=()=>{const f=QU.shift();if(f)f();if(QU.length)requestAnimationFrame(nextPic);else qr=0},addPic=f=>{QU.push(f);if(!qr){qr=1;requestAnimationFrame(nextPic)}};
+const img=(t,u,bad,ok)=>{const m=new Image();m.decoding='async';m.src=u;m.decode().then(()=>addPic(()=>{if(t.g.isConnected)el('image',{x:t.b[0],y:t.b[1],width:t.b[2],height:t.b[3],preserveAspectRatio:'none',href:u},t.g);t.ok=1;ok&&ok(1);cover()}),()=>{bad();ok&&ok(0)})};
+// levels that are completely hidden behind a finer one are not drawn
+let cvT=0;const solid=(k,n)=>{const A=[];for(const t of TL.values())if(t.k===k&&t.n===n&&t.ok&&t.b[0]<vb.x+vb.w&&t.b[0]+t.b[2]>vb.x&&t.b[1]<vb.y+vb.h&&t.b[1]+t.b[3]>vb.y)A.push(t.b);
+ let a=0;for(const b of A)a+=(Math.min(b[0]+b[2],vb.x+vb.w)-Math.max(b[0],vb.x))*(Math.min(b[1]+b[3],vb.y+vb.h)-Math.max(b[1],vb.y));return a>vb.w*vb.h*.9999};
+const cover=now=>{const k=cur==='sat'?'s':'v',n=level(k);let top=0;for(let i=n;i>1&&!top;i--)if(solid(k,i))top=i;
+ const set=()=>{for(const a of 'sv')for(const i in LG[a])disp(LG[a][i],a===k&&i<=n&&i>=top?'':'none');disp(bg,top?'none':'')};
+ clearTimeout(cvT);if(now||!top)set();else cvT=setTimeout(()=>cover(1),350)};
+function tiles(){const k=cur==='sat'?'s':'v',n=level(k);cover();
  if(k==='s'&&satOK){
   if(IDX)for(let i=2;i<=Math.min(n,3);i++)if(IDX.sat[i])grid('s',i,IDX.sat[i],'s/','.jpg',(t,p,bad)=>img(t,EMT[p]||ROOT+'assets/'+p+'?'+IDX.v,bad));
   if(n===4&&esriBad<4){const m=mpp()/Math.min(devicePixelRatio||1,2),z=Math.max(14,Math.min(17,Math.ceil(Math.log2(155500/m)))),N=2**z,
     tx=u=>((u/W*(LON1-LON0)+LON0)+180)/360*N,ty=v=>{const a=(v/H*(LAT1-LAT0)+LAT0)*Math.PI/180;return(1-Math.asinh(Math.tan(a))/Math.PI)/2*N},ux=a=>X(a/N*360-180),uy=a=>Y(Math.atan(Math.sinh(Math.PI*(1-2*a/N)))*180/Math.PI);
    for(let y=Math.floor(ty(Math.max(0,vb.y)));y<=ty(Math.min(H,vb.y+vb.h));y++)for(let x=Math.floor(tx(Math.max(0,vb.x)));x<=tx(Math.min(W,vb.x+vb.w));x++)
     put('e'+z+'/'+x+'/'+y,'s',4,[ux(x),uy(y),ux(x+1)-ux(x),uy(y+1)-uy(y)],(t,bad)=>img(t,`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`,bad,ok=>{esriBad=ok?0:esriBad+1;credit(n)}))}}
- if(k==='v'&&hasV())for(let i=1;i<=n;i++)if(IDX.vec[i])grid('v',i,IDX.vec[i],'v/','.json',(t,p,bad)=>Promise.resolve(EMT[p]||fetch(ROOT+'assets/'+p+'?'+IDX.v).then(q=>{if(!q.ok)throw 0;return q.json()})).then(o=>{t.o=o;drawV(t.g,o,i,t.b);if(o.p)apply()}).catch(bad));
- if(TL.size>260)[...TL].sort((a,b)=>a[1].use-b[1].use).slice(0,TL.size-200).forEach(([id,t])=>{const b=t.b;if(b[0]>vb.x+vb.w||b[0]+b[2]<vb.x||b[1]>vb.y+vb.h||b[1]+b[3]<vb.y||LG[t.k][t.n].style.display==='none'){t.g.remove();TL.delete(id)}});
+ if(k==='v'&&hasV())for(let i=1;i<=n;i++)if(IDX.vec[i])grid('v',i,IDX.vec[i],'v/','.json',(t,p,bad)=>Promise.resolve(EMT[p]||fetch(ROOT+'assets/'+p+'?'+IDX.v).then(q=>{if(!q.ok)throw 0;return q.json()})).then(o=>{t.o=o;addPic(()=>{drawV(t.g,o,i,t.b);t.ok=1;cover();if(o.p)apply()})}).catch(bad));
+ if(TL.size>260)[...TL].sort((a,b)=>a[1].use-b[1].use).slice(0,TL.size-200).forEach(([id,t])=>{const b=t.b;if(b[0]>vb.x+vb.w||b[0]+b[2]<vb.x||b[1]>vb.y+vb.h||b[1]+b[3]<vb.y||t.k!==k||t.n>n){t.g.remove();TL.delete(id)}});
  credit(n)}
 addEventListener('online',()=>{esriBad=0;tiles()});
 function credit(n){const c=cache[cur],sat=satOK,v=cur==='map'&&hasV();let a=v?A_OSM:c?c[1]:A_VEC;
@@ -625,26 +632,39 @@ const PL=[];
 function places(ppu,LBL,DOTS){let u=0;if(cur==='map'&&hasV()){const n=level('v'),seen=new Set(),A=[];
   for(const t of TL.values())if(t.k==='v'&&t.n<=n&&t.o&&t.o.p)for(const p of t.o.p){const x=(p[1]-vb.x)*ppu,y=(p[2]-vb.y)*ppu,id=p[0]+p[1];if(x<0||y<0||x>r.width||y>r.height||seen.has(id))continue;seen.add(id);A.push([p,x,y])}
   A.sort((a,b)=>a[0][3]-b[0][3]);for(const[p,x,y]of A){const fs=[15,13,11.5,11,10][p[3]],w=p[0].length*fs*.56+6,h=fs+4,b=[x-w/2,y-h/2,w,h];if(LBL.some(l=>hit(b,l))||DOTS.some(d=>hit(b,d)))continue;LBL.push(b);
-   const e=PL[u]||(PL[u]=el('text',{class:'plc','text-anchor':'middle','dominant-baseline':'central'},gp));u++;e.style.display='';e.textContent=p[0];e.setAttribute('x',p[1]);e.setAttribute('y',p[2]);e.setAttribute('font-size',fs/ppu);if(u>90)break}}
- for(;u<PL.length;u++)PL[u].style.display='none'}
-function apply(){clamp();svg.setAttribute('viewBox',vb.x+' '+vb.y+' '+vb.w+' '+vb.h);if(!rq){rq=1;requestAnimationFrame(()=>{rq=0;layout()})}}
+   const e=PL[u]||(PL[u]=el('text',{class:'plc','text-anchor':'middle','dominant-baseline':'central'},gp));u++;disp(e,'');if(e.$t!==p[0])e.textContent=e.$t=p[0];put1(e,'x',p[1]);put1(e,'y',p[2]);put1(e,'font-size',n5(fs/ppu));if(u>90)break}}
+ for(;u<PL.length;u++)disp(PL[u],'none')}
+let bv=null,lt=0,ltm=0;
+const same=(a,b)=>Math.abs(a-b)<1e-9*Math.max(1,Math.abs(a));
+function draw(){const u=r.width/vb.w;
+ if(bv&&bv.rw===r.width&&bv.rh===r.height){const f=bv.w/vb.w,dx=(bv.x-vb.x)*u,dy=(bv.y-vb.y)*u,z=!same(bv.w,vb.w)||!same(bv.h,vb.h);
+  if(Math.abs(dx)<1400*Math.max(1,f)&&Math.abs(dy)<1400*Math.max(1,f)&&(!z||(!sharp&&f>.45&&f<2.4))){svg.style.transform=z?`translate3d(${dx}px,${dy}px,0) scale(${f})`:dx||dy?`translate3d(${dx}px,${dy}px,0)`:'';return z?2:1}}
+ bv={...vb,rw:r.width,rh:r.height};svg.setAttribute('viewBox',vb.x+' '+vb.y+' '+vb.w+' '+vb.h);svg.style.transform='';return 0}
+let sharp=0,sht=0;
+function apply(now){clamp();if(now===1)sharp=1;if(rq)return;rq=1;requestAnimationFrame(()=>{rq=0;const how=draw(),t=performance.now();clearTimeout(ltm);clearTimeout(sht);sharp=0;
+  // while zooming, the picture is stretched; it is drawn sharply as soon as the zoom pauses
+  if(how===2){sht=setTimeout(()=>apply(1),120);return}
+  // while dragging, labels only need another look now and then: they move along with the map
+  if(how&&t-lt<110)ltm=setTimeout(()=>{lt=performance.now();layout()},120-(t-lt));else{lt=t;layout()}})}
+// write to the page only what really changed
+const put1=(e,k,v)=>{const o=e.$||(e.$={});if(o[k]!==v){o[k]=v;e.setAttribute(k,v)}},disp=(e,v)=>{if(e.$d!==v){e.$d=v;e.style.display=v}},n5=v=>+v.toPrecision(7);
 const hit=(a,b)=>a[0]<b[0]+b[2]&&a[0]+a[2]>b[0]&&a[1]<b[1]+b[3]&&a[1]+a[3]>b[1];
 function layout(){const ppu=r.width/vb.w,z=W/vb.w*r.width/1366,DOTS=[],LBL=[],L0=wide()&&LEFT?$(LEFT).offsetWidth+18:2;
  C.forEach(c=>c.ex=!HL&&c.sep*ppu>38); // zoomed in far enough, a hub opens into its separate stops
  NODES.forEach(c=>{c.sx=(c.x-vb.x)*ppu;c.sy=(c.y-vb.y)*ppu;
   c.on=(HL?HL.t.has(c)||(c===SEL&&![...c.sub.values()].some(u=>HL.t.has(u))):c.p?c.p.ex&&c.v:!c.ex&&[...c.ln].some(i=>LN[i].on))&&c.sx>-150&&c.sx<r.width+150&&c.sy>-50&&c.sy<r.height+50;
   c.dv=c.on&&(HL||c.t===1||(c.t===2&&z>=ZD2)||(c.t===3&&z>=ZDOT)||z>=6);c.rr=c.t===1?5.5:c.t===2?4.5:c.t===3?3:2.5;
-  c.dot.style.display=c.hit.style.display=c.dv?'':'none';
-  if(c.dv){DOTS.push([c.sx-c.rr-1,c.sy-c.rr-1,2*c.rr+2,2*c.rr+2,c]);c.dot.setAttribute('r',c.rr/ppu);c.hit.setAttribute('r',14/ppu)}});
+  disp(c.dot,c.dv?'':'none');disp(c.hit,c.dv?'':'none');
+  if(c.dv){DOTS.push([c.sx-c.rr-1,c.sy-c.rr-1,2*c.rr+2,2*c.rr+2,c]);put1(c.dot,'r',n5(c.rr/ppu));put1(c.hit,'r',n5(14/ppu))}});
  ORD.forEach(i=>{const c=NODES[i];
   const want=c.on&&(c.t===1||(HL&&z>=(c.t===2?1.6:3.2))||(c.t===2&&z>=Z2)||(c.t===3&&z>=Z3)||(c.t===4&&z>=10));
-  if(!want){c.tx.style.display='none';c.g.style.display=c.dv?'':'none';return}
+  if(!want){disp(c.tx,'none');disp(c.g,c.dv?'':'none');return}
   const fs=c.t===1?12:c.t===2?11:10,w=c.txt.length*fs*.6+4,h=fs+2,x=c.sx,y=c.sy;
   const o=(c===SEL||c===SP?12:c.rr)+4,q=o*.75,cand=[['start',x+o,y],['end',x-o,y],['middle',x,y-o-h/2],['middle',x,y+o+h/2],['start',x+q,y-h/2-q/2],['end',x-q,y-h/2-q/2],['start',x+q,y+h/2+q/2],['end',x-q,y+h/2+q/2]].map(([a,u,v])=>[a,[a==='start'?u:a==='end'?u-w:u-w/2,v-h/2,w,h],u,v]);
   const vis=k=>k[1][0]>L0&&k[1][0]+w<r.width-2,pick=(x>0&&x<r.width?cand.filter(vis):cand).find(k=>!LBL.some(l=>hit(k[1],l))&&!DOTS.some(d=>d[4]!==c&&hit(k[1],d)))||(c.t===1&&cand.find(k=>!LBL.some(l=>hit(k[1],l))));
-  if(!pick){c.tx.style.display='none';c.g.style.display=c.dv?'':'none';return}
-  LBL.push(pick[1]);c.g.style.display='';c.tx.style.display='';
-  c.tx.setAttribute('font-size',fs/ppu);c.tx.setAttribute('text-anchor',pick[0]);c.tx.setAttribute('x',vb.x+pick[2]/ppu);c.tx.setAttribute('y',vb.y+pick[3]/ppu)});
+  if(!pick){disp(c.tx,'none');disp(c.g,c.dv?'':'none');return}
+  LBL.push(pick[1]);disp(c.g,'');disp(c.tx,'');
+  put1(c.tx,'font-size',n5(fs/ppu));put1(c.tx,'text-anchor',pick[0]);put1(c.tx,'x',n5(c.x+(pick[2]-x)/ppu));put1(c.tx,'y',n5(c.y+(pick[3]-y)/ppu))});
  for(const q of[ring,ring2]){q.style.display=SEL?'':'none';if(SEL){const o=SP&&(SEL.ex||(HL&&HL.t.has(SP)))?SP:SEL;q.setAttribute('cx',o.x);q.setAttribute('cy',o.y);q.setAttribute('r',11/ppu)}}
  places(ppu,LBL,DOTS);clearTimeout(tm0);tm0=setTimeout(tiles,TL.size?90:0)}
 // ===== View: clamp, animate, zoom =====
@@ -667,7 +687,7 @@ function home(ms=420){const i=insets(),x0=X(106.54),x1=X(107.21),y0=Y(-6.05),y1=
 function zoom(f,cx,cy,ms=0){const ux=vb.x+(cx-r.left)*vb.w/r.width,uy=vb.y+(cy-r.top)*vb.h/r.height,b=box(Math.min(W,Math.max(W/ZMAX,vb.w*f)));
  const v=clampBox({...b,x:ux-(cx-r.left)*b.w/r.width,y:uy-(cy-r.top)*b.h/r.height});if(ms)animate(v,ms);else{vb=v;apply()}}
 const mid=()=>{const i=insets();return[r.left+i.l+(r.width-i.l)/2,r.top+i.t+(r.height-i.t-i.b)/2]};
-addEventListener('resize',()=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,u=vb.w/r.width;r=svg.getBoundingClientRect();const b=box(u*r.width);vb=Math.abs(b.w-vb.w)<.01?{...vb,h:b.h}:{...b,x:cx-b.w/2,y:cy-b.h/2};dockVar();apply()});
+addEventListener('resize',()=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2,u=vb.w/r.width;svg.style.transform='';bv=null;r=svg.getBoundingClientRect();const b=box(u*r.width);vb=Math.abs(b.w-vb.w)<.01?{...vb,h:b.h}:{...b,x:cx-b.w/2,y:cy-b.h/2};dockVar();apply()});
 const dockVar=()=>document.documentElement.style.setProperty('--dock',$('dock').offsetHeight+'px');
 if(window.ResizeObserver)new ResizeObserver(dockVar).observe($('dock'));
 // ===== Gestures: drag, pinch, wheel, tap, double tap =====
@@ -805,7 +825,7 @@ $('layers').querySelector('.bd').innerHTML=`<h3>Peta dasar</h3><div class="seg" 
 <h3>Jalur</h3><div>${GRPS.map(([q,n])=>`<details class="grp"><summary><input type="checkbox" data-g="${q}" aria-label="Tampilkan ${n}">${n}<small data-n="${q}"></small></summary><div>${q==='brt'?SUBS.map(([s,t])=>`<label class="ln sub2"><input type="checkbox" data-s="${s}"><span>${t}</span></label>`+LINES.filter(l=>inQ(l,'brt')&&l.sub===s).sort((a,b)=>a.id.replace(/^\D+/,'').localeCompare(b.id.replace(/^\D+/,''),'id',{numeric:true})).map(lnRow).join('')).join(''):LINES.filter(l=>inQ(l,q)).map(lnRow).join('')}</div></details>`).join('')}</div>
 <h3>Lainnya</h3><details class="grp"><summary>Detail peta dan kuota</summary><div><div class="seg" id="lv">${LV.map((t,i)=>`<button data-lv="${i+1}">${t[0]}</button>`).join('')}</div><p class="note">Makin di-zoom, peta makin detail sampai batas ini. Pilih Hemat kalau mau irit kuota. Satelit di level Maksimal butuh internet.</p></div></details>
 ${/^http/.test(location.protocol)&&!EMB?'<details class="grp"><summary>Simpan untuk offline</summary><div><p class="note">Download peta jadi satu file HTML yang bisa dibuka offline.</p><div class="dl" id="ofl"></div></div></details>':''}
-<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/assets/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.08.01.20261230122457. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
+<details class="grp"><summary>Tentang peta</summary><div><p class="note">Garis putus-putus berarti rencana atau konstruksi. Garis titik-titik berarti rute BRT yang tidak 24 jam. Jalur kereta yang beroperasi mengikuti rel OpenStreetMap. Trase MRT dan LRT rencana masih perkiraan.</p><p class="note">Jadwal bukan data real-time. KRL, KA Bandara, Merak, Walahar, Jatiluhur, dan Pangrango mengikuti GAPEKA 2026, berlaku 1 Des 2026. MRT: papan jadwal operator 6 Sep 2026. LRT Jabodebek: GTFS yang cocok dengan papan jadwal operator 6 Sep 2026. LRT Jakarta: ModaHub, Nov 2026; jam di Matraman dan Proklamasi perkiraan. Bus: GTFS Transjakarta, Des 2026. Waktu tempuh TransJabodetabek di jalan tol dihitung ulang karena di data aslinya terlalu lama. Jadwal lengkap tersedia sebagai <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek/tree/main/assets/schedule" target="_blank" rel="noopener">file teks</a>.</p><p class="note">Versi v.08.01.20261230125811. <a href="https://github.com/bayazidbh/peta-integrasi-jabodetabek" target="_blank" rel="noopener">Kode sumber di GitHub</a>, lisensi GPL-3.0.</p></div></details>`}
 const LP=$('layers');
 LP.addEventListener('click',e=>{const t=e.target.closest('[data-base],[data-lv],[data-dl]');if(!t)return;if(t.dataset.base)setBase(t.dataset.base);else if(t.dataset.lv){MAXL=+t.dataset.lv;try{localStorage.setItem('maxl',MAXL)}catch(e){}apply()}else offline(t);ui()});
 LP.querySelectorAll('summary input').forEach(i=>i.addEventListener('click',e=>e.stopPropagation()));
