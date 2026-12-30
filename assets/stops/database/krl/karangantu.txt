@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Karangantu
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Andra Radithya
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Emplasemen_Stasiun_Karangantu.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Emplasemen_Stasiun_Karangantu.jpg/960px-Emplasemen_Stasiun_Karangantu.jpg
 
 Ringkasan:
+Stasiun Karangantu (KRA) (atau dikenal sebagai Stasiun Banten Lama) merupakan stasiun kereta api kelas III/kecil yang terletak di Banten, Kasemen, Serang. Stasiun yang terletak pada ketinggian +4 m ini berada di kawasan Banten Lama dan termasuk dalam Daerah Operasi I Jakarta dengan jarak 122,8 km arah timur laut dari Kampung Bandan.

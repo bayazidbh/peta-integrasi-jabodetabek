@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Cipete Raya
+Wikipedia      : Stasiun MRT Cipete Raya Tuku
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Cipete_Raya_Tuku_(April_2025)_01.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Stasiun_MRT_Cipete_Raya_Tuku_%28April_2025%29_01.jpg/960px-Stasiun_MRT_Cipete_Raya_Tuku_%28April_2025%29_01.jpg
 
 Ringkasan:
+Stasiun MRT Cipete Raya Tuku (CPR) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Cipete Selatan, Cilandak, Jakarta Selatan dan dibangun di atas Jalan Raya Fatmawati. Stasiun ini hanya memiliki dua jalur kereta api dan tidak memiliki wesel.

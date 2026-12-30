@@ -2,7 +2,7 @@ Nama           : Pondok Rajeg
 Nama lain      :
 Moda           : KRL dan KA
 Kode           : PDRG
-Kota           : Kabupaten Bogor, Jawa Barat
+Kota           : Kota Depok, Jawa Barat
 Alamat         :
 Koordinat      : -6.46069, 106.82429
 Ketinggian     : +121 m
@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pondok Rajeg
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Aldie
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pondok_Rajeg_Station_new.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pondok_Rajeg_Station_new.jpg/960px-Pondok_Rajeg_Station_new.jpg
 
 Ringkasan:
+Stasiun Pondok Rajeg (PDRG) adalah stasiun kereta api kelas III/kecil, yang terletak di Jatimulya, Cilodong, Depok. Stasiun yang terletak pada ketinggian +121 meter ini termasuk dalam Daerah Operasi I Jakarta dan hanya melayani rute KRL Commuter Line.

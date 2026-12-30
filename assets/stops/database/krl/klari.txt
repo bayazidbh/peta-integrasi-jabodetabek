@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Klari
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Newgabrielmiolo77W
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:KLI2022.JPG
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/KLI2022.JPG/960px-KLI2022.JPG
 
 Ringkasan:
+Stasiun Klari (KLI) merupakan stasiun kereta api kelas III/kecil yang terletak di Anggadita, Klari, Karawang. Stasiun yang terletak pada ketinggian +23 meter ini termasuk dalam Daerah Operasi I Jakarta.

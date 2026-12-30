@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Tanjung Barat
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sersan Mayor Kururu
+Lisensi gambar : CC BY-SA 3.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tanjung_Barat_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tanjung_Barat_Station.jpg/960px-Tanjung_Barat_Station.jpg
 
 Ringkasan:
+Stasiun Tanjung Barat (TNT) merupakan stasiun kereta api kelas II yang terletak di Kelurahan Tanjung Barat, Kecamatan Jagakarsa, Kota Jakarta Selatan. Stasiun yang terletak pada ketinggian +44 m ini hanya melayani rute KRL Commuter Line. Setelah direnovasi tahun 2009, stasiun ini memiliki fasilitas dan suasana berbeda dibandingkan stasiun lainnya.

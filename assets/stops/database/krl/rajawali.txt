@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Rajawali
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Syaifan Bahtiar Nirwansyah
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Rajawali_2020.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Stasiun_Rajawali_2020.jpg/960px-Stasiun_Rajawali_2020.jpg
 
 Ringkasan:
+Stasiun Rajawali (RJW) merupakan stasiun kereta api kelas III/kecil yang terletak di Jalan Industri 1, Gunung Sahari Utara, Sawah Besar, Jakarta Pusat. Stasiun yang terletak pada ketinggian +5 m ini hanya melayani kereta api komuter Commuter Line. Nama stasiun ini berasal dari nama jalan yang berada dekat dengan stasiun ini.

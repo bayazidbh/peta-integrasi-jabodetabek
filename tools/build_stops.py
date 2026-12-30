@@ -8,7 +8,7 @@ Copy the station database (assets/stops/database/{mode}/*.txt) into the latest m
 """
 import glob, json, os, re, unicodedata
 
-FIELDS = ["Kode", "Kota", "Alamat", "Ketinggian", "Operator", "Dibuka", "Wikipedia", "Gambar", "Kredit gambar", "Lisensi gambar", "Halaman gambar", "Nama lain"]
+FIELDS = ["Kode", "Kota", "Alamat", "Ketinggian", "Operator", "Dibuka", "Wikipedia", "Gambar", "Kredit gambar", "Lisensi gambar", "Halaman gambar", "Nama lain", "Nama lama", "Gambar online"]
 key = lambda name: re.sub(r"[^a-z0-9]", "", name.lower())
 
 

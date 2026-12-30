@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Buaran
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Rhmtdns
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Buaran_Jun_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Stasiun_Buaran_Jun_2021.jpg/960px-Stasiun_Buaran_Jun_2021.jpg
 
 Ringkasan:
+Stasiun Buaran (BUA) adalah stasiun kereta api kelas III/kecil yang terletak di Jatinegara, Cakung, Jakarta Timur. Stasiun yang terletak pada ketinggian +11 meter ini hanya melayani rute KRL Commuter Line. Stasiun ini terletak di Lin Cikarang yang dimulai dari Stasiun Jatinegara hingga Stasiun Cikarang.

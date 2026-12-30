@@ -2,7 +2,7 @@ Nama           : Jayakarta
 Nama lain      :
 Moda           : KRL dan KA
 Kode           : JAY
-Kota           : Jakarta Barat, DKI Jakarta
+Kota           : Jakarta Pusat, DKI Jakarta
 Alamat         :
 Koordinat      : -6.14131, 106.82312
 Ketinggian     : +13 m
@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Jayakarta
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Jayakarta_depan.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Stasiun_Jayakarta_depan.jpg/960px-Stasiun_Jayakarta_depan.jpg
 
 Ringkasan:
+Stasiun Jayakarta (JAY) merupakan stasiun kereta api kelas II yang terletak di Mangga Dua Selatan, Sawah Besar, Jakarta Pusat. Stasiun yang terletak pada ketinggian +13 meter ini merupakan stasiun kereta api yang lokasinya paling utara pada jalur KA layang lintas Manggarai—Jakarta Kota dan hanya melayani perjalanan KRL Commuter Line saja.

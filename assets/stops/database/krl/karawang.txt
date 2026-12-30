@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Karawang
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Newgabrielmiolo77W
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:KW2022.JPG
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/KW2022.JPG/960px-KW2022.JPG
 
 Ringkasan:
+Stasiun Karawang (KW) adalah stasiun kereta api kelas besar tipe C yang terletak di Nagasari, Karawang Barat, Karawang. Stasiun yang terletak pada ketinggian +16 m ini termasuk dalam pengelolaan Daerah Operasi I Jakarta serta KAI Commuter dan merupakan stasiun yang berlokasi paling barat di Kabupaten Karawang. Stasiun ini menjadi stasiun utama penumpang di kabupaten tersebut selain Stasiun Cikampek.

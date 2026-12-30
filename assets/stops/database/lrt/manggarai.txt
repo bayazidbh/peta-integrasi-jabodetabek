@@ -11,8 +11,10 @@ Operator       : LRT Jakarta
 Dibuka         : 28 Desember 2026
 Wikipedia      : Stasiun Manggarai
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Desta231206
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:East_Entrance_of_Manggarai_Railway_Station_(2024-12-21).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/East_Entrance_of_Manggarai_Railway_Station_%282024-12-21%29.jpg/960px-East_Entrance_of_Manggarai_Railway_Station_%282024-12-21%29.jpg
 
 Ringkasan:
+Stasiun Manggarai (MRI/MGI) adalah kompleks stasiun kereta api yang terletak di Manggarai, Tebet, Jakarta Selatan; pada ketinggian +13 meter; Stasiun ini merupakan stasiun kereta api terluas ketiga di DKI Jakarta dengan luas ±2,47 ha (6,1 ekar) dengan jarak 10 km arah selatan dari Jakarta Kota. Kompleks ini mencakup dua stasiun.

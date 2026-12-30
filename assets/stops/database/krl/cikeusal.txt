@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Cikeusal
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Andra Radithya
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Emplasemen_Stasiun_Cikeusal.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emplasemen_Stasiun_Cikeusal.jpg/960px-Emplasemen_Stasiun_Cikeusal.jpg
 
 Ringkasan:
+Stasiun Cikeusal (CKL) merupakan stasiun kereta api kelas III/kecil yang terletak di Cikeusal, Cikeusal, Serang. Stasiun yang terletak pada ketinggian +35 m ini termasuk dalam Daerah Operasi I Jakarta dengan jarak 98,6 km arah timur laut dari Kampung Bandan. Hanya ada satu kereta api yang melayani angkutan penumpang di stasiun ini, yaitu KA Commuter Line Merak.

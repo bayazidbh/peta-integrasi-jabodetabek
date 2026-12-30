@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Duren Kalibata
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sumberjaya2014
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Duren_Kalibata_3-11-21.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Duren_Kalibata_3-11-21.jpg/960px-Duren_Kalibata_3-11-21.jpg
 
 Ringkasan:
+Stasiun Duren Kalibata (DRN) merupakan stasiun kereta api kelas II yang terletak di Kelurahan Rawa Jati, Kecamatan Pancoran, Jakarta Selatan. Stasiun yang terletak pada ketinggian +26 m ini hanya melayani layanan Commuter Line Bogor. Stasiun ini letaknya dekat dengan Kompleks Perumahan DPR RI, Taman Makam Pahlawan Kalibata, dan Rusunami Kalibata City.

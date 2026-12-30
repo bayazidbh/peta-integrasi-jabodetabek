@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : LRT Jakarta
 Operator       : LRT Jakarta
 Dibuka         : 1 Desember 2019
-Wikipedia      : Stasiun LRT Pulomas
+Wikipedia      : Stasiun LRT Pulomas Persija
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_Pulomas_(Mei_2024).png
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Stasiun_LRT_Pulomas_%28Mei_2024%29.png/960px-Stasiun_LRT_Pulomas_%28Mei_2024%29.png
 
 Ringkasan:
+Stasiun LRT Pulomas Persija (PUM) adalah stasiun LRT Jakarta di Lin Selatan yang berada di Kayu Putih, Pulo Gadung, Jakarta Timur. Stasiun yang mulai beroperasi penuh secara komersial pada tahun 2019 ini terletak di antara Stasiun Equestrian dan Stasiun Boulevard Selatan. Stasiun ini melayani pertukaran penumpang antara Lin Selatan dengan Koridor 2 Transjakarta di Halte Pulo Mas.

@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Maja
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Ronniecoln Loudtiago
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bangunan_utama_Stasiun_Maja,_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Bangunan_utama_Stasiun_Maja%2C_2021.jpg/960px-Bangunan_utama_Stasiun_Maja%2C_2021.jpg
 
 Ringkasan:
+Stasiun Maja (MJ) merupakan stasiun kereta api kelas II yang terletak di Kecamatan Maja, Kabupaten Lebak; terletak pada ketinggian +40 m, serta hanya melayani KRL Commuter Line dengan jarak 63,8 km arah timur laut dari Kampung Bandan. Sebelum KCI memperpanjang rutenya ke Rangkasbitung, stasiun ini dahulu hanya melayani kereta-kereta api lokal.

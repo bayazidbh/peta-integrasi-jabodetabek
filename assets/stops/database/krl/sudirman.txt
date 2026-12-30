@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Sudirman
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Rizal Febri Ardiansyah
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:StasiunSudirman.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/StasiunSudirman.jpg/960px-StasiunSudirman.jpg
 
 Ringkasan:
+Stasiun Sudirman (SUD) merupakan stasiun kereta api kelas I yang terletak di Jalan Kendal 1, Menteng, Menteng, Jakarta Pusat; terletak pada ketinggian +6 m, dan hanya melayani layanan kereta api komuter Commuter Line. Stasiun Sudirman mendapatkan namanya dari Jalan Jenderal Sudirman yang membentang di atas stasiun ini.

@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Jatake
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : TyewongX
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://id.wikipedia.org/wiki/Berkas:Jatake_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/id/thumb/f/f0/Jatake_Station.jpg/960px-Jatake_Station.jpg
 
 Ringkasan:
+Stasiun Jatake (JTK) merupakan stasiun kereta api yang terletak di Jatake, Pagedangan, Kabupaten Tangerang. Stasiun yang terletak pada ketinggian +56 meter ini hanya melayani rute Commuter Line Rangkasbitung. Stasiun ini dibangun sebagai hasil dari kerja sama PT Kereta Api Indonesia (KAI) dengan pengembang perumahan setempat, PT Bumi Serpong Damai Tbk (BSD), anak usaha dari Sinar Mas Land.

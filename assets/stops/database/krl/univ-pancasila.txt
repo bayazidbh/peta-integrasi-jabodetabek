@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Universitas Pancasila
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : RasyaAbhirama13
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pintu_Masuk_Stasiun_Universitas_Pancasila.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Pintu_Masuk_Stasiun_Universitas_Pancasila.jpg/960px-Pintu_Masuk_Stasiun_Universitas_Pancasila.jpg
 
 Ringkasan:
+Stasiun Universitas Pancasila (UP) merupakan stasiun kereta api kelas II yang terletak di Jalan Raya Lenteng Agung, Kelurahan Srengseng Sawah, Kecamatan Jagakarsa, Kota Jakarta Selatan, tepatnya berada di depan Universitas Pancasila. Stasiun yang terletak pada ketinggian +57 m ini hanya melayani KRL Commuter Line, dan merupakan stasiun kereta api yang letaknya paling selatan di Daerah Khusus Ibukota Jakarta.

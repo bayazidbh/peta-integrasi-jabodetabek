@@ -9,10 +9,12 @@ Ketinggian     : +54 m
 Jalur          : KRL Lin Rangkasbitung
 Operator       : KAI Commuter
 Dibuka         :
-Wikipedia      : Stasiun Parungpanjang
+Wikipedia      : Stasiun Parung Panjang
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Jauhsekali
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Parung_Panjang_160525_1.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Stasiun_Parung_Panjang_160525_1.jpg/960px-Stasiun_Parung_Panjang_160525_1.jpg
 
 Ringkasan:
+Stasiun Parung Panjang (PRP) adalah stasiun kereta api kelas besar tipe B yang terletak di Kecamatan Parung Panjang, Kabupaten Bogor dengan jarak 42,7 km sebelah timur laut dari Kampung Bandan. Stasiun yang terletak pada ketinggian +54 meter ini hanya melayani perjalanan Commuter Line Rangkasbitung saja.

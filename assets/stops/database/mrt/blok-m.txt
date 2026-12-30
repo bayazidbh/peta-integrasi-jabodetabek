@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Blok M
+Wikipedia      : Stasiun MRT Blok M BCA
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : VulcanSphere
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Jakarta_MRT_Blok_M_MRT_Station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jakarta_MRT_Blok_M_MRT_Station.jpg/960px-Jakarta_MRT_Blok_M_MRT_Station.jpg
 
 Ringkasan:
+Stasiun MRT Blok M BCA (BLM) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Melawai, Kebayoran Baru, Jakarta Selatan dan dibangun di atas Jalan Panglima Polim. Stasiun ini terhubung langsung dengan pusat perbelanjaan Blok M Plaza serta akan diintegrasikan dengan Terminal Blok M dan Halte Blok M.

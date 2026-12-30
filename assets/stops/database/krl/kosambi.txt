@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Kosambi
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Newgabrielmiolo77W
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:KOS2022.JPG
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/KOS2022.JPG/960px-KOS2022.JPG
 
 Ringkasan:
+Stasiun Kosambi (KOS) merupakan stasiun kereta api kelas III/kecil yang terletak di Duren, Klari, Karawang. Stasiun yang terletak pada ketinggian +28 meter di atas permukaan laut ini termasuk dalam Daerah Operasi I Jakarta. Stasiun ini memiliki empat jalur kereta api dengan jalur 2 dan 3 merupakan sepur lurus. Nama Kosambi berasal dari pohon dengan nama yang sama.

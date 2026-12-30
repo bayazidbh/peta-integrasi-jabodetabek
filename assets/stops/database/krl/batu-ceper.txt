@@ -10,9 +10,11 @@ Jalur          : KRL Lin Tangerang; KA Bandara Soekarno-Hatta
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Batu Ceper
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/batu-ceper.jpg
+Kredit gambar  : Enperfectify World
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Batu_Ceper_Station_north_entrance,_May_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Batu_Ceper_Station_north_entrance%2C_May_2024.jpg/960px-Batu_Ceper_Station_north_entrance%2C_May_2024.jpg
 
 Ringkasan:
+Stasiun Batu Ceper (BPR) atau Stasiun Batuceper (atau yang lebih dikenal masyarakat setempat sebagai Stasiun Poris Plawad) merupakan stasiun kereta api kelas I yang terletak di Kelurahan Poris Plawad, Kecamatan Cipondoh, Kota Tangerang, Banten. Stasiun yang terletak pada ketinggian +11 meter ini melayani perjalanan KAI Commuter (KRL Commuter Line dan KRL Bandara Commuter Soekarno-Hatta).

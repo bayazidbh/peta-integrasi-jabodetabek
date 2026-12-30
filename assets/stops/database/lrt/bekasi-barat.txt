@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Bekasi Barat
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_Bekasi_Barat_(Oktober_2024)_01.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Stasiun_LRT_Bekasi_Barat_%28Oktober_2024%29_01.jpg/960px-Stasiun_LRT_Bekasi_Barat_%28Oktober_2024%29_01.jpg
 
 Ringkasan:
+Stasiun LRT Bekasi Barat (BEK) merupakan stasiun LRT kelas besar tipe A yang terletak di Jalan Jend. Ahmad Yani, Pekayon Jaya, Bekasi Selatan, Bekasi. Stasiun yang terletak pada ketinggian +38,570 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani rute Lin Bekasi LRT Jabodebek.

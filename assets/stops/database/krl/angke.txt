@@ -10,9 +10,11 @@ Jalur          : KRL Lin Cikarang
 Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Angke
-Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Gambar         : krl/angke.jpg
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Depan_Stasiun_Angke.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Depan_Stasiun_Angke.jpg/960px-Depan_Stasiun_Angke.jpg
 
 Ringkasan:
+Stasiun Angke (AK) adalah stasiun kereta api kelas II yang terletak di antara perbatasan Kelurahan Jembatan Lima dan Angke, Tambora, Jakarta Barat. Stasiun yang terletak pada ketinggian +3 m ini hanya melayani perjalanan layanan Commuter Line saja dengan jarak 3,3 km arah timur laut dari Kampung Bandan.

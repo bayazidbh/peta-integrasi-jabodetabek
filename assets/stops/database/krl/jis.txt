@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Jakarta International Stadium
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tampak_depan_Stasiun_JIS.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tampak_depan_Stasiun_JIS.jpg/960px-Tampak_depan_Stasiun_JIS.jpg
 
 Ringkasan:
+Stasiun Jakarta International Stadium, juga dikenal sebagai Stasiun JIS, merupakan stasiun kereta api yang terletak di Papanggo, Tanjung Priok, Jakarta Utara. Stasiun ini terletak di sebelah utara dari Stadion Internasional Jakarta (JIS).

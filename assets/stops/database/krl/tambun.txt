@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Tambun
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : NFarras
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tambun_Station_in_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tambun_Station_in_2024.jpg/960px-Tambun_Station_in_2024.jpg
 
 Ringkasan:
+Stasiun Tambun (TB) merupakan stasiun kereta api kelas III/kecil yang terletak di Mekarsari, Tambun Selatan, Bekasi, Stasiun yang terletak pada ketinggian +19 meter ini hanya melayani KRL Commuter Line Cikarang dengan jarak 33,3 km arah timur dari Jakarta Kota melalui Pasar Senen.

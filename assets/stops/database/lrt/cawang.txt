@@ -2,7 +2,7 @@ Nama           : Cawang
 Nama lain      :
 Moda           : LRT
 Kode           :
-Kota           : Jakarta Selatan, DKI Jakarta
+Kota           : Jakarta Timur, DKI Jakarta
 Alamat         :
 Koordinat      : -6.24353, 106.85856
 Ketinggian     :
@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Cawang
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Enperfectify World
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Cawang_LRT_Station_rail_yard,_December_2023.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cawang_LRT_Station_rail_yard%2C_December_2023.jpg/960px-Cawang_LRT_Station_rail_yard%2C_December_2023.jpg
 
 Ringkasan:
+Stasiun LRT Cawang (CWG) merupakan stasiun LRT yang terletak di Jalan Letjen M.T. Haryono, Cawang, Kramat Jati, Jakarta Timur. Stasiun yang terletak pada ketinggian +39,000 meter ini termasuk dalam Divisi LRT Jabodebek dan melayani Lin Cibubur dan Lin Bekasi LRT Jabodebek.

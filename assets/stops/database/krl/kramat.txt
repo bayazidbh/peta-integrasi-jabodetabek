@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Kramat
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Irvan Cahyo N
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Akses_masuk_Stasiun_Kramat.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Akses_masuk_Stasiun_Kramat.jpg/960px-Akses_masuk_Stasiun_Kramat.jpg
 
 Ringkasan:
+Stasiun Kramat (KMT) merupakan stasiun kereta api kelas III/kecil yang terletak di Jalan Percetakan Negara III, Paseban, Senen, Jakarta Pusat, tidak jauh dari Salemba Gang Tengah. Stasiun yang terletak pada ketinggian +10 m ini termasuk dalam Daerah Operasi I Jakarta dan melayani rute KRL Commuter Line.

@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Blok A
+Wikipedia      : Stasiun MRT Blok A Visa
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sumberjaya2014
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_MRT_Blok_A_20190610.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Stasiun_MRT_Blok_A_20190610.jpg/960px-Stasiun_MRT_Blok_A_20190610.jpg
 
 Ringkasan:
+Stasiun MRT Blok A Visa (BLA) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Pulo, Kebayoran Baru, Jakarta Selatan dan dibangun di atas Jalan Raya Fatmawati. Stasiun ini hanya memiliki dua jalur kereta api dan tidak memiliki wesel.

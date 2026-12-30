@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Pesing
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Ronniecoln Loudtiago
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Pesing_Station_entrance,_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Pesing_Station_entrance%2C_2021.jpg/960px-Pesing_Station_entrance%2C_2021.jpg
 
 Ringkasan:
+Stasiun Pesing (PSG) merupakan stasiun kereta api kelas III/kecil yang terletak di Wijaya Kusuma, Grogol Petamburan, Jakarta Barat. Stasiun yang terletak pada ketinggian +5 meter ini hanya melayani rute KRL Commuter Line. Nama stasiun ini berasal dari nama kampung yang terletak di dekat stasiun ini, yaitu Kampung Pesing. Letaknya cukup strategis karena berada di dekat perkantoran, termasuk stasiun televisi Indosiar.

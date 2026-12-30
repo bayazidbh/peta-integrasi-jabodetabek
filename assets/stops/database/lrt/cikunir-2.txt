@@ -11,8 +11,10 @@ Operator       : KAI Divisi LRT Jabodebek
 Dibuka         : 28 Agustus 2023
 Wikipedia      : Stasiun LRT Cikunir 2
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Fikri RA
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Cikunir_2_LRT_Station_at_night,_2023.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cikunir_2_LRT_Station_at_night%2C_2023.jpg/960px-Cikunir_2_LRT_Station_at_night%2C_2023.jpg
 
 Ringkasan:
+Stasiun LRT Cikunir 2 adalah sebuah stasiun LRT yang terletak di Jalan Batu Mulia, Jakasampurna, Bekasi Barat, Bekasi. Stasiun yang terletak pada ketinggian +38,550 meter ini termasuk dalam Divisi LRT Jabodebek dan hanya melayani rute Lin Bekasi LRT Jabodebek.

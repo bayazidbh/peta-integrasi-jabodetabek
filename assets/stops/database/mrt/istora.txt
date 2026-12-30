@@ -9,10 +9,12 @@ Ketinggian     :
 Jalur          : MRT Utara–Selatan
 Operator       : MRT Jakarta
 Dibuka         : 24 Maret 2019
-Wikipedia      : Stasiun MRT Istora
+Wikipedia      : Stasiun MRT Istora Mandiri
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Tappyoca
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:MRT_Jakarta_trainset_in_Istora_Mandiri_MRT_station.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/MRT_Jakarta_trainset_in_Istora_Mandiri_MRT_station.jpg/960px-MRT_Jakarta_trainset_in_Istora_Mandiri_MRT_station.jpg
 
 Ringkasan:
+Stasiun MRT Istora Mandiri (IST) adalah sebuah stasiun moda raya terpadu yang melayani Jalur Utara–Selatan MRT Jakarta. Stasiun ini terletak di wilayah Senayan, Kebayoran Baru, Jakarta Selatan dan dibangun di bawah Jalan Jenderal Sudirman. Letak stasiun ini tidak jauh dari kompleks Gelanggang Olahraga Bung Karno. Stasiun ini memiliki dua jalur kereta api dan dipisahkan oleh peron pulau di tengahnya.

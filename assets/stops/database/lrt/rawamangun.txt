@@ -11,8 +11,10 @@ Operator       : LRT Jakarta
 Dibuka         : 28 Desember 2026
 Wikipedia      : Stasiun LRT Rawamangun
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Sandwicheditor4167
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Lrt_Rawamangun,_Februari_2026.png
+Gambar online  : https://upload.wikimedia.org/wikipedia/commons/9/9a/Stasiun_Lrt_Rawamangun%2C_Februari_2026.png
 
 Ringkasan:
+Stasiun LRT Rawamangun (RWM) adalah stasiun adalah stasiun LRT Jakarta di Lin Selatan yang terletak di Rawamangun, Pulo Gadung, Jakarta Timur dan dioperasikan pertama kali melalui uji coba lintas Velodrom—Rawamangun pada 30 September 2024, hingga akhirnya dibuka pada 16 September 2026. Stasiun ini terletak setelah Stasiun LRT Pramuka dan sebelum Stasiun LRT Velodrome.

@@ -10,6 +10,10 @@ Cara mengubah:
 1. Edit file teksnya. Atau jalankan `python tools/fetch_stops.py` untuk mengisi ringkasan dan gambar dari Wikipedia dan Wikimedia Commons.
 2. Jalankan `python tools/build_stops.py` supaya isinya masuk ke peta.
 
-Kalau gambarnya belum ada di sini, versi online mengambilnya langsung dari Wikipedia. Versi offline hanya menampilkan teks dan tautannya.
+Foto yang belum ada di folder `pictures` ditampilkan langsung dari alamat di kolom `Gambar online` (Wikimedia). Versi offline hanya menampilkan teks dan tautannya.
+
+`fetch_stops.py` mengunduh satu per satu dengan jeda, dan berhenti sendiri kalau Wikimedia menolak. Jalankan lagi di lain waktu; yang sudah terunduh tidak diulang. Pakai `--text` kalau hanya mau memperbarui ringkasan dan kredit.
+
+Kolom `Nama lama` tampil di bawah nama stasiun sebagai "Dulu ...", dan bisa dipakai untuk mencari. Kolom `Nama lain` hanya untuk pencarian dan panel info.
 
 Sumber: © kontributor OpenStreetMap (ODbL) untuk posisi, kode, alamat, dan ketinggian. Ringkasan dari Wikipedia bahasa Indonesia (CC BY-SA 4.0). Lisensi tiap gambar tertulis di file teksnya.

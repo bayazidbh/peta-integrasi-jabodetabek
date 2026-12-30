@@ -11,8 +11,10 @@ Operator       : LRT Jakarta
 Dibuka         : 1 Desember 2019
 Wikipedia      : Stasiun LRT Velodrome
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Medelam
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_LRT_Velodrome_(Oktober_2024).jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Stasiun_LRT_Velodrome_%28Oktober_2024%29.jpg/960px-Stasiun_LRT_Velodrome_%28Oktober_2024%29.jpg
 
 Ringkasan:
+Stasiun LRT Velodrome (VEL) adalah stasiun LRT Jakarta pada Lin Selatan yang terletak di Jati, Pulo Gadung, Jakarta Timur, serta menjadi terminus jalur LRT Jakarta fase 1A. Stasiun ini memiliki wesel untuk memindahkan posisi kereta LRT yang semula berada di sebelah kanan menjadi sebelah kiri atau sebaliknya dari sebelah kiri menjadi sebelah kanan. Stasiun ini adalah stasiun batas fase 1A dan fase 1B.

@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Jurangmangu
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Reyjukebox
+Lisensi gambar : CC BY 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Tampak_depan_stasiun_Jurangmangu.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tampak_depan_stasiun_Jurangmangu.jpg/960px-Tampak_depan_stasiun_Jurangmangu.jpg
 
 Ringkasan:
+Stasiun Jurangmangu (JMU) merupakan sebuah stasiun kereta api kelas III/kecil yang terletak di Sawah, Ciputat, Tangerang Selatan. Stasiun yang terletak pada ketinggian +25 meter ini hanya melayani kereta api komuter Commuter Line.

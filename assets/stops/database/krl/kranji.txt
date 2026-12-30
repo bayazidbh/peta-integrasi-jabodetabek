@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Kranji
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Fareza Akbar
+Lisensi gambar : CC0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Bangunan_Baru_Stasiun_Kranji_by_Fikri_RF_Kranji_2024.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bangunan_Baru_Stasiun_Kranji_by_Fikri_RF_Kranji_2024.jpg/960px-Bangunan_Baru_Stasiun_Kranji_by_Fikri_RF_Kranji_2024.jpg
 
 Ringkasan:
+Stasiun Kranji (KRI) adalah stasiun kereta api kelas III/kecil yang terletak di Kranji, Bekasi Barat, Bekasi, Jawa Barat. Stasiun yang terletak pada ketinggian +18 m ini merupakan stasiun kereta api paling barat di Kota Bekasi dan Jawa Barat untuk lintas Rajawali–Cikampek, sekaligus paling utara di Jawa Barat. Stasiun ini hanya melayani KRL rute Commuter Line Cikarang.

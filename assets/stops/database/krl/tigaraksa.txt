@@ -11,8 +11,10 @@ Operator       : KAI Commuter
 Dibuka         :
 Wikipedia      : Stasiun Tigaraksa
 Gambar         :
-Kredit gambar  :
-Lisensi gambar :
-Halaman gambar :
+Kredit gambar  : Ronniecoln Loudtiago
+Lisensi gambar : CC BY-SA 4.0
+Halaman gambar : https://commons.wikimedia.org/wiki/File:Stasiun_Tigaraksa,_2021.jpg
+Gambar online  : https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Stasiun_Tigaraksa%2C_2021.jpg/960px-Stasiun_Tigaraksa%2C_2021.jpg
 
 Ringkasan:
+Stasiun Tigaraksa (TGS) merupakan stasiun kereta api kelas besar tipe C yang terletak di Desa Cikasungka, Kecamatan Solear, Kabupaten Tangerang, Provinsi Banten dengan jarak 59,3 km arah timur laut dari Kampung Bandan. Stasiun yang terletak pada ketinggian +50 meter ini hanya melayani Commuter Line Rangkasbitung.
