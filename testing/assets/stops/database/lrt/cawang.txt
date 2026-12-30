@@ -4,7 +4,7 @@ Moda           : LRT
 Kode           :
 Kota           : Jakarta Timur, DKI Jakarta
 Alamat         :
-Koordinat      : -6.24353, 106.85856
+Koordinat      : -6.24590, 106.87123
 Ketinggian     :
 Jalur          : LRT Cibubur; LRT Bekasi
 Operator       : KAI Divisi LRT Jabodebek
