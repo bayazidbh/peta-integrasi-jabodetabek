@@ -1,0 +1,58 @@
+BRT 7F: KAMPUNG RAMBUTAN - JUANDA
+=================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PECENONGAN
+
+Kampung Rambutan | Pecenongan | 126 | https://www.google.com/maps/dir/?api=1&origin=-6.30980%2C106.88210&destination=-6.16770%2C106.82819&travelmode=transit
+Tanah Merdeka | Pecenongan | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.30804%2C106.87391&destination=-6.16770%2C106.82819&travelmode=transit
+Flyover Raya Bogor | Pecenongan | 116 | https://www.google.com/maps/dir/?api=1&origin=-6.30656%2C106.86568&destination=-6.16770%2C106.82819&travelmode=transit
+Trikora | Pecenongan | 113 | https://www.google.com/maps/dir/?api=1&origin=-6.30196%2C106.86803&destination=-6.16770%2C106.82819&travelmode=transit
+Pasar Induk | Pecenongan | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.29422%2C106.87206&destination=-6.16770%2C106.82819&travelmode=transit
+Utan Kayu Rawamangun | Pecenongan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.16770%2C106.82819&travelmode=transit
+Pemuda Pramuka | Pecenongan | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.16770%2C106.82819&travelmode=transit
+Kayu Putih Rawasari | Pecenongan | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.16770%2C106.82819&travelmode=transit
+Pulo Mas Bypass | Pecenongan | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.16770%2C106.82819&travelmode=transit
+Cempaka Putih | Pecenongan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.16770%2C106.82819&travelmode=transit
+Cempaka Mas | Pecenongan | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.16770%2C106.82819&travelmode=transit
+Sumur Batu | Pecenongan | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.16770%2C106.82819&travelmode=transit
+Cempaka Baru | Pecenongan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.16770%2C106.82819&travelmode=transit
+Pasar Cempaka Putih | Pecenongan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.16770%2C106.82819&travelmode=transit
+Rawa Selatan | Pecenongan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.16770%2C106.82819&travelmode=transit
+Galur | Pecenongan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.16770%2C106.82819&travelmode=transit
+Senen TOYOTA Rangga | Pecenongan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.16770%2C106.82819&travelmode=transit
+Kwitang | Pecenongan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.16770%2C106.82819&travelmode=transit
+Balai Kota | Pecenongan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.16770%2C106.82819&travelmode=transit
+Monumen Nasional | Pecenongan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.16770%2C106.82819&travelmode=transit
+Gambir | Pecenongan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.16770%2C106.82819&travelmode=transit
+Istiqlal | Pecenongan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.16770%2C106.82819&travelmode=transit
+Juanda | Pecenongan | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.16770%2C106.82819&travelmode=transit
+
+KE KAMPUNG RAMBUTAN
+
+Cempaka Putih | Kampung Rambutan | 183 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.30980%2C106.88210&travelmode=transit
+Cempaka Mas | Kampung Rambutan | 177 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.30980%2C106.88210&travelmode=transit
+Balai Kota | Kampung Rambutan | 159 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.30980%2C106.88210&travelmode=transit
+Monumen Nasional | Kampung Rambutan | 148 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.30980%2C106.88210&travelmode=transit
+Gambir | Kampung Rambutan | 147 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.30980%2C106.88210&travelmode=transit
+Istiqlal | Kampung Rambutan | 146 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.30980%2C106.88210&travelmode=transit
+Pecenongan | Kampung Rambutan | 139 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.30980%2C106.88210&travelmode=transit
+Juanda | Kampung Rambutan | 137 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.30980%2C106.88210&travelmode=transit
+Pasar Baru | Kampung Rambutan | 135 | https://www.google.com/maps/dir/?api=1&origin=-6.16613%2C106.83483&destination=-6.30980%2C106.88210&travelmode=transit
+Kwitang | Kampung Rambutan | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.30980%2C106.88210&travelmode=transit
+Senen TOYOTA Rangga | Kampung Rambutan | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.30980%2C106.88210&travelmode=transit
+Galur | Kampung Rambutan | 111 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.30980%2C106.88210&travelmode=transit
+Rawa Selatan | Kampung Rambutan | 110 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.30980%2C106.88210&travelmode=transit
+Pasar Cempaka Putih | Kampung Rambutan | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.30980%2C106.88210&travelmode=transit
+Cempaka Baru | Kampung Rambutan | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.30980%2C106.88210&travelmode=transit
+Sumur Batu | Kampung Rambutan | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.30980%2C106.88210&travelmode=transit
+Pulo Mas Bypass | Kampung Rambutan | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.30980%2C106.88210&travelmode=transit
+Kayu Putih Rawasari | Kampung Rambutan | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.30980%2C106.88210&travelmode=transit
+Pemuda Pramuka | Kampung Rambutan | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.30980%2C106.88210&travelmode=transit
+Utan Kayu Rawamangun | Kampung Rambutan | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.30980%2C106.88210&travelmode=transit
+Pasar Induk | Kampung Rambutan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.29422%2C106.87206&destination=-6.30980%2C106.88210&travelmode=transit
+Trikora | Kampung Rambutan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.30196%2C106.86803&destination=-6.30980%2C106.88210&travelmode=transit
+Flyover Raya Bogor | Kampung Rambutan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.30656%2C106.86568&destination=-6.30980%2C106.88210&travelmode=transit
+Tanah Merdeka | Kampung Rambutan | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.30804%2C106.87391&destination=-6.30980%2C106.88210&travelmode=transit

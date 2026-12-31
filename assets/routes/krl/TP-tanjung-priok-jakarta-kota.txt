@@ -1,0 +1,18 @@
+KRL LIN TANJUNG PRIOK
+=====================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE JAKARTA KOTA
+
+Tanjung Priok | Jakarta Kota | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanjung%20Priok%2C%20Jakarta%20Utara&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+JIS | Jakarta Kota | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20JIS%2C%20Jakarta%20Utara&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Ancol | Jakarta Kota | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Ancol%2C%20Jakarta%20Utara&origin_place_id=ChIJDTn_sCMeai4RrhC53jrW2iE&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Kampung Bandan | Jakarta Kota | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+
+KE TANJUNG PRIOK
+
+Jakarta Kota | Tanjung Priok | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Tanjung%20Priok%2C%20Jakarta%20Utara&travelmode=transit
+Kampung Bandan | Tanjung Priok | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&destination=Stasiun%20Tanjung%20Priok%2C%20Jakarta%20Utara&travelmode=transit
+Ancol | Tanjung Priok | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Ancol%2C%20Jakarta%20Utara&origin_place_id=ChIJDTn_sCMeai4RrhC53jrW2iE&destination=Stasiun%20Tanjung%20Priok%2C%20Jakarta%20Utara&travelmode=transit

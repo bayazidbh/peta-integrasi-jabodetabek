@@ -1,0 +1,145 @@
+TRANSJABODETABEK D21: UI - LEBAK BULUS
+======================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE MTSN 3 JAKARTA
+
+Univ. Indonesia | MTsN 3 Jakarta | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.35336%2C106.83186&destination=-6.28264%2C106.77188&travelmode=transit
+Universitas Pancasila 2 | MTsN 3 Jakarta | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.34218%2C106.83335&destination=-6.28264%2C106.77188&travelmode=transit
+Universitas Pancasila | MTsN 3 Jakarta | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.33937%2C106.83396&destination=-6.28264%2C106.77188&travelmode=transit
+Sbr. SMAN 38 | MTsN 3 Jakarta | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.33583%2C106.83481&destination=-6.28264%2C106.77188&travelmode=transit
+Jagakarsa St. Lenteng Agung | MTsN 3 Jakarta | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.33240%2C106.83506&destination=-6.28264%2C106.77188&travelmode=transit
+St. Lenteng Agung 2 | MTsN 3 Jakarta | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.33134%2C106.83467&destination=-6.28264%2C106.77188&travelmode=transit
+Masjid Jami Al Mubarok | MTsN 3 Jakarta | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.32856%2C106.83339&destination=-6.28264%2C106.77188&travelmode=transit
+Kampus IISIP | MTsN 3 Jakarta | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.32318%2C106.83487&destination=-6.28264%2C106.77188&travelmode=transit
+Masjid Jami Al-Sofwa | MTsN 3 Jakarta | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.32055%2C106.83585&destination=-6.28264%2C106.77188&travelmode=transit
+Joe | MTsN 3 Jakarta | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.31813%2C106.83576&destination=-6.28264%2C106.77188&travelmode=transit
+Masjid Arrohmah | MTsN 3 Jakarta | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.31473%2C106.83653&destination=-6.28264%2C106.77188&travelmode=transit
+Lenteng Agung Barat | MTsN 3 Jakarta | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.30896%2C106.83803&destination=-6.28264%2C106.77188&travelmode=transit
+St. Tj. Barat 2 | MTsN 3 Jakarta | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.30768%2C106.83860&destination=-6.28264%2C106.77188&travelmode=transit
+Baung | MTsN 3 Jakarta | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.30204%2C106.83656&destination=-6.28264%2C106.77188&travelmode=transit
+Phe Tower Kebagusan | MTsN 3 Jakarta | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.29988%2C106.83323&destination=-6.28264%2C106.77188&travelmode=transit
+Plaza Oleos | MTsN 3 Jakarta | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.29771%2C106.82965&destination=-6.28264%2C106.77188&travelmode=transit
+Kebagusan Raya | MTsN 3 Jakarta | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.29631%2C106.82703&destination=-6.28264%2C106.77188&travelmode=transit
+Kementan | MTsN 3 Jakarta | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.29498%2C106.82448&destination=-6.28264%2C106.77188&travelmode=transit
+Kementan 2 | MTsN 3 Jakarta | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.29463%2C106.82363&destination=-6.28264%2C106.77188&travelmode=transit
+Masjid Ar-Raudhah | MTsN 3 Jakarta | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.82147&destination=-6.28264%2C106.77188&travelmode=transit
+Ampera 2 | MTsN 3 Jakarta | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.29264%2C106.81563&destination=-6.28264%2C106.77188&travelmode=transit
+Jaha | MTsN 3 Jakarta | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.29243%2C106.81245&destination=-6.28264%2C106.77188&travelmode=transit
+KPP Pratama Cilandak | MTsN 3 Jakarta | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.29252%2C106.80893&destination=-6.28264%2C106.77188&travelmode=transit
+JGC Indonesia | MTsN 3 Jakarta | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.29269%2C106.80242&destination=-6.28264%2C106.77188&travelmode=transit
+Fatmawati 1 | MTsN 3 Jakarta | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.29257%2C106.79743&destination=-6.28264%2C106.77188&travelmode=transit
+St. MRT Fatmawati | MTsN 3 Jakarta | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.28264%2C106.77188&travelmode=transit
+Gg. Ampera BMW Astra | MTsN 3 Jakarta | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.28264%2C106.77188&travelmode=transit
+Jln. Kaimun Jaya | MTsN 3 Jakarta | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.28264%2C106.77188&travelmode=transit
+RS Siloam | MTsN 3 Jakarta | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.28264%2C106.77188&travelmode=transit
+Poins Square | MTsN 3 Jakarta | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.28264%2C106.77188&travelmode=transit
+St. MRT Lebak Bulus | MTsN 3 Jakarta | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.28942%2C106.77436&destination=-6.28264%2C106.77188&travelmode=transit
+Selapa Polri | MTsN 3 Jakarta | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.28264%2C106.77188&travelmode=transit
+
+KE UNIV. INDONESIA
+
+Universitas Pancasila 2 | Univ. Indonesia | 137 | https://www.google.com/maps/dir/?api=1&origin=-6.34218%2C106.83335&destination=-6.35336%2C106.83186&travelmode=transit
+Universitas Pancasila | Univ. Indonesia | 136 | https://www.google.com/maps/dir/?api=1&origin=-6.33937%2C106.83396&destination=-6.35336%2C106.83186&travelmode=transit
+Sbr. SMAN 38 | Univ. Indonesia | 134 | https://www.google.com/maps/dir/?api=1&origin=-6.33583%2C106.83481&destination=-6.35336%2C106.83186&travelmode=transit
+Jagakarsa St. Lenteng Agung | Univ. Indonesia | 132 | https://www.google.com/maps/dir/?api=1&origin=-6.33240%2C106.83506&destination=-6.35336%2C106.83186&travelmode=transit
+St. Lenteng Agung 2 | Univ. Indonesia | 131 | https://www.google.com/maps/dir/?api=1&origin=-6.33134%2C106.83467&destination=-6.35336%2C106.83186&travelmode=transit
+Masjid Jami Al Mubarok | Univ. Indonesia | 129 | https://www.google.com/maps/dir/?api=1&origin=-6.32856%2C106.83339&destination=-6.35336%2C106.83186&travelmode=transit
+Kampus IISIP | Univ. Indonesia | 126 | https://www.google.com/maps/dir/?api=1&origin=-6.32318%2C106.83487&destination=-6.35336%2C106.83186&travelmode=transit
+Masjid Jami Al-Sofwa | Univ. Indonesia | 124 | https://www.google.com/maps/dir/?api=1&origin=-6.32055%2C106.83585&destination=-6.35336%2C106.83186&travelmode=transit
+Joe | Univ. Indonesia | 123 | https://www.google.com/maps/dir/?api=1&origin=-6.31813%2C106.83576&destination=-6.35336%2C106.83186&travelmode=transit
+Masjid Arrohmah | Univ. Indonesia | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.31473%2C106.83653&destination=-6.35336%2C106.83186&travelmode=transit
+Lenteng Agung Barat | Univ. Indonesia | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.30896%2C106.83803&destination=-6.35336%2C106.83186&travelmode=transit
+St. Tj. Barat 2 | Univ. Indonesia | 118 | https://www.google.com/maps/dir/?api=1&origin=-6.30768%2C106.83860&destination=-6.35336%2C106.83186&travelmode=transit
+Baung | Univ. Indonesia | 115 | https://www.google.com/maps/dir/?api=1&origin=-6.30204%2C106.83656&destination=-6.35336%2C106.83186&travelmode=transit
+Phe Tower Kebagusan | Univ. Indonesia | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.29988%2C106.83323&destination=-6.35336%2C106.83186&travelmode=transit
+Plaza Oleos | Univ. Indonesia | 110 | https://www.google.com/maps/dir/?api=1&origin=-6.29771%2C106.82965&destination=-6.35336%2C106.83186&travelmode=transit
+Kebagusan Raya | Univ. Indonesia | 109 | https://www.google.com/maps/dir/?api=1&origin=-6.29631%2C106.82703&destination=-6.35336%2C106.83186&travelmode=transit
+Kementan | Univ. Indonesia | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.29498%2C106.82448&destination=-6.35336%2C106.83186&travelmode=transit
+Kementan 2 | Univ. Indonesia | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.29463%2C106.82363&destination=-6.35336%2C106.83186&travelmode=transit
+Masjid Ar-Raudhah | Univ. Indonesia | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.82147&destination=-6.35336%2C106.83186&travelmode=transit
+Ampera 2 | Univ. Indonesia | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.29264%2C106.81563&destination=-6.35336%2C106.83186&travelmode=transit
+Jaha | Univ. Indonesia | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.29243%2C106.81245&destination=-6.35336%2C106.83186&travelmode=transit
+KPP Pratama Cilandak | Univ. Indonesia | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.29252%2C106.80893&destination=-6.35336%2C106.83186&travelmode=transit
+JGC Indonesia | Univ. Indonesia | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.29269%2C106.80242&destination=-6.35336%2C106.83186&travelmode=transit
+Fatmawati 1 | Univ. Indonesia | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.29257%2C106.79743&destination=-6.35336%2C106.83186&travelmode=transit
+St. MRT Fatmawati | Univ. Indonesia | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.35336%2C106.83186&travelmode=transit
+Gg. Ampera BMW Astra | Univ. Indonesia | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Kaimun Jaya | Univ. Indonesia | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.35336%2C106.83186&travelmode=transit
+RS Siloam | Univ. Indonesia | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.35336%2C106.83186&travelmode=transit
+Poins Square | Univ. Indonesia | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.35336%2C106.83186&travelmode=transit
+St. MRT Lebak Bulus | Univ. Indonesia | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.28942%2C106.77436&destination=-6.35336%2C106.83186&travelmode=transit
+Selapa Polri | Univ. Indonesia | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.35336%2C106.83186&travelmode=transit
+MTsN 3 Jakarta | Univ. Indonesia | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.35336%2C106.83186&travelmode=transit
+RA Kartini | Univ. Indonesia | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.35336%2C106.83186&travelmode=transit
+Gelanggang TB Simatupang | Univ. Indonesia | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.28910%2C106.77909&destination=-6.35336%2C106.83186&travelmode=transit
+Beverly Tower | Univ. Indonesia | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.29181%2C106.78636&destination=-6.35336%2C106.83186&travelmode=transit
+Prasetya Mulya | Univ. Indonesia | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.29190%2C106.78922&destination=-6.35336%2C106.83186&travelmode=transit
+Gereja St. Stefanus | Univ. Indonesia | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.29189%2C106.79170&destination=-6.35336%2C106.83186&travelmode=transit
+Fatmawati 2 | Univ. Indonesia | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79606&destination=-6.35336%2C106.83186&travelmode=transit
+Cilandak Town Square | Univ. Indonesia | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79984&destination=-6.35336%2C106.83186&travelmode=transit
+Cilandak Tengah | Univ. Indonesia | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.29203%2C106.80206&destination=-6.35336%2C106.83186&travelmode=transit
+Ratu Prabu | Univ. Indonesia | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.29201%2C106.80853&destination=-6.35336%2C106.83186&travelmode=transit
+Al Mahbubiyah | Univ. Indonesia | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.29187%2C106.81255&destination=-6.35336%2C106.83186&travelmode=transit
+Cilandak | Univ. Indonesia | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.29195%2C106.81519&destination=-6.35336%2C106.83186&travelmode=transit
+Ampera 1 | Univ. Indonesia | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.81774&destination=-6.35336%2C106.83186&travelmode=transit
+Jatipadang Raya | Univ. Indonesia | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.29399%2C106.82335&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Jatipadang Poncol | Univ. Indonesia | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.29777%2C106.83089&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Mujair Raya | Univ. Indonesia | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.29948%2C106.83347&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Gabus Raya | Univ. Indonesia | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.30122%2C106.83623&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. H. Saidi | Univ. Indonesia | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.30351%2C106.84433&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Nangka 1 | Univ. Indonesia | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.30388%2C106.84724&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Muara 1 | Univ. Indonesia | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.30406%2C106.85061&destination=-6.35336%2C106.83186&travelmode=transit
+ACC Simatupang | Univ. Indonesia | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.30448%2C106.84858&destination=-6.35336%2C106.83186&travelmode=transit
+Telkomsel Jln. Nangka | Univ. Indonesia | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.30425%2C106.84593&destination=-6.35336%2C106.83186&travelmode=transit
+Jln. Nangka Raya | Univ. Indonesia | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.30418%2C106.84515&destination=-6.35336%2C106.83186&travelmode=transit
+St. Tj. Barat 1 | Univ. Indonesia | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.30680%2C106.83962&destination=-6.35336%2C106.83186&travelmode=transit
+Tj. Mas Raya | Univ. Indonesia | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.30843%2C106.83910&destination=-6.35336%2C106.83186&travelmode=transit
+H. Alwi | Univ. Indonesia | 26 | https://www.google.com/maps/dir/?api=1&origin=Halte%20H.%20Alwi&origin_place_id=ChIJ2wLJcO3taS4R3KHOHyqQxsw&destination=-6.35336%2C106.83186&travelmode=transit
+Poltek Bunda Kandung | Univ. Indonesia | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.31205%2C106.83849&destination=-6.35336%2C106.83186&travelmode=transit
+Gg. Kancil I Lenteng Agung | Univ. Indonesia | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.31651%2C106.83774&destination=-6.35336%2C106.83186&travelmode=transit
+SPBU Jln. Guru | Univ. Indonesia | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.31816%2C106.83745&destination=-6.35336%2C106.83186&travelmode=transit
+Lenteng Agung | Univ. Indonesia | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.32203%2C106.83629&destination=-6.35336%2C106.83186&travelmode=transit
+Taman Lenteng Agung | Univ. Indonesia | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.32296%2C106.83569&destination=-6.35336%2C106.83186&travelmode=transit
+St. Lenteng Agung 1 | Univ. Indonesia | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.33088%2C106.83542&destination=-6.35336%2C106.83186&travelmode=transit
+Wijaya Kusuma | Univ. Indonesia | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.33301%2C106.83567&destination=-6.35336%2C106.83186&travelmode=transit
+SMAN 38 | Univ. Indonesia | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.33620%2C106.83579&destination=-6.35336%2C106.83186&travelmode=transit
+Gg. Ikhlas | Univ. Indonesia | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.33925%2C106.83572&destination=-6.35336%2C106.83186&travelmode=transit
+SMAN 109 | Univ. Indonesia | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.34469%2C106.83351&destination=-6.35336%2C106.83186&travelmode=transit
+Syibi | Univ. Indonesia | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.35035%2C106.83272&destination=-6.35336%2C106.83186&travelmode=transit
+STT NF | Univ. Indonesia | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.35278%2C106.83241&destination=-6.35336%2C106.83186&travelmode=transit
+
+KE ST. MRT LEBAK BULUS
+
+Univ. Indonesia | St. MRT Lebak Bulus | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.35336%2C106.83186&destination=-6.28942%2C106.77436&travelmode=transit
+Universitas Pancasila 2 | St. MRT Lebak Bulus | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.34218%2C106.83335&destination=-6.28942%2C106.77436&travelmode=transit
+Universitas Pancasila | St. MRT Lebak Bulus | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.33937%2C106.83396&destination=-6.28942%2C106.77436&travelmode=transit
+Sbr. SMAN 38 | St. MRT Lebak Bulus | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.33583%2C106.83481&destination=-6.28942%2C106.77436&travelmode=transit
+Jagakarsa St. Lenteng Agung | St. MRT Lebak Bulus | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.33240%2C106.83506&destination=-6.28942%2C106.77436&travelmode=transit
+St. Lenteng Agung 2 | St. MRT Lebak Bulus | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.33134%2C106.83467&destination=-6.28942%2C106.77436&travelmode=transit
+Masjid Jami Al Mubarok | St. MRT Lebak Bulus | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.32856%2C106.83339&destination=-6.28942%2C106.77436&travelmode=transit
+Kampus IISIP | St. MRT Lebak Bulus | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.32318%2C106.83487&destination=-6.28942%2C106.77436&travelmode=transit
+Masjid Jami Al-Sofwa | St. MRT Lebak Bulus | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.32055%2C106.83585&destination=-6.28942%2C106.77436&travelmode=transit
+Joe | St. MRT Lebak Bulus | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.31813%2C106.83576&destination=-6.28942%2C106.77436&travelmode=transit
+Masjid Arrohmah | St. MRT Lebak Bulus | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.31473%2C106.83653&destination=-6.28942%2C106.77436&travelmode=transit
+Lenteng Agung Barat | St. MRT Lebak Bulus | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.30896%2C106.83803&destination=-6.28942%2C106.77436&travelmode=transit
+St. Tj. Barat 2 | St. MRT Lebak Bulus | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.30768%2C106.83860&destination=-6.28942%2C106.77436&travelmode=transit
+Baung | St. MRT Lebak Bulus | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.30204%2C106.83656&destination=-6.28942%2C106.77436&travelmode=transit
+Phe Tower Kebagusan | St. MRT Lebak Bulus | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.29988%2C106.83323&destination=-6.28942%2C106.77436&travelmode=transit
+Plaza Oleos | St. MRT Lebak Bulus | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29771%2C106.82965&destination=-6.28942%2C106.77436&travelmode=transit
+Kebagusan Raya | St. MRT Lebak Bulus | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.29631%2C106.82703&destination=-6.28942%2C106.77436&travelmode=transit
+Kementan | St. MRT Lebak Bulus | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.29498%2C106.82448&destination=-6.28942%2C106.77436&travelmode=transit
+Kementan 2 | St. MRT Lebak Bulus | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.29463%2C106.82363&destination=-6.28942%2C106.77436&travelmode=transit
+Masjid Ar-Raudhah | St. MRT Lebak Bulus | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.82147&destination=-6.28942%2C106.77436&travelmode=transit
+Ampera 2 | St. MRT Lebak Bulus | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.29264%2C106.81563&destination=-6.28942%2C106.77436&travelmode=transit
+Jaha | St. MRT Lebak Bulus | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.29243%2C106.81245&destination=-6.28942%2C106.77436&travelmode=transit
+KPP Pratama Cilandak | St. MRT Lebak Bulus | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.29252%2C106.80893&destination=-6.28942%2C106.77436&travelmode=transit
+JGC Indonesia | St. MRT Lebak Bulus | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.29269%2C106.80242&destination=-6.28942%2C106.77436&travelmode=transit
+Fatmawati 1 | St. MRT Lebak Bulus | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.29257%2C106.79743&destination=-6.28942%2C106.77436&travelmode=transit
+St. MRT Fatmawati | St. MRT Lebak Bulus | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.28942%2C106.77436&travelmode=transit
+Gg. Ampera BMW Astra | St. MRT Lebak Bulus | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.28942%2C106.77436&travelmode=transit
+Jln. Kaimun Jaya | St. MRT Lebak Bulus | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.28942%2C106.77436&travelmode=transit
+RS Siloam | St. MRT Lebak Bulus | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.28942%2C106.77436&travelmode=transit
+Poins Square | St. MRT Lebak Bulus | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.28942%2C106.77436&travelmode=transit

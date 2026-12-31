@@ -1,0 +1,83 @@
+BRT 6V: RAGUNAN - SENAYAN BANK JAKARTA
+======================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE RAGUNAN
+
+Senayan Bank Jakarta | Ragunan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.30572%2C106.81889&travelmode=transit
+Bundaran Senayan | Ragunan | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.30572%2C106.81889&travelmode=transit
+Masjid Agung | Ragunan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.30572%2C106.81889&travelmode=transit
+Kejaksaan Agung | Ragunan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.30572%2C106.81889&travelmode=transit
+Asean | Ragunan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.30572%2C106.81889&travelmode=transit
+Pasar Santa | Ragunan | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.30572%2C106.81889&travelmode=transit
+Rawa Barat | Ragunan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.30572%2C106.81889&travelmode=transit
+Tegal Mampang | Ragunan | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.30572%2C106.81889&travelmode=transit
+Mampang Prapatan | Ragunan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.30572%2C106.81889&travelmode=transit
+Duren Tiga | Ragunan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Buncit | Ragunan | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Jati | Ragunan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.30572%2C106.81889&travelmode=transit
+Buncit Indah | Ragunan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.30572%2C106.81889&travelmode=transit
+Pejaten | Ragunan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Padang | Ragunan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Barat | Ragunan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.30572%2C106.81889&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Ragunan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.30572%2C106.81889&travelmode=transit
+
+KE SENAYAN BANK JAKARTA
+
+Ragunan | Senayan Bank Jakarta | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.22423%2C106.80577&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Senayan Bank Jakarta | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.22423%2C106.80577&travelmode=transit
+Jati Barat | Senayan Bank Jakarta | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.22423%2C106.80577&travelmode=transit
+Jati Padang | Senayan Bank Jakarta | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.22423%2C106.80577&travelmode=transit
+Pejaten | Senayan Bank Jakarta | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.22423%2C106.80577&travelmode=transit
+Buncit Indah | Senayan Bank Jakarta | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.22423%2C106.80577&travelmode=transit
+Warung Jati | Senayan Bank Jakarta | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.22423%2C106.80577&travelmode=transit
+Warung Buncit | Senayan Bank Jakarta | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.22423%2C106.80577&travelmode=transit
+Duren Tiga | Senayan Bank Jakarta | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.22423%2C106.80577&travelmode=transit
+Mampang Prapatan | Senayan Bank Jakarta | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.22423%2C106.80577&travelmode=transit
+Tegal Mampang | Senayan Bank Jakarta | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.22423%2C106.80577&travelmode=transit
+Rawa Barat | Senayan Bank Jakarta | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.22423%2C106.80577&travelmode=transit
+Pasar Santa | Senayan Bank Jakarta | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.22423%2C106.80577&travelmode=transit
+Masjid Agung | Senayan Bank Jakarta | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.22423%2C106.80577&travelmode=transit
+Bundaran Senayan | Senayan Bank Jakarta | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.22423%2C106.80577&travelmode=transit
+
+KE ASEAN
+
+Ragunan | Asean | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.23989%2C106.79897&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Asean | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.23989%2C106.79897&travelmode=transit
+Jati Barat | Asean | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.23989%2C106.79897&travelmode=transit
+Jati Padang | Asean | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.23989%2C106.79897&travelmode=transit
+Pejaten | Asean | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.23989%2C106.79897&travelmode=transit
+Buncit Indah | Asean | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.23989%2C106.79897&travelmode=transit
+Warung Jati | Asean | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.23989%2C106.79897&travelmode=transit
+Warung Buncit | Asean | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.23989%2C106.79897&travelmode=transit
+Duren Tiga | Asean | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.23989%2C106.79897&travelmode=transit
+Mampang Prapatan | Asean | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.23989%2C106.79897&travelmode=transit
+Tegal Mampang | Asean | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.23989%2C106.79897&travelmode=transit
+Rawa Barat | Asean | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.23989%2C106.79897&travelmode=transit
+Senayan Bank Jakarta | Asean | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.23989%2C106.79897&travelmode=transit
+Bundaran Senayan | Asean | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.23989%2C106.79897&travelmode=transit
+Pasar Santa | Asean | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.23989%2C106.79897&travelmode=transit
+Masjid Agung | Asean | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.23989%2C106.79897&travelmode=transit
+Kejaksaan Agung | Asean | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.23989%2C106.79897&travelmode=transit
+
+KE TEGAL MAMPANG
+
+Ragunan | Tegal Mampang | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.24022%2C106.83091&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Tegal Mampang | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.24022%2C106.83091&travelmode=transit
+Jati Barat | Tegal Mampang | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.24022%2C106.83091&travelmode=transit
+Jati Padang | Tegal Mampang | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.24022%2C106.83091&travelmode=transit
+Pejaten | Tegal Mampang | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.24022%2C106.83091&travelmode=transit
+Senayan Bank Jakarta | Tegal Mampang | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.24022%2C106.83091&travelmode=transit
+Buncit Indah | Tegal Mampang | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.24022%2C106.83091&travelmode=transit
+Bundaran Senayan | Tegal Mampang | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.24022%2C106.83091&travelmode=transit
+Warung Jati | Tegal Mampang | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.24022%2C106.83091&travelmode=transit
+Masjid Agung | Tegal Mampang | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.24022%2C106.83091&travelmode=transit
+Kejaksaan Agung | Tegal Mampang | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24022%2C106.83091&travelmode=transit
+Asean | Tegal Mampang | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.24022%2C106.83091&travelmode=transit
+Warung Buncit | Tegal Mampang | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.24022%2C106.83091&travelmode=transit
+Duren Tiga | Tegal Mampang | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.24022%2C106.83091&travelmode=transit
+Pasar Santa | Tegal Mampang | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.24022%2C106.83091&travelmode=transit
+Mampang Prapatan | Tegal Mampang | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.24022%2C106.83091&travelmode=transit
+Rawa Barat | Tegal Mampang | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.24022%2C106.83091&travelmode=transit

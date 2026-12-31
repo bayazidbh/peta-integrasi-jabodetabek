@@ -1,0 +1,71 @@
+BRT 13: PURI BETA - TENDEAN
+===========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE CBD CILEDUG
+
+Puri Beta 1 | CBD Ciledug | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.22363%2C106.70904&travelmode=transit
+Tegal Mampang | CBD Ciledug | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.22363%2C106.70904&travelmode=transit
+Rawa Barat | CBD Ciledug | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.22363%2C106.70904&travelmode=transit
+Pasar Santa | CBD Ciledug | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.22363%2C106.70904&travelmode=transit
+CSW 1 | CBD Ciledug | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.22363%2C106.70904&travelmode=transit
+Mayestik | CBD Ciledug | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.22363%2C106.70904&travelmode=transit
+Velbak | CBD Ciledug | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.22363%2C106.70904&travelmode=transit
+Kebayoran Lama | CBD Ciledug | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.22363%2C106.70904&travelmode=transit
+Seskoal | CBD Ciledug | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.22363%2C106.70904&travelmode=transit
+Cipulir | CBD Ciledug | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.22363%2C106.70904&travelmode=transit
+Swadarma ParagonCorp | CBD Ciledug | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.22363%2C106.70904&travelmode=transit
+JORR | CBD Ciledug | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.22363%2C106.70904&travelmode=transit
+Petukangan D'MASIV | CBD Ciledug | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.22363%2C106.70904&travelmode=transit
+
+KE TEGAL MAMPANG
+
+CBD Ciledug | Tegal Mampang | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.22363%2C106.70904&destination=-6.24022%2C106.83091&travelmode=transit
+Puri Beta 2 | Tegal Mampang | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.23053%2C106.72369&destination=-6.24022%2C106.83091&travelmode=transit
+Puri Beta 1 | Tegal Mampang | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.24022%2C106.83091&travelmode=transit
+Petukangan D'MASIV | Tegal Mampang | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.24022%2C106.83091&travelmode=transit
+JORR | Tegal Mampang | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.24022%2C106.83091&travelmode=transit
+Swadarma ParagonCorp | Tegal Mampang | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.24022%2C106.83091&travelmode=transit
+Cipulir | Tegal Mampang | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.24022%2C106.83091&travelmode=transit
+Seskoal | Tegal Mampang | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.24022%2C106.83091&travelmode=transit
+Kebayoran Lama | Tegal Mampang | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.24022%2C106.83091&travelmode=transit
+Velbak | Tegal Mampang | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.24022%2C106.83091&travelmode=transit
+Mayestik | Tegal Mampang | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.24022%2C106.83091&travelmode=transit
+CSW 1 | Tegal Mampang | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.24022%2C106.83091&travelmode=transit
+Pasar Santa | Tegal Mampang | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.24022%2C106.83091&travelmode=transit
+Rawa Barat | Tegal Mampang | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.24022%2C106.83091&travelmode=transit
+
+KE CSW 1
+
+CBD Ciledug | CSW 1 | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.22363%2C106.70904&destination=-6.23989%2C106.79842&travelmode=transit
+Puri Beta 2 | CSW 1 | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23053%2C106.72369&destination=-6.23989%2C106.79842&travelmode=transit
+Puri Beta 1 | CSW 1 | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.23989%2C106.79842&travelmode=transit
+Petukangan D'MASIV | CSW 1 | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.23989%2C106.79842&travelmode=transit
+JORR | CSW 1 | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.23989%2C106.79842&travelmode=transit
+Swadarma ParagonCorp | CSW 1 | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.23989%2C106.79842&travelmode=transit
+Cipulir | CSW 1 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.23989%2C106.79842&travelmode=transit
+Tegal Mampang | CSW 1 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.23989%2C106.79842&travelmode=transit
+Seskoal | CSW 1 | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.23989%2C106.79842&travelmode=transit
+Kebayoran Lama | CSW 1 | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.23989%2C106.79842&travelmode=transit
+Rawa Barat | CSW 1 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.23989%2C106.79842&travelmode=transit
+Velbak | CSW 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.23989%2C106.79842&travelmode=transit
+Pasar Santa | CSW 1 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.23989%2C106.79842&travelmode=transit
+Mayestik | CSW 1 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.23989%2C106.79842&travelmode=transit
+
+KE PURI BETA 2
+
+Puri Beta 1 | Puri Beta 2 | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.23053%2C106.72369&travelmode=transit
+Tegal Mampang | Puri Beta 2 | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.23053%2C106.72369&travelmode=transit
+Rawa Barat | Puri Beta 2 | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.23053%2C106.72369&travelmode=transit
+Pasar Santa | Puri Beta 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.23053%2C106.72369&travelmode=transit
+CSW 1 | Puri Beta 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.23053%2C106.72369&travelmode=transit
+Mayestik | Puri Beta 2 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.23053%2C106.72369&travelmode=transit
+Velbak | Puri Beta 2 | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.23053%2C106.72369&travelmode=transit
+Kebayoran Lama | Puri Beta 2 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.23053%2C106.72369&travelmode=transit
+Seskoal | Puri Beta 2 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.23053%2C106.72369&travelmode=transit
+Cipulir | Puri Beta 2 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.23053%2C106.72369&travelmode=transit
+Swadarma ParagonCorp | Puri Beta 2 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.23053%2C106.72369&travelmode=transit
+JORR | Puri Beta 2 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.23053%2C106.72369&travelmode=transit
+Petukangan D'MASIV | Puri Beta 2 | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.23053%2C106.72369&travelmode=transit

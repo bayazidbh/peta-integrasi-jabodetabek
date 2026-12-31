@@ -1,0 +1,74 @@
+BRT 2: PULOGADUNG - HARMONI
+===========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE MONUMEN NASIONAL
+
+Pulo Gadung | Monumen Nasional | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.17625%2C106.82287&travelmode=transit
+Bermis | Monumen Nasional | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.17625%2C106.82287&travelmode=transit
+Pulo Mas | Monumen Nasional | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.17473%2C106.89279&destination=-6.17625%2C106.82287&travelmode=transit
+Perintis Kemerdekaan | Monumen Nasional | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.17173%2C106.88870&destination=-6.17625%2C106.82287&travelmode=transit
+Pedongkelan | Monumen Nasional | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.16796%2C106.88246&destination=-6.17625%2C106.82287&travelmode=transit
+Cempaka Mas | Monumen Nasional | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.17625%2C106.82287&travelmode=transit
+Sumur Batu | Monumen Nasional | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.17625%2C106.82287&travelmode=transit
+Cempaka Baru | Monumen Nasional | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.17625%2C106.82287&travelmode=transit
+Pasar Cempaka Putih | Monumen Nasional | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.17625%2C106.82287&travelmode=transit
+Rawa Selatan | Monumen Nasional | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.17625%2C106.82287&travelmode=transit
+Galur | Monumen Nasional | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.17625%2C106.82287&travelmode=transit
+Senen TOYOTA Rangga | Monumen Nasional | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.17625%2C106.82287&travelmode=transit
+Senen Raya | Monumen Nasional | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.84023&destination=-6.17625%2C106.82287&travelmode=transit
+RSPAD | Monumen Nasional | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.17549%2C106.83674&destination=-6.17625%2C106.82287&travelmode=transit
+Pejambon | Monumen Nasional | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.17350%2C106.83472&destination=-6.17625%2C106.82287&travelmode=transit
+Gambir | Monumen Nasional | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.17625%2C106.82287&travelmode=transit
+Istiqlal | Monumen Nasional | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.17625%2C106.82287&travelmode=transit
+Juanda | Monumen Nasional | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.17625%2C106.82287&travelmode=transit
+Pecenongan | Monumen Nasional | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.17625%2C106.82287&travelmode=transit
+
+KE PULO GADUNG
+
+Senen Raya | Pulo Gadung | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.84023&destination=-6.18317%2C106.90891&travelmode=transit
+RSPAD | Pulo Gadung | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17549%2C106.83674&destination=-6.18317%2C106.90891&travelmode=transit
+Pejambon | Pulo Gadung | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.17350%2C106.83472&destination=-6.18317%2C106.90891&travelmode=transit
+Gambir | Pulo Gadung | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.18317%2C106.90891&travelmode=transit
+Istiqlal | Pulo Gadung | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.18317%2C106.90891&travelmode=transit
+Pecenongan | Pulo Gadung | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.18317%2C106.90891&travelmode=transit
+Juanda | Pulo Gadung | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.18317%2C106.90891&travelmode=transit
+Monumen Nasional | Pulo Gadung | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.18317%2C106.90891&travelmode=transit
+Balai Kota | Pulo Gadung | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.18317%2C106.90891&travelmode=transit
+Gambir 2 | Pulo Gadung | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.17893%2C106.83106&destination=-6.18317%2C106.90891&travelmode=transit
+Kwitang | Pulo Gadung | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.18317%2C106.90891&travelmode=transit
+Senen TOYOTA Rangga | Pulo Gadung | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.18317%2C106.90891&travelmode=transit
+Galur | Pulo Gadung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.18317%2C106.90891&travelmode=transit
+Rawa Selatan | Pulo Gadung | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Cempaka Putih | Pulo Gadung | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.18317%2C106.90891&travelmode=transit
+Cempaka Baru | Pulo Gadung | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.18317%2C106.90891&travelmode=transit
+Sumur Batu | Pulo Gadung | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.18317%2C106.90891&travelmode=transit
+Cempaka Mas | Pulo Gadung | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.18317%2C106.90891&travelmode=transit
+Pedongkelan | Pulo Gadung | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.16796%2C106.88246&destination=-6.18317%2C106.90891&travelmode=transit
+Perintis Kemerdekaan | Pulo Gadung | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.17173%2C106.88870&destination=-6.18317%2C106.90891&travelmode=transit
+Pulo Mas | Pulo Gadung | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.17473%2C106.89279&destination=-6.18317%2C106.90891&travelmode=transit
+Bermis | Pulo Gadung | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.18317%2C106.90891&travelmode=transit
+
+KE PECENONGAN
+
+Pulo Gadung | Pecenongan | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.16770%2C106.82819&travelmode=transit
+Bermis | Pecenongan | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.16770%2C106.82819&travelmode=transit
+Pulo Mas | Pecenongan | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.17473%2C106.89279&destination=-6.16770%2C106.82819&travelmode=transit
+Perintis Kemerdekaan | Pecenongan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.17173%2C106.88870&destination=-6.16770%2C106.82819&travelmode=transit
+Pedongkelan | Pecenongan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.16796%2C106.88246&destination=-6.16770%2C106.82819&travelmode=transit
+Cempaka Mas | Pecenongan | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.16770%2C106.82819&travelmode=transit
+Sumur Batu | Pecenongan | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.16770%2C106.82819&travelmode=transit
+Cempaka Baru | Pecenongan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.16770%2C106.82819&travelmode=transit
+Pasar Cempaka Putih | Pecenongan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.16770%2C106.82819&travelmode=transit
+Rawa Selatan | Pecenongan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.16770%2C106.82819&travelmode=transit
+Galur | Pecenongan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.16770%2C106.82819&travelmode=transit
+Senen TOYOTA Rangga | Pecenongan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.16770%2C106.82819&travelmode=transit
+Senen Raya | Pecenongan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.84023&destination=-6.16770%2C106.82819&travelmode=transit
+RSPAD | Pecenongan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.17549%2C106.83674&destination=-6.16770%2C106.82819&travelmode=transit
+Pejambon | Pecenongan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.17350%2C106.83472&destination=-6.16770%2C106.82819&travelmode=transit
+Monumen Nasional | Pecenongan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.16770%2C106.82819&travelmode=transit
+Gambir | Pecenongan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.16770%2C106.82819&travelmode=transit
+Istiqlal | Pecenongan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.16770%2C106.82819&travelmode=transit
+Juanda | Pecenongan | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.16770%2C106.82819&travelmode=transit

@@ -1,0 +1,40 @@
+BRT 11: PULO GEBANG - PULOGADUNG
+================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PULO GEBANG
+
+Kampung Melayu | Pulo Gebang | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.21331%2C106.95327&travelmode=transit
+Stasiun Jatinegara | Pulo Gebang | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.21558%2C106.86805&destination=-6.21331%2C106.95327&travelmode=transit
+Flyover Jatinegara | Pulo Gebang | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.21331%2C106.95327&travelmode=transit
+Pasar Enjo | Pulo Gebang | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.21487%2C106.87817&destination=-6.21331%2C106.95327&travelmode=transit
+Flyover Cipinang | Pulo Gebang | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.21464%2C106.88227&destination=-6.21331%2C106.95327&travelmode=transit
+Cipinang | Pulo Gebang | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.21364%2C106.88988&destination=-6.21331%2C106.95327&travelmode=transit
+Stasiun Klender | Pulo Gebang | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.21352%2C106.89865&destination=-6.21331%2C106.95327&travelmode=transit
+Klender | Pulo Gebang | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.21359%2C106.90309&destination=-6.21331%2C106.95327&travelmode=transit
+Kampung Sumur | Pulo Gebang | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.21439%2C106.91188&destination=-6.21331%2C106.95327&travelmode=transit
+Buaran | Pulo Gebang | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.21511%2C106.91770&destination=-6.21331%2C106.95327&travelmode=transit
+Simpang Buaran | Pulo Gebang | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.21597%2C106.92440&destination=-6.21331%2C106.95327&travelmode=transit
+Flyover Pondok Kopi | Pulo Gebang | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.21667%2C106.93054&destination=-6.21331%2C106.95327&travelmode=transit
+Penggilingan | Pulo Gebang | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.21414%2C106.93962&destination=-6.21331%2C106.95327&travelmode=transit
+Walikota Jakarta Timur | Pulo Gebang | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.21253%2C106.94536&destination=-6.21331%2C106.95327&travelmode=transit
+
+KE KAMPUNG MELAYU
+
+Pulo Gebang | Kampung Melayu | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.21331%2C106.95327&destination=-6.22463%2C106.86688&travelmode=transit
+Walikota Jakarta Timur | Kampung Melayu | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.21253%2C106.94536&destination=-6.22463%2C106.86688&travelmode=transit
+Penggilingan | Kampung Melayu | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.21414%2C106.93962&destination=-6.22463%2C106.86688&travelmode=transit
+Flyover Pondok Kopi | Kampung Melayu | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.21667%2C106.93054&destination=-6.22463%2C106.86688&travelmode=transit
+Simpang Buaran | Kampung Melayu | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.21597%2C106.92440&destination=-6.22463%2C106.86688&travelmode=transit
+Buaran | Kampung Melayu | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.21511%2C106.91770&destination=-6.22463%2C106.86688&travelmode=transit
+Kampung Sumur | Kampung Melayu | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.21439%2C106.91188&destination=-6.22463%2C106.86688&travelmode=transit
+Klender | Kampung Melayu | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.21359%2C106.90309&destination=-6.22463%2C106.86688&travelmode=transit
+Stasiun Klender | Kampung Melayu | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.21352%2C106.89865&destination=-6.22463%2C106.86688&travelmode=transit
+Cipinang | Kampung Melayu | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.21364%2C106.88988&destination=-6.22463%2C106.86688&travelmode=transit
+Flyover Cipinang | Kampung Melayu | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.21464%2C106.88227&destination=-6.22463%2C106.86688&travelmode=transit
+Pasar Enjo | Kampung Melayu | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.21487%2C106.87817&destination=-6.22463%2C106.86688&travelmode=transit
+Flyover Jatinegara | Kampung Melayu | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.22463%2C106.86688&travelmode=transit
+Stasiun Jatinegara | Kampung Melayu | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.21558%2C106.86805&destination=-6.22463%2C106.86688&travelmode=transit
+Jatinegara | Kampung Melayu | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.22463%2C106.86688&travelmode=transit

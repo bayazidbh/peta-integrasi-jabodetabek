@@ -1,0 +1,58 @@
+TRANSJABODETABEK B51: CIKARANG (JABABEKA) - CAWANG
+==================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE HOLLYWOOD JUNCTION
+
+Kedasih | Hollywood Junction | 152 | https://www.google.com/maps/dir/?api=1&origin=-6.30005%2C107.16658&destination=-6.29299%2C107.17046&travelmode=transit
+Arjuna | Hollywood Junction | 148 | https://www.google.com/maps/dir/?api=1&origin=-6.30029%2C107.15557&destination=-6.29299%2C107.17046&travelmode=transit
+Boulevard Arcade | Hollywood Junction | 146 | https://www.google.com/maps/dir/?api=1&origin=-6.30034%2C107.15268&destination=-6.29299%2C107.17046&travelmode=transit
+Niaga Raya | Hollywood Junction | 144 | https://www.google.com/maps/dir/?api=1&origin=-6.29918%2C107.14870&destination=-6.29299%2C107.17046&travelmode=transit
+Jln. Industri Raya 2 | Hollywood Junction | 137 | https://www.google.com/maps/dir/?api=1&origin=-6.31381%2C107.14130&destination=-6.29299%2C107.17046&travelmode=transit
+Pool Taksi Cawang | Hollywood Junction | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.29299%2C107.17046&travelmode=transit
+Cawang Sentral 1 | Hollywood Junction | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.25066%2C106.87375&destination=-6.29299%2C107.17046&travelmode=transit
+Cawang Sentral 2 | Hollywood Junction | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.24965%2C106.87366&destination=-6.29299%2C107.17046&travelmode=transit
+Cafe Walk | Hollywood Junction | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.27803%2C107.04740&destination=-6.29299%2C107.17046&travelmode=transit
+Jln. Industri Raya 1 | Hollywood Junction | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.31086%2C107.14330&destination=-6.29299%2C107.17046&travelmode=transit
+Living Plaza Cikarang | Hollywood Junction | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.29881%2C107.14895&destination=-6.29299%2C107.17046&travelmode=transit
+Industri Utama 1 | Hollywood Junction | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29987%2C107.15554&destination=-6.29299%2C107.17046&travelmode=transit
+Kasuari | Hollywood Junction | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.29972%2C107.16333&destination=-6.29299%2C107.17046&travelmode=transit
+Movieland | Hollywood Junction | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.29790%2C107.16816&destination=-6.29299%2C107.17046&travelmode=transit
+
+KE CAWANG SENTRAL 2
+
+Hollywood Junction | Cawang Sentral 2 | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.29299%2C107.17046&destination=-6.24965%2C106.87366&travelmode=transit
+Kedasih | Cawang Sentral 2 | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.30005%2C107.16658&destination=-6.24965%2C106.87366&travelmode=transit
+Arjuna | Cawang Sentral 2 | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.30029%2C107.15557&destination=-6.24965%2C106.87366&travelmode=transit
+Boulevard Arcade | Cawang Sentral 2 | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.30034%2C107.15268&destination=-6.24965%2C106.87366&travelmode=transit
+Niaga Raya | Cawang Sentral 2 | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.29918%2C107.14870&destination=-6.24965%2C106.87366&travelmode=transit
+Jln. Industri Raya 2 | Cawang Sentral 2 | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.31381%2C107.14130&destination=-6.24965%2C106.87366&travelmode=transit
+Cafe Walk | Cawang Sentral 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.27803%2C107.04740&destination=-6.24965%2C106.87366&travelmode=transit
+Pool Taksi Cawang | Cawang Sentral 2 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.24965%2C106.87366&travelmode=transit
+Cawang Sentral 1 | Cawang Sentral 2 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.25066%2C106.87375&destination=-6.24965%2C106.87366&travelmode=transit
+
+KE CAFE WALK
+
+Pool Taksi Cawang | Cafe Walk | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.27803%2C107.04740&travelmode=transit
+Hollywood Junction | Cafe Walk | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.29299%2C107.17046&destination=-6.27803%2C107.04740&travelmode=transit
+Cawang Sentral 1 | Cafe Walk | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.25066%2C106.87375&destination=-6.27803%2C107.04740&travelmode=transit
+Kedasih | Cafe Walk | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.30005%2C107.16658&destination=-6.27803%2C107.04740&travelmode=transit
+Cawang Sentral 2 | Cafe Walk | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.24965%2C106.87366&destination=-6.27803%2C107.04740&travelmode=transit
+Arjuna | Cafe Walk | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.30029%2C107.15557&destination=-6.27803%2C107.04740&travelmode=transit
+Boulevard Arcade | Cafe Walk | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.30034%2C107.15268&destination=-6.27803%2C107.04740&travelmode=transit
+Niaga Raya | Cafe Walk | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29918%2C107.14870&destination=-6.27803%2C107.04740&travelmode=transit
+Jln. Industri Raya 2 | Cafe Walk | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.31381%2C107.14130&destination=-6.27803%2C107.04740&travelmode=transit
+
+KE CAWANG SENTRAL 1
+
+Hollywood Junction | Cawang Sentral 1 | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.29299%2C107.17046&destination=-6.25066%2C106.87375&travelmode=transit
+Kedasih | Cawang Sentral 1 | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.30005%2C107.16658&destination=-6.25066%2C106.87375&travelmode=transit
+Cawang Sentral 2 | Cawang Sentral 1 | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.24965%2C106.87366&destination=-6.25066%2C106.87375&travelmode=transit
+Arjuna | Cawang Sentral 1 | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.30029%2C107.15557&destination=-6.25066%2C106.87375&travelmode=transit
+Boulevard Arcade | Cawang Sentral 1 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.30034%2C107.15268&destination=-6.25066%2C106.87375&travelmode=transit
+Niaga Raya | Cawang Sentral 1 | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.29918%2C107.14870&destination=-6.25066%2C106.87375&travelmode=transit
+Jln. Industri Raya 2 | Cawang Sentral 1 | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.31381%2C107.14130&destination=-6.25066%2C106.87375&travelmode=transit
+Cafe Walk | Cawang Sentral 1 | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.27803%2C107.04740&destination=-6.25066%2C106.87375&travelmode=transit
+Pool Taksi Cawang | Cawang Sentral 1 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.25066%2C106.87375&travelmode=transit

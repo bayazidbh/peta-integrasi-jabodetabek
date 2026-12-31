@@ -1,0 +1,33 @@
+TRANSJABODETABEK B41: VIDA BEKASI - CAWANG SENTRAL
+==================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SBR. MARKETING OFFICE VIDA
+
+Simpang Cipendawa 1 | Sbr. Marketing Office Vida | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.29841%2C106.98418&destination=-6.32338%2C106.98506&travelmode=transit
+Jatibening 1 | Sbr. Marketing Office Vida | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.32338%2C106.98506&travelmode=transit
+Pool Taksi Cawang | Sbr. Marketing Office Vida | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.32338%2C106.98506&travelmode=transit
+Cawang Sentral | Sbr. Marketing Office Vida | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.32338%2C106.98506&travelmode=transit
+Jatibening 2 | Sbr. Marketing Office Vida | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.25709%2C106.94168&destination=-6.32338%2C106.98506&travelmode=transit
+Komsen | Sbr. Marketing Office Vida | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.29287%2C106.95943&destination=-6.32338%2C106.98506&travelmode=transit
+Simpang Cipendawa 2 | Sbr. Marketing Office Vida | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.29816%2C106.98422&destination=-6.32338%2C106.98506&travelmode=transit
+Jln. Raya Narogong | Sbr. Marketing Office Vida | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.30985%2C106.98446&destination=-6.32338%2C106.98506&travelmode=transit
+
+KE CAWANG SENTRAL
+
+Sbr. Marketing Office Vida | Cawang Sentral | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.32338%2C106.98506&destination=-6.25035%2C106.87357&travelmode=transit
+Simpang Cipendawa 1 | Cawang Sentral | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.29841%2C106.98418&destination=-6.25035%2C106.87357&travelmode=transit
+Komsen | Cawang Sentral | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.29287%2C106.95943&destination=-6.25035%2C106.87357&travelmode=transit
+Jatibening 1 | Cawang Sentral | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.25035%2C106.87357&travelmode=transit
+Pool Taksi Cawang | Cawang Sentral | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.25035%2C106.87357&travelmode=transit
+
+KE KOMSEN
+
+Jatibening 1 | Komsen | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.29287%2C106.95943&travelmode=transit
+Pool Taksi Cawang | Komsen | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.29287%2C106.95943&travelmode=transit
+Cawang Sentral | Komsen | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.29287%2C106.95943&travelmode=transit
+Sbr. Marketing Office Vida | Komsen | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.32338%2C106.98506&destination=-6.29287%2C106.95943&travelmode=transit
+Jatibening 2 | Komsen | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.25709%2C106.94168&destination=-6.29287%2C106.95943&travelmode=transit
+Simpang Cipendawa 1 | Komsen | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.29841%2C106.98418&destination=-6.29287%2C106.95943&travelmode=transit

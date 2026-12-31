@@ -1,0 +1,33 @@
+LRT JABODEBEK LIN CIBUBUR
+=========================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE DUKUH ATAS
+
+Harjamukti | Dukuh Atas | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Ciracas | Dukuh Atas | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciracas%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Kampung Rambutan | Dukuh Atas | 37 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kampung%20Rambutan%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+TMII | Dukuh Atas | 32 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20TMII%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cawang | Dukuh Atas | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cawang%2C%20Jakarta%20Timur&origin_place_id=ChIJCVWnhFrzaS4RjudZbXQcMvg&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Ciliwung | Dukuh Atas | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciliwung%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cikoko | Dukuh Atas | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikoko%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Pancoran | Dukuh Atas | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pancoran%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Kuningan | Dukuh Atas | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kuningan%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Rasuna Said | Dukuh Atas | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rasuna%20Said%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Setiabudi | Dukuh Atas | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+
+KE HARJAMUKTI
+
+Dukuh Atas | Harjamukti | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Setiabudi | Harjamukti | 44 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Rasuna Said | Harjamukti | 41 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rasuna%20Said%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Kuningan | Harjamukti | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kuningan%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Pancoran | Harjamukti | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pancoran%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Cikoko | Harjamukti | 30 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikoko%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Ciliwung | Harjamukti | 27 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciliwung%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Cawang | Harjamukti | 24 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cawang%2C%20Jakarta%20Timur&origin_place_id=ChIJCVWnhFrzaS4RjudZbXQcMvg&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+TMII | Harjamukti | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20TMII%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Kampung Rambutan | Harjamukti | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kampung%20Rambutan%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit
+Ciracas | Harjamukti | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciracas%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Harjamukti%2C%20Kota%20Depok&travelmode=transit

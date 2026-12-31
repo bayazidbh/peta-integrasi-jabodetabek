@@ -1,0 +1,134 @@
+BRT 1: BLOK M - KOTA
+====================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BLOK M
+
+Kali Besar | Blok M | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.24331%2C106.80175&travelmode=transit
+Museum Sejarah Jakarta | Blok M | 70 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.24331%2C106.80175&travelmode=transit
+Kota | Blok M | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.24331%2C106.80175&travelmode=transit
+Asean | Blok M | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.24331%2C106.80175&travelmode=transit
+Glodok | Blok M | 62 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.24331%2C106.80175&travelmode=transit
+Taman Sari | Blok M | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.24331%2C106.80175&travelmode=transit
+Mangga Besar | Blok M | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.24331%2C106.80175&travelmode=transit
+Sawah Besar | Blok M | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.24331%2C106.80175&travelmode=transit
+Petojo | Blok M | 54 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.24331%2C106.80175&travelmode=transit
+Harmoni | Blok M | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.24331%2C106.80175&travelmode=transit
+Tarakan | Blok M | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.24331%2C106.80175&travelmode=transit
+Tomang Raya | Blok M | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.24331%2C106.80175&travelmode=transit
+Monumen Nasional | Blok M | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.24331%2C106.80175&travelmode=transit
+Kebon Sirih | Blok M | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.24331%2C106.80175&travelmode=transit
+Kota Bambu | Blok M | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.24331%2C106.80175&travelmode=transit
+MH Thamrin | Blok M | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.24331%2C106.80175&travelmode=transit
+Kemanggisan | Blok M | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.24331%2C106.80175&travelmode=transit
+Bundaran HI Astra | Blok M | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.24331%2C106.80175&travelmode=transit
+Tosari | Blok M | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.19683%2C106.82311&destination=-6.24331%2C106.80175&travelmode=transit
+Petamburan | Blok M | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.24331%2C106.80175&travelmode=transit
+Dukuh Atas | Blok M | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.20568%2C106.82226&destination=-6.24331%2C106.80175&travelmode=transit
+Karet | Blok M | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.21243%2C106.82006&destination=-6.24331%2C106.80175&travelmode=transit
+Gerbang Pemuda | Blok M | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.24331%2C106.80175&travelmode=transit
+Bendungan Hilir | Blok M | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.21712%2C106.81531&destination=-6.24331%2C106.80175&travelmode=transit
+Polda Metro Jaya | Blok M | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.22109%2C106.81027&destination=-6.24331%2C106.80175&travelmode=transit
+Senayan Bank Jakarta | Blok M | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.24331%2C106.80175&travelmode=transit
+Rawa Barat | Blok M | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.24331%2C106.80175&travelmode=transit
+Bundaran Senayan | Blok M | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.24331%2C106.80175&travelmode=transit
+Pasar Santa | Blok M | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.24331%2C106.80175&travelmode=transit
+Masjid Agung | Blok M | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.24331%2C106.80175&travelmode=transit
+Kejaksaan Agung | Blok M | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24331%2C106.80175&travelmode=transit
+
+KE KALI BESAR
+
+Pasar Santa | Kali Besar | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.13535%2C106.81143&travelmode=transit
+Rawa Barat | Kali Besar | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.13535%2C106.81143&travelmode=transit
+Gerbang Pemuda | Kali Besar | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.13535%2C106.81143&travelmode=transit
+Blok M | Kali Besar | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.24331%2C106.80175&destination=-6.13535%2C106.81143&travelmode=transit
+Asean | Kali Besar | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.13535%2C106.81143&travelmode=transit
+Masjid Agung | Kali Besar | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.13535%2C106.81143&travelmode=transit
+Bundaran Senayan | Kali Besar | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.13535%2C106.81143&travelmode=transit
+Museum Sejarah Jakarta | Kali Besar | 55 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.13535%2C106.81143&travelmode=transit
+Senayan Bank Jakarta | Kali Besar | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.13535%2C106.81143&travelmode=transit
+Kota | Kali Besar | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.13535%2C106.81143&travelmode=transit
+Polda Metro Jaya | Kali Besar | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.22109%2C106.81027&destination=-6.13535%2C106.81143&travelmode=transit
+Bendungan Hilir | Kali Besar | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.21712%2C106.81531&destination=-6.13535%2C106.81143&travelmode=transit
+Petamburan | Kali Besar | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.13535%2C106.81143&travelmode=transit
+Karet | Kali Besar | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.21243%2C106.82006&destination=-6.13535%2C106.81143&travelmode=transit
+Dukuh Atas | Kali Besar | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.20568%2C106.82226&destination=-6.13535%2C106.81143&travelmode=transit
+Kemanggisan | Kali Besar | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.13535%2C106.81143&travelmode=transit
+Kota Bambu | Kali Besar | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.13535%2C106.81143&travelmode=transit
+Tosari | Kali Besar | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.19683%2C106.82311&destination=-6.13535%2C106.81143&travelmode=transit
+Bundaran HI Astra | Kali Besar | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.13535%2C106.81143&travelmode=transit
+Tomang Raya | Kali Besar | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.13535%2C106.81143&travelmode=transit
+MH Thamrin | Kali Besar | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.13535%2C106.81143&travelmode=transit
+Kebon Sirih | Kali Besar | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.13535%2C106.81143&travelmode=transit
+Tarakan | Kali Besar | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.13535%2C106.81143&travelmode=transit
+Monumen Nasional | Kali Besar | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.13535%2C106.81143&travelmode=transit
+Petojo | Kali Besar | 21 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.13535%2C106.81143&travelmode=transit
+Harmoni | Kali Besar | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.13535%2C106.81143&travelmode=transit
+Sawah Besar | Kali Besar | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.13535%2C106.81143&travelmode=transit
+Mangga Besar | Kali Besar | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.13535%2C106.81143&travelmode=transit
+Taman Sari | Kali Besar | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.13535%2C106.81143&travelmode=transit
+Glodok | Kali Besar | 5 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.13535%2C106.81143&travelmode=transit
+
+KE MONUMEN NASIONAL
+
+Gerbang Pemuda | Monumen Nasional | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.17625%2C106.82287&travelmode=transit
+Blok M | Monumen Nasional | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.24331%2C106.80175&destination=-6.17625%2C106.82287&travelmode=transit
+Petamburan | Monumen Nasional | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.17625%2C106.82287&travelmode=transit
+Asean | Monumen Nasional | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.17625%2C106.82287&travelmode=transit
+Masjid Agung | Monumen Nasional | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.17625%2C106.82287&travelmode=transit
+Kemanggisan | Monumen Nasional | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.17625%2C106.82287&travelmode=transit
+Bundaran Senayan | Monumen Nasional | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.17625%2C106.82287&travelmode=transit
+Kota Bambu | Monumen Nasional | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.17625%2C106.82287&travelmode=transit
+Senayan Bank Jakarta | Monumen Nasional | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.17625%2C106.82287&travelmode=transit
+Polda Metro Jaya | Monumen Nasional | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.22109%2C106.81027&destination=-6.17625%2C106.82287&travelmode=transit
+Kali Besar | Monumen Nasional | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.17625%2C106.82287&travelmode=transit
+Museum Sejarah Jakarta | Monumen Nasional | 26 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.17625%2C106.82287&travelmode=transit
+Tomang Raya | Monumen Nasional | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.17625%2C106.82287&travelmode=transit
+Bendungan Hilir | Monumen Nasional | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.21712%2C106.81531&destination=-6.17625%2C106.82287&travelmode=transit
+Kota | Monumen Nasional | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.17625%2C106.82287&travelmode=transit
+Karet | Monumen Nasional | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.21243%2C106.82006&destination=-6.17625%2C106.82287&travelmode=transit
+Tarakan | Monumen Nasional | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.17625%2C106.82287&travelmode=transit
+Glodok | Monumen Nasional | 18 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.17625%2C106.82287&travelmode=transit
+Dukuh Atas | Monumen Nasional | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.20568%2C106.82226&destination=-6.17625%2C106.82287&travelmode=transit
+Petojo | Monumen Nasional | 16 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.17625%2C106.82287&travelmode=transit
+Taman Sari | Monumen Nasional | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.17625%2C106.82287&travelmode=transit
+Mangga Besar | Monumen Nasional | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.17625%2C106.82287&travelmode=transit
+Tosari | Monumen Nasional | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.19683%2C106.82311&destination=-6.17625%2C106.82287&travelmode=transit
+Sawah Besar | Monumen Nasional | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.17625%2C106.82287&travelmode=transit
+Bundaran HI Astra | Monumen Nasional | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.17625%2C106.82287&travelmode=transit
+Harmoni | Monumen Nasional | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.17625%2C106.82287&travelmode=transit
+MH Thamrin | Monumen Nasional | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.17625%2C106.82287&travelmode=transit
+Kebon Sirih | Monumen Nasional | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.17625%2C106.82287&travelmode=transit
+
+KE BUNDARAN SENAYAN
+
+Kali Besar | Bundaran Senayan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.22787%2C106.80090&travelmode=transit
+Museum Sejarah Jakarta | Bundaran Senayan | 59 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.22787%2C106.80090&travelmode=transit
+Kota | Bundaran Senayan | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.22787%2C106.80090&travelmode=transit
+Glodok | Bundaran Senayan | 51 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.22787%2C106.80090&travelmode=transit
+Taman Sari | Bundaran Senayan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.22787%2C106.80090&travelmode=transit
+Mangga Besar | Bundaran Senayan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.22787%2C106.80090&travelmode=transit
+Sawah Besar | Bundaran Senayan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.22787%2C106.80090&travelmode=transit
+Petojo | Bundaran Senayan | 43 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.22787%2C106.80090&travelmode=transit
+Tarakan | Bundaran Senayan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.22787%2C106.80090&travelmode=transit
+Harmoni | Bundaran Senayan | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.22787%2C106.80090&travelmode=transit
+Tomang Raya | Bundaran Senayan | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.22787%2C106.80090&travelmode=transit
+Monumen Nasional | Bundaran Senayan | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.22787%2C106.80090&travelmode=transit
+Kebon Sirih | Bundaran Senayan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.22787%2C106.80090&travelmode=transit
+Kota Bambu | Bundaran Senayan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.22787%2C106.80090&travelmode=transit
+Kemanggisan | Bundaran Senayan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.22787%2C106.80090&travelmode=transit
+MH Thamrin | Bundaran Senayan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.22787%2C106.80090&travelmode=transit
+Bundaran HI Astra | Bundaran Senayan | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.22787%2C106.80090&travelmode=transit
+Tosari | Bundaran Senayan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.19683%2C106.82311&destination=-6.22787%2C106.80090&travelmode=transit
+Petamburan | Bundaran Senayan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.22787%2C106.80090&travelmode=transit
+Dukuh Atas | Bundaran Senayan | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.20568%2C106.82226&destination=-6.22787%2C106.80090&travelmode=transit
+Karet | Bundaran Senayan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.21243%2C106.82006&destination=-6.22787%2C106.80090&travelmode=transit
+Gerbang Pemuda | Bundaran Senayan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.22787%2C106.80090&travelmode=transit
+Blok M | Bundaran Senayan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24331%2C106.80175&destination=-6.22787%2C106.80090&travelmode=transit
+Bendungan Hilir | Bundaran Senayan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.21712%2C106.81531&destination=-6.22787%2C106.80090&travelmode=transit
+Asean | Bundaran Senayan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.22787%2C106.80090&travelmode=transit
+Polda Metro Jaya | Bundaran Senayan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.22109%2C106.81027&destination=-6.22787%2C106.80090&travelmode=transit
+Masjid Agung | Bundaran Senayan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.22787%2C106.80090&travelmode=transit
+Senayan Bank Jakarta | Bundaran Senayan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.22787%2C106.80090&travelmode=transit

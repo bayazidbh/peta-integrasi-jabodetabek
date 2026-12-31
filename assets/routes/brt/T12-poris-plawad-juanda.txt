@@ -1,0 +1,69 @@
+TRANSJABODETABEK T12: PORIS PLAWAD - JUANDA
+===========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE JUANDA ISTIQLAL
+
+Term. Poris Plawad | Juanda Istiqlal | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.17286%2C106.66501&destination=-6.16815%2C106.83112&travelmode=transit
+Taman Royal | Juanda Istiqlal | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.16815%2C106.83112&travelmode=transit
+Benteng Betawi | Juanda Istiqlal | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.16815%2C106.83112&travelmode=transit
+Pengayoman | Juanda Istiqlal | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.16815%2C106.83112&travelmode=transit
+St. Tanah Tinggi 1 | Juanda Istiqlal | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.16815%2C106.83112&travelmode=transit
+Kehakiman | Juanda Istiqlal | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.16815%2C106.83112&travelmode=transit
+Kb. Kangkung | Juanda Istiqlal | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.16815%2C106.83112&travelmode=transit
+SDN Sukasari Enam 1 | Juanda Istiqlal | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.16815%2C106.83112&travelmode=transit
+Tangerang City Mall 1 | Juanda Istiqlal | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.16815%2C106.83112&travelmode=transit
+Kota Ayodhya | Juanda Istiqlal | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.20064%2C106.62827&destination=-6.16815%2C106.83112&travelmode=transit
+Transmart MH Thamrin 1 | Juanda Istiqlal | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.20755%2C106.62831&destination=-6.16815%2C106.83112&travelmode=transit
+Jln. Kb. Nanas 1 | Juanda Istiqlal | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.21593%2C106.63055&destination=-6.16815%2C106.83112&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Juanda Istiqlal | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.16815%2C106.83112&travelmode=transit
+Tol Kb. Jeruk 2 | Juanda Istiqlal | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.16815%2C106.83112&travelmode=transit
+Tomang Mandala 1 | Juanda Istiqlal | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.17700%2C106.80006&destination=-6.16815%2C106.83112&travelmode=transit
+RSUD Tarakan 2 | Juanda Istiqlal | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.17096%2C106.81033&destination=-6.16815%2C106.83112&travelmode=transit
+Petojo 2 | Juanda Istiqlal | 9 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo%202&origin_place_id=ChIJtSwPkXj2aS4RwSEQcTLGfPA&destination=-6.16815%2C106.83112&travelmode=transit
+KPPU | Juanda Istiqlal | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.16721%2C106.82260&destination=-6.16815%2C106.83112&travelmode=transit
+SD Santa Maria Gambir | Juanda Istiqlal | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.16701%2C106.82442&destination=-6.16815%2C106.83112&travelmode=transit
+Pecenongan 1 | Juanda Istiqlal | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.16695%2C106.82572&destination=-6.16815%2C106.83112&travelmode=transit
+Pintu Air Juanda | Juanda Istiqlal | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16786%2C106.82997&destination=-6.16815%2C106.83112&travelmode=transit
+
+KE TERM. PORIS PLAWAD
+
+Taman Royal | Term. Poris Plawad | 164 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.17286%2C106.66501&travelmode=transit
+Benteng Betawi | Term. Poris Plawad | 161 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.17286%2C106.66501&travelmode=transit
+Pengayoman | Term. Poris Plawad | 158 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.17286%2C106.66501&travelmode=transit
+St. Tanah Tinggi 1 | Term. Poris Plawad | 157 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.17286%2C106.66501&travelmode=transit
+Kehakiman | Term. Poris Plawad | 155 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.17286%2C106.66501&travelmode=transit
+Kb. Kangkung | Term. Poris Plawad | 154 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.17286%2C106.66501&travelmode=transit
+SDN Sukasari Enam 1 | Term. Poris Plawad | 150 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.17286%2C106.66501&travelmode=transit
+Tangerang City Mall 1 | Term. Poris Plawad | 147 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.17286%2C106.66501&travelmode=transit
+Kota Ayodhya | Term. Poris Plawad | 143 | https://www.google.com/maps/dir/?api=1&origin=-6.20064%2C106.62827&destination=-6.17286%2C106.66501&travelmode=transit
+Transmart MH Thamrin 1 | Term. Poris Plawad | 140 | https://www.google.com/maps/dir/?api=1&origin=-6.20755%2C106.62831&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Kb. Nanas 1 | Term. Poris Plawad | 136 | https://www.google.com/maps/dir/?api=1&origin=-6.21593%2C106.63055&destination=-6.17286%2C106.66501&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Term. Poris Plawad | 125 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.17286%2C106.66501&travelmode=transit
+Tol Kb. Jeruk 2 | Term. Poris Plawad | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.17286%2C106.66501&travelmode=transit
+Tomang Mandala 1 | Term. Poris Plawad | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.17700%2C106.80006&destination=-6.17286%2C106.66501&travelmode=transit
+RSUD Tarakan 2 | Term. Poris Plawad | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.17096%2C106.81033&destination=-6.17286%2C106.66501&travelmode=transit
+Petojo 2 | Term. Poris Plawad | 92 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo%202&origin_place_id=ChIJtSwPkXj2aS4RwSEQcTLGfPA&destination=-6.17286%2C106.66501&travelmode=transit
+KPPU | Term. Poris Plawad | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.16721%2C106.82260&destination=-6.17286%2C106.66501&travelmode=transit
+SD Santa Maria Gambir | Term. Poris Plawad | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.16701%2C106.82442&destination=-6.17286%2C106.66501&travelmode=transit
+Pecenongan 1 | Term. Poris Plawad | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.16695%2C106.82572&destination=-6.17286%2C106.66501&travelmode=transit
+Pintu Air Juanda | Term. Poris Plawad | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.16786%2C106.82997&destination=-6.17286%2C106.66501&travelmode=transit
+Juanda Istiqlal | Term. Poris Plawad | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.16815%2C106.83112&destination=-6.17286%2C106.66501&travelmode=transit
+Pecenongan 2 | Term. Poris Plawad | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.16786%2C106.82750&destination=-6.17286%2C106.66501&travelmode=transit
+Sbr. Duta Merlin | Term. Poris Plawad | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.16849%2C106.82011&destination=-6.17286%2C106.66501&travelmode=transit
+Petojo 1 | Term. Poris Plawad | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.17011%2C106.81698&destination=-6.17286%2C106.66501&travelmode=transit
+Simpang Dinkes | Term. Poris Plawad | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17038%2C106.81543&destination=-6.17286%2C106.66501&travelmode=transit
+RSUD Tarakan 3 | Term. Poris Plawad | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.17135%2C106.80998&destination=-6.17286%2C106.66501&travelmode=transit
+Tomang Raya 2 | Term. Poris Plawad | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.17695%2C106.80049&destination=-6.17286%2C106.66501&travelmode=transit
+Tol Kb. Jeruk 1 | Term. Poris Plawad | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.17286%2C106.66501&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Term. Poris Plawad | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Kb. Nanas 2 | Term. Poris Plawad | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.21615%2C106.63049&destination=-6.17286%2C106.66501&travelmode=transit
+Transmart MH Thamrin 2 | Term. Poris Plawad | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.20770%2C106.62807&destination=-6.17286%2C106.66501&travelmode=transit
+SDN Cikokol | Term. Poris Plawad | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.20052%2C106.62807&destination=-6.17286%2C106.66501&travelmode=transit
+Tangerang City 2 | Term. Poris Plawad | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.19454%2C106.63475&destination=-6.17286%2C106.66501&travelmode=transit
+SDN Sukasari Enam 2 | Term. Poris Plawad | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18931%2C106.64182&destination=-6.17286%2C106.66501&travelmode=transit
+Mall Bale Kota | Term. Poris Plawad | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.18131%2C106.64346&destination=-6.17286%2C106.66501&travelmode=transit
+St. Tanah Tinggi 2 | Term. Poris Plawad | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.17546%2C106.64576&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Supriyadi | Term. Poris Plawad | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.17379%2C106.65622&destination=-6.17286%2C106.66501&travelmode=transit

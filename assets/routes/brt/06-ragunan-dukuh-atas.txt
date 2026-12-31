@@ -1,0 +1,67 @@
+BRT 6: RAGUNAN - DUKUH ATAS
+===========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE RAGUNAN
+
+Flyover Kuningan | Ragunan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.20278%2C106.82765&destination=-6.30572%2C106.81889&travelmode=transit
+Galunggung | Ragunan | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.20440%2C106.82338&destination=-6.30572%2C106.81889&travelmode=transit
+Setiabudi Integritas | Ragunan | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.30572%2C106.81889&travelmode=transit
+Kuningan Madya | Ragunan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.30572%2C106.81889&travelmode=transit
+Karet Kuningan | Ragunan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.30572%2C106.81889&travelmode=transit
+Rasuna Said | Ragunan | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.30572%2C106.81889&travelmode=transit
+Kuningan | Ragunan | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.30572%2C106.81889&travelmode=transit
+Patra Kuningan | Ragunan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.30572%2C106.81889&travelmode=transit
+Underpass Kuningan | Ragunan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.30572%2C106.81889&travelmode=transit
+Mampang Prapatan | Ragunan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.30572%2C106.81889&travelmode=transit
+Duren Tiga | Ragunan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Buncit | Ragunan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Jati | Ragunan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.30572%2C106.81889&travelmode=transit
+Buncit Indah | Ragunan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.30572%2C106.81889&travelmode=transit
+Pejaten | Ragunan | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Padang | Ragunan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Barat | Ragunan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.30572%2C106.81889&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Ragunan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.30572%2C106.81889&travelmode=transit
+
+KE GALUNGGUNG
+
+Ragunan | Galunggung | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.20440%2C106.82338&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Galunggung | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.20440%2C106.82338&travelmode=transit
+Jati Barat | Galunggung | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.20440%2C106.82338&travelmode=transit
+Jati Padang | Galunggung | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.20440%2C106.82338&travelmode=transit
+Pejaten | Galunggung | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.20440%2C106.82338&travelmode=transit
+Buncit Indah | Galunggung | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.20440%2C106.82338&travelmode=transit
+Warung Jati | Galunggung | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.20440%2C106.82338&travelmode=transit
+Warung Buncit | Galunggung | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.20440%2C106.82338&travelmode=transit
+Duren Tiga | Galunggung | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.20440%2C106.82338&travelmode=transit
+Mampang Prapatan | Galunggung | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.20440%2C106.82338&travelmode=transit
+Underpass Kuningan | Galunggung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.20440%2C106.82338&travelmode=transit
+Patra Kuningan | Galunggung | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.20440%2C106.82338&travelmode=transit
+Kuningan | Galunggung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.20440%2C106.82338&travelmode=transit
+Rasuna Said | Galunggung | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.20440%2C106.82338&travelmode=transit
+Karet Kuningan | Galunggung | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.20440%2C106.82338&travelmode=transit
+Kuningan Madya | Galunggung | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.20440%2C106.82338&travelmode=transit
+Setiabudi Integritas | Galunggung | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.20440%2C106.82338&travelmode=transit
+Flyover Kuningan | Galunggung | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.20278%2C106.82765&destination=-6.20440%2C106.82338&travelmode=transit
+
+KE FLYOVER KUNINGAN
+
+Ragunan | Flyover Kuningan | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.20278%2C106.82765&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Flyover Kuningan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.20278%2C106.82765&travelmode=transit
+Jati Barat | Flyover Kuningan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.20278%2C106.82765&travelmode=transit
+Jati Padang | Flyover Kuningan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.20278%2C106.82765&travelmode=transit
+Pejaten | Flyover Kuningan | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.20278%2C106.82765&travelmode=transit
+Buncit Indah | Flyover Kuningan | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.20278%2C106.82765&travelmode=transit
+Warung Jati | Flyover Kuningan | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.20278%2C106.82765&travelmode=transit
+Warung Buncit | Flyover Kuningan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.20278%2C106.82765&travelmode=transit
+Duren Tiga | Flyover Kuningan | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.20278%2C106.82765&travelmode=transit
+Mampang Prapatan | Flyover Kuningan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.20278%2C106.82765&travelmode=transit
+Underpass Kuningan | Flyover Kuningan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.20278%2C106.82765&travelmode=transit
+Patra Kuningan | Flyover Kuningan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.20278%2C106.82765&travelmode=transit
+Kuningan | Flyover Kuningan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.20278%2C106.82765&travelmode=transit
+Rasuna Said | Flyover Kuningan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.20278%2C106.82765&travelmode=transit
+Karet Kuningan | Flyover Kuningan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.20278%2C106.82765&travelmode=transit
+Kuningan Madya | Flyover Kuningan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.20278%2C106.82765&travelmode=transit
+Setiabudi Integritas | Flyover Kuningan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.20278%2C106.82765&travelmode=transit

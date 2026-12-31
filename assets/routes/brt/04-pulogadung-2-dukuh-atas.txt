@@ -1,0 +1,73 @@
+BRT 4: PULOGADUNG 2 - DUKUH ATAS
+================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE GALUNGGUNG
+
+Pasar Pulo Gadung | Galunggung | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.18744%2C106.90591&destination=-6.20440%2C106.82338&travelmode=transit
+Pulo Gadung | Galunggung | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.20440%2C106.82338&travelmode=transit
+Pemuda Merdeka | Galunggung | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.19242%2C106.90488&destination=-6.20440%2C106.82338&travelmode=transit
+Layur | Galunggung | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.19353%2C106.89910&destination=-6.20440%2C106.82338&travelmode=transit
+Bermis | Galunggung | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.20440%2C106.82338&travelmode=transit
+Pemuda Rawamangun | Galunggung | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.19350%2C106.89166&destination=-6.20440%2C106.82338&travelmode=transit
+Simpang Pramuka 2 | Galunggung | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.19246%2C106.87455&destination=-6.20440%2C106.82338&travelmode=transit
+Velodrome | Galunggung | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.19346%2C106.88830&destination=-6.20440%2C106.82338&travelmode=transit
+Kayu Jati | Galunggung | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.19327%2C106.88367&destination=-6.20440%2C106.82338&travelmode=transit
+Rawamangun | Galunggung | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.19293%2C106.88034&destination=-6.20440%2C106.82338&travelmode=transit
+Simpang Pramuka | Galunggung | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.19219%2C106.87401&destination=-6.20440%2C106.82338&travelmode=transit
+Matraman | Galunggung | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.20440%2C106.82338&travelmode=transit
+Pramuka Sari | Galunggung | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.19223%2C106.86858&destination=-6.20440%2C106.82338&travelmode=transit
+Utan Kayu | Galunggung | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.19271%2C106.86457&destination=-6.20440%2C106.82338&travelmode=transit
+Tegalan | Galunggung | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.20440%2C106.82338&travelmode=transit
+Pasar Genjing | Galunggung | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.19444%2C106.86092&destination=-6.20440%2C106.82338&travelmode=transit
+Kesatrian | Galunggung | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.20440%2C106.82338&travelmode=transit
+Flyover Pramuka | Galunggung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19891%2C106.85450&destination=-6.20440%2C106.82338&travelmode=transit
+Halte Manggarai Temporer 1 | Galunggung | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.20440%2C106.82338&travelmode=transit
+Halte Manggarai Temporer 2 | Galunggung | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.20440%2C106.82338&travelmode=transit
+Pasar Rumput | Galunggung | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.20440%2C106.82338&travelmode=transit
+Halimun | Galunggung | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.20440%2C106.82338&travelmode=transit
+
+KE PULO GADUNG
+
+Galunggung | Pulo Gadung | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.20440%2C106.82338&destination=-6.18317%2C106.90891&travelmode=transit
+Halimun | Pulo Gadung | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Rumput | Pulo Gadung | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.18317%2C106.90891&travelmode=transit
+Simpang Pramuka 2 | Pulo Gadung | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.19246%2C106.87455&destination=-6.18317%2C106.90891&travelmode=transit
+Halte Manggarai Temporer 1 | Pulo Gadung | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.18317%2C106.90891&travelmode=transit
+Flyover Pramuka | Pulo Gadung | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.19891%2C106.85450&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Genjing | Pulo Gadung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.19444%2C106.86092&destination=-6.18317%2C106.90891&travelmode=transit
+Utan Kayu | Pulo Gadung | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.19271%2C106.86457&destination=-6.18317%2C106.90891&travelmode=transit
+Pramuka Sari | Pulo Gadung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19223%2C106.86858&destination=-6.18317%2C106.90891&travelmode=transit
+Simpang Pramuka | Pulo Gadung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19219%2C106.87401&destination=-6.18317%2C106.90891&travelmode=transit
+Simpang Pramuka 1 | Pulo Gadung | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.19182%2C106.87328&destination=-6.18317%2C106.90891&travelmode=transit
+Rawamangun | Pulo Gadung | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.19293%2C106.88034&destination=-6.18317%2C106.90891&travelmode=transit
+Kayu Jati | Pulo Gadung | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.19327%2C106.88367&destination=-6.18317%2C106.90891&travelmode=transit
+Velodrome | Pulo Gadung | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.19346%2C106.88830&destination=-6.18317%2C106.90891&travelmode=transit
+Pemuda Rawamangun | Pulo Gadung | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.19350%2C106.89166&destination=-6.18317%2C106.90891&travelmode=transit
+Layur | Pulo Gadung | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.19353%2C106.89910&destination=-6.18317%2C106.90891&travelmode=transit
+Pemuda Merdeka | Pulo Gadung | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.19242%2C106.90488&destination=-6.18317%2C106.90891&travelmode=transit
+Bermis | Pulo Gadung | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Pulo Gadung | Pulo Gadung | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.18744%2C106.90591&destination=-6.18317%2C106.90891&travelmode=transit
+
+KE FLYOVER PRAMUKA
+
+Pulo Gadung | Flyover Pramuka | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.19891%2C106.85450&travelmode=transit
+Bermis | Flyover Pramuka | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.19891%2C106.85450&travelmode=transit
+Pasar Pulo Gadung | Flyover Pramuka | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.18744%2C106.90591&destination=-6.19891%2C106.85450&travelmode=transit
+Pemuda Merdeka | Flyover Pramuka | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19242%2C106.90488&destination=-6.19891%2C106.85450&travelmode=transit
+Layur | Flyover Pramuka | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.19353%2C106.89910&destination=-6.19891%2C106.85450&travelmode=transit
+Pemuda Rawamangun | Flyover Pramuka | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.19350%2C106.89166&destination=-6.19891%2C106.85450&travelmode=transit
+Galunggung | Flyover Pramuka | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20440%2C106.82338&destination=-6.19891%2C106.85450&travelmode=transit
+Velodrome | Flyover Pramuka | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.19346%2C106.88830&destination=-6.19891%2C106.85450&travelmode=transit
+Kayu Jati | Flyover Pramuka | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.19327%2C106.88367&destination=-6.19891%2C106.85450&travelmode=transit
+Rawamangun | Flyover Pramuka | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.19293%2C106.88034&destination=-6.19891%2C106.85450&travelmode=transit
+Halimun | Flyover Pramuka | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.19891%2C106.85450&travelmode=transit
+Simpang Pramuka | Flyover Pramuka | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.19219%2C106.87401&destination=-6.19891%2C106.85450&travelmode=transit
+Simpang Pramuka 2 | Flyover Pramuka | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.19246%2C106.87455&destination=-6.19891%2C106.85450&travelmode=transit
+Pasar Rumput | Flyover Pramuka | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.19891%2C106.85450&travelmode=transit
+Pramuka Sari | Flyover Pramuka | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.19223%2C106.86858&destination=-6.19891%2C106.85450&travelmode=transit
+Halte Manggarai Temporer 1 | Flyover Pramuka | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.19891%2C106.85450&travelmode=transit
+Utan Kayu | Flyover Pramuka | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.19271%2C106.86457&destination=-6.19891%2C106.85450&travelmode=transit
+Pasar Genjing | Flyover Pramuka | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.19444%2C106.86092&destination=-6.19891%2C106.85450&travelmode=transit

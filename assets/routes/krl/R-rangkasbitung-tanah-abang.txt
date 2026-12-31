@@ -1,0 +1,93 @@
+KRL LIN RANGKASBITUNG
+=====================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE RANGKASBITUNG
+
+Tanah Abang | Rangkasbitung | 104 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Palmerah | Rangkasbitung | 98 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Palmerah%2C%20Jakarta%20Pusat&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Kebayoran | Rangkasbitung | 92 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kebayoran%2C%20Jakarta%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Pondok Ranji | Rangkasbitung | 84 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Ranji%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Jurangmangu | Rangkasbitung | 81 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jurangmangu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Sudimara | Rangkasbitung | 77 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudimara%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Rawa Buntu | Rangkasbitung | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buntu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Serpong | Rangkasbitung | 68 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serpong%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cisauk | Rangkasbitung | 63 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisauk%2C%20Kabupaten%20Tangerang&origin_place_id=ChIJgQjeTL3kaS4RXLXDI452ofo&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cicayur | Rangkasbitung | 59 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicayur%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Jatake | Rangkasbitung | 56 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatake%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Parung Panjang | Rangkasbitung | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cilejit | Rangkasbitung | 45 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilejit%2C%20Kabupaten%20Bogor&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Daru | Rangkasbitung | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Daru%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Tenjo | Rangkasbitung | 34 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tenjo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Tigaraksa | Rangkasbitung | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cikoya | Rangkasbitung | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikoya%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Maja | Rangkasbitung | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maja%2C%20Kabupaten%20Lebak&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Citeras | Rangkasbitung | 12 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citeras%2C%20Kabupaten%20Lebak&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+
+KE TANAH ABANG
+
+Rangkasbitung | Tanah Abang | 102 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Citeras | Tanah Abang | 89 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citeras%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Maja | Tanah Abang | 80 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maja%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Cikoya | Tanah Abang | 76 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikoya%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Tigaraksa | Tanah Abang | 72 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Tenjo | Tanah Abang | 67 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tenjo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Daru | Tanah Abang | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Daru%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Cilejit | Tanah Abang | 56 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilejit%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Parung Panjang | Tanah Abang | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Jatake | Tanah Abang | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatake%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Cicayur | Tanah Abang | 43 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicayur%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Cisauk | Tanah Abang | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisauk%2C%20Kabupaten%20Tangerang&origin_place_id=ChIJgQjeTL3kaS4RXLXDI452ofo&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Serpong | Tanah Abang | 34 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serpong%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Rawa Buntu | Tanah Abang | 30 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buntu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Sudimara | Tanah Abang | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudimara%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Jurangmangu | Tanah Abang | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jurangmangu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Pondok Ranji | Tanah Abang | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Ranji%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Kebayoran | Tanah Abang | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kebayoran%2C%20Jakarta%20Selatan&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+Palmerah | Tanah Abang | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Palmerah%2C%20Jakarta%20Pusat&destination=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&travelmode=transit
+
+KE PARUNG PANJANG
+
+Tanah Abang | Parung Panjang | 52 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Rangkasbitung | Parung Panjang | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Palmerah | Parung Panjang | 46 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Palmerah%2C%20Jakarta%20Pusat&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Kebayoran | Parung Panjang | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kebayoran%2C%20Jakarta%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Citeras | Parung Panjang | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citeras%2C%20Kabupaten%20Lebak&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Pondok Ranji | Parung Panjang | 32 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Ranji%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Jurangmangu | Parung Panjang | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jurangmangu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Maja | Parung Panjang | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maja%2C%20Kabupaten%20Lebak&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Sudimara | Parung Panjang | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudimara%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Cikoya | Parung Panjang | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikoya%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Rawa Buntu | Parung Panjang | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buntu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Tigaraksa | Parung Panjang | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Serpong | Parung Panjang | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serpong%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Tenjo | Parung Panjang | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tenjo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Cisauk | Parung Panjang | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisauk%2C%20Kabupaten%20Tangerang&origin_place_id=ChIJgQjeTL3kaS4RXLXDI452ofo&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Daru | Parung Panjang | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Daru%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Cicayur | Parung Panjang | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicayur%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Cilejit | Parung Panjang | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilejit%2C%20Kabupaten%20Bogor&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+Jatake | Parung Panjang | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatake%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&travelmode=transit
+
+KE TIGARAKSA
+
+Tanah Abang | Tigaraksa | 74 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Palmerah | Tigaraksa | 68 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Palmerah%2C%20Jakarta%20Pusat&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Kebayoran | Tigaraksa | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kebayoran%2C%20Jakarta%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Pondok Ranji | Tigaraksa | 54 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Ranji%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Jurangmangu | Tigaraksa | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jurangmangu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Sudimara | Tigaraksa | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudimara%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Rawa Buntu | Tigaraksa | 43 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buntu%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Serpong | Tigaraksa | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serpong%2C%20Kota%20Tangerang%20Selatan&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Cisauk | Tigaraksa | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisauk%2C%20Kabupaten%20Tangerang&origin_place_id=ChIJgQjeTL3kaS4RXLXDI452ofo&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Cicayur | Tigaraksa | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicayur%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Rangkasbitung | Tigaraksa | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Jatake | Tigaraksa | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatake%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Parung Panjang | Tigaraksa | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Parung%20Panjang%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Citeras | Tigaraksa | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citeras%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Cilejit | Tigaraksa | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilejit%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Daru | Tigaraksa | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Daru%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Maja | Tigaraksa | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maja%2C%20Kabupaten%20Lebak&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Tenjo | Tigaraksa | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tenjo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit
+Cikoya | Tigaraksa | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikoya%2C%20Kabupaten%20Tangerang&destination=Stasiun%20Tigaraksa%2C%20Kabupaten%20Tangerang&travelmode=transit

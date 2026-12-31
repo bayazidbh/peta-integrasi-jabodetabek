@@ -1,0 +1,38 @@
+TRANSJABODETABEK P11: BLOK M - BOGOR
+====================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BLOK M JALUR 4
+
+Botani Square | Blok M Jalur 4 | 105 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Botani%20Square&origin_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&destination=-6.24347%2C106.80188&travelmode=transit
+Mall Bellanova Sentul | Blok M Jalur 4 | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.56590%2C106.84481&destination=-6.24347%2C106.80188&travelmode=transit
+Sentul | Blok M Jalur 4 | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.53185%2C106.85174&destination=-6.24347%2C106.80188&travelmode=transit
+Simpang Sentul | Blok M Jalur 4 | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.53129%2C106.85176&destination=-6.24347%2C106.80188&travelmode=transit
+Pintu Tol Citeureup 1 | Blok M Jalur 4 | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.48535%2C106.87203&destination=-6.24347%2C106.80188&travelmode=transit
+Cibubur Junction | Blok M Jalur 4 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.36874%2C106.89366&destination=-6.24347%2C106.80188&travelmode=transit
+Pancoran | Blok M Jalur 4 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.24347%2C106.80188&travelmode=transit
+Tegal Mampang | Blok M Jalur 4 | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.24347%2C106.80188&travelmode=transit
+Rawa Barat | Blok M Jalur 4 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.24347%2C106.80188&travelmode=transit
+Pasar Santa | Blok M Jalur 4 | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.24347%2C106.80188&travelmode=transit
+Kejaksaan Agung | Blok M Jalur 4 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24347%2C106.80188&travelmode=transit
+
+KE BOTANI SQUARE
+
+Blok M Jalur 4 | Botani Square | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.24347%2C106.80188&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Pasar Santa | Botani Square | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Rawa Barat | Botani Square | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Pancoran | Botani Square | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Pancoran Tugu | Botani Square | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Buperta Cibubur | Botani Square | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.36961%2C106.89619&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Pintu Tol Citeureup 2 | Botani Square | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.48514%2C106.87340&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Monumen Pancakarsa | Botani Square | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.53248%2C106.85365&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+Mall Bellanova Sentul | Botani Square | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.56590%2C106.84481&destination=Halte%20Botani%20Square&destination_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&travelmode=transit
+
+KE PINTU TOL CITEUREUP 1
+
+Botani Square | Pintu Tol Citeureup 1 | 39 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Botani%20Square&origin_place_id=ChIJ7YthMYfFaS4RVk_vW_KgVQg&destination=-6.48535%2C106.87203&travelmode=transit
+Mall Bellanova Sentul | Pintu Tol Citeureup 1 | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.56590%2C106.84481&destination=-6.48535%2C106.87203&travelmode=transit
+Sentul | Pintu Tol Citeureup 1 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.53185%2C106.85174&destination=-6.48535%2C106.87203&travelmode=transit
+Simpang Sentul | Pintu Tol Citeureup 1 | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.53129%2C106.85176&destination=-6.48535%2C106.87203&travelmode=transit

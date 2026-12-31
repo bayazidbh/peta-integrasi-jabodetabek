@@ -1,0 +1,31 @@
+LRT JAKARTA
+===========
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE KELAPA GADING
+
+Manggarai | Kelapa Gading | 27 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Proklamasi | Kelapa Gading | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Proklamasi%2C%20Jakarta%20Pusat&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Matraman | Kelapa Gading | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Pramuka | Kelapa Gading | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pramuka%2C%20Jakarta%20Pusat&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Rawamangun | Kelapa Gading | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rawamangun%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Velodrome | Kelapa Gading | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Velodrome%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Equestrian | Kelapa Gading | 12 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Equestrian%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Pulomas | Kelapa Gading | 10 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pulomas%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Boulevard Selatan | Kelapa Gading | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Boulevard%20Selatan%2C%20Jakarta%20Utara&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+Boulevard Utara | Kelapa Gading | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Boulevard%20Utara%2C%20Jakarta%20Utara&destination=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&destination_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&travelmode=transit
+
+KE MANGGARAI
+
+Kelapa Gading | Manggarai | 27 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kelapa%20Gading%2C%20Jakarta%20Utara&origin_place_id=ChIJOUCuHcuKaS4RGc2IL_gHxbs&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Boulevard Utara | Manggarai | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Boulevard%20Utara%2C%20Jakarta%20Utara&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Boulevard Selatan | Manggarai | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Boulevard%20Selatan%2C%20Jakarta%20Utara&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pulomas | Manggarai | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pulomas%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Equestrian | Manggarai | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Equestrian%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Velodrome | Manggarai | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Velodrome%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Rawamangun | Manggarai | 10 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rawamangun%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pramuka | Manggarai | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pramuka%2C%20Jakarta%20Pusat&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Matraman | Manggarai | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Proklamasi | Manggarai | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Proklamasi%2C%20Jakarta%20Pusat&destination=Stasiun%20LRT%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit

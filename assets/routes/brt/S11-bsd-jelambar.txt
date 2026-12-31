@@ -1,0 +1,87 @@
+TRANSJABODETABEK S11: BSD - JELAMBAR
+====================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE JELAMBAR 2
+
+Serpong BSD | Jelambar 2 | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.29911%2C106.66566&destination=-6.16671%2C106.78643&travelmode=transit
+BSD City 1 | Jelambar 2 | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.29943%2C106.66668&destination=-6.16671%2C106.78643&travelmode=transit
+Wisma BCA | Jelambar 2 | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.29529%2C106.66633&destination=-6.16671%2C106.78643&travelmode=transit
+Samsat BSD | Jelambar 2 | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.29101%2C106.66580&destination=-6.16671%2C106.78643&travelmode=transit
+ITC Serpong 1 | Jelambar 2 | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.28602%2C106.66493&destination=-6.16671%2C106.78643&travelmode=transit
+Ruko BSD Sektor 7 | Jelambar 2 | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.28103%2C106.66287&destination=-6.16671%2C106.78643&travelmode=transit
+BSD Plaza 1 | Jelambar 2 | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.27826%2C106.66103&destination=-6.16671%2C106.78643&travelmode=transit
+Melati Mas Residence 1 | Jelambar 2 | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.27134%2C106.65549&destination=-6.16671%2C106.78643&travelmode=transit
+WTC Matahari 1 | Jelambar 2 | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.26681%2C106.65449&destination=-6.16671%2C106.78643&travelmode=transit
+Les Belles Maisons 1 | Jelambar 2 | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.26258%2C106.65378&destination=-6.16671%2C106.78643&travelmode=transit
+RS Asshobirin 1 | Jelambar 2 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.25863%2C106.65185&destination=-6.16671%2C106.78643&travelmode=transit
+SDN Pondok Jagung 1 | Jelambar 2 | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.25626%2C106.65132&destination=-6.16671%2C106.78643&travelmode=transit
+Batalyon Kavaleri 1 | Jelambar 2 | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.25281%2C106.65064&destination=-6.16671%2C106.78643&travelmode=transit
+Lotte Mart Serpong 1 | Jelambar 2 | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.24816%2C106.64973&destination=-6.16671%2C106.78643&travelmode=transit
+Bundaran Alam Sutera 1 | Jelambar 2 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.24411%2C106.64889&destination=-6.16671%2C106.78643&travelmode=transit
+Masjid At Taqwa | Jelambar 2 | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.24055%2C106.64720&destination=-6.16671%2C106.78643&travelmode=transit
+Bhayangkara 1 | Jelambar 2 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.23695%2C106.64549&destination=-6.16671%2C106.78643&travelmode=transit
+Pratama Abadi | Jelambar 2 | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.23312%2C106.64256&destination=-6.16671%2C106.78643&travelmode=transit
+Gading Serpong 1 | Jelambar 2 | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.23073%2C106.64138&destination=-6.16671%2C106.78643&travelmode=transit
+Warung Mangga 1 | Jelambar 2 | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22590%2C106.63778&destination=-6.16671%2C106.78643&travelmode=transit
+Kb. Nanas | Jelambar 2 | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.22129%2C106.63364&destination=-6.16671%2C106.78643&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Jelambar 2 | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.16671%2C106.78643&travelmode=transit
+Tol Kb. Jeruk 2 | Jelambar 2 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.16671%2C106.78643&travelmode=transit
+Taman Anggrek | Jelambar 2 | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17624%2C106.79281&destination=-6.16671%2C106.78643&travelmode=transit
+UKRIDA | Jelambar 2 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.17237%2C106.78870&destination=-6.16671%2C106.78643&travelmode=transit
+Univ. Tarumanegara 2 | Jelambar 2 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16975%2C106.78770&destination=-6.16671%2C106.78643&travelmode=transit
+
+KE SERPONG BSD
+
+BSD City 1 | Serpong BSD | 174 | https://www.google.com/maps/dir/?api=1&origin=-6.29943%2C106.66668&destination=-6.29911%2C106.66566&travelmode=transit
+Wisma BCA | Serpong BSD | 172 | https://www.google.com/maps/dir/?api=1&origin=-6.29529%2C106.66633&destination=-6.29911%2C106.66566&travelmode=transit
+Samsat BSD | Serpong BSD | 169 | https://www.google.com/maps/dir/?api=1&origin=-6.29101%2C106.66580&destination=-6.29911%2C106.66566&travelmode=transit
+ITC Serpong 1 | Serpong BSD | 167 | https://www.google.com/maps/dir/?api=1&origin=-6.28602%2C106.66493&destination=-6.29911%2C106.66566&travelmode=transit
+Ruko BSD Sektor 7 | Serpong BSD | 164 | https://www.google.com/maps/dir/?api=1&origin=-6.28103%2C106.66287&destination=-6.29911%2C106.66566&travelmode=transit
+BSD Plaza 1 | Serpong BSD | 163 | https://www.google.com/maps/dir/?api=1&origin=-6.27826%2C106.66103&destination=-6.29911%2C106.66566&travelmode=transit
+Melati Mas Residence 1 | Serpong BSD | 160 | https://www.google.com/maps/dir/?api=1&origin=-6.27134%2C106.65549&destination=-6.29911%2C106.66566&travelmode=transit
+WTC Matahari 1 | Serpong BSD | 157 | https://www.google.com/maps/dir/?api=1&origin=-6.26681%2C106.65449&destination=-6.29911%2C106.66566&travelmode=transit
+Les Belles Maisons 1 | Serpong BSD | 155 | https://www.google.com/maps/dir/?api=1&origin=-6.26258%2C106.65378&destination=-6.29911%2C106.66566&travelmode=transit
+RS Asshobirin 1 | Serpong BSD | 153 | https://www.google.com/maps/dir/?api=1&origin=-6.25863%2C106.65185&destination=-6.29911%2C106.66566&travelmode=transit
+SDN Pondok Jagung 1 | Serpong BSD | 152 | https://www.google.com/maps/dir/?api=1&origin=-6.25626%2C106.65132&destination=-6.29911%2C106.66566&travelmode=transit
+Batalyon Kavaleri 1 | Serpong BSD | 150 | https://www.google.com/maps/dir/?api=1&origin=-6.25281%2C106.65064&destination=-6.29911%2C106.66566&travelmode=transit
+Lotte Mart Serpong 1 | Serpong BSD | 147 | https://www.google.com/maps/dir/?api=1&origin=-6.24816%2C106.64973&destination=-6.29911%2C106.66566&travelmode=transit
+Bundaran Alam Sutera 1 | Serpong BSD | 145 | https://www.google.com/maps/dir/?api=1&origin=-6.24411%2C106.64889&destination=-6.29911%2C106.66566&travelmode=transit
+Masjid At Taqwa | Serpong BSD | 143 | https://www.google.com/maps/dir/?api=1&origin=-6.24055%2C106.64720&destination=-6.29911%2C106.66566&travelmode=transit
+Bhayangkara 1 | Serpong BSD | 141 | https://www.google.com/maps/dir/?api=1&origin=-6.23695%2C106.64549&destination=-6.29911%2C106.66566&travelmode=transit
+Pratama Abadi | Serpong BSD | 138 | https://www.google.com/maps/dir/?api=1&origin=-6.23312%2C106.64256&destination=-6.29911%2C106.66566&travelmode=transit
+Gading Serpong 1 | Serpong BSD | 136 | https://www.google.com/maps/dir/?api=1&origin=-6.23073%2C106.64138&destination=-6.29911%2C106.66566&travelmode=transit
+Warung Mangga 1 | Serpong BSD | 134 | https://www.google.com/maps/dir/?api=1&origin=-6.22590%2C106.63778&destination=-6.29911%2C106.66566&travelmode=transit
+Kb. Nanas | Serpong BSD | 131 | https://www.google.com/maps/dir/?api=1&origin=-6.22129%2C106.63364&destination=-6.29911%2C106.66566&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Serpong BSD | 120 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.29911%2C106.66566&travelmode=transit
+Tol Kb. Jeruk 2 | Serpong BSD | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.29911%2C106.66566&travelmode=transit
+Taman Anggrek | Serpong BSD | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.17624%2C106.79281&destination=-6.29911%2C106.66566&travelmode=transit
+UKRIDA | Serpong BSD | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.17237%2C106.78870&destination=-6.29911%2C106.66566&travelmode=transit
+Univ. Tarumanegara 2 | Serpong BSD | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.16975%2C106.78770&destination=-6.29911%2C106.66566&travelmode=transit
+Jelambar 2 | Serpong BSD | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.16671%2C106.78643&destination=-6.29911%2C106.66566&travelmode=transit
+Univ. Trisakti | Serpong BSD | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.16866%2C106.78850&destination=-6.29911%2C106.66566&travelmode=transit
+Univ. Tarumanegara | Serpong BSD | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.16976%2C106.78866&destination=-6.29911%2C106.66566&travelmode=transit
+Gerbang Tol Tj. Duren | Serpong BSD | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.17323%2C106.79049&destination=-6.29911%2C106.66566&travelmode=transit
+Jln. Gelong Baru Utara | Serpong BSD | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.17568%2C106.79315&destination=-6.29911%2C106.66566&travelmode=transit
+Tol Kb. Jeruk 1 | Serpong BSD | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.29911%2C106.66566&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Serpong BSD | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.29911%2C106.66566&travelmode=transit
+Warung Mangga 2 | Serpong BSD | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.22573%2C106.63785&destination=-6.29911%2C106.66566&travelmode=transit
+Gading Serpong 2 | Serpong BSD | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.23046%2C106.64147&destination=-6.29911%2C106.66566&travelmode=transit
+Pakualam | Serpong BSD | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.23286%2C106.64262&destination=-6.29911%2C106.66566&travelmode=transit
+Bhayangkara 2 | Serpong BSD | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.23671%2C106.64559&destination=-6.29911%2C106.66566&travelmode=transit
+Sutera Niaga 2 | Serpong BSD | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.24049%2C106.64740&destination=-6.29911%2C106.66566&travelmode=transit
+Bundaran Alam Sutera 2 | Serpong BSD | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.24390%2C106.64901&destination=-6.29911%2C106.66566&travelmode=transit
+Lotte Mart Serpong 2 | Serpong BSD | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.24812%2C106.64991&destination=-6.29911%2C106.66566&travelmode=transit
+Batalyon Kavaleri 2 | Serpong BSD | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.25270%2C106.65081&destination=-6.29911%2C106.66566&travelmode=transit
+SDN Pondok Jagung 2 | Serpong BSD | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.25613%2C106.65144&destination=-6.29911%2C106.66566&travelmode=transit
+RS Asshobirin 2 | Serpong BSD | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.25848%2C106.65199&destination=-6.29911%2C106.66566&travelmode=transit
+Les Belles Maisons 2 | Serpong BSD | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.26239%2C106.65391&destination=-6.29911%2C106.66566&travelmode=transit
+WTC Matahari 2 | Serpong BSD | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.26672%2C106.65469&destination=-6.29911%2C106.66566&travelmode=transit
+Melati Mas Residence 2 | Serpong BSD | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.27129%2C106.65563&destination=-6.29911%2C106.66566&travelmode=transit
+Sinarmas Land | Serpong BSD | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.27800%2C106.66120&destination=-6.29911%2C106.66566&travelmode=transit
+BSD Plaza 2 | Serpong BSD | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.28085%2C106.66305&destination=-6.29911%2C106.66566&travelmode=transit
+ITC Serpong 2 | Serpong BSD | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.28662%2C106.66563&destination=-6.29911%2C106.66566&travelmode=transit
+Astek | Serpong BSD | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.29117%2C106.66598&destination=-6.29911%2C106.66566&travelmode=transit
+Teraskota | Serpong BSD | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.29526%2C106.66658&destination=-6.29911%2C106.66566&travelmode=transit

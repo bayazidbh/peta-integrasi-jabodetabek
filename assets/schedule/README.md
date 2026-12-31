@@ -24,7 +24,7 @@ Bukan data real-time; periksa aplikasi operator sebelum berangkat.
 
 - [LRT Jabodebek Lin Bekasi](lrt/BK-jati-mulya-dukuh-atas.txt)
 - [LRT Jabodebek Lin Cibubur](lrt/CB-harjamukti-dukuh-atas.txt)
-- [LRT Jakarta](lrt/S-pegangsaan-dua-manggarai.txt)
+- [LRT Jakarta](lrt/S-kelapa-gading-manggarai.txt)
 
 ## BRT dan TransJabodetabek (jam perkiraan)
 

@@ -1,0 +1,65 @@
+BRT 3F: KALIDERES - SENAYAN BANK JAKARTA
+========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SENAYAN BANK JAKARTA
+
+Kalideres | Senayan Bank Jakarta | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.15441%2C106.70549&destination=-6.22423%2C106.80577&travelmode=transit
+Pesakih | Senayan Bank Jakarta | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.22423%2C106.80577&travelmode=transit
+Sumur Bor | Senayan Bank Jakarta | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.22423%2C106.80577&travelmode=transit
+Rawa Buaya | Senayan Bank Jakarta | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.22423%2C106.80577&travelmode=transit
+Jembatan Baru | Senayan Bank Jakarta | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.22423%2C106.80577&travelmode=transit
+Pulo Nangka | Senayan Bank Jakarta | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.22423%2C106.80577&travelmode=transit
+Jembatan Gantung | Senayan Bank Jakarta | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.22423%2C106.80577&travelmode=transit
+Taman Kota | Senayan Bank Jakarta | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.22423%2C106.80577&travelmode=transit
+Damai | Senayan Bank Jakarta | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.22423%2C106.80577&travelmode=transit
+Jelambar | Senayan Bank Jakarta | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.22423%2C106.80577&travelmode=transit
+Grogol Reformasi | Senayan Bank Jakarta | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.22423%2C106.80577&travelmode=transit
+Tanjung Duren | Senayan Bank Jakarta | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.22423%2C106.80577&travelmode=transit
+Kota Bambu | Senayan Bank Jakarta | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.22423%2C106.80577&travelmode=transit
+Kemanggisan | Senayan Bank Jakarta | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.22423%2C106.80577&travelmode=transit
+Rawa Barat | Senayan Bank Jakarta | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.22423%2C106.80577&travelmode=transit
+Petamburan | Senayan Bank Jakarta | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.22423%2C106.80577&travelmode=transit
+Gerbang Pemuda | Senayan Bank Jakarta | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.22423%2C106.80577&travelmode=transit
+
+KE KALIDERES
+
+Rawa Barat | Kalideres | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.15441%2C106.70549&travelmode=transit
+Grogol Reformasi | Kalideres | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.15441%2C106.70549&travelmode=transit
+Senayan Bank Jakarta | Kalideres | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.15441%2C106.70549&travelmode=transit
+Gerbang Pemuda | Kalideres | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.15441%2C106.70549&travelmode=transit
+Petamburan | Kalideres | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.15441%2C106.70549&travelmode=transit
+Kemanggisan | Kalideres | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.15441%2C106.70549&travelmode=transit
+Kota Bambu | Kalideres | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.15441%2C106.70549&travelmode=transit
+Tanjung Duren | Kalideres | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.15441%2C106.70549&travelmode=transit
+Jelambar | Kalideres | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.15441%2C106.70549&travelmode=transit
+Damai | Kalideres | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.15441%2C106.70549&travelmode=transit
+Taman Kota | Kalideres | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.15441%2C106.70549&travelmode=transit
+Jembatan Gantung | Kalideres | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.15441%2C106.70549&travelmode=transit
+Pulo Nangka | Kalideres | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.15441%2C106.70549&travelmode=transit
+Jembatan Baru | Kalideres | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.15441%2C106.70549&travelmode=transit
+Rawa Buaya | Kalideres | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.15441%2C106.70549&travelmode=transit
+Sumur Bor | Kalideres | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.15441%2C106.70549&travelmode=transit
+Pesakih | Kalideres | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.15441%2C106.70549&travelmode=transit
+
+KE PETAMBURAN
+
+Kalideres | Petamburan | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.15441%2C106.70549&destination=-6.20196%2C106.79991&travelmode=transit
+Pesakih | Petamburan | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.20196%2C106.79991&travelmode=transit
+Sumur Bor | Petamburan | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.20196%2C106.79991&travelmode=transit
+Rawa Buaya | Petamburan | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.20196%2C106.79991&travelmode=transit
+Jembatan Baru | Petamburan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.20196%2C106.79991&travelmode=transit
+Pulo Nangka | Petamburan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.20196%2C106.79991&travelmode=transit
+Jembatan Gantung | Petamburan | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.20196%2C106.79991&travelmode=transit
+Taman Kota | Petamburan | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.20196%2C106.79991&travelmode=transit
+Rawa Barat | Petamburan | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.20196%2C106.79991&travelmode=transit
+Damai | Petamburan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.20196%2C106.79991&travelmode=transit
+Jelambar | Petamburan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.20196%2C106.79991&travelmode=transit
+Grogol Reformasi | Petamburan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.20196%2C106.79991&travelmode=transit
+Senayan Bank Jakarta | Petamburan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.20196%2C106.79991&travelmode=transit
+Tanjung Duren | Petamburan | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.20196%2C106.79991&travelmode=transit
+Kota Bambu | Petamburan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.20196%2C106.79991&travelmode=transit
+Gerbang Pemuda | Petamburan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.20196%2C106.79991&travelmode=transit
+Kemanggisan | Petamburan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.20196%2C106.79991&travelmode=transit

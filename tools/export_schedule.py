@@ -24,7 +24,7 @@ RAIL = [  # folder, file name, title, timetable codes, source, note
     ("mrt", "M-lebak-bulus-bundaran-hi", "MRT Jakarta", ["MRT"], "Papan jadwal operator, 6 September 2026", "Nomor adalah urutan keberangkatan, bukan nomor resmi."),
     ("lrt", "BK-jati-mulya-dukuh-atas", "LRT Jabodebek Lin Bekasi", ["LRTB"], "GTFS LRT Jabodebek, cocok dengan papan jadwal operator 6 September 2026", "Nomor adalah urutan keberangkatan, bukan nomor resmi."),
     ("lrt", "CB-harjamukti-dukuh-atas", "LRT Jabodebek Lin Cibubur", ["LRTC"], "GTFS LRT Jabodebek, cocok dengan papan jadwal operator 6 September 2026", "Nomor adalah urutan keberangkatan, bukan nomor resmi."),
-    ("lrt", "S-pegangsaan-dua-manggarai", "LRT Jakarta", ["LRTJ"], "ModaHub, November 2026", "Jam di Matraman dan Proklamasi adalah perkiraan. Mulai 1 Januari 2027 jam layanan menjadi 05.00-00.20,\nsehingga jadwal ini perlu diperbarui. Nomor adalah urutan keberangkatan, bukan nomor resmi."),
+    ("lrt", "S-kelapa-gading-manggarai", "LRT Jakarta", ["LRTJ"], "ModaHub, November 2026", "Jam di Matraman dan Proklamasi adalah perkiraan. Mulai 1 Januari 2027 jam layanan menjadi 05.00-00.20,\nsehingga jadwal ini perlu diperbarui. Nomor adalah urutan keberangkatan, bukan nomor resmi."),
 ]
 hm = lambda t: "%02d.%02d" % (t // 60 % 24, t % 60)
 

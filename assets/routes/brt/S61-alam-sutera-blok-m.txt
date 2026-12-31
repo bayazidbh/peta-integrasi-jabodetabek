@@ -1,0 +1,82 @@
+TRANSJABODETABEK S61: ALAM SUTERA - BLOK M
+==========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE GERBANG PEMUDA
+
+Flavor Bliss | Gerbang Pemuda | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24415%2C106.65083&destination=-6.21401%2C106.80858&travelmode=transit
+Olivia | Gerbang Pemuda | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.23581%2C106.65900&destination=-6.21401%2C106.80858&travelmode=transit
+Mall | Gerbang Pemuda | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22232%2C106.65501&destination=-6.21401%2C106.80858&travelmode=transit
+IKEA | Gerbang Pemuda | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.22057%2C106.66288&destination=-6.21401%2C106.80858&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Gerbang Pemuda | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.21401%2C106.80858&travelmode=transit
+Tol Kb. Jeruk 2 | Gerbang Pemuda | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.21401%2C106.80858&travelmode=transit
+Kejaksaan Agung | Gerbang Pemuda | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.21401%2C106.80858&travelmode=transit
+Blok M Jalur 4 | Gerbang Pemuda | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.24347%2C106.80188&destination=-6.21401%2C106.80858&travelmode=transit
+Asean | Gerbang Pemuda | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.21401%2C106.80858&travelmode=transit
+Kota Bambu | Gerbang Pemuda | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.21401%2C106.80858&travelmode=transit
+Masjid Agung | Gerbang Pemuda | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.21401%2C106.80858&travelmode=transit
+Kemanggisan | Gerbang Pemuda | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.21401%2C106.80858&travelmode=transit
+Bundaran Senayan | Gerbang Pemuda | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.21401%2C106.80858&travelmode=transit
+Petamburan | Gerbang Pemuda | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.21401%2C106.80858&travelmode=transit
+Senayan Bank Jakarta | Gerbang Pemuda | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.21401%2C106.80858&travelmode=transit
+Semanggi | Gerbang Pemuda | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.21401%2C106.80858&travelmode=transit
+
+KE FLAVOR BLISS
+
+Olivia | Flavor Bliss | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.23581%2C106.65900&destination=-6.24415%2C106.65083&travelmode=transit
+Mall | Flavor Bliss | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.22232%2C106.65501&destination=-6.24415%2C106.65083&travelmode=transit
+IKEA | Flavor Bliss | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.22057%2C106.66288&destination=-6.24415%2C106.65083&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Flavor Bliss | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.24415%2C106.65083&travelmode=transit
+Kejaksaan Agung | Flavor Bliss | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24415%2C106.65083&travelmode=transit
+Blok M Jalur 4 | Flavor Bliss | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.24347%2C106.80188&destination=-6.24415%2C106.65083&travelmode=transit
+Asean | Flavor Bliss | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.24415%2C106.65083&travelmode=transit
+Masjid Agung | Flavor Bliss | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.24415%2C106.65083&travelmode=transit
+Tol Kb. Jeruk 2 | Flavor Bliss | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.24415%2C106.65083&travelmode=transit
+Bundaran Senayan | Flavor Bliss | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.24415%2C106.65083&travelmode=transit
+Senayan Bank Jakarta | Flavor Bliss | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.24415%2C106.65083&travelmode=transit
+Semanggi | Flavor Bliss | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.24415%2C106.65083&travelmode=transit
+Gerbang Pemuda | Flavor Bliss | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.24415%2C106.65083&travelmode=transit
+Petamburan | Flavor Bliss | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.24415%2C106.65083&travelmode=transit
+Kemanggisan | Flavor Bliss | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.24415%2C106.65083&travelmode=transit
+Kota Bambu | Flavor Bliss | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.24415%2C106.65083&travelmode=transit
+Tol Kb. Jeruk 1 | Flavor Bliss | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.24415%2C106.65083&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Flavor Bliss | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.24415%2C106.65083&travelmode=transit
+Renata | Flavor Bliss | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.22368%2C106.66344&destination=-6.24415%2C106.65083&travelmode=transit
+Escala 1 | Flavor Bliss | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.22131%2C106.65853&destination=-6.24415%2C106.65083&travelmode=transit
+Forest Park | Flavor Bliss | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.22347%2C106.65462&destination=-6.24415%2C106.65083&travelmode=transit
+Prominence | Flavor Bliss | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.22833%2C106.65676&destination=-6.24415%2C106.65083&travelmode=transit
+Onyx | Flavor Bliss | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.23508%2C106.65993&destination=-6.24415%2C106.65083&travelmode=transit
+Sports Center | Flavor Bliss | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.23956%2C106.65787&destination=-6.24415%2C106.65083&travelmode=transit
+Sutera Utama | Flavor Bliss | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24360%2C106.65363&destination=-6.24415%2C106.65083&travelmode=transit
+
+KE SEMANGGI
+
+Flavor Bliss | Semanggi | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.24415%2C106.65083&destination=-6.22048%2C106.81309&travelmode=transit
+Olivia | Semanggi | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.23581%2C106.65900&destination=-6.22048%2C106.81309&travelmode=transit
+Mall | Semanggi | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.22232%2C106.65501&destination=-6.22048%2C106.81309&travelmode=transit
+IKEA | Semanggi | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22057%2C106.66288&destination=-6.22048%2C106.81309&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Semanggi | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.22048%2C106.81309&travelmode=transit
+Tol Kb. Jeruk 2 | Semanggi | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.22048%2C106.81309&travelmode=transit
+Kota Bambu | Semanggi | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.22048%2C106.81309&travelmode=transit
+Kemanggisan | Semanggi | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.22048%2C106.81309&travelmode=transit
+Petamburan | Semanggi | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.22048%2C106.81309&travelmode=transit
+Gerbang Pemuda | Semanggi | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.22048%2C106.81309&travelmode=transit
+
+KE BLOK M JALUR 4
+
+Flavor Bliss | Blok M Jalur 4 | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.24415%2C106.65083&destination=-6.24347%2C106.80188&travelmode=transit
+Olivia | Blok M Jalur 4 | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.23581%2C106.65900&destination=-6.24347%2C106.80188&travelmode=transit
+Mall | Blok M Jalur 4 | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.22232%2C106.65501&destination=-6.24347%2C106.80188&travelmode=transit
+IKEA | Blok M Jalur 4 | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.22057%2C106.66288&destination=-6.24347%2C106.80188&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Blok M Jalur 4 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.24347%2C106.80188&travelmode=transit
+Tol Kb. Jeruk 2 | Blok M Jalur 4 | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.24347%2C106.80188&travelmode=transit
+Kota Bambu | Blok M Jalur 4 | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.24347%2C106.80188&travelmode=transit
+Kemanggisan | Blok M Jalur 4 | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.24347%2C106.80188&travelmode=transit
+Petamburan | Blok M Jalur 4 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.24347%2C106.80188&travelmode=transit
+Gerbang Pemuda | Blok M Jalur 4 | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.24347%2C106.80188&travelmode=transit
+Senayan Bank Jakarta | Blok M Jalur 4 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.24347%2C106.80188&travelmode=transit
+Bundaran Senayan | Blok M Jalur 4 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.24347%2C106.80188&travelmode=transit
+Masjid Agung | Blok M Jalur 4 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.24347%2C106.80188&travelmode=transit
+Kejaksaan Agung | Blok M Jalur 4 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24347%2C106.80188&travelmode=transit

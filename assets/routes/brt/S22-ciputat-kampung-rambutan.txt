@@ -1,0 +1,123 @@
+TRANSJABODETABEK S22: CIPUTAT - KAMPUNG RAMBUTAN
+================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE TERM. KAMPUNG RAMBUTAN 3
+
+Pool BMP Ciputat | Term. Kampung Rambutan 3 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.33887%2C106.74960&destination=-6.30979%2C106.88309&travelmode=transit
+Pool PPD Ciputat | Term. Kampung Rambutan 3 | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.30979%2C106.88309&travelmode=transit
+SMK Darussalam | Term. Kampung Rambutan 3 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.30979%2C106.88309&travelmode=transit
+Baileys Lagoon City | Term. Kampung Rambutan 3 | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.30979%2C106.88309&travelmode=transit
+Pusdiklat Kemenag 1 | Term. Kampung Rambutan 3 | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.30979%2C106.88309&travelmode=transit
+Polsek Ciputat 1 | Term. Kampung Rambutan 3 | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Pesanggrahan | Term. Kampung Rambutan 3 | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.30979%2C106.88309&travelmode=transit
+Kampus Uin 1 | Term. Kampung Rambutan 3 | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Wr Supratman | Term. Kampung Rambutan 3 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Pahlawan | Term. Kampung Rambutan 3 | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.30979%2C106.88309&travelmode=transit
+Komplek Mandiri Giant Express 1 | Term. Kampung Rambutan 3 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.30979%2C106.88309&travelmode=transit
+UMJ 1 | Term. Kampung Rambutan 3 | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Sandratex 1 | Term. Kampung Rambutan 3 | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.30979%2C106.88309&travelmode=transit
+Selapa Polri | Term. Kampung Rambutan 3 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.30979%2C106.88309&travelmode=transit
+MTsN 3 Jakarta | Term. Kampung Rambutan 3 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.30979%2C106.88309&travelmode=transit
+RA Kartini | Term. Kampung Rambutan 3 | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.30979%2C106.88309&travelmode=transit
+Depan Flyover Raya Bogor | Term. Kampung Rambutan 3 | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.30647%2C106.86609&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Ar Ridho | Term. Kampung Rambutan 3 | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.30815%2C106.86935&destination=-6.30979%2C106.88309&travelmode=transit
+RS Jantung Binawaluya | Term. Kampung Rambutan 3 | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.30835%2C106.87106&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Baru Tanah Merdeka | Term. Kampung Rambutan 3 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.30782%2C106.87362&destination=-6.30979%2C106.88309&travelmode=transit
+Gg. Molen | Term. Kampung Rambutan 3 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.30713%2C106.87629&destination=-6.30979%2C106.88309&travelmode=transit
+Jln. Mastrip | Term. Kampung Rambutan 3 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.30665%2C106.87794&destination=-6.30979%2C106.88309&travelmode=transit
+Sbr. Term. Kampung Rambutan | Term. Kampung Rambutan 3 | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.30607%2C106.88003&destination=-6.30979%2C106.88309&travelmode=transit
+
+KE POOL BMP CIPUTAT
+
+Depan Flyover Raya Bogor | Pool BMP Ciputat | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.30647%2C106.86609&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Ar Ridho | Pool BMP Ciputat | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.30815%2C106.86935&destination=-6.33887%2C106.74960&travelmode=transit
+RS Jantung Binawaluya | Pool BMP Ciputat | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.30835%2C106.87106&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Baru Tanah Merdeka | Pool BMP Ciputat | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.30782%2C106.87362&destination=-6.33887%2C106.74960&travelmode=transit
+Gg. Molen | Pool BMP Ciputat | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.30713%2C106.87629&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Mastrip | Pool BMP Ciputat | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.30665%2C106.87794&destination=-6.33887%2C106.74960&travelmode=transit
+Sbr. Term. Kampung Rambutan | Pool BMP Ciputat | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.30607%2C106.88003&destination=-6.33887%2C106.74960&travelmode=transit
+Pool PPD Ciputat | Pool BMP Ciputat | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.33887%2C106.74960&travelmode=transit
+SMK Darussalam | Pool BMP Ciputat | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.33887%2C106.74960&travelmode=transit
+Term. Kampung Rambutan 3 | Pool BMP Ciputat | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.30979%2C106.88309&destination=-6.33887%2C106.74960&travelmode=transit
+Baileys Lagoon City | Pool BMP Ciputat | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.33887%2C106.74960&travelmode=transit
+Kampung Rambutan 1 | Pool BMP Ciputat | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.30955%2C106.88186&destination=-6.33887%2C106.74960&travelmode=transit
+Pusdiklat Kemenag 1 | Pool BMP Ciputat | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.33887%2C106.74960&travelmode=transit
+SMPN 188 | Pool BMP Ciputat | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.30729%2C106.87793&destination=-6.33887%2C106.74960&travelmode=transit
+Gg. Ali | Pool BMP Ciputat | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.30768%2C106.87636&destination=-6.33887%2C106.74960&travelmode=transit
+Polsek Ciputat 1 | Pool BMP Ciputat | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.33887%2C106.74960&travelmode=transit
+Tanah Merdeka 1 | Pool BMP Ciputat | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.30813%2C106.87454&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Pesanggrahan | Pool BMP Ciputat | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Asmin 2 | Pool BMP Ciputat | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.30872%2C106.87205&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus Uin 1 | Pool BMP Ciputat | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.33887%2C106.74960&travelmode=transit
+Supriyadi | Pool BMP Ciputat | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.30900%2C106.87046&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Wr Supratman | Pool BMP Ciputat | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Makmur | Pool BMP Ciputat | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.30788%2C106.86715&destination=-6.33887%2C106.74960&travelmode=transit
+Flyover Raya Bogor 1 | Pool BMP Ciputat | 47 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Flyover%20Raya%20Bogor%201&origin_place_id=ChIJ6YC1DHjtaS4RPiGaIcUiXlY&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Pahlawan | Pool BMP Ciputat | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.33887%2C106.74960&travelmode=transit
+Komplek Mandiri Giant Express 1 | Pool BMP Ciputat | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.33887%2C106.74960&travelmode=transit
+UMJ 1 | Pool BMP Ciputat | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Sandratex 1 | Pool BMP Ciputat | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.33887%2C106.74960&travelmode=transit
+Selapa Polri | Pool BMP Ciputat | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.33887%2C106.74960&travelmode=transit
+MTsN 3 Jakarta | Pool BMP Ciputat | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.33887%2C106.74960&travelmode=transit
+RA Kartini | Pool BMP Ciputat | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.33887%2C106.74960&travelmode=transit
+Poins Square | Pool BMP Ciputat | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.33887%2C106.74960&travelmode=transit
+Lebak Bulus 1 | Pool BMP Ciputat | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.28946%2C106.77502&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Sandratex 2 | Pool BMP Ciputat | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.29363%2C106.76529&destination=-6.33887%2C106.74960&travelmode=transit
+UMJ 2 | Pool BMP Ciputat | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.29570%2C106.76554&destination=-6.33887%2C106.74960&travelmode=transit
+Komplek Mandiri Giant Express 2 | Pool BMP Ciputat | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.29757%2C106.76499&destination=-6.33887%2C106.74960&travelmode=transit
+Situ Gintung 2 | Pool BMP Ciputat | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.30163%2C106.76139&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus 2 Uin | Pool BMP Ciputat | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.30563%2C106.75767&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus Uin 2 | Pool BMP Ciputat | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.30753%2C106.75621&destination=-6.33887%2C106.74960&travelmode=transit
+Polsek Ciputat 2 | Pool BMP Ciputat | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.31046%2C106.75510&destination=-6.33887%2C106.74960&travelmode=transit
+Pusdiklat Kemenag 2 | Pool BMP Ciputat | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.31221%2C106.75252&destination=-6.33887%2C106.74960&travelmode=transit
+Ps. Ciputat | Pool BMP Ciputat | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.31576%2C106.74695&destination=-6.33887%2C106.74960&travelmode=transit
+Pom Bensin Ciputat | Pool BMP Ciputat | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.32131%2C106.74627&destination=-6.33887%2C106.74960&travelmode=transit
+TIP TOP Ciputat | Pool BMP Ciputat | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.33197%2C106.74876&destination=-6.33887%2C106.74960&travelmode=transit
+
+KE RA KARTINI
+
+Pool BMP Ciputat | RA Kartini | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.33887%2C106.74960&destination=-6.28215%2C106.77315&travelmode=transit
+Pool PPD Ciputat | RA Kartini | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.28215%2C106.77315&travelmode=transit
+SMK Darussalam | RA Kartini | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.28215%2C106.77315&travelmode=transit
+Baileys Lagoon City | RA Kartini | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.28215%2C106.77315&travelmode=transit
+Pusdiklat Kemenag 1 | RA Kartini | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.28215%2C106.77315&travelmode=transit
+Polsek Ciputat 1 | RA Kartini | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.28215%2C106.77315&travelmode=transit
+Jln. Pesanggrahan | RA Kartini | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.28215%2C106.77315&travelmode=transit
+Kampus Uin 1 | RA Kartini | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.28215%2C106.77315&travelmode=transit
+Jln. Wr Supratman | RA Kartini | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.28215%2C106.77315&travelmode=transit
+Jln. Pahlawan | RA Kartini | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.28215%2C106.77315&travelmode=transit
+Komplek Mandiri Giant Express 1 | RA Kartini | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.28215%2C106.77315&travelmode=transit
+UMJ 1 | RA Kartini | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.28215%2C106.77315&travelmode=transit
+Jln. Sandratex 1 | RA Kartini | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.28215%2C106.77315&travelmode=transit
+Selapa Polri | RA Kartini | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.28215%2C106.77315&travelmode=transit
+MTsN 3 Jakarta | RA Kartini | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.28215%2C106.77315&travelmode=transit
+
+KE KAMPUNG RAMBUTAN 1
+
+Pool BMP Ciputat | Kampung Rambutan 1 | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.33887%2C106.74960&destination=-6.30955%2C106.88186&travelmode=transit
+Pool PPD Ciputat | Kampung Rambutan 1 | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.30955%2C106.88186&travelmode=transit
+SMK Darussalam | Kampung Rambutan 1 | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.30955%2C106.88186&travelmode=transit
+Baileys Lagoon City | Kampung Rambutan 1 | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.30955%2C106.88186&travelmode=transit
+Pusdiklat Kemenag 1 | Kampung Rambutan 1 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.30955%2C106.88186&travelmode=transit
+Polsek Ciputat 1 | Kampung Rambutan 1 | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Pesanggrahan | Kampung Rambutan 1 | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.30955%2C106.88186&travelmode=transit
+Kampus Uin 1 | Kampung Rambutan 1 | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Wr Supratman | Kampung Rambutan 1 | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Pahlawan | Kampung Rambutan 1 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.30955%2C106.88186&travelmode=transit
+Komplek Mandiri Giant Express 1 | Kampung Rambutan 1 | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.30955%2C106.88186&travelmode=transit
+UMJ 1 | Kampung Rambutan 1 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Sandratex 1 | Kampung Rambutan 1 | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.30955%2C106.88186&travelmode=transit
+Selapa Polri | Kampung Rambutan 1 | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.30955%2C106.88186&travelmode=transit
+MTsN 3 Jakarta | Kampung Rambutan 1 | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.30955%2C106.88186&travelmode=transit
+RA Kartini | Kampung Rambutan 1 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.30955%2C106.88186&travelmode=transit
+Depan Flyover Raya Bogor | Kampung Rambutan 1 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.30647%2C106.86609&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Ar Ridho | Kampung Rambutan 1 | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.30815%2C106.86935&destination=-6.30955%2C106.88186&travelmode=transit
+RS Jantung Binawaluya | Kampung Rambutan 1 | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.30835%2C106.87106&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Baru Tanah Merdeka | Kampung Rambutan 1 | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.30782%2C106.87362&destination=-6.30955%2C106.88186&travelmode=transit
+Gg. Molen | Kampung Rambutan 1 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.30713%2C106.87629&destination=-6.30955%2C106.88186&travelmode=transit
+Jln. Mastrip | Kampung Rambutan 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.30665%2C106.87794&destination=-6.30955%2C106.88186&travelmode=transit
+Sbr. Term. Kampung Rambutan | Kampung Rambutan 1 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.30607%2C106.88003&destination=-6.30955%2C106.88186&travelmode=transit
+Term. Kampung Rambutan 3 | Kampung Rambutan 1 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.30979%2C106.88309&destination=-6.30955%2C106.88186&travelmode=transit

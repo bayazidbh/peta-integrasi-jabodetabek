@@ -1,0 +1,44 @@
+TRANSJABODETABEK B21: BEKASI TIMUR - CAWANG
+===========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BULAK KAPAL 3
+
+Pom Bensin Mulyadi | Bulak Kapal 3 | 93 | https://www.google.com/maps/dir/?api=1&origin=-6.25293%2C107.02303&destination=-6.25071%2C107.02395&travelmode=transit
+Masjid Amar Maruf 1 | Bulak Kapal 3 | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.25523%2C107.02205&destination=-6.25071%2C107.02395&travelmode=transit
+Jln. Kunang Kunang 1 | Bulak Kapal 3 | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.25666%2C107.02149&destination=-6.25071%2C107.02395&travelmode=transit
+BTC 1 | Bulak Kapal 3 | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.25821%2C107.02073&destination=-6.25071%2C107.02395&travelmode=transit
+GP Mall 1 | Bulak Kapal 3 | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.25964%2C107.01988&destination=-6.25071%2C107.02395&travelmode=transit
+Grand Dhika City | Bulak Kapal 3 | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.26215%2C107.01844&destination=-6.25071%2C107.02395&travelmode=transit
+Jatibening 1 | Bulak Kapal 3 | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.25071%2C107.02395&travelmode=transit
+Pool Taksi Cawang | Bulak Kapal 3 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.25071%2C107.02395&travelmode=transit
+BNN 2 | Bulak Kapal 3 | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.87111&destination=-6.25071%2C107.02395&travelmode=transit
+Jatibening 2 | Bulak Kapal 3 | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.25709%2C106.94168&destination=-6.25071%2C107.02395&travelmode=transit
+Tol Bekasi Timur 2 | Bulak Kapal 3 | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.26170%2C107.01832&destination=-6.25071%2C107.02395&travelmode=transit
+GP Mall 2 | Bulak Kapal 3 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.25947%2C107.01987&destination=-6.25071%2C107.02395&travelmode=transit
+BTC 2 | Bulak Kapal 3 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25826%2C107.02060&destination=-6.25071%2C107.02395&travelmode=transit
+Jln. Kunang Kunang 2 | Bulak Kapal 3 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25692%2C107.02125&destination=-6.25071%2C107.02395&travelmode=transit
+Masjid Amar Maruf 2 | Bulak Kapal 3 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25506%2C107.02206&destination=-6.25071%2C107.02395&travelmode=transit
+Kemensos Bekasi Timur | Bulak Kapal 3 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25414%2C107.02237&destination=-6.25071%2C107.02395&travelmode=transit
+Bulak Kapal 4 | Bulak Kapal 3 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.25112%2C107.02366&destination=-6.25071%2C107.02395&travelmode=transit
+Superindo Bulak Kapal 2 | Bulak Kapal 3 | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.24949%2C107.02384&destination=-6.25071%2C107.02395&travelmode=transit
+Taman Margahayu 2 | Bulak Kapal 3 | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.24846%2C107.02153&destination=-6.25071%2C107.02395&travelmode=transit
+Groserindo | Bulak Kapal 3 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.24901%2C107.01686&destination=-6.25071%2C107.02395&travelmode=transit
+Terminal Bekasi | Bulak Kapal 3 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.24950%2C107.01339&destination=-6.25071%2C107.02395&travelmode=transit
+Jln. Bakti | Bulak Kapal 3 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.24917%2C107.01577&destination=-6.25071%2C107.02395&travelmode=transit
+Taman Margahayu 1 | Bulak Kapal 3 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.24814%2C107.02075&destination=-6.25071%2C107.02395&travelmode=transit
+Superindo Bulak Kapal 1 | Bulak Kapal 3 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.24914%2C107.02344&destination=-6.25071%2C107.02395&travelmode=transit
+
+KE BNN 2
+
+Bulak Kapal 3 | BNN 2 | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.25071%2C107.02395&destination=-6.24569%2C106.87111&travelmode=transit
+Pom Bensin Mulyadi | BNN 2 | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.25293%2C107.02303&destination=-6.24569%2C106.87111&travelmode=transit
+Masjid Amar Maruf 1 | BNN 2 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.25523%2C107.02205&destination=-6.24569%2C106.87111&travelmode=transit
+Jln. Kunang Kunang 1 | BNN 2 | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.25666%2C107.02149&destination=-6.24569%2C106.87111&travelmode=transit
+BTC 1 | BNN 2 | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.25821%2C107.02073&destination=-6.24569%2C106.87111&travelmode=transit
+GP Mall 1 | BNN 2 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.25964%2C107.01988&destination=-6.24569%2C106.87111&travelmode=transit
+Grand Dhika City | BNN 2 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.26215%2C107.01844&destination=-6.24569%2C106.87111&travelmode=transit
+Jatibening 1 | BNN 2 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.24569%2C106.87111&travelmode=transit
+Pool Taksi Cawang | BNN 2 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.24569%2C106.87111&travelmode=transit

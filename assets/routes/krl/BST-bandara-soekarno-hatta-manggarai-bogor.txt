@@ -1,0 +1,35 @@
+KA BANDARA (COMMUTER LINE BASOETTA)
+===================================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SOEKARNO-HATTA
+
+Bogor | Soekarno-Hatta | 106 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bogor%2C%20Kota%20Bogor&origin_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+Depok Baru | Soekarno-Hatta | 76 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+Manggarai | Soekarno-Hatta | 46 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+BNI City | Soekarno-Hatta | 41 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+Duri | Soekarno-Hatta | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+Rawa Buaya | Soekarno-Hatta | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buaya%2C%20Jakarta%20Barat&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+Batu Ceper | Soekarno-Hatta | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batu%20Ceper%2C%20Kota%20Tangerang&origin_place_id=ChIJW5dDsfr4aS4RX78iZfb5Lso&destination=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&travelmode=transit
+
+KE MANGGARAI
+
+Bogor | Manggarai | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bogor%2C%20Kota%20Bogor&origin_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Soekarno-Hatta | Manggarai | 46 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Batu Ceper | Manggarai | 34 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batu%20Ceper%2C%20Kota%20Tangerang&origin_place_id=ChIJW5dDsfr4aS4RX78iZfb5Lso&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Depok Baru | Manggarai | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Rawa Buaya | Manggarai | 27 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buaya%2C%20Jakarta%20Barat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Duri | Manggarai | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+BNI City | Manggarai | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+
+KE BOGOR
+
+Soekarno-Hatta | Bogor | 105 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Soekarno-Hatta%2C%20Kota%20Tangerang&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Batu Ceper | Bogor | 93 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batu%20Ceper%2C%20Kota%20Tangerang&origin_place_id=ChIJW5dDsfr4aS4RX78iZfb5Lso&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Rawa Buaya | Bogor | 86 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buaya%2C%20Jakarta%20Barat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Duri | Bogor | 74 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+BNI City | Bogor | 64 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Manggarai | Bogor | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Depok Baru | Bogor | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit

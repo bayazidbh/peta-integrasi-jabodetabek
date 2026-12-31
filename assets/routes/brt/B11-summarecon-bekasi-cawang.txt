@@ -1,0 +1,41 @@
+TRANSJABODETABEK B11: SUMMARECON BEKASI - CAWANG
+================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BNN 2
+
+Summarecon Bekasi | BNN 2 | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.22557%2C107.00281&destination=-6.24569%2C106.87111&travelmode=transit
+RS Mitra Keluarga 1 | BNN 2 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.24067%2C106.99317&destination=-6.24569%2C106.87111&travelmode=transit
+Kayuringin 1 | BNN 2 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.24582%2C106.99277&destination=-6.24569%2C106.87111&travelmode=transit
+Mega Mall Bekasi | BNN 2 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.25029%2C106.99200&destination=-6.24569%2C106.87111&travelmode=transit
+Tol Barat 2 | BNN 2 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.25005%2C106.99167&destination=-6.24569%2C106.87111&travelmode=transit
+Bekasi Barat | BNN 2 | 30 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Bekasi%20Barat&origin_place_id=ChIJyfFBqHqNaS4RdRxTof2CcKk&destination=-6.24569%2C106.87111&travelmode=transit
+Jatibening 1 | BNN 2 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.24569%2C106.87111&travelmode=transit
+Pool Taksi Cawang | BNN 2 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.24569%2C106.87111&travelmode=transit
+
+KE TOL BARAT 2
+
+Jatibening 1 | Tol Barat 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.25005%2C106.99167&travelmode=transit
+Pool Taksi Cawang | Tol Barat 2 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.25005%2C106.99167&travelmode=transit
+BNN 2 | Tol Barat 2 | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.87111&destination=-6.25005%2C106.99167&travelmode=transit
+Jatibening 2 | Tol Barat 2 | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.25709%2C106.94168&destination=-6.25005%2C106.99167&travelmode=transit
+Summarecon Bekasi | Tol Barat 2 | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.22557%2C107.00281&destination=-6.25005%2C106.99167&travelmode=transit
+RS Mitra Keluarga 1 | Tol Barat 2 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.24067%2C106.99317&destination=-6.25005%2C106.99167&travelmode=transit
+Kayuringin 1 | Tol Barat 2 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.24582%2C106.99277&destination=-6.25005%2C106.99167&travelmode=transit
+Mega Mall Bekasi | Tol Barat 2 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.25029%2C106.99200&destination=-6.25005%2C106.99167&travelmode=transit
+
+KE SUMMARECON BEKASI
+
+RS Mitra Keluarga 1 | Summarecon Bekasi | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.24067%2C106.99317&destination=-6.22557%2C107.00281&travelmode=transit
+Kayuringin 1 | Summarecon Bekasi | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.24582%2C106.99277&destination=-6.22557%2C107.00281&travelmode=transit
+Mega Mall Bekasi | Summarecon Bekasi | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.25029%2C106.99200&destination=-6.22557%2C107.00281&travelmode=transit
+Tol Barat 2 | Summarecon Bekasi | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.25005%2C106.99167&destination=-6.22557%2C107.00281&travelmode=transit
+Jatibening 1 | Summarecon Bekasi | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.25762%2C106.94162&destination=-6.22557%2C107.00281&travelmode=transit
+Pool Taksi Cawang | Summarecon Bekasi | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.24884%2C106.87801&destination=-6.22557%2C107.00281&travelmode=transit
+BNN 2 | Summarecon Bekasi | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.87111&destination=-6.22557%2C107.00281&travelmode=transit
+Jatibening 2 | Summarecon Bekasi | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.25709%2C106.94168&destination=-6.22557%2C107.00281&travelmode=transit
+Kayuringin 2 | Summarecon Bekasi | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24595%2C106.99247&destination=-6.22557%2C107.00281&travelmode=transit
+RS Mitra Keluarga 2 | Summarecon Bekasi | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.24088%2C106.99285&destination=-6.22557%2C107.00281&travelmode=transit
+Bandar Djakarta Bekasi | Summarecon Bekasi | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22708%2C106.99683&destination=-6.22557%2C107.00281&travelmode=transit

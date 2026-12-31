@@ -1,0 +1,90 @@
+BRT 5C: PGC - JUANDA
+====================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PECENONGAN
+
+Cililitan | Pecenongan | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.16770%2C106.82819&travelmode=transit
+Cawang Cililitan | Pecenongan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.16770%2C106.82819&travelmode=transit
+Cawang Sentral | Pecenongan | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.16770%2C106.82819&travelmode=transit
+Cawang | Pecenongan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.16770%2C106.82819&travelmode=transit
+Cawang Baru | Pecenongan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24362%2C106.86877&destination=-6.16770%2C106.82819&travelmode=transit
+Gelanggang Remaja | Pecenongan | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.23545%2C106.86796&destination=-6.16770%2C106.82819&travelmode=transit
+Bidara Cina | Pecenongan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.22973%2C106.86723&destination=-6.16770%2C106.82819&travelmode=transit
+Kampung Melayu | Pecenongan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.16770%2C106.82819&travelmode=transit
+Matraman Baru | Pecenongan | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.16770%2C106.82819&travelmode=transit
+Kesatrian | Pecenongan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.16770%2C106.82819&travelmode=transit
+Tegalan | Pecenongan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.16770%2C106.82819&travelmode=transit
+Matraman | Pecenongan | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.16770%2C106.82819&travelmode=transit
+Paseban | Pecenongan | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.16770%2C106.82819&travelmode=transit
+Salemba | Pecenongan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.16770%2C106.82819&travelmode=transit
+Kramat Sentiong | Pecenongan | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.16770%2C106.82819&travelmode=transit
+Pal Putih | Pecenongan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.16770%2C106.82819&travelmode=transit
+Kwitang | Pecenongan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.16770%2C106.82819&travelmode=transit
+Balai Kota | Pecenongan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.16770%2C106.82819&travelmode=transit
+Monumen Nasional | Pecenongan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.16770%2C106.82819&travelmode=transit
+Gambir | Pecenongan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.16770%2C106.82819&travelmode=transit
+Istiqlal | Pecenongan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.16770%2C106.82819&travelmode=transit
+Juanda | Pecenongan | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.16770%2C106.82819&travelmode=transit
+
+KE CILILITAN
+
+
+KE JUANDA
+
+Cililitan | Juanda | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.16805%2C106.83087&travelmode=transit
+Cawang Cililitan | Juanda | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.16805%2C106.83087&travelmode=transit
+Cawang Sentral | Juanda | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.16805%2C106.83087&travelmode=transit
+Cawang | Juanda | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.16805%2C106.83087&travelmode=transit
+Cawang Baru | Juanda | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.24362%2C106.86877&destination=-6.16805%2C106.83087&travelmode=transit
+Gelanggang Remaja | Juanda | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.23545%2C106.86796&destination=-6.16805%2C106.83087&travelmode=transit
+Bidara Cina | Juanda | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22973%2C106.86723&destination=-6.16805%2C106.83087&travelmode=transit
+Kampung Melayu | Juanda | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.16805%2C106.83087&travelmode=transit
+Matraman Baru | Juanda | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.16805%2C106.83087&travelmode=transit
+Kesatrian | Juanda | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.16805%2C106.83087&travelmode=transit
+Tegalan | Juanda | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.16805%2C106.83087&travelmode=transit
+Matraman | Juanda | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.16805%2C106.83087&travelmode=transit
+Paseban | Juanda | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.16805%2C106.83087&travelmode=transit
+Salemba | Juanda | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.16805%2C106.83087&travelmode=transit
+Kramat Sentiong | Juanda | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.16805%2C106.83087&travelmode=transit
+Pal Putih | Juanda | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.16805%2C106.83087&travelmode=transit
+Balai Kota | Juanda | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.16805%2C106.83087&travelmode=transit
+Kwitang | Juanda | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.16805%2C106.83087&travelmode=transit
+Monumen Nasional | Juanda | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.16805%2C106.83087&travelmode=transit
+Gambir | Juanda | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.16805%2C106.83087&travelmode=transit
+Istiqlal | Juanda | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.16805%2C106.83087&travelmode=transit
+Pecenongan | Juanda | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.16805%2C106.83087&travelmode=transit
+
+KE KAMPUNG MELAYU
+
+Istiqlal | Kampung Melayu | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.22463%2C106.86688&travelmode=transit
+Kwitang | Kampung Melayu | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.22463%2C106.86688&travelmode=transit
+Balai Kota | Kampung Melayu | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.22463%2C106.86688&travelmode=transit
+Monumen Nasional | Kampung Melayu | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.22463%2C106.86688&travelmode=transit
+Gambir | Kampung Melayu | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.22463%2C106.86688&travelmode=transit
+Pecenongan | Kampung Melayu | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.22463%2C106.86688&travelmode=transit
+Juanda | Kampung Melayu | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.22463%2C106.86688&travelmode=transit
+Lapangan Banteng | Kampung Melayu | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.16606%2C106.83906&destination=-6.22463%2C106.86688&travelmode=transit
+Pal Putih | Kampung Melayu | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.22463%2C106.86688&travelmode=transit
+Kramat Sentiong | Kampung Melayu | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.22463%2C106.86688&travelmode=transit
+Cililitan | Kampung Melayu | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.22463%2C106.86688&travelmode=transit
+Salemba | Kampung Melayu | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Cililitan | Kampung Melayu | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.22463%2C106.86688&travelmode=transit
+Paseban | Kampung Melayu | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Sentral | Kampung Melayu | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.22463%2C106.86688&travelmode=transit
+Matraman | Kampung Melayu | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.22463%2C106.86688&travelmode=transit
+Tegalan | Kampung Melayu | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang | Kampung Melayu | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.22463%2C106.86688&travelmode=transit
+Kesatrian | Kampung Melayu | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Baru | Kampung Melayu | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24362%2C106.86877&destination=-6.22463%2C106.86688&travelmode=transit
+Matraman Baru | Kampung Melayu | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.22463%2C106.86688&travelmode=transit
+Gelanggang Remaja | Kampung Melayu | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.23545%2C106.86796&destination=-6.22463%2C106.86688&travelmode=transit
+Bali Mester | Kampung Melayu | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.21578%2C106.86637&destination=-6.22463%2C106.86688&travelmode=transit
+Bidara Cina | Kampung Melayu | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22973%2C106.86723&destination=-6.22463%2C106.86688&travelmode=transit
+Jatinegara | Kampung Melayu | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.22463%2C106.86688&travelmode=transit
+
+LAINNYA
+
+Cililitan | PGC | 139 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.26190%2C106.86570&travelmode=transit

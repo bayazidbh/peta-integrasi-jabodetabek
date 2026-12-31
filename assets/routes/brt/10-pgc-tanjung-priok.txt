@@ -1,0 +1,101 @@
+BRT 10: PGC - TANJUNG PRIOK
+===========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE TANJUNG PRIOK
+
+PGC | Tanjung Priok | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.26190%2C106.86570&destination=-6.10956%2C106.88210&travelmode=transit
+Cawang Cililitan | Tanjung Priok | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.10956%2C106.88210&travelmode=transit
+Cawang Sentral | Tanjung Priok | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.10956%2C106.88210&travelmode=transit
+Simpang Cawang | Tanjung Priok | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.24479%2C106.87599&destination=-6.10956%2C106.88210&travelmode=transit
+Halim | Tanjung Priok | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.23907%2C106.87801&destination=-6.10956%2C106.88210&travelmode=transit
+Kebon Nanas | Tanjung Priok | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.23166%2C106.87636&destination=-6.10956%2C106.88210&travelmode=transit
+Pedati Prumpung | Tanjung Priok | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.10956%2C106.88210&travelmode=transit
+Flyover Jatinegara | Tanjung Priok | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.10956%2C106.88210&travelmode=transit
+Pisangan | Tanjung Priok | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.20552%2C106.87379&destination=-6.10956%2C106.88210&travelmode=transit
+Utan Kayu Rawamangun | Tanjung Priok | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.10956%2C106.88210&travelmode=transit
+Pemuda Pramuka | Tanjung Priok | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.10956%2C106.88210&travelmode=transit
+Kayu Putih Rawasari | Tanjung Priok | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.10956%2C106.88210&travelmode=transit
+Pulo Mas Bypass | Tanjung Priok | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.10956%2C106.88210&travelmode=transit
+Cempaka Putih | Tanjung Priok | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.10956%2C106.88210&travelmode=transit
+Simpang Cempaka | Tanjung Priok | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16589%2C106.87920&destination=-6.10956%2C106.88210&travelmode=transit
+Kodamar | Tanjung Priok | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.16206%2C106.88169&destination=-6.10956%2C106.88210&travelmode=transit
+Sunter Kelapa Gading | Tanjung Priok | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.10956%2C106.88210&travelmode=transit
+Plumpang | Tanjung Priok | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.10956%2C106.88210&travelmode=transit
+Walikota Jakarta Utara | Tanjung Priok | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.10956%2C106.88210&travelmode=transit
+Koja | Tanjung Priok | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.10956%2C106.88210&travelmode=transit
+Mambo | Tanjung Priok | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.10956%2C106.88210&travelmode=transit
+
+KE PGC
+
+Tanjung Priok | PGC | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.26190%2C106.86570&travelmode=transit
+Mambo | PGC | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.26190%2C106.86570&travelmode=transit
+Koja | PGC | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.26190%2C106.86570&travelmode=transit
+Walikota Jakarta Utara | PGC | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.26190%2C106.86570&travelmode=transit
+Plumpang | PGC | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.26190%2C106.86570&travelmode=transit
+Sunter Kelapa Gading | PGC | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.26190%2C106.86570&travelmode=transit
+Kodamar | PGC | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.16206%2C106.88169&destination=-6.26190%2C106.86570&travelmode=transit
+Simpang Cempaka | PGC | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.16589%2C106.87920&destination=-6.26190%2C106.86570&travelmode=transit
+Cempaka Putih | PGC | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.26190%2C106.86570&travelmode=transit
+Pulo Mas Bypass | PGC | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.26190%2C106.86570&travelmode=transit
+Kayu Putih Rawasari | PGC | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.26190%2C106.86570&travelmode=transit
+Pemuda Pramuka | PGC | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.26190%2C106.86570&travelmode=transit
+Utan Kayu Rawamangun | PGC | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.26190%2C106.86570&travelmode=transit
+Pisangan | PGC | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.20552%2C106.87379&destination=-6.26190%2C106.86570&travelmode=transit
+Flyover Jatinegara | PGC | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.26190%2C106.86570&travelmode=transit
+Pedati Prumpung | PGC | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.26190%2C106.86570&travelmode=transit
+Kebon Nanas | PGC | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.23166%2C106.87636&destination=-6.26190%2C106.86570&travelmode=transit
+Halim | PGC | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.23907%2C106.87801&destination=-6.26190%2C106.86570&travelmode=transit
+Simpang Cawang | PGC | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24479%2C106.87599&destination=-6.26190%2C106.86570&travelmode=transit
+Cawang Sentral | PGC | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.26190%2C106.86570&travelmode=transit
+Cawang Cililitan | PGC | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.26190%2C106.86570&travelmode=transit
+
+KE SUNTER KELAPA GADING
+
+PGC | Sunter Kelapa Gading | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.26190%2C106.86570&destination=-6.14293%2C106.89082&travelmode=transit
+Cawang Cililitan | Sunter Kelapa Gading | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.14293%2C106.89082&travelmode=transit
+Cawang Sentral | Sunter Kelapa Gading | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.14293%2C106.89082&travelmode=transit
+Simpang Cawang | Sunter Kelapa Gading | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.24479%2C106.87599&destination=-6.14293%2C106.89082&travelmode=transit
+Halim | Sunter Kelapa Gading | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.23907%2C106.87801&destination=-6.14293%2C106.89082&travelmode=transit
+Kebon Nanas | Sunter Kelapa Gading | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.23166%2C106.87636&destination=-6.14293%2C106.89082&travelmode=transit
+Pedati Prumpung | Sunter Kelapa Gading | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.14293%2C106.89082&travelmode=transit
+Flyover Jatinegara | Sunter Kelapa Gading | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.14293%2C106.89082&travelmode=transit
+Pisangan | Sunter Kelapa Gading | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.20552%2C106.87379&destination=-6.14293%2C106.89082&travelmode=transit
+Utan Kayu Rawamangun | Sunter Kelapa Gading | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.14293%2C106.89082&travelmode=transit
+Pemuda Pramuka | Sunter Kelapa Gading | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.14293%2C106.89082&travelmode=transit
+Kayu Putih Rawasari | Sunter Kelapa Gading | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.14293%2C106.89082&travelmode=transit
+Tanjung Priok | Sunter Kelapa Gading | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.14293%2C106.89082&travelmode=transit
+Pulo Mas Bypass | Sunter Kelapa Gading | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.14293%2C106.89082&travelmode=transit
+Mambo | Sunter Kelapa Gading | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.14293%2C106.89082&travelmode=transit
+Cempaka Putih | Sunter Kelapa Gading | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.14293%2C106.89082&travelmode=transit
+Koja | Sunter Kelapa Gading | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.14293%2C106.89082&travelmode=transit
+Walikota Jakarta Utara | Sunter Kelapa Gading | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.14293%2C106.89082&travelmode=transit
+Simpang Cempaka | Sunter Kelapa Gading | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.16589%2C106.87920&destination=-6.14293%2C106.89082&travelmode=transit
+Kodamar | Sunter Kelapa Gading | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.16206%2C106.88169&destination=-6.14293%2C106.89082&travelmode=transit
+Plumpang | Sunter Kelapa Gading | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.14293%2C106.89082&travelmode=transit
+
+KE WALIKOTA JAKARTA UTARA
+
+PGC | Walikota Jakarta Utara | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.26190%2C106.86570&destination=-6.11886%2C106.89328&travelmode=transit
+Cawang Cililitan | Walikota Jakarta Utara | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.11886%2C106.89328&travelmode=transit
+Cawang Sentral | Walikota Jakarta Utara | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.11886%2C106.89328&travelmode=transit
+Simpang Cawang | Walikota Jakarta Utara | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.24479%2C106.87599&destination=-6.11886%2C106.89328&travelmode=transit
+Halim | Walikota Jakarta Utara | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.23907%2C106.87801&destination=-6.11886%2C106.89328&travelmode=transit
+Kebon Nanas | Walikota Jakarta Utara | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.23166%2C106.87636&destination=-6.11886%2C106.89328&travelmode=transit
+Pedati Prumpung | Walikota Jakarta Utara | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.11886%2C106.89328&travelmode=transit
+Flyover Jatinegara | Walikota Jakarta Utara | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.11886%2C106.89328&travelmode=transit
+Pisangan | Walikota Jakarta Utara | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.20552%2C106.87379&destination=-6.11886%2C106.89328&travelmode=transit
+Utan Kayu Rawamangun | Walikota Jakarta Utara | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.19754%2C106.87403&destination=-6.11886%2C106.89328&travelmode=transit
+Pemuda Pramuka | Walikota Jakarta Utara | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.19282%2C106.87497&destination=-6.11886%2C106.89328&travelmode=transit
+Kayu Putih Rawasari | Walikota Jakarta Utara | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.18747%2C106.87542&destination=-6.11886%2C106.89328&travelmode=transit
+Pulo Mas Bypass | Walikota Jakarta Utara | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.17699%2C106.87601&destination=-6.11886%2C106.89328&travelmode=transit
+Cempaka Putih | Walikota Jakarta Utara | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.17422%2C106.87643&destination=-6.11886%2C106.89328&travelmode=transit
+Simpang Cempaka | Walikota Jakarta Utara | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.16589%2C106.87920&destination=-6.11886%2C106.89328&travelmode=transit
+Kodamar | Walikota Jakarta Utara | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.16206%2C106.88169&destination=-6.11886%2C106.89328&travelmode=transit
+Sunter Kelapa Gading | Walikota Jakarta Utara | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.11886%2C106.89328&travelmode=transit
+Tanjung Priok | Walikota Jakarta Utara | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.11886%2C106.89328&travelmode=transit
+Mambo | Walikota Jakarta Utara | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.11886%2C106.89328&travelmode=transit
+Plumpang | Walikota Jakarta Utara | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.11886%2C106.89328&travelmode=transit
+Koja | Walikota Jakarta Utara | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.11886%2C106.89328&travelmode=transit

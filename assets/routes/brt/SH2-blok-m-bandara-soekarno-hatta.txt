@@ -1,0 +1,93 @@
+TRANSJABODETABEK SH2: BLOK M - BANDARA SOEKARNO-HATTA
+=====================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE STASIUN KA BANDARA
+
+Blok M Jalur 6 | Stasiun KA Bandara | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.24357%2C106.80188&destination=-6.12704%2C106.65319&travelmode=transit
+Bundaran Senayan 2 | Stasiun KA Bandara | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.22788%2C106.80068&destination=-6.12704%2C106.65319&travelmode=transit
+FX Sudirman | Stasiun KA Bandara | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.22553%2C106.80370&destination=-6.12704%2C106.65319&travelmode=transit
+Gelora Bung Karno 2 | Stasiun KA Bandara | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.22413%2C106.80558&destination=-6.12704%2C106.65319&travelmode=transit
+DPR MPR 1 | Stasiun KA Bandara | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.20852%2C106.80379&destination=-6.12704%2C106.65319&travelmode=transit
+Slipi Petamburan 3 | Stasiun KA Bandara | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.20098%2C106.79912&destination=-6.12704%2C106.65319&travelmode=transit
+Sbr. Sowan Wisata Belanja | Stasiun KA Bandara | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Stasiun KA Bandara | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.12704%2C106.65319&travelmode=transit
+Soewarna Foodhall 1 | Stasiun KA Bandara | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Stasiun KA Bandara | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.12704%2C106.65319&travelmode=transit
+Terminal Kargo 1 | Stasiun KA Bandara | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.12704%2C106.65319&travelmode=transit
+Terminal Kargo 2 | Stasiun KA Bandara | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.12704%2C106.65319&travelmode=transit
+Perkantoran Soekarno-Hatta | Stasiun KA Bandara | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.12562%2C106.65708&destination=-6.12704%2C106.65319&travelmode=transit
+
+KE BLOK M JALUR 6
+
+Bundaran Senayan 2 | Blok M Jalur 6 | 124 | https://www.google.com/maps/dir/?api=1&origin=-6.22788%2C106.80068&destination=-6.24357%2C106.80188&travelmode=transit
+FX Sudirman | Blok M Jalur 6 | 122 | https://www.google.com/maps/dir/?api=1&origin=-6.22553%2C106.80370&destination=-6.24357%2C106.80188&travelmode=transit
+Gelora Bung Karno 2 | Blok M Jalur 6 | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.22413%2C106.80558&destination=-6.24357%2C106.80188&travelmode=transit
+DPR MPR 1 | Blok M Jalur 6 | 114 | https://www.google.com/maps/dir/?api=1&origin=-6.20852%2C106.80379&destination=-6.24357%2C106.80188&travelmode=transit
+Slipi Petamburan 3 | Blok M Jalur 6 | 111 | https://www.google.com/maps/dir/?api=1&origin=-6.20098%2C106.79912&destination=-6.24357%2C106.80188&travelmode=transit
+Sbr. Sowan Wisata Belanja | Blok M Jalur 6 | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.24357%2C106.80188&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Blok M Jalur 6 | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.24357%2C106.80188&travelmode=transit
+Soewarna Foodhall 1 | Blok M Jalur 6 | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.24357%2C106.80188&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Blok M Jalur 6 | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.24357%2C106.80188&travelmode=transit
+Terminal Kargo 1 | Blok M Jalur 6 | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.24357%2C106.80188&travelmode=transit
+Terminal Kargo 2 | Blok M Jalur 6 | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.24357%2C106.80188&travelmode=transit
+Perkantoran Soekarno-Hatta | Blok M Jalur 6 | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.12562%2C106.65708&destination=-6.24357%2C106.80188&travelmode=transit
+Stasiun KA Bandara | Blok M Jalur 6 | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.12704%2C106.65319&destination=-6.24357%2C106.80188&travelmode=transit
+Imigrasi SHIA | Blok M Jalur 6 | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.12532%2C106.65713&destination=-6.24357%2C106.80188&travelmode=transit
+Bundaran Cargo | Blok M Jalur 6 | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.12277%2C106.66227&destination=-6.24357%2C106.80188&travelmode=transit
+Sekolah Ibu Pertiwi | Blok M Jalur 6 | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.19427%2C106.79763&destination=-6.24357%2C106.80188&travelmode=transit
+Swadaya Slipi | Blok M Jalur 6 | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.19677%2C106.79805&destination=-6.24357%2C106.80188&travelmode=transit
+Slipi Petamburan 2 | Blok M Jalur 6 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20118%2C106.79980&destination=-6.24357%2C106.80188&travelmode=transit
+Perpustakaan Riset BPK | Blok M Jalur 6 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.20633%2C106.80270&destination=-6.24357%2C106.80188&travelmode=transit
+Sbr. DPR MPR 1 | Blok M Jalur 6 | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.20812%2C106.80420&destination=-6.24357%2C106.80188&travelmode=transit
+Gelora Bung Karno 1 | Blok M Jalur 6 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.22464%2C106.80560&destination=-6.24357%2C106.80188&travelmode=transit
+Summitmas | Blok M Jalur 6 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.22583%2C106.80402&destination=-6.24357%2C106.80188&travelmode=transit
+Bundaran Senayan 1 | Blok M Jalur 6 | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.22745%2C106.80187&destination=-6.24357%2C106.80188&travelmode=transit
+
+KE PERKANTORAN SOEKARNO-HATTA
+
+Stasiun KA Bandara | Perkantoran Soekarno-Hatta | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.12704%2C106.65319&destination=-6.12562%2C106.65708&travelmode=transit
+Imigrasi SHIA | Perkantoran Soekarno-Hatta | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.12532%2C106.65713&destination=-6.12562%2C106.65708&travelmode=transit
+Bundaran Cargo | Perkantoran Soekarno-Hatta | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.12277%2C106.66227&destination=-6.12562%2C106.65708&travelmode=transit
+Sekolah Ibu Pertiwi | Perkantoran Soekarno-Hatta | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.19427%2C106.79763&destination=-6.12562%2C106.65708&travelmode=transit
+Blok M Jalur 6 | Perkantoran Soekarno-Hatta | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.24357%2C106.80188&destination=-6.12562%2C106.65708&travelmode=transit
+Swadaya Slipi | Perkantoran Soekarno-Hatta | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.19677%2C106.79805&destination=-6.12562%2C106.65708&travelmode=transit
+Slipi Petamburan 2 | Perkantoran Soekarno-Hatta | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.20118%2C106.79980&destination=-6.12562%2C106.65708&travelmode=transit
+Bundaran Senayan 2 | Perkantoran Soekarno-Hatta | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.22788%2C106.80068&destination=-6.12562%2C106.65708&travelmode=transit
+Perpustakaan Riset BPK | Perkantoran Soekarno-Hatta | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.20633%2C106.80270&destination=-6.12562%2C106.65708&travelmode=transit
+Sbr. DPR MPR 1 | Perkantoran Soekarno-Hatta | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.20812%2C106.80420&destination=-6.12562%2C106.65708&travelmode=transit
+FX Sudirman | Perkantoran Soekarno-Hatta | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.22553%2C106.80370&destination=-6.12562%2C106.65708&travelmode=transit
+Gelora Bung Karno 2 | Perkantoran Soekarno-Hatta | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.22413%2C106.80558&destination=-6.12562%2C106.65708&travelmode=transit
+DPR MPR 1 | Perkantoran Soekarno-Hatta | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.20852%2C106.80379&destination=-6.12562%2C106.65708&travelmode=transit
+Slipi Petamburan 3 | Perkantoran Soekarno-Hatta | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.20098%2C106.79912&destination=-6.12562%2C106.65708&travelmode=transit
+Sbr. Sowan Wisata Belanja | Perkantoran Soekarno-Hatta | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Perkantoran Soekarno-Hatta | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.12562%2C106.65708&travelmode=transit
+Soewarna Foodhall 1 | Perkantoran Soekarno-Hatta | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Perkantoran Soekarno-Hatta | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.12562%2C106.65708&travelmode=transit
+Terminal Kargo 1 | Perkantoran Soekarno-Hatta | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.12562%2C106.65708&travelmode=transit
+Terminal Kargo 2 | Perkantoran Soekarno-Hatta | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.12562%2C106.65708&travelmode=transit
+
+KE SBR. DPR MPR 1
+
+Blok M Jalur 6 | Sbr. DPR MPR 1 | 114 | https://www.google.com/maps/dir/?api=1&origin=-6.24357%2C106.80188&destination=-6.20812%2C106.80420&travelmode=transit
+Bundaran Senayan 2 | Sbr. DPR MPR 1 | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.22788%2C106.80068&destination=-6.20812%2C106.80420&travelmode=transit
+FX Sudirman | Sbr. DPR MPR 1 | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.22553%2C106.80370&destination=-6.20812%2C106.80420&travelmode=transit
+Gelora Bung Karno 2 | Sbr. DPR MPR 1 | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.22413%2C106.80558&destination=-6.20812%2C106.80420&travelmode=transit
+DPR MPR 1 | Sbr. DPR MPR 1 | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.20852%2C106.80379&destination=-6.20812%2C106.80420&travelmode=transit
+Slipi Petamburan 3 | Sbr. DPR MPR 1 | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.20098%2C106.79912&destination=-6.20812%2C106.80420&travelmode=transit
+Sbr. Sowan Wisata Belanja | Sbr. DPR MPR 1 | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.20812%2C106.80420&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Sbr. DPR MPR 1 | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.20812%2C106.80420&travelmode=transit
+Soewarna Foodhall 1 | Sbr. DPR MPR 1 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.20812%2C106.80420&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Sbr. DPR MPR 1 | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.20812%2C106.80420&travelmode=transit
+Terminal Kargo 1 | Sbr. DPR MPR 1 | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.20812%2C106.80420&travelmode=transit
+Terminal Kargo 2 | Sbr. DPR MPR 1 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.20812%2C106.80420&travelmode=transit
+Perkantoran Soekarno-Hatta | Sbr. DPR MPR 1 | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.12562%2C106.65708&destination=-6.20812%2C106.80420&travelmode=transit
+Stasiun KA Bandara | Sbr. DPR MPR 1 | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.12704%2C106.65319&destination=-6.20812%2C106.80420&travelmode=transit
+Imigrasi SHIA | Sbr. DPR MPR 1 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.12532%2C106.65713&destination=-6.20812%2C106.80420&travelmode=transit
+Bundaran Cargo | Sbr. DPR MPR 1 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.12277%2C106.66227&destination=-6.20812%2C106.80420&travelmode=transit
+Sekolah Ibu Pertiwi | Sbr. DPR MPR 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.19427%2C106.79763&destination=-6.20812%2C106.80420&travelmode=transit
+Swadaya Slipi | Sbr. DPR MPR 1 | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.19677%2C106.79805&destination=-6.20812%2C106.80420&travelmode=transit
+Slipi Petamburan 2 | Sbr. DPR MPR 1 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.20118%2C106.79980&destination=-6.20812%2C106.80420&travelmode=transit
+Perpustakaan Riset BPK | Sbr. DPR MPR 1 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.20633%2C106.80270&destination=-6.20812%2C106.80420&travelmode=transit

@@ -1,0 +1,89 @@
+BRT 9: PINANG RANTI - PLUIT
+===========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PLUIT
+
+Pinang Ranti | Pluit | 136 | https://www.google.com/maps/dir/?api=1&origin=-6.29107%2C106.88633&destination=-6.11579%2C106.79125&travelmode=transit
+Makasar | Pluit | 133 | https://www.google.com/maps/dir/?api=1&origin=-6.29015%2C106.88119&destination=-6.11579%2C106.79125&travelmode=transit
+Cawang Sentral | Pluit | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.11579%2C106.79125&travelmode=transit
+Cawang | Pluit | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.11579%2C106.79125&travelmode=transit
+Ciliwung | Pluit | 100 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.11579%2C106.79125&travelmode=transit
+Cikoko | Pluit | 97 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.11579%2C106.79125&travelmode=transit
+Tebet Eco Park | Pluit | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.11579%2C106.79125&travelmode=transit
+Pancoran Tugu | Pluit | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.11579%2C106.79125&travelmode=transit
+Pancoran | Pluit | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.11579%2C106.79125&travelmode=transit
+Tegal Parang | Pluit | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.11579%2C106.79125&travelmode=transit
+Simpang Kuningan | Pluit | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.11579%2C106.79125&travelmode=transit
+Denpasar | Pluit | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.11579%2C106.79125&travelmode=transit
+Widya Chandra Telkomsel | Pluit | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.11579%2C106.79125&travelmode=transit
+Semanggi | Pluit | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.11579%2C106.79125&travelmode=transit
+Gerbang Pemuda | Pluit | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.11579%2C106.79125&travelmode=transit
+Petamburan | Pluit | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.11579%2C106.79125&travelmode=transit
+Kemanggisan | Pluit | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.11579%2C106.79125&travelmode=transit
+Kota Bambu | Pluit | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.11579%2C106.79125&travelmode=transit
+Tanjung Duren | Pluit | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.11579%2C106.79125&travelmode=transit
+Grogol Reformasi | Pluit | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.11579%2C106.79125&travelmode=transit
+Kali Grogol | Pluit | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.15996%2C106.79107&destination=-6.11579%2C106.79125&travelmode=transit
+Jembatan Besi | Pluit | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.15200%2C106.79489&destination=-6.11579%2C106.79125&travelmode=transit
+Jembatan Dua | Pluit | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.14328%2C106.79352&destination=-6.11579%2C106.79125&travelmode=transit
+Jembatan Tiga | Pluit | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.13338%2C106.79270&destination=-6.11579%2C106.79125&travelmode=transit
+Penjaringan | Pluit | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.12631%2C106.79201&destination=-6.11579%2C106.79125&travelmode=transit
+
+KE PINANG RANTI
+
+Pluit | Pinang Ranti | 128 | https://www.google.com/maps/dir/?api=1&origin=-6.11579%2C106.79125&destination=-6.29107%2C106.88633&travelmode=transit
+Penjaringan | Pinang Ranti | 120 | https://www.google.com/maps/dir/?api=1&origin=-6.12631%2C106.79201&destination=-6.29107%2C106.88633&travelmode=transit
+Jembatan Tiga | Pinang Ranti | 116 | https://www.google.com/maps/dir/?api=1&origin=-6.13338%2C106.79270&destination=-6.29107%2C106.88633&travelmode=transit
+Jembatan Dua | Pinang Ranti | 111 | https://www.google.com/maps/dir/?api=1&origin=-6.14328%2C106.79352&destination=-6.29107%2C106.88633&travelmode=transit
+Jembatan Besi | Pinang Ranti | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.15200%2C106.79489&destination=-6.29107%2C106.88633&travelmode=transit
+Kali Grogol | Pinang Ranti | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.15996%2C106.79107&destination=-6.29107%2C106.88633&travelmode=transit
+Grogol Reformasi | Pinang Ranti | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.29107%2C106.88633&travelmode=transit
+Tanjung Duren | Pinang Ranti | 93 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.29107%2C106.88633&travelmode=transit
+Kota Bambu | Pinang Ranti | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.29107%2C106.88633&travelmode=transit
+Kemanggisan | Pinang Ranti | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.29107%2C106.88633&travelmode=transit
+Petamburan | Pinang Ranti | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.29107%2C106.88633&travelmode=transit
+Gerbang Pemuda | Pinang Ranti | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.29107%2C106.88633&travelmode=transit
+Semanggi | Pinang Ranti | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.29107%2C106.88633&travelmode=transit
+Widya Chandra Telkomsel | Pinang Ranti | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.29107%2C106.88633&travelmode=transit
+Denpasar | Pinang Ranti | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.29107%2C106.88633&travelmode=transit
+Simpang Kuningan | Pinang Ranti | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.29107%2C106.88633&travelmode=transit
+Tegal Parang | Pinang Ranti | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.29107%2C106.88633&travelmode=transit
+Pancoran | Pinang Ranti | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.29107%2C106.88633&travelmode=transit
+Pancoran Tugu | Pinang Ranti | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.29107%2C106.88633&travelmode=transit
+Tebet Eco Park | Pinang Ranti | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.29107%2C106.88633&travelmode=transit
+Cikoko | Pinang Ranti | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.29107%2C106.88633&travelmode=transit
+Ciliwung | Pinang Ranti | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.29107%2C106.88633&travelmode=transit
+Cawang | Pinang Ranti | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.29107%2C106.88633&travelmode=transit
+Cawang Sentral | Pinang Ranti | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.29107%2C106.88633&travelmode=transit
+Makasar | Pinang Ranti | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.29015%2C106.88119&destination=-6.29107%2C106.88633&travelmode=transit
+
+KE CAWANG SENTRAL
+
+Pluit | Cawang Sentral | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.11579%2C106.79125&destination=-6.25035%2C106.87357&travelmode=transit
+Penjaringan | Cawang Sentral | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.12631%2C106.79201&destination=-6.25035%2C106.87357&travelmode=transit
+Jembatan Tiga | Cawang Sentral | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.13338%2C106.79270&destination=-6.25035%2C106.87357&travelmode=transit
+Jembatan Dua | Cawang Sentral | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.14328%2C106.79352&destination=-6.25035%2C106.87357&travelmode=transit
+Jembatan Besi | Cawang Sentral | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.15200%2C106.79489&destination=-6.25035%2C106.87357&travelmode=transit
+Kali Grogol | Cawang Sentral | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.15996%2C106.79107&destination=-6.25035%2C106.87357&travelmode=transit
+Grogol Reformasi | Cawang Sentral | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.25035%2C106.87357&travelmode=transit
+Tanjung Duren | Cawang Sentral | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.25035%2C106.87357&travelmode=transit
+Kota Bambu | Cawang Sentral | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.25035%2C106.87357&travelmode=transit
+Kemanggisan | Cawang Sentral | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.25035%2C106.87357&travelmode=transit
+Petamburan | Cawang Sentral | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.25035%2C106.87357&travelmode=transit
+Gerbang Pemuda | Cawang Sentral | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.25035%2C106.87357&travelmode=transit
+Semanggi | Cawang Sentral | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.25035%2C106.87357&travelmode=transit
+Widya Chandra Telkomsel | Cawang Sentral | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.25035%2C106.87357&travelmode=transit
+Denpasar | Cawang Sentral | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.25035%2C106.87357&travelmode=transit
+Pinang Ranti | Cawang Sentral | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29107%2C106.88633&destination=-6.25035%2C106.87357&travelmode=transit
+Simpang Kuningan | Cawang Sentral | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.25035%2C106.87357&travelmode=transit
+Tegal Parang | Cawang Sentral | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.25035%2C106.87357&travelmode=transit
+Makasar | Cawang Sentral | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.29015%2C106.88119&destination=-6.25035%2C106.87357&travelmode=transit
+Pancoran | Cawang Sentral | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.25035%2C106.87357&travelmode=transit
+Pancoran Tugu | Cawang Sentral | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.25035%2C106.87357&travelmode=transit
+Tebet Eco Park | Cawang Sentral | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.25035%2C106.87357&travelmode=transit
+Cikoko | Cawang Sentral | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.25035%2C106.87357&travelmode=transit
+Ciliwung | Cawang Sentral | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.25035%2C106.87357&travelmode=transit
+Cawang | Cawang Sentral | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.25035%2C106.87357&travelmode=transit

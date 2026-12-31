@@ -1,0 +1,67 @@
+BRT 2A: PULOGADUNG - RAWA BUAYA
+===============================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PULO GADUNG
+
+Gambir | Pulo Gadung | 190 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.18317%2C106.90891&travelmode=transit
+Istiqlal | Pulo Gadung | 189 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.18317%2C106.90891&travelmode=transit
+Rawa Buaya | Pulo Gadung | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.18317%2C106.90891&travelmode=transit
+Jembatan Baru | Pulo Gadung | 116 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.18317%2C106.90891&travelmode=transit
+Pulo Nangka | Pulo Gadung | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.18317%2C106.90891&travelmode=transit
+Jembatan Gantung | Pulo Gadung | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.18317%2C106.90891&travelmode=transit
+Taman Kota | Pulo Gadung | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.18317%2C106.90891&travelmode=transit
+Damai | Pulo Gadung | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.18317%2C106.90891&travelmode=transit
+Jelambar | Pulo Gadung | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.18317%2C106.90891&travelmode=transit
+Grogol | Pulo Gadung | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.18317%2C106.90891&travelmode=transit
+Roxy | Pulo Gadung | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.18317%2C106.90891&travelmode=transit
+Petojo | Pulo Gadung | 66 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.18317%2C106.90891&travelmode=transit
+Pecenongan | Pulo Gadung | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.18317%2C106.90891&travelmode=transit
+Juanda | Pulo Gadung | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.18317%2C106.90891&travelmode=transit
+Balai Kota | Pulo Gadung | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.18317%2C106.90891&travelmode=transit
+Gambir 2 | Pulo Gadung | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.17893%2C106.83106&destination=-6.18317%2C106.90891&travelmode=transit
+Kwitang | Pulo Gadung | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.18317%2C106.90891&travelmode=transit
+Senen TOYOTA Rangga | Pulo Gadung | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.18317%2C106.90891&travelmode=transit
+Galur | Pulo Gadung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.18317%2C106.90891&travelmode=transit
+Rawa Selatan | Pulo Gadung | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Cempaka Putih | Pulo Gadung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.18317%2C106.90891&travelmode=transit
+Cempaka Baru | Pulo Gadung | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.18317%2C106.90891&travelmode=transit
+Sumur Batu | Pulo Gadung | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.18317%2C106.90891&travelmode=transit
+Cempaka Mas | Pulo Gadung | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.18317%2C106.90891&travelmode=transit
+Pedongkelan | Pulo Gadung | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.16796%2C106.88246&destination=-6.18317%2C106.90891&travelmode=transit
+Perintis Kemerdekaan | Pulo Gadung | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.17173%2C106.88870&destination=-6.18317%2C106.90891&travelmode=transit
+Pulo Mas | Pulo Gadung | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.17473%2C106.89279&destination=-6.18317%2C106.90891&travelmode=transit
+Bermis | Pulo Gadung | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.18317%2C106.90891&travelmode=transit
+
+KE RAWA BUAYA
+
+Pulo Gadung | Rawa Buaya | 115 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.15389%2C106.72620&travelmode=transit
+Bermis | Rawa Buaya | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.17820%2C106.89851&destination=-6.15389%2C106.72620&travelmode=transit
+Pulo Mas | Rawa Buaya | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.17473%2C106.89279&destination=-6.15389%2C106.72620&travelmode=transit
+Perintis Kemerdekaan | Rawa Buaya | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.17173%2C106.88870&destination=-6.15389%2C106.72620&travelmode=transit
+Pedongkelan | Rawa Buaya | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.16796%2C106.88246&destination=-6.15389%2C106.72620&travelmode=transit
+Cempaka Mas | Rawa Buaya | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.16657%2C106.87591&destination=-6.15389%2C106.72620&travelmode=transit
+Sumur Batu | Rawa Buaya | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.16867%2C106.87027&destination=-6.15389%2C106.72620&travelmode=transit
+Cempaka Baru | Rawa Buaya | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.17040%2C106.86659&destination=-6.15389%2C106.72620&travelmode=transit
+Pasar Cempaka Putih | Rawa Buaya | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.17232%2C106.86247&destination=-6.15389%2C106.72620&travelmode=transit
+Rawa Selatan | Rawa Buaya | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.17392%2C106.85809&destination=-6.15389%2C106.72620&travelmode=transit
+Galur | Rawa Buaya | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.17438%2C106.85486&destination=-6.15389%2C106.72620&travelmode=transit
+Senen TOYOTA Rangga | Rawa Buaya | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.15389%2C106.72620&travelmode=transit
+Kwitang | Rawa Buaya | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.18108%2C106.83867&destination=-6.15389%2C106.72620&travelmode=transit
+Gambir 2 | Rawa Buaya | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.17893%2C106.83106&destination=-6.15389%2C106.72620&travelmode=transit
+Gambir | Rawa Buaya | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.17461%2C106.83040&destination=-6.15389%2C106.72620&travelmode=transit
+Balai Kota | Rawa Buaya | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.15389%2C106.72620&travelmode=transit
+Istiqlal | Rawa Buaya | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.17225%2C106.83093&destination=-6.15389%2C106.72620&travelmode=transit
+Juanda | Rawa Buaya | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.15389%2C106.72620&travelmode=transit
+Pecenongan | Rawa Buaya | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.15389%2C106.72620&travelmode=transit
+Petojo | Rawa Buaya | 52 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.15389%2C106.72620&travelmode=transit
+Roxy | Rawa Buaya | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.15389%2C106.72620&travelmode=transit
+Grogol | Rawa Buaya | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.15389%2C106.72620&travelmode=transit
+Jelambar | Rawa Buaya | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.15389%2C106.72620&travelmode=transit
+Damai | Rawa Buaya | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.15389%2C106.72620&travelmode=transit
+Taman Kota | Rawa Buaya | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.15389%2C106.72620&travelmode=transit
+Jembatan Gantung | Rawa Buaya | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.15389%2C106.72620&travelmode=transit
+Pulo Nangka | Rawa Buaya | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.15389%2C106.72620&travelmode=transit
+Jembatan Baru | Rawa Buaya | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.15389%2C106.72620&travelmode=transit

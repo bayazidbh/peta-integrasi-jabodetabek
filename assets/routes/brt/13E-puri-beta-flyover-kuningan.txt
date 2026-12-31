@@ -1,0 +1,76 @@
+BRT 13E: PURI BETA - FLYOVER KUNINGAN
+=====================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE KUNINGAN
+
+Puri Beta 2 | Kuningan | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.23053%2C106.72369&destination=-6.22879%2C106.83320&travelmode=transit
+Puri Beta 1 | Kuningan | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.22879%2C106.83320&travelmode=transit
+Petukangan D'MASIV | Kuningan | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.22879%2C106.83320&travelmode=transit
+JORR | Kuningan | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.22879%2C106.83320&travelmode=transit
+Swadarma ParagonCorp | Kuningan | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.22879%2C106.83320&travelmode=transit
+Cipulir | Kuningan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.22879%2C106.83320&travelmode=transit
+Seskoal | Kuningan | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.22879%2C106.83320&travelmode=transit
+Kebayoran Lama | Kuningan | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.22879%2C106.83320&travelmode=transit
+Velbak | Kuningan | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.22879%2C106.83320&travelmode=transit
+Mayestik | Kuningan | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.22879%2C106.83320&travelmode=transit
+CSW 1 | Kuningan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.22879%2C106.83320&travelmode=transit
+Pasar Santa | Kuningan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.22879%2C106.83320&travelmode=transit
+Flyover Kuningan | Kuningan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20278%2C106.82765&destination=-6.22879%2C106.83320&travelmode=transit
+Rawa Barat | Kuningan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.22879%2C106.83320&travelmode=transit
+Setiabudi Integritas | Kuningan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.22879%2C106.83320&travelmode=transit
+Kuningan Madya | Kuningan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.22879%2C106.83320&travelmode=transit
+Karet Kuningan | Kuningan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.22879%2C106.83320&travelmode=transit
+Simpang Kuningan | Kuningan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.22879%2C106.83320&travelmode=transit
+Rasuna Said | Kuningan | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.22879%2C106.83320&travelmode=transit
+Patra Kuningan | Kuningan | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.22879%2C106.83320&travelmode=transit
+
+KE PURI BETA 2
+
+Puri Beta 1 | Puri Beta 2 | 175 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.23053%2C106.72369&travelmode=transit
+Simpang Kuningan | Puri Beta 2 | 114 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.23053%2C106.72369&travelmode=transit
+Flyover Kuningan | Puri Beta 2 | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.20278%2C106.82765&destination=-6.23053%2C106.72369&travelmode=transit
+Setiabudi Integritas | Puri Beta 2 | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.23053%2C106.72369&travelmode=transit
+Kuningan Madya | Puri Beta 2 | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.23053%2C106.72369&travelmode=transit
+Karet Kuningan | Puri Beta 2 | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.23053%2C106.72369&travelmode=transit
+Rasuna Said | Puri Beta 2 | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.23053%2C106.72369&travelmode=transit
+Kuningan | Puri Beta 2 | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.23053%2C106.72369&travelmode=transit
+Patra Kuningan | Puri Beta 2 | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.23053%2C106.72369&travelmode=transit
+Underpass Kuningan | Puri Beta 2 | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.23053%2C106.72369&travelmode=transit
+Tegal Mampang | Puri Beta 2 | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.23053%2C106.72369&travelmode=transit
+Rawa Barat | Puri Beta 2 | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.23053%2C106.72369&travelmode=transit
+Pasar Santa | Puri Beta 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.23053%2C106.72369&travelmode=transit
+CSW 1 | Puri Beta 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.23053%2C106.72369&travelmode=transit
+Mayestik | Puri Beta 2 | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.23053%2C106.72369&travelmode=transit
+Velbak | Puri Beta 2 | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.23053%2C106.72369&travelmode=transit
+Kebayoran Lama | Puri Beta 2 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.23053%2C106.72369&travelmode=transit
+Seskoal | Puri Beta 2 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.23053%2C106.72369&travelmode=transit
+Cipulir | Puri Beta 2 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.23053%2C106.72369&travelmode=transit
+Swadarma ParagonCorp | Puri Beta 2 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.23053%2C106.72369&travelmode=transit
+JORR | Puri Beta 2 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.23053%2C106.72369&travelmode=transit
+Petukangan D'MASIV | Puri Beta 2 | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.23053%2C106.72369&travelmode=transit
+
+KE FLYOVER KUNINGAN
+
+Puri Beta 2 | Flyover Kuningan | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.23053%2C106.72369&destination=-6.20278%2C106.82765&travelmode=transit
+Puri Beta 1 | Flyover Kuningan | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.20278%2C106.82765&travelmode=transit
+Petukangan D'MASIV | Flyover Kuningan | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.20278%2C106.82765&travelmode=transit
+JORR | Flyover Kuningan | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.20278%2C106.82765&travelmode=transit
+Swadarma ParagonCorp | Flyover Kuningan | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.20278%2C106.82765&travelmode=transit
+Cipulir | Flyover Kuningan | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.20278%2C106.82765&travelmode=transit
+Seskoal | Flyover Kuningan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.20278%2C106.82765&travelmode=transit
+Kebayoran Lama | Flyover Kuningan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.20278%2C106.82765&travelmode=transit
+Velbak | Flyover Kuningan | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.20278%2C106.82765&travelmode=transit
+Mayestik | Flyover Kuningan | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.20278%2C106.82765&travelmode=transit
+CSW 1 | Flyover Kuningan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.20278%2C106.82765&travelmode=transit
+Pasar Santa | Flyover Kuningan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.20278%2C106.82765&travelmode=transit
+Rawa Barat | Flyover Kuningan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.20278%2C106.82765&travelmode=transit
+Simpang Kuningan | Flyover Kuningan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.20278%2C106.82765&travelmode=transit
+Patra Kuningan | Flyover Kuningan | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.20278%2C106.82765&travelmode=transit
+Kuningan | Flyover Kuningan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.20278%2C106.82765&travelmode=transit
+Rasuna Said | Flyover Kuningan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.20278%2C106.82765&travelmode=transit
+Karet Kuningan | Flyover Kuningan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.20278%2C106.82765&travelmode=transit
+Kuningan Madya | Flyover Kuningan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.20278%2C106.82765&travelmode=transit
+Setiabudi Integritas | Flyover Kuningan | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.20278%2C106.82765&travelmode=transit

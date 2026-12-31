@@ -1,0 +1,98 @@
+BRT 12: PLUIT - SUNTER BLVD BARAT
+=================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SUNTER BOULEVARD BARAT
+
+Pluit | Sunter Boulevard Barat | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.11579%2C106.79125&destination=-6.14964%2C106.88898&travelmode=transit
+Penjaringan | Sunter Boulevard Barat | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.12631%2C106.79201&destination=-6.14964%2C106.88898&travelmode=transit
+Pluit Selatan | Sunter Boulevard Barat | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.79971&destination=-6.14964%2C106.88898&travelmode=transit
+Pakin | Sunter Boulevard Barat | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.12795%2C106.80475&destination=-6.14964%2C106.88898&travelmode=transit
+Gedong Panjang | Sunter Boulevard Barat | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.13258%2C106.80602&destination=-6.14964%2C106.88898&travelmode=transit
+Kali Besar | Sunter Boulevard Barat | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.14964%2C106.88898&travelmode=transit
+Museum Sejarah Jakarta | Sunter Boulevard Barat | 70 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.14964%2C106.88898&travelmode=transit
+Kota | Sunter Boulevard Barat | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.14964%2C106.88898&travelmode=transit
+Mangga Dua Raya | Sunter Boulevard Barat | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.13760%2C106.81794&destination=-6.14964%2C106.88898&travelmode=transit
+Mangga Dua | Sunter Boulevard Barat | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.13616%2C106.82600&destination=-6.14964%2C106.88898&travelmode=transit
+Gunung Sahari | Sunter Boulevard Barat | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.14964%2C106.88898&travelmode=transit
+Jembatan Merah | Sunter Boulevard Barat | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.14964%2C106.88898&travelmode=transit
+Landasan Pacu | Sunter Boulevard Barat | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.14964%2C106.88898&travelmode=transit
+Tanjung Priok | Sunter Boulevard Barat | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.14964%2C106.88898&travelmode=transit
+Danau Agung | Sunter Boulevard Barat | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.14964%2C106.88898&travelmode=transit
+Danau Sunter | Sunter Boulevard Barat | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.14964%2C106.88898&travelmode=transit
+Mambo | Sunter Boulevard Barat | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.14964%2C106.88898&travelmode=transit
+Sunter Utara | Sunter Boulevard Barat | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.13977%2C106.85921&destination=-6.14964%2C106.88898&travelmode=transit
+Koja | Sunter Boulevard Barat | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.14964%2C106.88898&travelmode=transit
+Walikota Jakarta Utara | Sunter Boulevard Barat | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.14964%2C106.88898&travelmode=transit
+Sunter Karya | Sunter Boulevard Barat | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.13762%2C106.87080&destination=-6.14964%2C106.88898&travelmode=transit
+Plumpang | Sunter Boulevard Barat | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.14964%2C106.88898&travelmode=transit
+Sunter Kelapa Gading | Sunter Boulevard Barat | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.14964%2C106.88898&travelmode=transit
+
+KE PENJARINGAN
+
+Tanjung Priok | Penjaringan | 117 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.12631%2C106.79201&travelmode=transit
+Mambo | Penjaringan | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.12631%2C106.79201&travelmode=transit
+Koja | Penjaringan | 109 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.12631%2C106.79201&travelmode=transit
+Walikota Jakarta Utara | Penjaringan | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.12631%2C106.79201&travelmode=transit
+Plumpang | Penjaringan | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.12631%2C106.79201&travelmode=transit
+Sunter Boulevard Barat | Penjaringan | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.14964%2C106.88898&destination=-6.12631%2C106.79201&travelmode=transit
+Sunter Kelapa Gading | Penjaringan | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.12631%2C106.79201&travelmode=transit
+Sunter Karya | Penjaringan | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.13762%2C106.87080&destination=-6.12631%2C106.79201&travelmode=transit
+Sunter Utara | Penjaringan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.13977%2C106.85921&destination=-6.12631%2C106.79201&travelmode=transit
+Danau Sunter | Penjaringan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.12631%2C106.79201&travelmode=transit
+Danau Agung | Penjaringan | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.12631%2C106.79201&travelmode=transit
+Landasan Pacu | Penjaringan | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.12631%2C106.79201&travelmode=transit
+Jembatan Merah | Penjaringan | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.12631%2C106.79201&travelmode=transit
+Gunung Sahari | Penjaringan | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.12631%2C106.79201&travelmode=transit
+Mangga Dua | Penjaringan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.13616%2C106.82600&destination=-6.12631%2C106.79201&travelmode=transit
+Mangga Dua Raya | Penjaringan | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.13760%2C106.81794&destination=-6.12631%2C106.79201&travelmode=transit
+Kali Besar | Penjaringan | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.12631%2C106.79201&travelmode=transit
+Bandengan | Penjaringan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.13632%2C106.80347&destination=-6.12631%2C106.79201&travelmode=transit
+
+KE TANJUNG PRIOK
+
+Pluit | Tanjung Priok | 124 | https://www.google.com/maps/dir/?api=1&origin=-6.11579%2C106.79125&destination=-6.10956%2C106.88210&travelmode=transit
+Pluit Selatan | Tanjung Priok | 113 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.79971&destination=-6.10956%2C106.88210&travelmode=transit
+Pakin | Tanjung Priok | 109 | https://www.google.com/maps/dir/?api=1&origin=-6.12795%2C106.80475&destination=-6.10956%2C106.88210&travelmode=transit
+Gedong Panjang | Tanjung Priok | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.13258%2C106.80602&destination=-6.10956%2C106.88210&travelmode=transit
+Museum Sejarah Jakarta | Tanjung Priok | 99 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.10956%2C106.88210&travelmode=transit
+Kota | Tanjung Priok | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.10956%2C106.88210&travelmode=transit
+Mangga Dua Raya | Tanjung Priok | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.13760%2C106.81794&destination=-6.10956%2C106.88210&travelmode=transit
+Mangga Dua | Tanjung Priok | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.13616%2C106.82600&destination=-6.10956%2C106.88210&travelmode=transit
+Gunung Sahari | Tanjung Priok | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.10956%2C106.88210&travelmode=transit
+Jembatan Merah | Tanjung Priok | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.10956%2C106.88210&travelmode=transit
+Landasan Pacu | Tanjung Priok | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.10956%2C106.88210&travelmode=transit
+Danau Agung | Tanjung Priok | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.10956%2C106.88210&travelmode=transit
+Danau Sunter | Tanjung Priok | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.10956%2C106.88210&travelmode=transit
+Sunter Utara | Tanjung Priok | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.13977%2C106.85921&destination=-6.10956%2C106.88210&travelmode=transit
+Sunter Karya | Tanjung Priok | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.13762%2C106.87080&destination=-6.10956%2C106.88210&travelmode=transit
+Sunter Boulevard Barat | Tanjung Priok | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.14964%2C106.88898&destination=-6.10956%2C106.88210&travelmode=transit
+Sunter Kelapa Gading | Tanjung Priok | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.10956%2C106.88210&travelmode=transit
+Plumpang | Tanjung Priok | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.10956%2C106.88210&travelmode=transit
+Walikota Jakarta Utara | Tanjung Priok | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.10956%2C106.88210&travelmode=transit
+Koja | Tanjung Priok | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.10956%2C106.88210&travelmode=transit
+Mambo | Tanjung Priok | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.10956%2C106.88210&travelmode=transit
+
+KE PLUIT
+
+Tanjung Priok | Pluit | 129 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.11579%2C106.79125&travelmode=transit
+Mambo | Pluit | 124 | https://www.google.com/maps/dir/?api=1&origin=-6.11011%2C106.89239&destination=-6.11579%2C106.79125&travelmode=transit
+Koja | Pluit | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.11427%2C106.89312&destination=-6.11579%2C106.79125&travelmode=transit
+Walikota Jakarta Utara | Pluit | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.11886%2C106.89328&destination=-6.11579%2C106.79125&travelmode=transit
+Plumpang | Pluit | 113 | https://www.google.com/maps/dir/?api=1&origin=-6.12847%2C106.89375&destination=-6.11579%2C106.79125&travelmode=transit
+Sunter Boulevard Barat | Pluit | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.14964%2C106.88898&destination=-6.11579%2C106.79125&travelmode=transit
+Sunter Kelapa Gading | Pluit | 97 | https://www.google.com/maps/dir/?api=1&origin=-6.14293%2C106.89082&destination=-6.11579%2C106.79125&travelmode=transit
+Sunter Karya | Pluit | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.13762%2C106.87080&destination=-6.11579%2C106.79125&travelmode=transit
+Sunter Utara | Pluit | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.13977%2C106.85921&destination=-6.11579%2C106.79125&travelmode=transit
+Danau Sunter | Pluit | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.11579%2C106.79125&travelmode=transit
+Danau Agung | Pluit | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.11579%2C106.79125&travelmode=transit
+Landasan Pacu | Pluit | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.11579%2C106.79125&travelmode=transit
+Jembatan Merah | Pluit | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.11579%2C106.79125&travelmode=transit
+Gunung Sahari | Pluit | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.11579%2C106.79125&travelmode=transit
+Mangga Dua | Pluit | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.13616%2C106.82600&destination=-6.11579%2C106.79125&travelmode=transit
+Mangga Dua Raya | Pluit | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.13760%2C106.81794&destination=-6.11579%2C106.79125&travelmode=transit
+Kali Besar | Pluit | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.11579%2C106.79125&travelmode=transit
+Bandengan | Pluit | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.13632%2C106.80347&destination=-6.11579%2C106.79125&travelmode=transit
+Penjaringan | Pluit | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.12631%2C106.79201&destination=-6.11579%2C106.79125&travelmode=transit

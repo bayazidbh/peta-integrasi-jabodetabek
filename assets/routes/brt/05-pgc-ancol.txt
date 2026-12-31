@@ -1,0 +1,61 @@
+BRT 5: PGC - ANCOL
+==================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE ANCOL
+
+Kampung Melayu | Ancol | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.12756%2C106.83039&travelmode=transit
+Matraman Baru | Ancol | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.12756%2C106.83039&travelmode=transit
+Kesatrian | Ancol | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.12756%2C106.83039&travelmode=transit
+Tegalan | Ancol | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.12756%2C106.83039&travelmode=transit
+Matraman | Ancol | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.12756%2C106.83039&travelmode=transit
+Paseban | Ancol | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.12756%2C106.83039&travelmode=transit
+Salemba | Ancol | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.12756%2C106.83039&travelmode=transit
+Kramat Sentiong | Ancol | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.12756%2C106.83039&travelmode=transit
+Pal Putih | Ancol | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.12756%2C106.83039&travelmode=transit
+Jaga Jakarta | Ancol | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.17816%2C106.84203&destination=-6.12756%2C106.83039&travelmode=transit
+Lapangan Banteng | Ancol | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.16606%2C106.83906&destination=-6.12756%2C106.83039&travelmode=transit
+Pasar Baru Timur | Ancol | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.12756%2C106.83039&travelmode=transit
+Jembatan Merah | Ancol | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.12756%2C106.83039&travelmode=transit
+Gunung Sahari | Ancol | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.12756%2C106.83039&travelmode=transit
+Pademangan | Ancol | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.12756%2C106.83039&travelmode=transit
+
+KE KAMPUNG MELAYU
+
+Ancol | Kampung Melayu | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.12756%2C106.83039&destination=-6.22463%2C106.86688&travelmode=transit
+Pademangan | Kampung Melayu | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.22463%2C106.86688&travelmode=transit
+Gunung Sahari | Kampung Melayu | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.22463%2C106.86688&travelmode=transit
+Jembatan Merah | Kampung Melayu | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.22463%2C106.86688&travelmode=transit
+Pasar Baru Timur | Kampung Melayu | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.22463%2C106.86688&travelmode=transit
+Lapangan Banteng | Kampung Melayu | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.16606%2C106.83906&destination=-6.22463%2C106.86688&travelmode=transit
+Jaga Jakarta | Kampung Melayu | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.17816%2C106.84203&destination=-6.22463%2C106.86688&travelmode=transit
+Pal Putih | Kampung Melayu | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.22463%2C106.86688&travelmode=transit
+Kramat Sentiong | Kampung Melayu | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.22463%2C106.86688&travelmode=transit
+Salemba | Kampung Melayu | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.22463%2C106.86688&travelmode=transit
+Paseban | Kampung Melayu | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.22463%2C106.86688&travelmode=transit
+Matraman | Kampung Melayu | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.22463%2C106.86688&travelmode=transit
+Tegalan | Kampung Melayu | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.22463%2C106.86688&travelmode=transit
+Kesatrian | Kampung Melayu | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.22463%2C106.86688&travelmode=transit
+Matraman Baru | Kampung Melayu | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.22463%2C106.86688&travelmode=transit
+Bali Mester | Kampung Melayu | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.21578%2C106.86637&destination=-6.22463%2C106.86688&travelmode=transit
+Jatinegara | Kampung Melayu | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.22463%2C106.86688&travelmode=transit
+
+KE JAGA JAKARTA
+
+Kampung Melayu | Jaga Jakarta | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.17816%2C106.84203&travelmode=transit
+Ancol | Jaga Jakarta | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.12756%2C106.83039&destination=-6.17816%2C106.84203&travelmode=transit
+Pademangan | Jaga Jakarta | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.17816%2C106.84203&travelmode=transit
+Gunung Sahari | Jaga Jakarta | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.17816%2C106.84203&travelmode=transit
+Matraman Baru | Jaga Jakarta | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.17816%2C106.84203&travelmode=transit
+Kesatrian | Jaga Jakarta | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.17816%2C106.84203&travelmode=transit
+Jembatan Merah | Jaga Jakarta | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.17816%2C106.84203&travelmode=transit
+Tegalan | Jaga Jakarta | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.17816%2C106.84203&travelmode=transit
+Matraman | Jaga Jakarta | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.17816%2C106.84203&travelmode=transit
+Paseban | Jaga Jakarta | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.19678%2C106.85102&destination=-6.17816%2C106.84203&travelmode=transit
+Pasar Baru Timur | Jaga Jakarta | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.17816%2C106.84203&travelmode=transit
+Salemba | Jaga Jakarta | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.19337%2C106.84891&destination=-6.17816%2C106.84203&travelmode=transit
+Lapangan Banteng | Jaga Jakarta | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.16606%2C106.83906&destination=-6.17816%2C106.84203&travelmode=transit
+Kramat Sentiong | Jaga Jakarta | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.18798%2C106.84596&destination=-6.17816%2C106.84203&travelmode=transit
+Pal Putih | Jaga Jakarta | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.18463%2C106.84402&destination=-6.17816%2C106.84203&travelmode=transit

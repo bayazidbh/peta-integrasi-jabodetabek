@@ -1,0 +1,33 @@
+BRT 3H: DAMAI (PESING) - KOTA
+=============================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE KOTA
+
+Damai | Kota | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.13683%2C106.81488&travelmode=transit
+Jelambar | Kota | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.13683%2C106.81488&travelmode=transit
+Grogol | Kota | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.13683%2C106.81488&travelmode=transit
+Roxy | Kota | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.13683%2C106.81488&travelmode=transit
+Petojo | Kota | 26 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.13683%2C106.81488&travelmode=transit
+Harmoni | Kota | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.13683%2C106.81488&travelmode=transit
+Sawah Besar | Kota | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.13683%2C106.81488&travelmode=transit
+Mangga Besar | Kota | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.13683%2C106.81488&travelmode=transit
+Taman Sari | Kota | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.13683%2C106.81488&travelmode=transit
+Glodok | Kota | 11 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.13683%2C106.81488&travelmode=transit
+Kali Besar | Kota | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.13535%2C106.81143&destination=-6.13683%2C106.81488&travelmode=transit
+Museum Sejarah Jakarta | Kota | 4 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Museum%20Sejarah%20Jakarta&origin_place_id=ChIJe037LP8dai4RUNQ1CnZ5xtc&destination=-6.13683%2C106.81488&travelmode=transit
+
+KE DAMAI
+
+Kota | Damai | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.13683%2C106.81488&destination=-6.16334%2C106.77514&travelmode=transit
+Glodok | Damai | 45 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Glodok&origin_place_id=ChIJYWjhtwf2aS4RbWlTVujlpL8&destination=-6.16334%2C106.77514&travelmode=transit
+Taman Sari | Damai | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.14930%2C106.81669&destination=-6.16334%2C106.77514&travelmode=transit
+Mangga Besar | Damai | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.15361%2C106.81771&destination=-6.16334%2C106.77514&travelmode=transit
+Sawah Besar | Damai | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.15740%2C106.81858&destination=-6.16334%2C106.77514&travelmode=transit
+Harmoni | Damai | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.16271%2C106.81985&destination=-6.16334%2C106.77514&travelmode=transit
+Petojo | Damai | 25 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.16334%2C106.77514&travelmode=transit
+Roxy | Damai | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.16334%2C106.77514&travelmode=transit
+Grogol | Damai | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.16334%2C106.77514&travelmode=transit
+Jelambar | Damai | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.16334%2C106.77514&travelmode=transit

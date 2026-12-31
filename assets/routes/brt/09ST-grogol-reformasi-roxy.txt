@@ -1,0 +1,15 @@
+BRT 9ST: GROGOL REFORMASI - ROXY
+================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE TANJUNG DUREN
+
+Grogol Reformasi | Tanjung Duren | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.17567%2C106.79246&travelmode=transit
+
+KE GROGOL REFORMASI
+
+Grogol | Grogol Reformasi | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.16734%2C106.78810&travelmode=transit
+Roxy | Grogol Reformasi | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.16734%2C106.78810&travelmode=transit
+Tanjung Duren | Grogol Reformasi | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.16734%2C106.78810&travelmode=transit

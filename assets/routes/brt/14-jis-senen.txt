@@ -1,0 +1,27 @@
+BRT 14: JIS - SENEN
+===================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE JAKARTA INTERNATIONAL STADIUM
+
+Senen TOYOTA Rangga | Jakarta International Stadium | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.17821%2C106.84250&destination=-6.12669%2C106.85587&travelmode=transit
+Senen Raya | Jakarta International Stadium | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.84023&destination=-6.12669%2C106.85587&travelmode=transit
+Tanah Tinggi | Jakarta International Stadium | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.17136%2C106.85219&destination=-6.12669%2C106.85587&travelmode=transit
+Kemayoran | Jakarta International Stadium | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.15888%2C106.85152&destination=-6.12669%2C106.85587&travelmode=transit
+JIEXPO Kemayoran | Jakarta International Stadium | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.14487%2C106.84867&destination=-6.12669%2C106.85587&travelmode=transit
+Landasan Pacu | Jakarta International Stadium | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.12669%2C106.85587&travelmode=transit
+Danau Agung | Jakarta International Stadium | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.12669%2C106.85587&travelmode=transit
+Danau Sunter | Jakarta International Stadium | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.12669%2C106.85587&travelmode=transit
+Jembatan Item | Jakarta International Stadium | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.13097%2C106.85519&destination=-6.12669%2C106.85587&travelmode=transit
+
+KE SENEN TOYOTA RANGGA
+
+Jakarta International Stadium | Senen TOYOTA Rangga | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.12669%2C106.85587&destination=-6.17821%2C106.84250&travelmode=transit
+Jembatan Item | Senen TOYOTA Rangga | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.13097%2C106.85519&destination=-6.17821%2C106.84250&travelmode=transit
+Danau Sunter | Senen TOYOTA Rangga | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.14121%2C106.85700&destination=-6.17821%2C106.84250&travelmode=transit
+Danau Agung | Senen TOYOTA Rangga | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.14687%2C106.85807&destination=-6.17821%2C106.84250&travelmode=transit
+Landasan Pacu | Senen TOYOTA Rangga | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.15217%2C106.85424&destination=-6.17821%2C106.84250&travelmode=transit
+Kemayoran | Senen TOYOTA Rangga | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.15888%2C106.85152&destination=-6.17821%2C106.84250&travelmode=transit
+Tanah Tinggi | Senen TOYOTA Rangga | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.17136%2C106.85219&destination=-6.17821%2C106.84250&travelmode=transit

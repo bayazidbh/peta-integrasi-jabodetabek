@@ -1,0 +1,31 @@
+COMMUTER LINE MERAK
+===================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE RANGKASBITUNG
+
+Merak | Rangkasbitung | 105 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Merak%2C%20Kota%20Cilegon&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Krenceng | Rangkasbitung | 91 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Krenceng%2C%20Kota%20Cilegon&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cilegon | Rangkasbitung | 83 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilegon%2C%20Kota%20Cilegon&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Tonjong Baru | Rangkasbitung | 72 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tonjong%20Baru%2C%20Kabupaten%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Karangantu | Rangkasbitung | 63 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Karangantu%2C%20Kota%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Serang | Rangkasbitung | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serang%2C%20Kota%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Walantaka | Rangkasbitung | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Walantaka%2C%20Kota%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Cikeusal | Rangkasbitung | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikeusal%2C%20Kabupaten%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Catang | Rangkasbitung | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Catang%2C%20Kabupaten%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+Jambubaru | Rangkasbitung | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jambubaru%2C%20Kabupaten%20Serang&destination=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&travelmode=transit
+
+KE MERAK
+
+Rangkasbitung | Merak | 103 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rangkasbitung%2C%20Kabupaten%20Lebak&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Jambubaru | Merak | 92 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jambubaru%2C%20Kabupaten%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Catang | Merak | 84 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Catang%2C%20Kabupaten%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Cikeusal | Merak | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikeusal%2C%20Kabupaten%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Walantaka | Merak | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Walantaka%2C%20Kota%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Serang | Merak | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Serang%2C%20Kota%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Karangantu | Merak | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Karangantu%2C%20Kota%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Tonjong Baru | Merak | 30 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tonjong%20Baru%2C%20Kabupaten%20Serang&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Cilegon | Merak | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilegon%2C%20Kota%20Cilegon&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit
+Krenceng | Merak | 12 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Krenceng%2C%20Kota%20Cilegon&destination=Stasiun%20Merak%2C%20Kota%20Cilegon&travelmode=transit

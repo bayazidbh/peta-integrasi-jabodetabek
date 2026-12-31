@@ -1,0 +1,57 @@
+TRANSJABODETABEK D11: DEPOK - CAWANG SENTRAL (VIA CIBUBUR)
+==========================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE CAWANG SENTRAL 2
+
+Term. Depok Baru | Cawang Sentral 2 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.39107%2C106.82251&destination=-6.24965%2C106.87366&travelmode=transit
+Term. Depok | Cawang Sentral 2 | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.39164%2C106.82466&destination=-6.24965%2C106.87366&travelmode=transit
+D Mall | Cawang Sentral 2 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.38679%2C106.82773&destination=-6.24965%2C106.87366&travelmode=transit
+Kedondong | Cawang Sentral 2 | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.38309%2C106.82952&destination=-6.24965%2C106.87366&travelmode=transit
+STIAMI 1 | Cawang Sentral 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.37739%2C106.83318&destination=-6.24965%2C106.87366&travelmode=transit
+Moch Yusuf Raya 1 | Cawang Sentral 2 | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.37963%2C106.84094&destination=-6.24965%2C106.87366&travelmode=transit
+Sbr. Pesona Square | Cawang Sentral 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.37968%2C106.84426&destination=-6.24965%2C106.87366&travelmode=transit
+Sbr. Gg. Saminten | Cawang Sentral 2 | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.37927%2C106.84919&destination=-6.24965%2C106.87366&travelmode=transit
+H. Moh Nail | Cawang Sentral 2 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.37939%2C106.85035&destination=-6.24965%2C106.87366&travelmode=transit
+Komplek Pelni | Cawang Sentral 2 | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.38002%2C106.85409&destination=-6.24965%2C106.87366&travelmode=transit
+Ir H Djuanda | Cawang Sentral 2 | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.38186%2C106.86551&destination=-6.24965%2C106.87366&travelmode=transit
+Pintu Tol Cijago | Cawang Sentral 2 | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.38090%2C106.86742&destination=-6.24965%2C106.87366&travelmode=transit
+Cibubur Junction | Cawang Sentral 2 | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.36874%2C106.89366&destination=-6.24965%2C106.87366&travelmode=transit
+
+KE STIAMI 1
+
+Term. Depok Baru | STIAMI 1 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.39107%2C106.82251&destination=-6.37739%2C106.83318&travelmode=transit
+Term. Depok | STIAMI 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.39164%2C106.82466&destination=-6.37739%2C106.83318&travelmode=transit
+D Mall | STIAMI 1 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.38679%2C106.82773&destination=-6.37739%2C106.83318&travelmode=transit
+Kedondong | STIAMI 1 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.38309%2C106.82952&destination=-6.37739%2C106.83318&travelmode=transit
+
+KE TERM. DEPOK BARU
+
+Term. Depok | Term. Depok Baru | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.39164%2C106.82466&destination=-6.39107%2C106.82251&travelmode=transit
+D Mall | Term. Depok Baru | 116 | https://www.google.com/maps/dir/?api=1&origin=-6.38679%2C106.82773&destination=-6.39107%2C106.82251&travelmode=transit
+Kedondong | Term. Depok Baru | 114 | https://www.google.com/maps/dir/?api=1&origin=-6.38309%2C106.82952&destination=-6.39107%2C106.82251&travelmode=transit
+STIAMI 1 | Term. Depok Baru | 110 | https://www.google.com/maps/dir/?api=1&origin=-6.37739%2C106.83318&destination=-6.39107%2C106.82251&travelmode=transit
+Moch Yusuf Raya 1 | Term. Depok Baru | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.37963%2C106.84094&destination=-6.39107%2C106.82251&travelmode=transit
+Sbr. Pesona Square | Term. Depok Baru | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.37968%2C106.84426&destination=-6.39107%2C106.82251&travelmode=transit
+Sbr. Gg. Saminten | Term. Depok Baru | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.37927%2C106.84919&destination=-6.39107%2C106.82251&travelmode=transit
+H. Moh Nail | Term. Depok Baru | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.37939%2C106.85035&destination=-6.39107%2C106.82251&travelmode=transit
+Komplek Pelni | Term. Depok Baru | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.38002%2C106.85409&destination=-6.39107%2C106.82251&travelmode=transit
+Ir H Djuanda | Term. Depok Baru | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.38186%2C106.86551&destination=-6.39107%2C106.82251&travelmode=transit
+Pintu Tol Cijago | Term. Depok Baru | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.38090%2C106.86742&destination=-6.39107%2C106.82251&travelmode=transit
+Cibubur Junction | Term. Depok Baru | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.36874%2C106.89366&destination=-6.39107%2C106.82251&travelmode=transit
+Cawang Sentral 2 | Term. Depok Baru | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.24965%2C106.87366&destination=-6.39107%2C106.82251&travelmode=transit
+Cawang Sentral 1 | Term. Depok Baru | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.25066%2C106.87375&destination=-6.39107%2C106.82251&travelmode=transit
+Buperta Cibubur | Term. Depok Baru | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.36961%2C106.89619&destination=-6.39107%2C106.82251&travelmode=transit
+Gas Alam | Term. Depok Baru | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.38213%2C106.86633&destination=-6.39107%2C106.82251&travelmode=transit
+Jasa Warga | Term. Depok Baru | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.38004%2C106.85354&destination=-6.39107%2C106.82251&travelmode=transit
+Gg. Saminten | Term. Depok Baru | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.37944%2C106.84923&destination=-6.39107%2C106.82251&travelmode=transit
+Pesona Square | Term. Depok Baru | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.37961%2C106.84312&destination=-6.39107%2C106.82251&travelmode=transit
+Moch Yusuf Raya 2 | Term. Depok Baru | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.37968%2C106.84152&destination=-6.39107%2C106.82251&travelmode=transit
+STIAMI 2 | Term. Depok Baru | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.37737%2C106.83281&destination=-6.39107%2C106.82251&travelmode=transit
+Pesona Khayangan | Term. Depok Baru | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.38253%2C106.83001&destination=-6.39107%2C106.82251&travelmode=transit
+Gg. Beringin | Term. Depok Baru | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.38514%2C106.82901&destination=-6.39107%2C106.82251&travelmode=transit
+ACE Hardware | Term. Depok Baru | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.38753%2C106.82738&destination=-6.39107%2C106.82251&travelmode=transit
+STM Mandiri | Term. Depok Baru | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.38928%2C106.82612&destination=-6.39107%2C106.82251&travelmode=transit
+Balai Kota Depok 2 | Term. Depok Baru | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.39497%2C106.82277&destination=-6.39107%2C106.82251&travelmode=transit

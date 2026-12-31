@@ -1,0 +1,74 @@
+BRT 3: KALIDERES - MONAS
+========================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE MONUMEN NASIONAL
+
+Kalideres | Monumen Nasional | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.15441%2C106.70549&destination=-6.17625%2C106.82287&travelmode=transit
+Pesakih | Monumen Nasional | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.17625%2C106.82287&travelmode=transit
+Sumur Bor | Monumen Nasional | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.17625%2C106.82287&travelmode=transit
+Rawa Buaya | Monumen Nasional | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.17625%2C106.82287&travelmode=transit
+Jembatan Baru | Monumen Nasional | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.17625%2C106.82287&travelmode=transit
+Pulo Nangka | Monumen Nasional | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.17625%2C106.82287&travelmode=transit
+Jembatan Gantung | Monumen Nasional | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.17625%2C106.82287&travelmode=transit
+Taman Kota | Monumen Nasional | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.17625%2C106.82287&travelmode=transit
+Damai | Monumen Nasional | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.17625%2C106.82287&travelmode=transit
+Jelambar | Monumen Nasional | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.17625%2C106.82287&travelmode=transit
+Grogol | Monumen Nasional | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.17625%2C106.82287&travelmode=transit
+Roxy | Monumen Nasional | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.17625%2C106.82287&travelmode=transit
+Petojo | Monumen Nasional | 10 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.17625%2C106.82287&travelmode=transit
+
+KE KALIDERES
+
+Juanda | Kalideres | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.15441%2C106.70549&travelmode=transit
+Monumen Nasional | Kalideres | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.15441%2C106.70549&travelmode=transit
+Pecenongan | Kalideres | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.15441%2C106.70549&travelmode=transit
+Petojo | Kalideres | 64 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.15441%2C106.70549&travelmode=transit
+Roxy | Kalideres | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.15441%2C106.70549&travelmode=transit
+Grogol | Kalideres | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.15441%2C106.70549&travelmode=transit
+Jelambar | Kalideres | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.15441%2C106.70549&travelmode=transit
+Damai | Kalideres | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.15441%2C106.70549&travelmode=transit
+Taman Kota | Kalideres | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.15441%2C106.70549&travelmode=transit
+Jembatan Gantung | Kalideres | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.15441%2C106.70549&travelmode=transit
+Pulo Nangka | Kalideres | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.15441%2C106.70549&travelmode=transit
+Jembatan Baru | Kalideres | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.15441%2C106.70549&travelmode=transit
+Rawa Buaya | Kalideres | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.15441%2C106.70549&travelmode=transit
+Sumur Bor | Kalideres | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.15441%2C106.70549&travelmode=transit
+Pesakih | Kalideres | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.15441%2C106.70549&travelmode=transit
+
+KE RAWA BUAYA
+
+Juanda | Rawa Buaya | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.15389%2C106.72620&travelmode=transit
+Monumen Nasional | Rawa Buaya | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.17625%2C106.82287&destination=-6.15389%2C106.72620&travelmode=transit
+Pecenongan | Rawa Buaya | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.15389%2C106.72620&travelmode=transit
+Petojo | Rawa Buaya | 52 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.15389%2C106.72620&travelmode=transit
+Roxy | Rawa Buaya | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.15389%2C106.72620&travelmode=transit
+Grogol | Rawa Buaya | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.15389%2C106.72620&travelmode=transit
+Jelambar | Rawa Buaya | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.15389%2C106.72620&travelmode=transit
+Damai | Rawa Buaya | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.15389%2C106.72620&travelmode=transit
+Taman Kota | Rawa Buaya | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.15389%2C106.72620&travelmode=transit
+Jembatan Gantung | Rawa Buaya | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.15389%2C106.72620&travelmode=transit
+Kalideres | Rawa Buaya | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.15441%2C106.70549&destination=-6.15389%2C106.72620&travelmode=transit
+Pulo Nangka | Rawa Buaya | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.15389%2C106.72620&travelmode=transit
+Pesakih | Rawa Buaya | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.15389%2C106.72620&travelmode=transit
+Sumur Bor | Rawa Buaya | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.15389%2C106.72620&travelmode=transit
+Jembatan Baru | Rawa Buaya | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.15389%2C106.72620&travelmode=transit
+
+KE JUANDA
+
+Kalideres | Juanda | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.15441%2C106.70549&destination=-6.16805%2C106.83087&travelmode=transit
+Pesakih | Juanda | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.15482%2C106.71529&destination=-6.16805%2C106.83087&travelmode=transit
+Sumur Bor | Juanda | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.15304%2C106.71930&destination=-6.16805%2C106.83087&travelmode=transit
+Rawa Buaya | Juanda | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.15389%2C106.72620&destination=-6.16805%2C106.83087&travelmode=transit
+Jembatan Baru | Juanda | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.15481%2C106.73038&destination=-6.16805%2C106.83087&travelmode=transit
+Pulo Nangka | Juanda | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.15458%2C106.73810&destination=-6.16805%2C106.83087&travelmode=transit
+Jembatan Gantung | Juanda | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.15550%2C106.74947&destination=-6.16805%2C106.83087&travelmode=transit
+Taman Kota | Juanda | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.15716%2C106.75790&destination=-6.16805%2C106.83087&travelmode=transit
+Damai | Juanda | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.16805%2C106.83087&travelmode=transit
+Jelambar | Juanda | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.16805%2C106.83087&travelmode=transit
+Grogol | Juanda | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.16805%2C106.83087&travelmode=transit
+Roxy | Juanda | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.16805%2C106.83087&travelmode=transit
+Petojo | Juanda | 8 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.16805%2C106.83087&travelmode=transit
+Pecenongan | Juanda | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.16805%2C106.83087&travelmode=transit

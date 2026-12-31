@@ -1,0 +1,31 @@
+KRL LIN TANGERANG
+=================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE DURI
+
+Tangerang | Duri | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tangerang%2C%20Kota%20Tangerang&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Tanah Tinggi | Duri | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Tinggi%2C%20Kota%20Tangerang&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Batu Ceper | Duri | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batu%20Ceper%2C%20Kota%20Tangerang&origin_place_id=ChIJW5dDsfr4aS4RX78iZfb5Lso&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Poris | Duri | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Poris%2C%20Kota%20Tangerang&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Kalideres | Duri | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kalideres%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Rawa Buaya | Duri | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buaya%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Bojong Indah | Duri | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bojong%20Indah%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Taman Kota | Duri | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Taman%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Pesing | Duri | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pesing%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+Grogol | Duri | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Grogol%2C%20Jakarta%20Barat&destination=Stasiun%20Duri%2C%20Jakarta%20Barat&travelmode=transit
+
+KE TANGERANG
+
+Duri | Tangerang | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Grogol | Tangerang | 24 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Grogol%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Pesing | Tangerang | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pesing%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Taman Kota | Tangerang | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Taman%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Bojong Indah | Tangerang | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bojong%20Indah%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Rawa Buaya | Tangerang | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rawa%20Buaya%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Kalideres | Tangerang | 12 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kalideres%2C%20Jakarta%20Barat&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Poris | Tangerang | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Poris%2C%20Kota%20Tangerang&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Batu Ceper | Tangerang | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batu%20Ceper%2C%20Kota%20Tangerang&origin_place_id=ChIJW5dDsfr4aS4RX78iZfb5Lso&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit
+Tanah Tinggi | Tangerang | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Tinggi%2C%20Kota%20Tangerang&destination=Stasiun%20Tangerang%2C%20Kota%20Tangerang&travelmode=transit

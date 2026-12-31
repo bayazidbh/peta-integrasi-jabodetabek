@@ -1,0 +1,98 @@
+BRT 6A: RAGUNAN - BALAI KOTA VIA KUNINGAN
+=========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BALAI KOTA
+
+Ragunan | Balai Kota | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.18050%2C106.82644&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Balai Kota | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.18050%2C106.82644&travelmode=transit
+Jati Barat | Balai Kota | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.18050%2C106.82644&travelmode=transit
+Jati Padang | Balai Kota | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.18050%2C106.82644&travelmode=transit
+Pejaten | Balai Kota | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.18050%2C106.82644&travelmode=transit
+Buncit Indah | Balai Kota | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.18050%2C106.82644&travelmode=transit
+Warung Jati | Balai Kota | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.18050%2C106.82644&travelmode=transit
+Warung Buncit | Balai Kota | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.18050%2C106.82644&travelmode=transit
+Duren Tiga | Balai Kota | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.18050%2C106.82644&travelmode=transit
+Mampang Prapatan | Balai Kota | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.18050%2C106.82644&travelmode=transit
+Underpass Kuningan | Balai Kota | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.18050%2C106.82644&travelmode=transit
+Patra Kuningan | Balai Kota | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.18050%2C106.82644&travelmode=transit
+Kuningan | Balai Kota | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.18050%2C106.82644&travelmode=transit
+Rasuna Said | Balai Kota | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.18050%2C106.82644&travelmode=transit
+Karet Kuningan | Balai Kota | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.18050%2C106.82644&travelmode=transit
+Kuningan Madya | Balai Kota | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.18050%2C106.82644&travelmode=transit
+Setiabudi Integritas | Balai Kota | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.18050%2C106.82644&travelmode=transit
+Bundaran HI Astra | Balai Kota | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.18050%2C106.82644&travelmode=transit
+MH Thamrin | Balai Kota | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.18050%2C106.82644&travelmode=transit
+Kebon Sirih | Balai Kota | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.18050%2C106.82644&travelmode=transit
+
+KE RAGUNAN
+
+Tosari | Ragunan | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.19683%2C106.82311&destination=-6.30572%2C106.81889&travelmode=transit
+Dukuh Atas | Ragunan | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.20568%2C106.82226&destination=-6.30572%2C106.81889&travelmode=transit
+Karet | Ragunan | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.21243%2C106.82006&destination=-6.30572%2C106.81889&travelmode=transit
+Balai Kota | Ragunan | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.30572%2C106.81889&travelmode=transit
+Kebon Sirih | Ragunan | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.18384%2C106.82313&destination=-6.30572%2C106.81889&travelmode=transit
+MH Thamrin | Ragunan | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.30572%2C106.81889&travelmode=transit
+Widya Chandra Telkomsel | Ragunan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.30572%2C106.81889&travelmode=transit
+Bundaran HI Astra | Ragunan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.30572%2C106.81889&travelmode=transit
+Setiabudi Integritas | Ragunan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.30572%2C106.81889&travelmode=transit
+Kuningan Madya | Ragunan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.30572%2C106.81889&travelmode=transit
+Karet Kuningan | Ragunan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.30572%2C106.81889&travelmode=transit
+Rasuna Said | Ragunan | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.30572%2C106.81889&travelmode=transit
+Kuningan | Ragunan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.30572%2C106.81889&travelmode=transit
+Patra Kuningan | Ragunan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.30572%2C106.81889&travelmode=transit
+Underpass Kuningan | Ragunan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.30572%2C106.81889&travelmode=transit
+Mampang Prapatan | Ragunan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.30572%2C106.81889&travelmode=transit
+Duren Tiga | Ragunan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Buncit | Ragunan | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.30572%2C106.81889&travelmode=transit
+Warung Jati | Ragunan | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.30572%2C106.81889&travelmode=transit
+Buncit Indah | Ragunan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.30572%2C106.81889&travelmode=transit
+Pejaten | Ragunan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Padang | Ragunan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.30572%2C106.81889&travelmode=transit
+Jati Barat | Ragunan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.30572%2C106.81889&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Ragunan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.30572%2C106.81889&travelmode=transit
+
+KE TOSARI
+
+Ragunan | Tosari | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.19683%2C106.82311&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Tosari | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.19683%2C106.82311&travelmode=transit
+Jati Barat | Tosari | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.19683%2C106.82311&travelmode=transit
+Jati Padang | Tosari | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.19683%2C106.82311&travelmode=transit
+Pejaten | Tosari | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.19683%2C106.82311&travelmode=transit
+Buncit Indah | Tosari | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.19683%2C106.82311&travelmode=transit
+Warung Jati | Tosari | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.19683%2C106.82311&travelmode=transit
+Warung Buncit | Tosari | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.19683%2C106.82311&travelmode=transit
+Duren Tiga | Tosari | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.19683%2C106.82311&travelmode=transit
+Mampang Prapatan | Tosari | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.19683%2C106.82311&travelmode=transit
+Underpass Kuningan | Tosari | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.19683%2C106.82311&travelmode=transit
+Patra Kuningan | Tosari | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.19683%2C106.82311&travelmode=transit
+Kuningan | Tosari | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.19683%2C106.82311&travelmode=transit
+Rasuna Said | Tosari | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.19683%2C106.82311&travelmode=transit
+Karet Kuningan | Tosari | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.19683%2C106.82311&travelmode=transit
+Kuningan Madya | Tosari | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.19683%2C106.82311&travelmode=transit
+Setiabudi Integritas | Tosari | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.19683%2C106.82311&travelmode=transit
+
+KE KEBON SIRIH
+
+Ragunan | Kebon Sirih | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.30572%2C106.81889&destination=-6.18384%2C106.82313&travelmode=transit
+Simpang Ragunan Ar-Raudhah | Kebon Sirih | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.29465%2C106.82214&destination=-6.18384%2C106.82313&travelmode=transit
+Jati Barat | Kebon Sirih | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.29097%2C106.82367&destination=-6.18384%2C106.82313&travelmode=transit
+Jati Padang | Kebon Sirih | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.28535%2C106.82632&destination=-6.18384%2C106.82313&travelmode=transit
+Pejaten | Kebon Sirih | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.27841%2C106.82974&destination=-6.18384%2C106.82313&travelmode=transit
+Buncit Indah | Kebon Sirih | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.27435%2C106.83032&destination=-6.18384%2C106.82313&travelmode=transit
+Warung Jati | Kebon Sirih | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.26236%2C106.82977&destination=-6.18384%2C106.82313&travelmode=transit
+Warung Buncit | Kebon Sirih | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.25697%2C106.82810&destination=-6.18384%2C106.82313&travelmode=transit
+Duren Tiga | Kebon Sirih | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.25236%2C106.82698&destination=-6.18384%2C106.82313&travelmode=transit
+Mampang Prapatan | Kebon Sirih | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.24273%2C106.82572&destination=-6.18384%2C106.82313&travelmode=transit
+Underpass Kuningan | Kebon Sirih | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.23475%2C106.82904&destination=-6.18384%2C106.82313&travelmode=transit
+Patra Kuningan | Kebon Sirih | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.18384%2C106.82313&travelmode=transit
+Kuningan | Kebon Sirih | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.18384%2C106.82313&travelmode=transit
+Rasuna Said | Kebon Sirih | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.18384%2C106.82313&travelmode=transit
+Karet Kuningan | Kebon Sirih | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.18384%2C106.82313&travelmode=transit
+Kuningan Madya | Kebon Sirih | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.18384%2C106.82313&travelmode=transit
+Setiabudi Integritas | Kebon Sirih | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.18384%2C106.82313&travelmode=transit
+Bundaran HI Astra | Kebon Sirih | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.19376%2C106.82304&destination=-6.18384%2C106.82313&travelmode=transit
+MH Thamrin | Kebon Sirih | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.18817%2C106.82300&destination=-6.18384%2C106.82313&travelmode=transit
+Balai Kota | Kebon Sirih | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.18050%2C106.82644&destination=-6.18384%2C106.82313&travelmode=transit

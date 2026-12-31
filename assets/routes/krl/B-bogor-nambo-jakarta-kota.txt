@@ -1,0 +1,115 @@
+KRL LIN BOGOR
+=============
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BOGOR
+
+Jakarta Kota | Bogor | 82 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Jayakarta | Bogor | 78 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jayakarta%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Mangga Besar | Bogor | 76 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Mangga%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Sawah Besar | Bogor | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sawah%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Juanda | Bogor | 71 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Juanda%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Gondangdia | Bogor | 66 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gondangdia%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Cikini | Bogor | 64 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikini%2C%20Jakarta%20Pusat&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Manggarai | Bogor | 60 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Tebet | Bogor | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tebet%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Cawang | Bogor | 55 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cawang%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Duren Kalibata | Bogor | 53 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duren%20Kalibata%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Pasar Minggu Baru | Bogor | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%20Baru%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Pasar Minggu | Bogor | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Tanjung Barat | Bogor | 44 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanjung%20Barat%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Lenteng Agung | Bogor | 42 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lenteng%20Agung%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Univ. Pancasila | Bogor | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Pancasila%2C%20Jakarta%20Selatan&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Univ. Indonesia | Bogor | 36 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Indonesia%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Pondok Cina | Bogor | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Cina%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Depok Baru | Bogor | 30 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Depok | Bogor | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Citayam | Bogor | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citayam%2C%20Kota%20Depok&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Bojong Gede | Bogor | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bojong%20Gede%2C%20Kabupaten%20Bogor&origin_place_id=ChIJ66lcTT_CaS4RsjtWJgwtX0k&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+Cilebut | Bogor | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilebut%2C%20Kabupaten%20Bogor&destination=Stasiun%20Bogor%2C%20Kota%20Bogor&destination_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&travelmode=transit
+
+KE JAKARTA KOTA
+
+Nambo | Jakarta Kota | 85 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Bogor | Jakarta Kota | 81 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bogor%2C%20Kota%20Bogor&origin_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Cibinong | Jakarta Kota | 75 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibinong%2C%20Kabupaten%20Bogor&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Cilebut | Jakarta Kota | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilebut%2C%20Kabupaten%20Bogor&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Pondok Rajeg | Jakarta Kota | 70 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Rajeg%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Bojong Gede | Jakarta Kota | 67 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bojong%20Gede%2C%20Kabupaten%20Bogor&origin_place_id=ChIJ66lcTT_CaS4RsjtWJgwtX0k&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Citayam | Jakarta Kota | 61 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citayam%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Depok | Jakarta Kota | 55 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Depok Baru | Jakarta Kota | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Pondok Cina | Jakarta Kota | 48 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Cina%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Univ. Indonesia | Jakarta Kota | 45 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Indonesia%2C%20Kota%20Depok&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Univ. Pancasila | Jakarta Kota | 42 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Pancasila%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Lenteng Agung | Jakarta Kota | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lenteng%20Agung%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Tanjung Barat | Jakarta Kota | 37 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanjung%20Barat%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Pasar Minggu | Jakarta Kota | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Pasar Minggu Baru | Jakarta Kota | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%20Baru%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Duren Kalibata | Jakarta Kota | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duren%20Kalibata%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Cawang | Jakarta Kota | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cawang%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Tebet | Jakarta Kota | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tebet%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Manggarai | Jakarta Kota | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Cikini | Jakarta Kota | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikini%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Gondangdia | Jakarta Kota | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gondangdia%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Juanda | Jakarta Kota | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Juanda%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Sawah Besar | Jakarta Kota | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sawah%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Mangga Besar | Jakarta Kota | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Mangga%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+Jayakarta | Jakarta Kota | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jayakarta%2C%20Jakarta%20Pusat&destination=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&travelmode=transit
+
+KE NAMBO
+
+Jakarta Kota | Nambo | 85 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Jayakarta | Nambo | 80 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jayakarta%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Mangga Besar | Nambo | 78 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Mangga%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Sawah Besar | Nambo | 75 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sawah%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Juanda | Nambo | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Juanda%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Gondangdia | Nambo | 68 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gondangdia%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Cikini | Nambo | 65 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikini%2C%20Jakarta%20Pusat&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Manggarai | Nambo | 61 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Tebet | Nambo | 59 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tebet%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Cawang | Nambo | 56 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cawang%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Duren Kalibata | Nambo | 54 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duren%20Kalibata%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Pasar Minggu Baru | Nambo | 51 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%20Baru%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Pasar Minggu | Nambo | 48 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Tanjung Barat | Nambo | 45 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanjung%20Barat%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Lenteng Agung | Nambo | 42 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lenteng%20Agung%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Univ. Pancasila | Nambo | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Pancasila%2C%20Jakarta%20Selatan&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Univ. Indonesia | Nambo | 35 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Indonesia%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Pondok Cina | Nambo | 32 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Cina%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Depok Baru | Nambo | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Depok | Nambo | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Citayam | Nambo | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citayam%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Pondok Rajeg | Nambo | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Rajeg%2C%20Kota%20Depok&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+Cibinong | Nambo | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibinong%2C%20Kabupaten%20Bogor&destination=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&travelmode=transit
+
+KE MANGGARAI
+
+Nambo | Manggarai | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Nambo%2C%20Kabupaten%20Bogor&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Bogor | Manggarai | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bogor%2C%20Kota%20Bogor&origin_place_id=ChIJhS3S-rbFaS4RTOuhzFb3AgA&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Cibinong | Manggarai | 52 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibinong%2C%20Kabupaten%20Bogor&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Cilebut | Manggarai | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cilebut%2C%20Kabupaten%20Bogor&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pondok Rajeg | Manggarai | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Rajeg%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Bojong Gede | Manggarai | 44 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bojong%20Gede%2C%20Kabupaten%20Bogor&origin_place_id=ChIJ66lcTT_CaS4RsjtWJgwtX0k&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Citayam | Manggarai | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Citayam%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Depok | Manggarai | 32 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Depok Baru | Manggarai | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Depok%20Baru%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pondok Cina | Manggarai | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Cina%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Univ. Indonesia | Manggarai | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Indonesia%2C%20Kota%20Depok&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Jakarta Kota | Manggarai | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Univ. Pancasila | Manggarai | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Univ.%20Pancasila%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Lenteng Agung | Manggarai | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lenteng%20Agung%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Jayakarta | Manggarai | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jayakarta%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Tanjung Barat | Manggarai | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanjung%20Barat%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Mangga Besar | Manggarai | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Mangga%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pasar Minggu | Manggarai | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Sawah Besar | Manggarai | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sawah%20Besar%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Pasar Minggu Baru | Manggarai | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Minggu%20Baru%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Juanda | Manggarai | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Juanda%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Duren Kalibata | Manggarai | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duren%20Kalibata%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Gondangdia | Manggarai | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gondangdia%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Cawang | Manggarai | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cawang%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Tebet | Manggarai | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tebet%2C%20Jakarta%20Selatan&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit
+Cikini | Manggarai | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikini%2C%20Jakarta%20Pusat&destination=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&travelmode=transit

@@ -1,0 +1,25 @@
+KA PANGRANGO
+============
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SUKABUMI
+
+Bogor Paledang | Sukabumi | 102 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&origin_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Batutulis | Sukabumi | 93 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batutulis%2C%20Kota%20Bogor&origin_place_id=ChIJDSLcSPnFaS4RM_XAL3ecBNE&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Maseng | Sukabumi | 76 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maseng%2C%20Kabupaten%20Bogor&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Cicurug | Sukabumi | 54 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicurug%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Parungkuda | Sukabumi | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Parungkuda%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Cibadak | Sukabumi | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibadak%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+Cisaat | Sukabumi | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisaat%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&travelmode=transit
+
+KE BOGOR PALEDANG
+
+Sukabumi | Bogor Paledang | 102 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sukabumi%2C%20Kota%20Sukabumi&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Cisaat | Bogor Paledang | 92 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cisaat%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Cibadak | Bogor Paledang | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibadak%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Parungkuda | Bogor Paledang | 61 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Parungkuda%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Cicurug | Bogor Paledang | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cicurug%2C%20Kabupaten%20Sukabumi&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Maseng | Bogor Paledang | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Maseng%2C%20Kabupaten%20Bogor&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit
+Batutulis | Bogor Paledang | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Batutulis%2C%20Kota%20Bogor&origin_place_id=ChIJDSLcSPnFaS4RM_XAL3ecBNE&destination=Stasiun%20Bogor%20Paledang%2C%20Kota%20Bogor&destination_place_id=ChIJn4C70bnFaS4RP8s7BMkz4fM&travelmode=transit

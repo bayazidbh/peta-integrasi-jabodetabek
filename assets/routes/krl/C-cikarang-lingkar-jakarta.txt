@@ -1,0 +1,112 @@
+KRL LIN CIKARANG
+================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE KAMPUNG BANDAN
+
+Cikarang | Kampung Bandan | 66 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Metland Telagamurni | Kampung Bandan | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Metland%20Telagamurni%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Cibitung | Kampung Bandan | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibitung%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Tambun | Kampung Bandan | 53 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tambun%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Bekasi Timur | Kampung Bandan | 49 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%20Timur%2C%20Kota%20Bekasi&origin_place_id=ChIJ_5m0BYaOaS4RJMHBRUrAi-w&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Bekasi | Kampung Bandan | 42 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%2C%20Kota%20Bekasi&origin_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Kranji | Kampung Bandan | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kranji%2C%20Kota%20Bekasi&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Cakung | Kampung Bandan | 34 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cakung%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Klender Baru | Kampung Bandan | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%20Baru%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Matraman | Kampung Bandan | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Buaran | Kampung Bandan | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Buaran%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Manggarai | Kampung Bandan | 27 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Klender | Kampung Bandan | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Sudirman | Kampung Bandan | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudirman%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+BNI City | Kampung Bandan | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Jatinegara | Kampung Bandan | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatinegara%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Pondok Jati | Kampung Bandan | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Jati%2C%20Jakarta%20Timur&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Tanah Abang | Kampung Bandan | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Kramat | Kampung Bandan | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kramat%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Gang Sentiong | Kampung Bandan | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gang%20Sentiong%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Duri | Kampung Bandan | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Pasar Senen | Kampung Bandan | 10 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pasar%20Senen%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Angke | Kampung Bandan | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Angke%2C%20Jakarta%20Barat&origin_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Kemayoran | Kampung Bandan | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kemayoran%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Jakarta Kota | Kampung Bandan | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+Rajawali | Kampung Bandan | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rajawali%2C%20Jakarta%20Pusat&destination=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&travelmode=transit
+
+KE BEKASI
+
+Jakarta Kota | Bekasi | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Angke | Bekasi | 48 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Angke%2C%20Jakarta%20Barat&origin_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Duri | Bekasi | 43 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Kampung Bandan | Bekasi | 41 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Rajawali | Bekasi | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rajawali%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Tanah Abang | Bekasi | 36 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Kemayoran | Bekasi | 34 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kemayoran%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+BNI City | Bekasi | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Sudirman | Bekasi | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudirman%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Gang Sentiong | Bekasi | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gang%20Sentiong%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Kramat | Bekasi | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kramat%2C%20Jakarta%20Pusat&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Manggarai | Bekasi | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Pondok Jati | Bekasi | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Jati%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Matraman | Bekasi | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Cikarang | Bekasi | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Jatinegara | Bekasi | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatinegara%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Metland Telagamurni | Bekasi | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Metland%20Telagamurni%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Klender | Bekasi | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Buaran | Bekasi | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Buaran%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Cibitung | Bekasi | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibitung%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Klender Baru | Bekasi | 10 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%20Baru%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Tambun | Bekasi | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tambun%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Cakung | Bekasi | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cakung%2C%20Jakarta%20Timur&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Bekasi Timur | Bekasi | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%20Timur%2C%20Kota%20Bekasi&origin_place_id=ChIJ_5m0BYaOaS4RJMHBRUrAi-w&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+Kranji | Bekasi | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kranji%2C%20Kota%20Bekasi&destination=Stasiun%20Bekasi%2C%20Kota%20Bekasi&destination_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&travelmode=transit
+
+KE CIKARANG
+
+Jakarta Kota | Cikarang | 73 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jakarta%20Kota%2C%20Jakarta%20Barat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Angke | Cikarang | 70 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Angke%2C%20Jakarta%20Barat&origin_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kampung Bandan | Cikarang | 66 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Duri | Cikarang | 65 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Rajawali | Cikarang | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Rajawali%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Tanah Abang | Cikarang | 59 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kemayoran | Cikarang | 58 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kemayoran%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+BNI City | Cikarang | 54 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Sudirman | Cikarang | 52 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudirman%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Gang Sentiong | Cikarang | 52 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Gang%20Sentiong%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kramat | Cikarang | 50 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kramat%2C%20Jakarta%20Pusat&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Manggarai | Cikarang | 48 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Pondok Jati | Cikarang | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Pondok%20Jati%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Matraman | Cikarang | 45 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Jatinegara | Cikarang | 41 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatinegara%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Klender | Cikarang | 38 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Buaran | Cikarang | 35 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Buaran%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Klender Baru | Cikarang | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%20Baru%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cakung | Cikarang | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cakung%2C%20Jakarta%20Timur&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kranji | Cikarang | 25 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kranji%2C%20Kota%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Bekasi | Cikarang | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%2C%20Kota%20Bekasi&origin_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Bekasi Timur | Cikarang | 17 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%20Timur%2C%20Kota%20Bekasi&origin_place_id=ChIJ_5m0BYaOaS4RJMHBRUrAi-w&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Tambun | Cikarang | 12 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tambun%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cibitung | Cikarang | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibitung%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Metland Telagamurni | Cikarang | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Metland%20Telagamurni%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+
+KE ANGKE
+
+Cikarang | Angke | 70 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Metland Telagamurni | Angke | 66 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Metland%20Telagamurni%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Cibitung | Angke | 62 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibitung%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Tambun | Angke | 57 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tambun%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Bekasi Timur | Angke | 53 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%20Timur%2C%20Kota%20Bekasi&origin_place_id=ChIJ_5m0BYaOaS4RJMHBRUrAi-w&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Bekasi | Angke | 48 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Bekasi%2C%20Kota%20Bekasi&origin_place_id=ChIJ0xR4NSGNaS4RvDhbPWzjBe8&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Kranji | Angke | 44 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kranji%2C%20Kota%20Bekasi&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Cakung | Angke | 39 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cakung%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Klender Baru | Angke | 36 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%20Baru%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Buaran | Angke | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Buaran%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Klender | Angke | 30 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klender%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Jatinegara | Angke | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Jatinegara%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Matraman | Angke | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Matraman%2C%20Jakarta%20Timur&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Manggarai | Angke | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Manggarai%2C%20Jakarta%20Selatan&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Sudirman | Angke | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Sudirman%2C%20Jakarta%20Pusat&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+BNI City | Angke | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20BNI%20City%2C%20Jakarta%20Pusat&origin_place_id=ChIJE15RcB70aS4RFOMlGKkaQjA&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Tanah Abang | Angke | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Tanah%20Abang%2C%20Jakarta%20Pusat&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Kampung Bandan | Angke | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kampung%20Bandan%2C%20Jakarta%20Utara&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit
+Duri | Angke | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Duri%2C%20Jakarta%20Barat&destination=Stasiun%20Angke%2C%20Jakarta%20Barat&destination_place_id=ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q&travelmode=transit

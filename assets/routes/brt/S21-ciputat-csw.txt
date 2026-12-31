@@ -1,0 +1,151 @@
+TRANSJABODETABEK S21: CIPUTAT - CSW
+===================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE M BLOC
+
+Pool BMP Ciputat | M Bloc | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.33887%2C106.74960&destination=-6.24144%2C106.79855&travelmode=transit
+Pool PPD Ciputat | M Bloc | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.24144%2C106.79855&travelmode=transit
+SMK Darussalam | M Bloc | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.24144%2C106.79855&travelmode=transit
+Baileys Lagoon City | M Bloc | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.24144%2C106.79855&travelmode=transit
+Pusdiklat Kemenag 1 | M Bloc | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.24144%2C106.79855&travelmode=transit
+Polsek Ciputat 1 | M Bloc | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Pesanggrahan | M Bloc | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.24144%2C106.79855&travelmode=transit
+Kampus Uin 1 | M Bloc | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Wr Supratman | M Bloc | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Pahlawan | M Bloc | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.24144%2C106.79855&travelmode=transit
+Komplek Mandiri Giant Express 1 | M Bloc | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.24144%2C106.79855&travelmode=transit
+UMJ 1 | M Bloc | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Sandratex 1 | M Bloc | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.24144%2C106.79855&travelmode=transit
+Selapa Polri | M Bloc | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.24144%2C106.79855&travelmode=transit
+MTsN 3 Jakarta | M Bloc | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.24144%2C106.79855&travelmode=transit
+RA Kartini | M Bloc | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Niaga Hijau 1 | M Bloc | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.28451%2C106.77530&destination=-6.24144%2C106.79855&travelmode=transit
+JPO Barat Pondok Indah 1 | M Bloc | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.28723%2C106.77936&destination=-6.24144%2C106.79855&travelmode=transit
+Sbr. Pondok Indah Plaza | M Bloc | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.28406%2C106.78012&destination=-6.24144%2C106.79855&travelmode=transit
+Sbr. Jln. Metro Kencana IV | M Bloc | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.27411%2C106.78237&destination=-6.24144%2C106.79855&travelmode=transit
+Metro Pondok Indah | M Bloc | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.26597%2C106.78347&destination=-6.24144%2C106.79855&travelmode=transit
+Ranch Market Pondok Indah | M Bloc | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.26305%2C106.78470&destination=-6.24144%2C106.79855&travelmode=transit
+Margaguna 1 | M Bloc | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.26330%2C106.78756&destination=-6.24144%2C106.79855&travelmode=transit
+Dwijaya | M Bloc | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.26229%2C106.78855&destination=-6.24144%2C106.79855&travelmode=transit
+Masjid Annur Radio Dalam | M Bloc | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.26067%2C106.78889&destination=-6.24144%2C106.79855&travelmode=transit
+Auto 2000 | M Bloc | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25922%2C106.78922&destination=-6.24144%2C106.79855&travelmode=transit
+Kel. Gandaria Utara | M Bloc | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25704%2C106.78981&destination=-6.24144%2C106.79855&travelmode=transit
+Yado III | M Bloc | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.25528%2C106.79037&destination=-6.24144%2C106.79855&travelmode=transit
+Yado I | M Bloc | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.25375%2C106.79098&destination=-6.24144%2C106.79855&travelmode=transit
+LPP RRI 1 | M Bloc | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.25213%2C106.79130&destination=-6.24144%2C106.79855&travelmode=transit
+Antena II | M Bloc | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.25058%2C106.79161&destination=-6.24144%2C106.79855&travelmode=transit
+KH Ahmad Dahlan | M Bloc | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24709%2C106.79194&destination=-6.24144%2C106.79855&travelmode=transit
+Taman Ayodya | M Bloc | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.79467&destination=-6.24144%2C106.79855&travelmode=transit
+Hotel Melawai | M Bloc | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.24586%2C106.79979&destination=-6.24144%2C106.79855&travelmode=transit
+Melawai Plaza | M Bloc | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.24575%2C106.80330&destination=-6.24144%2C106.79855&travelmode=transit
+Jln. Palatehan | M Bloc | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24006%2C106.80076&destination=-6.24144%2C106.79855&travelmode=transit
+
+KE JLN. PALATEHAN
+
+Pool BMP Ciputat | Jln. Palatehan | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.33887%2C106.74960&destination=-6.24006%2C106.80076&travelmode=transit
+Pool PPD Ciputat | Jln. Palatehan | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.24006%2C106.80076&travelmode=transit
+SMK Darussalam | Jln. Palatehan | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.24006%2C106.80076&travelmode=transit
+Baileys Lagoon City | Jln. Palatehan | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.24006%2C106.80076&travelmode=transit
+Pusdiklat Kemenag 1 | Jln. Palatehan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.24006%2C106.80076&travelmode=transit
+Polsek Ciputat 1 | Jln. Palatehan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.24006%2C106.80076&travelmode=transit
+Jln. Pesanggrahan | Jln. Palatehan | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.24006%2C106.80076&travelmode=transit
+Kampus Uin 1 | Jln. Palatehan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.24006%2C106.80076&travelmode=transit
+Jln. Wr Supratman | Jln. Palatehan | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.24006%2C106.80076&travelmode=transit
+Jln. Pahlawan | Jln. Palatehan | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.24006%2C106.80076&travelmode=transit
+Komplek Mandiri Giant Express 1 | Jln. Palatehan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.24006%2C106.80076&travelmode=transit
+UMJ 1 | Jln. Palatehan | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.24006%2C106.80076&travelmode=transit
+Jln. Sandratex 1 | Jln. Palatehan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.24006%2C106.80076&travelmode=transit
+Selapa Polri | Jln. Palatehan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.24006%2C106.80076&travelmode=transit
+MTsN 3 Jakarta | Jln. Palatehan | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.24006%2C106.80076&travelmode=transit
+RA Kartini | Jln. Palatehan | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.24006%2C106.80076&travelmode=transit
+Jln. Niaga Hijau 1 | Jln. Palatehan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.28451%2C106.77530&destination=-6.24006%2C106.80076&travelmode=transit
+JPO Barat Pondok Indah 1 | Jln. Palatehan | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.28723%2C106.77936&destination=-6.24006%2C106.80076&travelmode=transit
+Sbr. Pondok Indah Plaza | Jln. Palatehan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.28406%2C106.78012&destination=-6.24006%2C106.80076&travelmode=transit
+Sbr. Jln. Metro Kencana IV | Jln. Palatehan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.27411%2C106.78237&destination=-6.24006%2C106.80076&travelmode=transit
+Metro Pondok Indah | Jln. Palatehan | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.26597%2C106.78347&destination=-6.24006%2C106.80076&travelmode=transit
+Ranch Market Pondok Indah | Jln. Palatehan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.26305%2C106.78470&destination=-6.24006%2C106.80076&travelmode=transit
+Margaguna 1 | Jln. Palatehan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.26330%2C106.78756&destination=-6.24006%2C106.80076&travelmode=transit
+Dwijaya | Jln. Palatehan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.26229%2C106.78855&destination=-6.24006%2C106.80076&travelmode=transit
+Masjid Annur Radio Dalam | Jln. Palatehan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.26067%2C106.78889&destination=-6.24006%2C106.80076&travelmode=transit
+Auto 2000 | Jln. Palatehan | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25922%2C106.78922&destination=-6.24006%2C106.80076&travelmode=transit
+Kel. Gandaria Utara | Jln. Palatehan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.25704%2C106.78981&destination=-6.24006%2C106.80076&travelmode=transit
+Yado III | Jln. Palatehan | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.25528%2C106.79037&destination=-6.24006%2C106.80076&travelmode=transit
+Yado I | Jln. Palatehan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.25375%2C106.79098&destination=-6.24006%2C106.80076&travelmode=transit
+LPP RRI 1 | Jln. Palatehan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.25213%2C106.79130&destination=-6.24006%2C106.80076&travelmode=transit
+Antena II | Jln. Palatehan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.25058%2C106.79161&destination=-6.24006%2C106.80076&travelmode=transit
+KH Ahmad Dahlan | Jln. Palatehan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.24709%2C106.79194&destination=-6.24006%2C106.80076&travelmode=transit
+Taman Ayodya | Jln. Palatehan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.79467&destination=-6.24006%2C106.80076&travelmode=transit
+Hotel Melawai | Jln. Palatehan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.24586%2C106.79979&destination=-6.24006%2C106.80076&travelmode=transit
+Melawai Plaza | Jln. Palatehan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.24575%2C106.80330&destination=-6.24006%2C106.80076&travelmode=transit
+
+KE POOL BMP CIPUTAT
+
+Pool PPD Ciputat | Pool BMP Ciputat | 134 | https://www.google.com/maps/dir/?api=1&origin=-6.33123%2C106.74851&destination=-6.33887%2C106.74960&travelmode=transit
+SMK Darussalam | Pool BMP Ciputat | 129 | https://www.google.com/maps/dir/?api=1&origin=-6.31995%2C106.74598&destination=-6.33887%2C106.74960&travelmode=transit
+Baileys Lagoon City | Pool BMP Ciputat | 127 | https://www.google.com/maps/dir/?api=1&origin=-6.31546%2C106.74677&destination=-6.33887%2C106.74960&travelmode=transit
+Pusdiklat Kemenag 1 | Pool BMP Ciputat | 123 | https://www.google.com/maps/dir/?api=1&origin=-6.31208%2C106.75228&destination=-6.33887%2C106.74960&travelmode=transit
+Polsek Ciputat 1 | Pool BMP Ciputat | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.31037%2C106.75502&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Pesanggrahan | Pool BMP Ciputat | 120 | https://www.google.com/maps/dir/?api=1&origin=-6.30834%2C106.75598&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus Uin 1 | Pool BMP Ciputat | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.30757%2C106.75603&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Wr Supratman | Pool BMP Ciputat | 118 | https://www.google.com/maps/dir/?api=1&origin=-6.30566%2C106.75749&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Pahlawan | Pool BMP Ciputat | 115 | https://www.google.com/maps/dir/?api=1&origin=-6.30058%2C106.76211&destination=-6.33887%2C106.74960&travelmode=transit
+Komplek Mandiri Giant Express 1 | Pool BMP Ciputat | 113 | https://www.google.com/maps/dir/?api=1&origin=-6.29739%2C106.76499&destination=-6.33887%2C106.74960&travelmode=transit
+UMJ 1 | Pool BMP Ciputat | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.29606%2C106.76544&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Sandratex 1 | Pool BMP Ciputat | 110 | https://www.google.com/maps/dir/?api=1&origin=-6.29385%2C106.76507&destination=-6.33887%2C106.74960&travelmode=transit
+Selapa Polri | Pool BMP Ciputat | 106 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.33887%2C106.74960&travelmode=transit
+MTsN 3 Jakarta | Pool BMP Ciputat | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.28264%2C106.77188&destination=-6.33887%2C106.74960&travelmode=transit
+RA Kartini | Pool BMP Ciputat | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Niaga Hijau 1 | Pool BMP Ciputat | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.28451%2C106.77530&destination=-6.33887%2C106.74960&travelmode=transit
+JPO Barat Pondok Indah 1 | Pool BMP Ciputat | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.28723%2C106.77936&destination=-6.33887%2C106.74960&travelmode=transit
+Sbr. Pondok Indah Plaza | Pool BMP Ciputat | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.28406%2C106.78012&destination=-6.33887%2C106.74960&travelmode=transit
+Sbr. Jln. Metro Kencana IV | Pool BMP Ciputat | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.27411%2C106.78237&destination=-6.33887%2C106.74960&travelmode=transit
+Metro Pondok Indah | Pool BMP Ciputat | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.26597%2C106.78347&destination=-6.33887%2C106.74960&travelmode=transit
+Ranch Market Pondok Indah | Pool BMP Ciputat | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.26305%2C106.78470&destination=-6.33887%2C106.74960&travelmode=transit
+Margaguna 1 | Pool BMP Ciputat | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.26330%2C106.78756&destination=-6.33887%2C106.74960&travelmode=transit
+Dwijaya | Pool BMP Ciputat | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.26229%2C106.78855&destination=-6.33887%2C106.74960&travelmode=transit
+Masjid Annur Radio Dalam | Pool BMP Ciputat | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.26067%2C106.78889&destination=-6.33887%2C106.74960&travelmode=transit
+Auto 2000 | Pool BMP Ciputat | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.25922%2C106.78922&destination=-6.33887%2C106.74960&travelmode=transit
+Kel. Gandaria Utara | Pool BMP Ciputat | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.25704%2C106.78981&destination=-6.33887%2C106.74960&travelmode=transit
+Yado III | Pool BMP Ciputat | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.25528%2C106.79037&destination=-6.33887%2C106.74960&travelmode=transit
+Yado I | Pool BMP Ciputat | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.25375%2C106.79098&destination=-6.33887%2C106.74960&travelmode=transit
+LPP RRI 1 | Pool BMP Ciputat | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.25213%2C106.79130&destination=-6.33887%2C106.74960&travelmode=transit
+Antena II | Pool BMP Ciputat | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.25058%2C106.79161&destination=-6.33887%2C106.74960&travelmode=transit
+KH Ahmad Dahlan | Pool BMP Ciputat | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.24709%2C106.79194&destination=-6.33887%2C106.74960&travelmode=transit
+Taman Ayodya | Pool BMP Ciputat | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.24569%2C106.79467&destination=-6.33887%2C106.74960&travelmode=transit
+Hotel Melawai | Pool BMP Ciputat | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.24586%2C106.79979&destination=-6.33887%2C106.74960&travelmode=transit
+Melawai Plaza | Pool BMP Ciputat | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.24575%2C106.80330&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Palatehan | Pool BMP Ciputat | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.24006%2C106.80076&destination=-6.33887%2C106.74960&travelmode=transit
+M Bloc | Pool BMP Ciputat | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.24144%2C106.79855&destination=-6.33887%2C106.74960&travelmode=transit
+Taman Martha Tiahahu | Pool BMP Ciputat | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.24289%2C106.79838&destination=-6.33887%2C106.74960&travelmode=transit
+St. MRT Blok M 1 | Pool BMP Ciputat | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.24516%2C106.79826&destination=-6.33887%2C106.74960&travelmode=transit
+Sbr. Ps. Blok A | Pool BMP Ciputat | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.24829%2C106.79779&destination=-6.33887%2C106.74960&travelmode=transit
+Kramat Pela | Pool BMP Ciputat | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24996%2C106.79544&destination=-6.33887%2C106.74960&travelmode=transit
+Antena III | Pool BMP Ciputat | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.25013%2C106.79176&destination=-6.33887%2C106.74960&travelmode=transit
+LPP RRI 2 | Pool BMP Ciputat | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.25209%2C106.79141&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. KRI Harimau | Pool BMP Ciputat | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.25347%2C106.79112&destination=-6.33887%2C106.74960&travelmode=transit
+Gg. Langgar II | Pool BMP Ciputat | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.25548%2C106.79037&destination=-6.33887%2C106.74960&travelmode=transit
+STMIK Jakarta | Pool BMP Ciputat | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.25716%2C106.78985&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. H. Zainuddin | Pool BMP Ciputat | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.25908%2C106.78936&destination=-6.33887%2C106.74960&travelmode=transit
+SMPN 240 | Pool BMP Ciputat | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.26076%2C106.78895&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. H. Ahmad | Pool BMP Ciputat | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.26257%2C106.78857&destination=-6.33887%2C106.74960&travelmode=transit
+Margaguna 2 | Pool BMP Ciputat | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.26343%2C106.78772&destination=-6.33887%2C106.74960&travelmode=transit
+Pondok Indah Mall 1 | Pool BMP Ciputat | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.26320%2C106.78479&destination=-6.33887%2C106.74960&travelmode=transit
+Pondok Indah 3 | Pool BMP Ciputat | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.26740%2C106.78375&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Metro Kencana IV | Pool BMP Ciputat | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.27426%2C106.78254&destination=-6.33887%2C106.74960&travelmode=transit
+Pondok Indah Plaza | Pool BMP Ciputat | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.28404%2C106.78033&destination=-6.33887%2C106.74960&travelmode=transit
+JPO Timur Pondok Indah 1 | Pool BMP Ciputat | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.28630%2C106.78034&destination=-6.33887%2C106.74960&travelmode=transit
+Lebak Bulus 1 | Pool BMP Ciputat | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.28946%2C106.77502&destination=-6.33887%2C106.74960&travelmode=transit
+Jln. Sandratex 2 | Pool BMP Ciputat | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.29363%2C106.76529&destination=-6.33887%2C106.74960&travelmode=transit
+UMJ 2 | Pool BMP Ciputat | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.29570%2C106.76554&destination=-6.33887%2C106.74960&travelmode=transit
+Komplek Mandiri Giant Express 2 | Pool BMP Ciputat | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.29757%2C106.76499&destination=-6.33887%2C106.74960&travelmode=transit
+Situ Gintung 2 | Pool BMP Ciputat | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.30163%2C106.76139&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus 2 Uin | Pool BMP Ciputat | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.30563%2C106.75767&destination=-6.33887%2C106.74960&travelmode=transit
+Kampus Uin 2 | Pool BMP Ciputat | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.30753%2C106.75621&destination=-6.33887%2C106.74960&travelmode=transit
+Polsek Ciputat 2 | Pool BMP Ciputat | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.31046%2C106.75510&destination=-6.33887%2C106.74960&travelmode=transit
+Pusdiklat Kemenag 2 | Pool BMP Ciputat | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.31221%2C106.75252&destination=-6.33887%2C106.74960&travelmode=transit
+Ps. Ciputat | Pool BMP Ciputat | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.31576%2C106.74695&destination=-6.33887%2C106.74960&travelmode=transit
+Pom Bensin Ciputat | Pool BMP Ciputat | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.32131%2C106.74627&destination=-6.33887%2C106.74960&travelmode=transit
+TIP TOP Ciputat | Pool BMP Ciputat | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.33197%2C106.74876&destination=-6.33887%2C106.74960&travelmode=transit

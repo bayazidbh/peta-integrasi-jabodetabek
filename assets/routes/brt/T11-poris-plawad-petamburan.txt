@@ -1,0 +1,144 @@
+TRANSJABODETABEK T11: PORIS PLAWAD - PETAMBURAN
+===============================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE AKSES BAWAH FLYOVER SLIPI
+
+Slipi Kemanggisan 1 | Akses Bawah Flyover Slipi | 97 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79685&destination=-6.20104%2C106.79941&travelmode=transit
+RS Harapan Kita 1 | Akses Bawah Flyover Slipi | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.18492%2C106.79664&destination=-6.20104%2C106.79941&travelmode=transit
+Tol Kb. Jeruk 1 | Akses Bawah Flyover Slipi | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.20104%2C106.79941&travelmode=transit
+Term. Poris Plawad | Akses Bawah Flyover Slipi | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.17286%2C106.66501&destination=-6.20104%2C106.79941&travelmode=transit
+Taman Royal | Akses Bawah Flyover Slipi | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.20104%2C106.79941&travelmode=transit
+Benteng Betawi | Akses Bawah Flyover Slipi | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.20104%2C106.79941&travelmode=transit
+Pengayoman | Akses Bawah Flyover Slipi | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.20104%2C106.79941&travelmode=transit
+St. Tanah Tinggi 1 | Akses Bawah Flyover Slipi | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.20104%2C106.79941&travelmode=transit
+Kehakiman | Akses Bawah Flyover Slipi | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.20104%2C106.79941&travelmode=transit
+Kb. Kangkung | Akses Bawah Flyover Slipi | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.20104%2C106.79941&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Akses Bawah Flyover Slipi | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.20104%2C106.79941&travelmode=transit
+SDN Sukasari Enam 1 | Akses Bawah Flyover Slipi | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.20104%2C106.79941&travelmode=transit
+Tangerang City Mall 1 | Akses Bawah Flyover Slipi | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.20104%2C106.79941&travelmode=transit
+Jln. Baru 1 | Akses Bawah Flyover Slipi | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.19698%2C106.62583&destination=-6.20104%2C106.79941&travelmode=transit
+Victoria Park 1 | Akses Bawah Flyover Slipi | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.20163%2C106.62053&destination=-6.20104%2C106.79941&travelmode=transit
+Islamic | Akses Bawah Flyover Slipi | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.22852%2C106.61473&destination=-6.20104%2C106.79941&travelmode=transit
+Jln. Industri 1 | Akses Bawah Flyover Slipi | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.20329%2C106.62026&destination=-6.20104%2C106.79941&travelmode=transit
+Masjid Baiturrahman 1 | Akses Bawah Flyover Slipi | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.21037%2C106.61931&destination=-6.20104%2C106.79941&travelmode=transit
+Plaza Europa | Akses Bawah Flyover Slipi | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.22119%2C106.61667&destination=-6.20104%2C106.79941&travelmode=transit
+Palem Semi 2 | Akses Bawah Flyover Slipi | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.22036%2C106.61649&destination=-6.20104%2C106.79941&travelmode=transit
+Komplek Pemda 1 | Akses Bawah Flyover Slipi | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.21249%2C106.61943&destination=-6.20104%2C106.79941&travelmode=transit
+Hotel Olive 1 | Akses Bawah Flyover Slipi | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.21720%2C106.61882&destination=-6.20104%2C106.79941&travelmode=transit
+Palem Semi 1 | Akses Bawah Flyover Slipi | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.21881%2C106.61807&destination=-6.20104%2C106.79941&travelmode=transit
+Pinangsia | Akses Bawah Flyover Slipi | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22153%2C106.61673&destination=-6.20104%2C106.79941&travelmode=transit
+Cyberpark Karawaci | Akses Bawah Flyover Slipi | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.22245%2C106.61932&destination=-6.20104%2C106.79941&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Akses Bawah Flyover Slipi | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.20104%2C106.79941&travelmode=transit
+Tol Kb. Jeruk 2 | Akses Bawah Flyover Slipi | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.20104%2C106.79941&travelmode=transit
+RS Harapan Kita 2 | Akses Bawah Flyover Slipi | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.18494%2C106.79724&destination=-6.20104%2C106.79941&travelmode=transit
+Slipi Kemanggisan 2 | Akses Bawah Flyover Slipi | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79741&destination=-6.20104%2C106.79941&travelmode=transit
+
+KE TERM. PORIS PLAWAD
+
+Taman Royal | Term. Poris Plawad | 170 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.17286%2C106.66501&travelmode=transit
+Benteng Betawi | Term. Poris Plawad | 167 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.17286%2C106.66501&travelmode=transit
+Pengayoman | Term. Poris Plawad | 164 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.17286%2C106.66501&travelmode=transit
+St. Tanah Tinggi 1 | Term. Poris Plawad | 163 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.17286%2C106.66501&travelmode=transit
+Kehakiman | Term. Poris Plawad | 162 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.17286%2C106.66501&travelmode=transit
+Kb. Kangkung | Term. Poris Plawad | 160 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.17286%2C106.66501&travelmode=transit
+SDN Sukasari Enam 1 | Term. Poris Plawad | 156 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.17286%2C106.66501&travelmode=transit
+Tangerang City Mall 1 | Term. Poris Plawad | 153 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Baru 1 | Term. Poris Plawad | 149 | https://www.google.com/maps/dir/?api=1&origin=-6.19698%2C106.62583&destination=-6.17286%2C106.66501&travelmode=transit
+Victoria Park 1 | Term. Poris Plawad | 146 | https://www.google.com/maps/dir/?api=1&origin=-6.20163%2C106.62053&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Industri 1 | Term. Poris Plawad | 144 | https://www.google.com/maps/dir/?api=1&origin=-6.20329%2C106.62026&destination=-6.17286%2C106.66501&travelmode=transit
+Masjid Baiturrahman 1 | Term. Poris Plawad | 142 | https://www.google.com/maps/dir/?api=1&origin=-6.21037%2C106.61931&destination=-6.17286%2C106.66501&travelmode=transit
+Komplek Pemda 1 | Term. Poris Plawad | 140 | https://www.google.com/maps/dir/?api=1&origin=-6.21249%2C106.61943&destination=-6.17286%2C106.66501&travelmode=transit
+Hotel Olive 1 | Term. Poris Plawad | 138 | https://www.google.com/maps/dir/?api=1&origin=-6.21720%2C106.61882&destination=-6.17286%2C106.66501&travelmode=transit
+Palem Semi 1 | Term. Poris Plawad | 137 | https://www.google.com/maps/dir/?api=1&origin=-6.21881%2C106.61807&destination=-6.17286%2C106.66501&travelmode=transit
+Pinangsia | Term. Poris Plawad | 135 | https://www.google.com/maps/dir/?api=1&origin=-6.22153%2C106.61673&destination=-6.17286%2C106.66501&travelmode=transit
+Cyberpark Karawaci | Term. Poris Plawad | 134 | https://www.google.com/maps/dir/?api=1&origin=-6.22245%2C106.61932&destination=-6.17286%2C106.66501&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Term. Poris Plawad | 121 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.17286%2C106.66501&travelmode=transit
+Tol Kb. Jeruk 2 | Term. Poris Plawad | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.17286%2C106.66501&travelmode=transit
+RS Harapan Kita 2 | Term. Poris Plawad | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.18494%2C106.79724&destination=-6.17286%2C106.66501&travelmode=transit
+Slipi Kemanggisan 2 | Term. Poris Plawad | 93 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79741&destination=-6.17286%2C106.66501&travelmode=transit
+Akses Bawah Flyover Slipi | Term. Poris Plawad | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.20104%2C106.79941&destination=-6.17286%2C106.66501&travelmode=transit
+Slipi Kemanggisan 1 | Term. Poris Plawad | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79685&destination=-6.17286%2C106.66501&travelmode=transit
+RS Harapan Kita 1 | Term. Poris Plawad | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.18492%2C106.79664&destination=-6.17286%2C106.66501&travelmode=transit
+Tol Kb. Jeruk 1 | Term. Poris Plawad | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.17286%2C106.66501&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Term. Poris Plawad | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.17286%2C106.66501&travelmode=transit
+Islamic | Term. Poris Plawad | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.22852%2C106.61473&destination=-6.17286%2C106.66501&travelmode=transit
+Plaza Europa | Term. Poris Plawad | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.22119%2C106.61667&destination=-6.17286%2C106.66501&travelmode=transit
+Palem Semi 2 | Term. Poris Plawad | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.22036%2C106.61649&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Palem Jepang Baru | Term. Poris Plawad | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.21839%2C106.61589&destination=-6.17286%2C106.66501&travelmode=transit
+Hotel Olive 2 | Term. Poris Plawad | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.21659%2C106.61888&destination=-6.17286%2C106.66501&travelmode=transit
+Komplek Pemda 2 | Term. Poris Plawad | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.21234%2C106.61938&destination=-6.17286%2C106.66501&travelmode=transit
+Masjid Baiturrahman 2 | Term. Poris Plawad | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.20947%2C106.61918&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Industri 2 | Term. Poris Plawad | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.20309%2C106.62023&destination=-6.17286%2C106.66501&travelmode=transit
+Victoria Park 2 | Term. Poris Plawad | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.19768%2C106.62187&destination=-6.17286%2C106.66501&travelmode=transit
+Rukan Teuku Umar | Term. Poris Plawad | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.19550%2C106.62391&destination=-6.17286%2C106.66501&travelmode=transit
+Tangerang City 2 | Term. Poris Plawad | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.19454%2C106.63475&destination=-6.17286%2C106.66501&travelmode=transit
+SDN Sukasari Enam 2 | Term. Poris Plawad | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.18931%2C106.64182&destination=-6.17286%2C106.66501&travelmode=transit
+Mall Bale Kota | Term. Poris Plawad | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.18131%2C106.64346&destination=-6.17286%2C106.66501&travelmode=transit
+St. Tanah Tinggi 2 | Term. Poris Plawad | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.17546%2C106.64576&destination=-6.17286%2C106.66501&travelmode=transit
+Jln. Supriyadi | Term. Poris Plawad | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.17379%2C106.65622&destination=-6.17286%2C106.66501&travelmode=transit
+
+KE RS HARAPAN KITA 2
+
+Akses Bawah Flyover Slipi | RS Harapan Kita 2 | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.20104%2C106.79941&destination=-6.18494%2C106.79724&travelmode=transit
+Slipi Kemanggisan 1 | RS Harapan Kita 2 | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79685&destination=-6.18494%2C106.79724&travelmode=transit
+RS Harapan Kita 1 | RS Harapan Kita 2 | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.18492%2C106.79664&destination=-6.18494%2C106.79724&travelmode=transit
+Tol Kb. Jeruk 1 | RS Harapan Kita 2 | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.18494%2C106.79724&travelmode=transit
+Term. Poris Plawad | RS Harapan Kita 2 | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.17286%2C106.66501&destination=-6.18494%2C106.79724&travelmode=transit
+Taman Royal | RS Harapan Kita 2 | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.18494%2C106.79724&travelmode=transit
+Benteng Betawi | RS Harapan Kita 2 | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.18494%2C106.79724&travelmode=transit
+Pengayoman | RS Harapan Kita 2 | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.18494%2C106.79724&travelmode=transit
+St. Tanah Tinggi 1 | RS Harapan Kita 2 | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.18494%2C106.79724&travelmode=transit
+Kehakiman | RS Harapan Kita 2 | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.18494%2C106.79724&travelmode=transit
+Kb. Kangkung | RS Harapan Kita 2 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.18494%2C106.79724&travelmode=transit
+Rest Area Km 13 Jakarta Merak | RS Harapan Kita 2 | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.18494%2C106.79724&travelmode=transit
+SDN Sukasari Enam 1 | RS Harapan Kita 2 | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.18494%2C106.79724&travelmode=transit
+Tangerang City Mall 1 | RS Harapan Kita 2 | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.18494%2C106.79724&travelmode=transit
+Jln. Baru 1 | RS Harapan Kita 2 | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.19698%2C106.62583&destination=-6.18494%2C106.79724&travelmode=transit
+Victoria Park 1 | RS Harapan Kita 2 | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.20163%2C106.62053&destination=-6.18494%2C106.79724&travelmode=transit
+Islamic | RS Harapan Kita 2 | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.22852%2C106.61473&destination=-6.18494%2C106.79724&travelmode=transit
+Jln. Industri 1 | RS Harapan Kita 2 | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.20329%2C106.62026&destination=-6.18494%2C106.79724&travelmode=transit
+Masjid Baiturrahman 1 | RS Harapan Kita 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.21037%2C106.61931&destination=-6.18494%2C106.79724&travelmode=transit
+Plaza Europa | RS Harapan Kita 2 | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.22119%2C106.61667&destination=-6.18494%2C106.79724&travelmode=transit
+Palem Semi 2 | RS Harapan Kita 2 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.22036%2C106.61649&destination=-6.18494%2C106.79724&travelmode=transit
+Komplek Pemda 1 | RS Harapan Kita 2 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.21249%2C106.61943&destination=-6.18494%2C106.79724&travelmode=transit
+Hotel Olive 1 | RS Harapan Kita 2 | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.21720%2C106.61882&destination=-6.18494%2C106.79724&travelmode=transit
+Palem Semi 1 | RS Harapan Kita 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.21881%2C106.61807&destination=-6.18494%2C106.79724&travelmode=transit
+Pinangsia | RS Harapan Kita 2 | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.22153%2C106.61673&destination=-6.18494%2C106.79724&travelmode=transit
+Cyberpark Karawaci | RS Harapan Kita 2 | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.22245%2C106.61932&destination=-6.18494%2C106.79724&travelmode=transit
+Rest Area Km 13 Merak Jakarta | RS Harapan Kita 2 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.18494%2C106.79724&travelmode=transit
+Tol Kb. Jeruk 2 | RS Harapan Kita 2 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.18494%2C106.79724&travelmode=transit
+
+KE PALEM SEMI 1
+
+Pinangsia | Palem Semi 1 | 100 | https://www.google.com/maps/dir/?api=1&origin=-6.22153%2C106.61673&destination=-6.21881%2C106.61807&travelmode=transit
+Cyberpark Karawaci | Palem Semi 1 | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.22245%2C106.61932&destination=-6.21881%2C106.61807&travelmode=transit
+Rest Area Km 13 Merak Jakarta | Palem Semi 1 | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.21427%2C106.67784&destination=-6.21881%2C106.61807&travelmode=transit
+Tol Kb. Jeruk 2 | Palem Semi 1 | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.18984%2C106.76681&destination=-6.21881%2C106.61807&travelmode=transit
+RS Harapan Kita 2 | Palem Semi 1 | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.18494%2C106.79724&destination=-6.21881%2C106.61807&travelmode=transit
+Slipi Kemanggisan 2 | Palem Semi 1 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79741&destination=-6.21881%2C106.61807&travelmode=transit
+Akses Bawah Flyover Slipi | Palem Semi 1 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.20104%2C106.79941&destination=-6.21881%2C106.61807&travelmode=transit
+Slipi Kemanggisan 1 | Palem Semi 1 | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.19027%2C106.79685&destination=-6.21881%2C106.61807&travelmode=transit
+RS Harapan Kita 1 | Palem Semi 1 | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.18492%2C106.79664&destination=-6.21881%2C106.61807&travelmode=transit
+Tol Kb. Jeruk 1 | Palem Semi 1 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.19020%2C106.76759&destination=-6.21881%2C106.61807&travelmode=transit
+Term. Poris Plawad | Palem Semi 1 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.17286%2C106.66501&destination=-6.21881%2C106.61807&travelmode=transit
+Taman Royal | Palem Semi 1 | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.17337%2C106.66059&destination=-6.21881%2C106.61807&travelmode=transit
+Benteng Betawi | Palem Semi 1 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.17416%2C106.65559&destination=-6.21881%2C106.61807&travelmode=transit
+Pengayoman | Palem Semi 1 | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.17536%2C106.64801&destination=-6.21881%2C106.61807&travelmode=transit
+St. Tanah Tinggi 1 | Palem Semi 1 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.17560%2C106.64650&destination=-6.21881%2C106.61807&travelmode=transit
+Kehakiman | Palem Semi 1 | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.17667%2C106.64456&destination=-6.21881%2C106.61807&travelmode=transit
+Kb. Kangkung | Palem Semi 1 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.17964%2C106.64400&destination=-6.21881%2C106.61807&travelmode=transit
+Rest Area Km 13 Jakarta Merak | Palem Semi 1 | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.21458%2C106.68105&destination=-6.21881%2C106.61807&travelmode=transit
+SDN Sukasari Enam 1 | Palem Semi 1 | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.18978%2C106.64190&destination=-6.21881%2C106.61807&travelmode=transit
+Tangerang City Mall 1 | Palem Semi 1 | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.19419%2C106.63605&destination=-6.21881%2C106.61807&travelmode=transit
+Jln. Baru 1 | Palem Semi 1 | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.19698%2C106.62583&destination=-6.21881%2C106.61807&travelmode=transit
+Victoria Park 1 | Palem Semi 1 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.20163%2C106.62053&destination=-6.21881%2C106.61807&travelmode=transit
+Islamic | Palem Semi 1 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.22852%2C106.61473&destination=-6.21881%2C106.61807&travelmode=transit
+Jln. Industri 1 | Palem Semi 1 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.20329%2C106.62026&destination=-6.21881%2C106.61807&travelmode=transit
+Masjid Baiturrahman 1 | Palem Semi 1 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.21037%2C106.61931&destination=-6.21881%2C106.61807&travelmode=transit
+Plaza Europa | Palem Semi 1 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.22119%2C106.61667&destination=-6.21881%2C106.61807&travelmode=transit
+Palem Semi 2 | Palem Semi 1 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22036%2C106.61649&destination=-6.21881%2C106.61807&travelmode=transit
+Komplek Pemda 1 | Palem Semi 1 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.21249%2C106.61943&destination=-6.21881%2C106.61807&travelmode=transit
+Hotel Olive 1 | Palem Semi 1 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.21720%2C106.61882&destination=-6.21881%2C106.61807&travelmode=transit

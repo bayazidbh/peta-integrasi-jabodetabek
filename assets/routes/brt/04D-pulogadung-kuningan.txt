@@ -1,0 +1,60 @@
+BRT 4D: PULOGADUNG - KUNINGAN
+=============================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PATRA KUNINGAN
+
+Pulo Gadung | Patra Kuningan | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.18317%2C106.90891&destination=-6.23267%2C106.83208&travelmode=transit
+Pasar Pulo Gadung | Patra Kuningan | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.18744%2C106.90591&destination=-6.23267%2C106.83208&travelmode=transit
+Pemuda Merdeka | Patra Kuningan | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.19242%2C106.90488&destination=-6.23267%2C106.83208&travelmode=transit
+Layur | Patra Kuningan | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.19353%2C106.89910&destination=-6.23267%2C106.83208&travelmode=transit
+Pemuda Rawamangun | Patra Kuningan | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.19350%2C106.89166&destination=-6.23267%2C106.83208&travelmode=transit
+Velodrome | Patra Kuningan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.19346%2C106.88830&destination=-6.23267%2C106.83208&travelmode=transit
+Kayu Jati | Patra Kuningan | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.19327%2C106.88367&destination=-6.23267%2C106.83208&travelmode=transit
+Rawamangun | Patra Kuningan | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.19293%2C106.88034&destination=-6.23267%2C106.83208&travelmode=transit
+Simpang Pramuka 2 | Patra Kuningan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.19246%2C106.87455&destination=-6.23267%2C106.83208&travelmode=transit
+Pramuka Sari | Patra Kuningan | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.19223%2C106.86858&destination=-6.23267%2C106.83208&travelmode=transit
+Utan Kayu | Patra Kuningan | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.19271%2C106.86457&destination=-6.23267%2C106.83208&travelmode=transit
+Pasar Genjing | Patra Kuningan | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.19444%2C106.86092&destination=-6.23267%2C106.83208&travelmode=transit
+Matraman | Patra Kuningan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.23267%2C106.83208&travelmode=transit
+Tegalan | Patra Kuningan | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.23267%2C106.83208&travelmode=transit
+Kesatrian | Patra Kuningan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.23267%2C106.83208&travelmode=transit
+Halte Manggarai Temporer 2 | Patra Kuningan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.23267%2C106.83208&travelmode=transit
+Pasar Rumput | Patra Kuningan | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.23267%2C106.83208&travelmode=transit
+Halimun | Patra Kuningan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.23267%2C106.83208&travelmode=transit
+Setiabudi Integritas | Patra Kuningan | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.23267%2C106.83208&travelmode=transit
+Kuningan Madya | Patra Kuningan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.23267%2C106.83208&travelmode=transit
+Karet Kuningan | Patra Kuningan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.23267%2C106.83208&travelmode=transit
+Rasuna Said | Patra Kuningan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.23267%2C106.83208&travelmode=transit
+Kuningan | Patra Kuningan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.23267%2C106.83208&travelmode=transit
+
+KE PULO GADUNG
+
+Simpang Pramuka 2 | Pulo Gadung | 151 | https://www.google.com/maps/dir/?api=1&origin=-6.19246%2C106.87455&destination=-6.18317%2C106.90891&travelmode=transit
+Matraman | Pulo Gadung | 139 | https://www.google.com/maps/dir/?api=1&origin=-6.19998%2C106.85443&destination=-6.18317%2C106.90891&travelmode=transit
+Tegalan | Pulo Gadung | 137 | https://www.google.com/maps/dir/?api=1&origin=-6.20310%2C106.85715&destination=-6.18317%2C106.90891&travelmode=transit
+Kesatrian | Pulo Gadung | 134 | https://www.google.com/maps/dir/?api=1&origin=-6.20854%2C106.85930&destination=-6.18317%2C106.90891&travelmode=transit
+Halte Manggarai Temporer 2 | Pulo Gadung | 123 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.18317%2C106.90891&travelmode=transit
+Setiabudi Integritas | Pulo Gadung | 104 | https://www.google.com/maps/dir/?api=1&origin=-6.20918%2C106.83024&destination=-6.18317%2C106.90891&travelmode=transit
+Patra Kuningan | Pulo Gadung | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.23267%2C106.83208&destination=-6.18317%2C106.90891&travelmode=transit
+Kuningan | Pulo Gadung | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.22879%2C106.83320&destination=-6.18317%2C106.90891&travelmode=transit
+Rasuna Said | Pulo Gadung | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.22162%2C106.83225&destination=-6.18317%2C106.90891&travelmode=transit
+Karet Kuningan | Pulo Gadung | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.21669%2C106.83075&destination=-6.18317%2C106.90891&travelmode=transit
+Kuningan Madya | Pulo Gadung | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.21345%2C106.83049&destination=-6.18317%2C106.90891&travelmode=transit
+Halimun | Pulo Gadung | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Rumput | Pulo Gadung | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.18317%2C106.90891&travelmode=transit
+Halte Manggarai Temporer 1 | Pulo Gadung | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.18317%2C106.90891&travelmode=transit
+Flyover Pramuka | Pulo Gadung | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.19891%2C106.85450&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Genjing | Pulo Gadung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.19444%2C106.86092&destination=-6.18317%2C106.90891&travelmode=transit
+Utan Kayu | Pulo Gadung | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.19271%2C106.86457&destination=-6.18317%2C106.90891&travelmode=transit
+Pramuka Sari | Pulo Gadung | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.19223%2C106.86858&destination=-6.18317%2C106.90891&travelmode=transit
+Simpang Pramuka 1 | Pulo Gadung | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.19182%2C106.87328&destination=-6.18317%2C106.90891&travelmode=transit
+Rawamangun | Pulo Gadung | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.19293%2C106.88034&destination=-6.18317%2C106.90891&travelmode=transit
+Kayu Jati | Pulo Gadung | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.19327%2C106.88367&destination=-6.18317%2C106.90891&travelmode=transit
+Velodrome | Pulo Gadung | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.19346%2C106.88830&destination=-6.18317%2C106.90891&travelmode=transit
+Pemuda Rawamangun | Pulo Gadung | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.19350%2C106.89166&destination=-6.18317%2C106.90891&travelmode=transit
+Layur | Pulo Gadung | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.19353%2C106.89910&destination=-6.18317%2C106.90891&travelmode=transit
+Pemuda Merdeka | Pulo Gadung | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.19242%2C106.90488&destination=-6.18317%2C106.90891&travelmode=transit
+Pasar Pulo Gadung | Pulo Gadung | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.18744%2C106.90591&destination=-6.18317%2C106.90891&travelmode=transit

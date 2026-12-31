@@ -1,0 +1,85 @@
+TRANSJABODETABEK D41: SAWANGAN - LEBAK BULUS
+============================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE TERM. SAWANGAN
+
+Simpang Parung Bingung 1 | Term. Sawangan | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.39485%2C106.77335&destination=-6.40289%2C106.77174&travelmode=transit
+Gg. H. Sara Sawangan | Term. Sawangan | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.39604%2C106.77690&destination=-6.40289%2C106.77174&travelmode=transit
+Exit Tol Desari 1 | Term. Sawangan | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.39541%2C106.78275&destination=-6.40289%2C106.77174&travelmode=transit
+St. MRT Fatmawati | Term. Sawangan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.40289%2C106.77174&travelmode=transit
+Gg. Ampera BMW Astra | Term. Sawangan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.40289%2C106.77174&travelmode=transit
+Jln. Kaimun Jaya | Term. Sawangan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.40289%2C106.77174&travelmode=transit
+RS Siloam | Term. Sawangan | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.40289%2C106.77174&travelmode=transit
+Poins Square | Term. Sawangan | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.40289%2C106.77174&travelmode=transit
+Lebak Bulus 1 | Term. Sawangan | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.28946%2C106.77502&destination=-6.40289%2C106.77174&travelmode=transit
+Lebak Bulus | Term. Sawangan | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.28938%2C106.77408&destination=-6.40289%2C106.77174&travelmode=transit
+Selapa Polri | Term. Sawangan | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.40289%2C106.77174&travelmode=transit
+Pondok Pinang | Term. Sawangan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.40289%2C106.77174&travelmode=transit
+RA Kartini | Term. Sawangan | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.40289%2C106.77174&travelmode=transit
+Gelanggang TB Simatupang | Term. Sawangan | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.28910%2C106.77909&destination=-6.40289%2C106.77174&travelmode=transit
+Beverly Tower | Term. Sawangan | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.29181%2C106.78636&destination=-6.40289%2C106.77174&travelmode=transit
+Prasetya Mulya | Term. Sawangan | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.29190%2C106.78922&destination=-6.40289%2C106.77174&travelmode=transit
+Gereja St. Stefanus | Term. Sawangan | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.29189%2C106.79170&destination=-6.40289%2C106.77174&travelmode=transit
+Fatmawati 2 | Term. Sawangan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79606&destination=-6.40289%2C106.77174&travelmode=transit
+Cilandak Town Square | Term. Sawangan | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79984&destination=-6.40289%2C106.77174&travelmode=transit
+Exit Tol Desari 2 | Term. Sawangan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.39558%2C106.78287&destination=-6.40289%2C106.77174&travelmode=transit
+Jln. Tiang Dua Sawangan | Term. Sawangan | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.39603%2C106.77827&destination=-6.40289%2C106.77174&travelmode=transit
+Simpang Parung Bingung 2 | Term. Sawangan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.39490%2C106.77322&destination=-6.40289%2C106.77174&travelmode=transit
+
+KE LEBAK BULUS
+
+Selapa Polri | Lebak Bulus | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.28938%2C106.77408&travelmode=transit
+Pondok Pinang | Lebak Bulus | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.28938%2C106.77408&travelmode=transit
+RA Kartini | Lebak Bulus | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.28938%2C106.77408&travelmode=transit
+Gelanggang TB Simatupang | Lebak Bulus | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.28910%2C106.77909&destination=-6.28938%2C106.77408&travelmode=transit
+Beverly Tower | Lebak Bulus | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.29181%2C106.78636&destination=-6.28938%2C106.77408&travelmode=transit
+Prasetya Mulya | Lebak Bulus | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.29190%2C106.78922&destination=-6.28938%2C106.77408&travelmode=transit
+Gereja St. Stefanus | Lebak Bulus | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.29189%2C106.79170&destination=-6.28938%2C106.77408&travelmode=transit
+Fatmawati 2 | Lebak Bulus | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79606&destination=-6.28938%2C106.77408&travelmode=transit
+Cilandak Town Square | Lebak Bulus | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79984&destination=-6.28938%2C106.77408&travelmode=transit
+Term. Sawangan | Lebak Bulus | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.40289%2C106.77174&destination=-6.28938%2C106.77408&travelmode=transit
+Simpang Parung Bingung 1 | Lebak Bulus | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.39485%2C106.77335&destination=-6.28938%2C106.77408&travelmode=transit
+Exit Tol Desari 2 | Lebak Bulus | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.39558%2C106.78287&destination=-6.28938%2C106.77408&travelmode=transit
+Gg. H. Sara Sawangan | Lebak Bulus | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.39604%2C106.77690&destination=-6.28938%2C106.77408&travelmode=transit
+Exit Tol Desari 1 | Lebak Bulus | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.39541%2C106.78275&destination=-6.28938%2C106.77408&travelmode=transit
+St. MRT Fatmawati | Lebak Bulus | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.28938%2C106.77408&travelmode=transit
+Gg. Ampera BMW Astra | Lebak Bulus | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.28938%2C106.77408&travelmode=transit
+Jln. Kaimun Jaya | Lebak Bulus | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.28938%2C106.77408&travelmode=transit
+RS Siloam | Lebak Bulus | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.28938%2C106.77408&travelmode=transit
+Poins Square | Lebak Bulus | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.28938%2C106.77408&travelmode=transit
+Lebak Bulus 1 | Lebak Bulus | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.28946%2C106.77502&destination=-6.28938%2C106.77408&travelmode=transit
+
+KE PONDOK PINANG
+
+Term. Sawangan | Pondok Pinang | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.40289%2C106.77174&destination=-6.28213%2C106.77203&travelmode=transit
+Simpang Parung Bingung 1 | Pondok Pinang | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.39485%2C106.77335&destination=-6.28213%2C106.77203&travelmode=transit
+Gg. H. Sara Sawangan | Pondok Pinang | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.39604%2C106.77690&destination=-6.28213%2C106.77203&travelmode=transit
+Exit Tol Desari 1 | Pondok Pinang | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.39541%2C106.78275&destination=-6.28213%2C106.77203&travelmode=transit
+St. MRT Fatmawati | Pondok Pinang | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.29253%2C106.79435&destination=-6.28213%2C106.77203&travelmode=transit
+Gg. Ampera BMW Astra | Pondok Pinang | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.29255%2C106.79002&destination=-6.28213%2C106.77203&travelmode=transit
+Jln. Kaimun Jaya | Pondok Pinang | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.29254%2C106.78705&destination=-6.28213%2C106.77203&travelmode=transit
+RS Siloam | Pondok Pinang | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.29207%2C106.78467&destination=-6.28213%2C106.77203&travelmode=transit
+Poins Square | Pondok Pinang | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.28921%2C106.77718&destination=-6.28213%2C106.77203&travelmode=transit
+Lebak Bulus 1 | Pondok Pinang | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.28946%2C106.77502&destination=-6.28213%2C106.77203&travelmode=transit
+Lebak Bulus | Pondok Pinang | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.28938%2C106.77408&destination=-6.28213%2C106.77203&travelmode=transit
+Selapa Polri | Pondok Pinang | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.28213%2C106.77203&travelmode=transit
+
+KE EXIT TOL DESARI 1
+
+Lebak Bulus | Exit Tol Desari 1 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.28938%2C106.77408&destination=-6.39541%2C106.78275&travelmode=transit
+Selapa Polri | Exit Tol Desari 1 | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.28649%2C106.77119&destination=-6.39541%2C106.78275&travelmode=transit
+Pondok Pinang | Exit Tol Desari 1 | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.39541%2C106.78275&travelmode=transit
+RA Kartini | Exit Tol Desari 1 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.28215%2C106.77315&destination=-6.39541%2C106.78275&travelmode=transit
+Gelanggang TB Simatupang | Exit Tol Desari 1 | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.28910%2C106.77909&destination=-6.39541%2C106.78275&travelmode=transit
+Beverly Tower | Exit Tol Desari 1 | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.29181%2C106.78636&destination=-6.39541%2C106.78275&travelmode=transit
+Prasetya Mulya | Exit Tol Desari 1 | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29190%2C106.78922&destination=-6.39541%2C106.78275&travelmode=transit
+Gereja St. Stefanus | Exit Tol Desari 1 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.29189%2C106.79170&destination=-6.39541%2C106.78275&travelmode=transit
+Fatmawati 2 | Exit Tol Desari 1 | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79606&destination=-6.39541%2C106.78275&travelmode=transit
+Cilandak Town Square | Exit Tol Desari 1 | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.29199%2C106.79984&destination=-6.39541%2C106.78275&travelmode=transit
+Term. Sawangan | Exit Tol Desari 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.40289%2C106.77174&destination=-6.39541%2C106.78275&travelmode=transit
+Simpang Parung Bingung 1 | Exit Tol Desari 1 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.39485%2C106.77335&destination=-6.39541%2C106.78275&travelmode=transit
+Exit Tol Desari 2 | Exit Tol Desari 1 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.39558%2C106.78287&destination=-6.39541%2C106.78275&travelmode=transit
+Gg. H. Sara Sawangan | Exit Tol Desari 1 | 1 | https://www.google.com/maps/dir/?api=1&origin=-6.39604%2C106.77690&destination=-6.39541%2C106.78275&travelmode=transit

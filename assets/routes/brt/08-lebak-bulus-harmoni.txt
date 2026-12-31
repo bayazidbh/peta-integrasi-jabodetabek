@@ -1,0 +1,95 @@
+BRT 8: LEBAK BULUS - HARMONI
+============================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PASAR BARU
+
+Lebak Bulus | Pasar Baru | 130 | https://www.google.com/maps/dir/?api=1&origin=-6.28938%2C106.77408&destination=-6.16613%2C106.83483&travelmode=transit
+Pondok Pinang | Pasar Baru | 125 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.16613%2C106.83483&travelmode=transit
+Underpass Lebak Bulus | Pasar Baru | 118 | https://www.google.com/maps/dir/?api=1&origin=-6.28678%2C106.77998&destination=-6.16613%2C106.83483&travelmode=transit
+Pondok Indah | Pasar Baru | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.26722%2C106.78365&destination=-6.16613%2C106.83483&travelmode=transit
+Tanah Kusir | Pasar Baru | 102 | https://www.google.com/maps/dir/?api=1&origin=-6.25700%2C106.78170&destination=-6.16613%2C106.83483&travelmode=transit
+Bungur | Pasar Baru | 100 | https://www.google.com/maps/dir/?api=1&origin=-6.25269%2C106.78164&destination=-6.16613%2C106.83483&travelmode=transit
+Kebayoran | Pasar Baru | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.23839%2C106.78323&destination=-6.16613%2C106.83483&travelmode=transit
+Simprug | Pasar Baru | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.23394%2C106.78647&destination=-6.16613%2C106.83483&travelmode=transit
+Permata Hijau | Pasar Baru | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.22144%2C106.78325&destination=-6.16613%2C106.83483&travelmode=transit
+Arteri | Pasar Baru | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.21840%2C106.77761&destination=-6.16613%2C106.83483&travelmode=transit
+Pos Pengumben | Pasar Baru | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.21294%2C106.77226&destination=-6.16613%2C106.83483&travelmode=transit
+Kelapa Dua Sasak | Pasar Baru | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.20556%2C106.76952&destination=-6.16613%2C106.83483&travelmode=transit
+Kebon Jeruk | Pasar Baru | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.19431%2C106.76890&destination=-6.16613%2C106.83483&travelmode=transit
+Duri Kepa | Pasar Baru | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.18527%2C106.76844&destination=-6.16613%2C106.83483&travelmode=transit
+Kedoya Panjang | Pasar Baru | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.17450%2C106.76586&destination=-6.16613%2C106.83483&travelmode=transit
+Kedoya | Pasar Baru | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.16443%2C106.76301&destination=-6.16613%2C106.83483&travelmode=transit
+Damai | Pasar Baru | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.16613%2C106.83483&travelmode=transit
+Grogol Reformasi | Pasar Baru | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.16613%2C106.83483&travelmode=transit
+Jelambar | Pasar Baru | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.16613%2C106.83483&travelmode=transit
+Grogol | Pasar Baru | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.16613%2C106.83483&travelmode=transit
+Tanjung Duren | Pasar Baru | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.16613%2C106.83483&travelmode=transit
+Roxy | Pasar Baru | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.16613%2C106.83483&travelmode=transit
+Tomang Raya | Pasar Baru | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.16613%2C106.83483&travelmode=transit
+Tarakan | Pasar Baru | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.16613%2C106.83483&travelmode=transit
+Petojo | Pasar Baru | 10 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.16613%2C106.83483&travelmode=transit
+Pecenongan | Pasar Baru | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.16613%2C106.83483&travelmode=transit
+Juanda | Pasar Baru | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.16613%2C106.83483&travelmode=transit
+
+KE LEBAK BULUS
+
+Pondok Pinang | Lebak Bulus | 207 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.28938%2C106.77408&travelmode=transit
+Pasar Baru | Lebak Bulus | 124 | https://www.google.com/maps/dir/?api=1&origin=-6.16613%2C106.83483&destination=-6.28938%2C106.77408&travelmode=transit
+Grogol Reformasi | Lebak Bulus | 122 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.28938%2C106.77408&travelmode=transit
+Juanda | Lebak Bulus | 120 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.28938%2C106.77408&travelmode=transit
+Pecenongan | Lebak Bulus | 118 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.28938%2C106.77408&travelmode=transit
+Petojo | Lebak Bulus | 112 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.28938%2C106.77408&travelmode=transit
+Tarakan | Lebak Bulus | 111 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.28938%2C106.77408&travelmode=transit
+Tomang Raya | Lebak Bulus | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.28938%2C106.77408&travelmode=transit
+Tanjung Duren | Lebak Bulus | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.28938%2C106.77408&travelmode=transit
+Roxy | Lebak Bulus | 99 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.28938%2C106.77408&travelmode=transit
+Grogol | Lebak Bulus | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.28938%2C106.77408&travelmode=transit
+Jelambar | Lebak Bulus | 93 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.28938%2C106.77408&travelmode=transit
+Damai | Lebak Bulus | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.16334%2C106.77514&destination=-6.28938%2C106.77408&travelmode=transit
+Kedoya | Lebak Bulus | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.16443%2C106.76301&destination=-6.28938%2C106.77408&travelmode=transit
+Kedoya Panjang | Lebak Bulus | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.17450%2C106.76586&destination=-6.28938%2C106.77408&travelmode=transit
+Duri Kepa | Lebak Bulus | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.18527%2C106.76844&destination=-6.28938%2C106.77408&travelmode=transit
+Kebon Jeruk | Lebak Bulus | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.19431%2C106.76890&destination=-6.28938%2C106.77408&travelmode=transit
+Kelapa Dua Sasak | Lebak Bulus | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.20556%2C106.76952&destination=-6.28938%2C106.77408&travelmode=transit
+Pos Pengumben | Lebak Bulus | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.21294%2C106.77226&destination=-6.28938%2C106.77408&travelmode=transit
+Arteri | Lebak Bulus | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.21840%2C106.77761&destination=-6.28938%2C106.77408&travelmode=transit
+Permata Hijau | Lebak Bulus | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.22144%2C106.78325&destination=-6.28938%2C106.77408&travelmode=transit
+Simprug | Lebak Bulus | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23394%2C106.78647&destination=-6.28938%2C106.77408&travelmode=transit
+Kebayoran | Lebak Bulus | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.23839%2C106.78323&destination=-6.28938%2C106.77408&travelmode=transit
+Bungur | Lebak Bulus | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.25269%2C106.78164&destination=-6.28938%2C106.77408&travelmode=transit
+Tanah Kusir | Lebak Bulus | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.25700%2C106.78170&destination=-6.28938%2C106.77408&travelmode=transit
+Pondok Indah | Lebak Bulus | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.26722%2C106.78365&destination=-6.28938%2C106.77408&travelmode=transit
+Underpass Lebak Bulus | Lebak Bulus | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.28678%2C106.77998&destination=-6.28938%2C106.77408&travelmode=transit
+
+KE DAMAI
+
+Lebak Bulus | Damai | 95 | https://www.google.com/maps/dir/?api=1&origin=-6.28938%2C106.77408&destination=-6.16334%2C106.77514&travelmode=transit
+Pondok Pinang | Damai | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.28213%2C106.77203&destination=-6.16334%2C106.77514&travelmode=transit
+Underpass Lebak Bulus | Damai | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.28678%2C106.77998&destination=-6.16334%2C106.77514&travelmode=transit
+Pondok Indah | Damai | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.26722%2C106.78365&destination=-6.16334%2C106.77514&travelmode=transit
+Tanah Kusir | Damai | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.25700%2C106.78170&destination=-6.16334%2C106.77514&travelmode=transit
+Bungur | Damai | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.25269%2C106.78164&destination=-6.16334%2C106.77514&travelmode=transit
+Kebayoran | Damai | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.23839%2C106.78323&destination=-6.16334%2C106.77514&travelmode=transit
+Simprug | Damai | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.23394%2C106.78647&destination=-6.16334%2C106.77514&travelmode=transit
+Permata Hijau | Damai | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.22144%2C106.78325&destination=-6.16334%2C106.77514&travelmode=transit
+Arteri | Damai | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.21840%2C106.77761&destination=-6.16334%2C106.77514&travelmode=transit
+Pos Pengumben | Damai | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.21294%2C106.77226&destination=-6.16334%2C106.77514&travelmode=transit
+Pasar Baru | Damai | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.16613%2C106.83483&destination=-6.16334%2C106.77514&travelmode=transit
+Grogol Reformasi | Damai | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.16334%2C106.77514&travelmode=transit
+Kelapa Dua Sasak | Damai | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.20556%2C106.76952&destination=-6.16334%2C106.77514&travelmode=transit
+Juanda | Damai | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.16334%2C106.77514&travelmode=transit
+Pecenongan | Damai | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.16334%2C106.77514&travelmode=transit
+Kebon Jeruk | Damai | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.19431%2C106.76890&destination=-6.16334%2C106.77514&travelmode=transit
+Petojo | Damai | 25 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.16334%2C106.77514&travelmode=transit
+Tarakan | Damai | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.16334%2C106.77514&travelmode=transit
+Duri Kepa | Damai | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.18527%2C106.76844&destination=-6.16334%2C106.77514&travelmode=transit
+Tomang Raya | Damai | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.16334%2C106.77514&travelmode=transit
+Kedoya Panjang | Damai | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.17450%2C106.76586&destination=-6.16334%2C106.77514&travelmode=transit
+Tanjung Duren | Damai | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.16334%2C106.77514&travelmode=transit
+Roxy | Damai | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.16628%2C106.79676&destination=-6.16334%2C106.77514&travelmode=transit
+Kedoya | Damai | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.16443%2C106.76301&destination=-6.16334%2C106.77514&travelmode=transit
+Grogol | Damai | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.16680%2C106.78973&destination=-6.16334%2C106.77514&travelmode=transit
+Jelambar | Damai | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.16654%2C106.78651&destination=-6.16334%2C106.77514&travelmode=transit

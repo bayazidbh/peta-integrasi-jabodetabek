@@ -1,0 +1,37 @@
+BRT 7: KAMPUNG RAMBUTAN - KAMPUNG MELAYU
+========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE KAMPUNG MELAYU
+
+Kampung Rambutan | Kampung Melayu | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.30980%2C106.88210&destination=-6.22463%2C106.86688&travelmode=transit
+Tanah Merdeka | Kampung Melayu | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.30804%2C106.87391&destination=-6.22463%2C106.86688&travelmode=transit
+Flyover Raya Bogor | Kampung Melayu | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.30656%2C106.86568&destination=-6.22463%2C106.86688&travelmode=transit
+Trikora | Kampung Melayu | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.30196%2C106.86803&destination=-6.22463%2C106.86688&travelmode=transit
+Pasar Induk | Kampung Melayu | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.29422%2C106.87206&destination=-6.22463%2C106.86688&travelmode=transit
+Kramat Jati | Kampung Melayu | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.26879%2C106.86663&destination=-6.22463%2C106.86688&travelmode=transit
+Cililitan | Kampung Melayu | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Cililitan | Kampung Melayu | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Sentral | Kampung Melayu | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang | Kampung Melayu | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.22463%2C106.86688&travelmode=transit
+Cawang Baru | Kampung Melayu | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.24362%2C106.86877&destination=-6.22463%2C106.86688&travelmode=transit
+Gelanggang Remaja | Kampung Melayu | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.23545%2C106.86796&destination=-6.22463%2C106.86688&travelmode=transit
+Bidara Cina | Kampung Melayu | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22973%2C106.86723&destination=-6.22463%2C106.86688&travelmode=transit
+
+KE KAMPUNG RAMBUTAN
+
+Kampung Melayu | Kampung Rambutan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.30980%2C106.88210&travelmode=transit
+Bidara Cina | Kampung Rambutan | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.22973%2C106.86723&destination=-6.30980%2C106.88210&travelmode=transit
+Gelanggang Remaja | Kampung Rambutan | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.23545%2C106.86796&destination=-6.30980%2C106.88210&travelmode=transit
+Cawang Baru | Kampung Rambutan | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.24362%2C106.86877&destination=-6.30980%2C106.88210&travelmode=transit
+Cawang | Kampung Rambutan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.30980%2C106.88210&travelmode=transit
+Cawang Sentral | Kampung Rambutan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.30980%2C106.88210&travelmode=transit
+Cawang Cililitan | Kampung Rambutan | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.30980%2C106.88210&travelmode=transit
+Cililitan | Kampung Rambutan | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.30980%2C106.88210&travelmode=transit
+Kramat Jati | Kampung Rambutan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.26879%2C106.86663&destination=-6.30980%2C106.88210&travelmode=transit
+Pasar Induk | Kampung Rambutan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.29422%2C106.87206&destination=-6.30980%2C106.88210&travelmode=transit
+Trikora | Kampung Rambutan | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.30196%2C106.86803&destination=-6.30980%2C106.88210&travelmode=transit
+Flyover Raya Bogor | Kampung Rambutan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.30656%2C106.86568&destination=-6.30980%2C106.88210&travelmode=transit
+Tanah Merdeka | Kampung Rambutan | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.30804%2C106.87391&destination=-6.30980%2C106.88210&travelmode=transit

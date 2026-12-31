@@ -1,0 +1,68 @@
+BRT 9A: PGC - GROGOL
+====================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE CILILITAN
+
+Grogol Reformasi | Cililitan | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.26247%2C106.86637&travelmode=transit
+Tanjung Duren | Cililitan | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.26247%2C106.86637&travelmode=transit
+Kota Bambu | Cililitan | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.26247%2C106.86637&travelmode=transit
+Kemanggisan | Cililitan | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.26247%2C106.86637&travelmode=transit
+Petamburan | Cililitan | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.26247%2C106.86637&travelmode=transit
+Gerbang Pemuda | Cililitan | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.26247%2C106.86637&travelmode=transit
+Semanggi | Cililitan | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.26247%2C106.86637&travelmode=transit
+Widya Chandra Telkomsel | Cililitan | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.26247%2C106.86637&travelmode=transit
+Denpasar | Cililitan | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.26247%2C106.86637&travelmode=transit
+Simpang Kuningan | Cililitan | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.26247%2C106.86637&travelmode=transit
+Tegal Parang | Cililitan | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.26247%2C106.86637&travelmode=transit
+Pancoran | Cililitan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.26247%2C106.86637&travelmode=transit
+Pancoran Tugu | Cililitan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.26247%2C106.86637&travelmode=transit
+Tebet Eco Park | Cililitan | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.26247%2C106.86637&travelmode=transit
+Cikoko | Cililitan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.26247%2C106.86637&travelmode=transit
+Ciliwung | Cililitan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.26247%2C106.86637&travelmode=transit
+Cawang | Cililitan | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.26247%2C106.86637&travelmode=transit
+Cawang Cililitan | Cililitan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.26247%2C106.86637&travelmode=transit
+
+KE GROGOL REFORMASI
+
+Cililitan | Grogol Reformasi | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.16734%2C106.78810&travelmode=transit
+Cawang Cililitan | Grogol Reformasi | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.16734%2C106.78810&travelmode=transit
+Cawang | Grogol Reformasi | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.16734%2C106.78810&travelmode=transit
+Ciliwung | Grogol Reformasi | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.16734%2C106.78810&travelmode=transit
+Cikoko | Grogol Reformasi | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.16734%2C106.78810&travelmode=transit
+Tebet Eco Park | Grogol Reformasi | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.16734%2C106.78810&travelmode=transit
+Pancoran Tugu | Grogol Reformasi | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.16734%2C106.78810&travelmode=transit
+Pancoran | Grogol Reformasi | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.16734%2C106.78810&travelmode=transit
+Tegal Parang | Grogol Reformasi | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.16734%2C106.78810&travelmode=transit
+Simpang Kuningan | Grogol Reformasi | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.16734%2C106.78810&travelmode=transit
+Denpasar | Grogol Reformasi | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.16734%2C106.78810&travelmode=transit
+Widya Chandra Telkomsel | Grogol Reformasi | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.16734%2C106.78810&travelmode=transit
+Semanggi | Grogol Reformasi | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.16734%2C106.78810&travelmode=transit
+Gerbang Pemuda | Grogol Reformasi | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.16734%2C106.78810&travelmode=transit
+Petamburan | Grogol Reformasi | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.16734%2C106.78810&travelmode=transit
+Kemanggisan | Grogol Reformasi | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.16734%2C106.78810&travelmode=transit
+Kota Bambu | Grogol Reformasi | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.16734%2C106.78810&travelmode=transit
+Tanjung Duren | Grogol Reformasi | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.16734%2C106.78810&travelmode=transit
+
+KE KOTA BAMBU
+
+Cililitan | Kota Bambu | 69 | https://www.google.com/maps/dir/?api=1&origin=-6.26247%2C106.86637&destination=-6.18468%2C106.79682&travelmode=transit
+Cawang Cililitan | Kota Bambu | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.25771%2C106.87000&destination=-6.18468%2C106.79682&travelmode=transit
+Cawang | Kota Bambu | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.24587%2C106.87114&destination=-6.18468%2C106.79682&travelmode=transit
+Ciliwung | Kota Bambu | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.24315%2C106.86354&destination=-6.18468%2C106.79682&travelmode=transit
+Cikoko | Kota Bambu | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.85814&destination=-6.18468%2C106.79682&travelmode=transit
+Tebet Eco Park | Kota Bambu | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.24313%2C106.85209&destination=-6.18468%2C106.79682&travelmode=transit
+Pancoran Tugu | Kota Bambu | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.24314%2C106.84391&destination=-6.18468%2C106.79682&travelmode=transit
+Pancoran | Kota Bambu | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.18468%2C106.79682&travelmode=transit
+Tegal Parang | Kota Bambu | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.23897%2C106.83085&destination=-6.18468%2C106.79682&travelmode=transit
+Simpang Kuningan | Kota Bambu | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23723%2C106.82794&destination=-6.18468%2C106.79682&travelmode=transit
+Denpasar | Kota Bambu | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23321%2C106.82188&destination=-6.18468%2C106.79682&travelmode=transit
+Widya Chandra Telkomsel | Kota Bambu | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.22694%2C106.81750&destination=-6.18468%2C106.79682&travelmode=transit
+Semanggi | Kota Bambu | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.18468%2C106.79682&travelmode=transit
+Gerbang Pemuda | Kota Bambu | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.18468%2C106.79682&travelmode=transit
+Grogol Reformasi | Kota Bambu | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.16734%2C106.78810&destination=-6.18468%2C106.79682&travelmode=transit
+Petamburan | Kota Bambu | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.18468%2C106.79682&travelmode=transit
+Tanjung Duren | Kota Bambu | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.17567%2C106.79246&destination=-6.18468%2C106.79682&travelmode=transit
+Kemanggisan | Kota Bambu | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.18468%2C106.79682&travelmode=transit

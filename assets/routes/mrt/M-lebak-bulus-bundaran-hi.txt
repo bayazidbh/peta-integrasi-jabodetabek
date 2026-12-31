@@ -1,0 +1,35 @@
+MRT JAKARTA
+===========
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE LEBAK BULUS
+
+Bundaran HI | Lebak Bulus | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Dukuh Atas | Lebak Bulus | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Dukuh%20Atas%2C%20Jakarta%20Pusat&origin_place_id=ChIJl3qMuB70aS4RnNcqBB20o04&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Setiabudi | Lebak Bulus | 24 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Bendungan Hilir | Lebak Bulus | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Bendungan%20Hilir%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Istora | Lebak Bulus | 20 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Istora%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Senayan | Lebak Bulus | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Senayan%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+ASEAN | Lebak Bulus | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20ASEAN%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Blok M | Lebak Bulus | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Blok%20M%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Blok A | Lebak Bulus | 10 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Blok%20A%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Haji Nawi | Lebak Bulus | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Haji%20Nawi%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Cipete Raya | Lebak Bulus | 6 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Cipete%20Raya%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+Fatmawati | Lebak Bulus | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Fatmawati%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&travelmode=transit
+
+KE BUNDARAN HI
+
+Lebak Bulus | Bundaran HI | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Lebak%20Bulus%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Fatmawati | Bundaran HI | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Fatmawati%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Cipete Raya | Bundaran HI | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Cipete%20Raya%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Haji Nawi | Bundaran HI | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Haji%20Nawi%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Blok A | Bundaran HI | 18 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Blok%20A%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Blok M | Bundaran HI | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Blok%20M%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+ASEAN | Bundaran HI | 14 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20ASEAN%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Senayan | Bundaran HI | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Senayan%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Istora | Bundaran HI | 9 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Istora%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Bendungan Hilir | Bundaran HI | 7 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Bendungan%20Hilir%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Setiabudi | Bundaran HI | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit
+Dukuh Atas | Bundaran HI | 3 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20MRT%20Dukuh%20Atas%2C%20Jakarta%20Pusat&origin_place_id=ChIJl3qMuB70aS4RnNcqBB20o04&destination=Stasiun%20MRT%20Bundaran%20HI%2C%20Jakarta%20Pusat&travelmode=transit

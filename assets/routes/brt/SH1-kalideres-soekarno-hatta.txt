@@ -1,0 +1,102 @@
+TRANSJABODETABEK SH1: KALIDERES - SOEKARNO-HATTA
+================================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE STASIUN KA BANDARA
+
+Kalideres 1 | Stasiun KA Bandara | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.15425%2C106.70544&destination=-6.12704%2C106.65319&travelmode=transit
+Pospol Daan Mogot Baru | Stasiun KA Bandara | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.15506%2C106.71385&destination=-6.12704%2C106.65319&travelmode=transit
+Mall Daan Mogot Baru | Stasiun KA Bandara | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.15118%2C106.71483&destination=-6.12704%2C106.65319&travelmode=transit
+RSUD Kalideres | Stasiun KA Bandara | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.14586%2C106.70864&destination=-6.12704%2C106.65319&travelmode=transit
+SMAN 84 | Stasiun KA Bandara | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.14483%2C106.70458&destination=-6.12704%2C106.65319&travelmode=transit
+Simpang Jln. Peta Selatan | Stasiun KA Bandara | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.14530%2C106.70275&destination=-6.12704%2C106.65319&travelmode=transit
+Sekolah Kairos Gracia | Stasiun KA Bandara | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.14667%2C106.70157&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Citra Garden VII | Stasiun KA Bandara | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.14546%2C106.70053&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Alam Raya | Stasiun KA Bandara | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.14325%2C106.69749&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Rawa Lele | Stasiun KA Bandara | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.14107%2C106.69296&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Rawa Lele 1 | Stasiun KA Bandara | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.13723%2C106.69143&destination=-6.12704%2C106.65319&travelmode=transit
+SMPN 186 | Stasiun KA Bandara | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.13467%2C106.69124&destination=-6.12704%2C106.65319&travelmode=transit
+Sbr. Jln. Peta Barat 1 | Stasiun KA Bandara | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.12890%2C106.68721&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Husein Sastranegara 2 | Stasiun KA Bandara | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.13059%2C106.68466&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Husein Sastranegara | Stasiun KA Bandara | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.11448%2C106.68582&destination=-6.12704%2C106.65319&travelmode=transit
+Gerbang SHIA 1 | Stasiun KA Bandara | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.11570%2C106.68208&destination=-6.12704%2C106.65319&travelmode=transit
+Sbr. Sowan Wisata Belanja | Stasiun KA Bandara | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Stasiun KA Bandara | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.12704%2C106.65319&travelmode=transit
+Soewarna Foodhall 1 | Stasiun KA Bandara | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.12704%2C106.65319&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Stasiun KA Bandara | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.12704%2C106.65319&travelmode=transit
+Terminal Kargo 1 | Stasiun KA Bandara | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.12704%2C106.65319&travelmode=transit
+Terminal Kargo 2 | Stasiun KA Bandara | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.12704%2C106.65319&travelmode=transit
+Perkantoran Soekarno-Hatta | Stasiun KA Bandara | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.12562%2C106.65708&destination=-6.12704%2C106.65319&travelmode=transit
+
+KE KALIDERES 1
+
+Pospol Daan Mogot Baru | Kalideres 1 | 98 | https://www.google.com/maps/dir/?api=1&origin=-6.15506%2C106.71385&destination=-6.15425%2C106.70544&travelmode=transit
+Mall Daan Mogot Baru | Kalideres 1 | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.15118%2C106.71483&destination=-6.15425%2C106.70544&travelmode=transit
+RSUD Kalideres | Kalideres 1 | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.14586%2C106.70864&destination=-6.15425%2C106.70544&travelmode=transit
+SMAN 84 | Kalideres 1 | 89 | https://www.google.com/maps/dir/?api=1&origin=-6.14483%2C106.70458&destination=-6.15425%2C106.70544&travelmode=transit
+Sekolah Kairos Gracia | Kalideres 1 | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.14667%2C106.70157&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Citra Garden VII | Kalideres 1 | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.14546%2C106.70053&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Alam Raya | Kalideres 1 | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.14325%2C106.69749&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Rawa Lele | Kalideres 1 | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.14107%2C106.69296&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Rawa Lele 1 | Kalideres 1 | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.13723%2C106.69143&destination=-6.15425%2C106.70544&travelmode=transit
+SMPN 186 | Kalideres 1 | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.13467%2C106.69124&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Jln. Peta Barat 1 | Kalideres 1 | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.12890%2C106.68721&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Husein Sastranegara 2 | Kalideres 1 | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.13059%2C106.68466&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Husein Sastranegara | Kalideres 1 | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.11448%2C106.68582&destination=-6.15425%2C106.70544&travelmode=transit
+Gerbang SHIA 1 | Kalideres 1 | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.11570%2C106.68208&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Sowan Wisata Belanja | Kalideres 1 | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Kalideres 1 | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.15425%2C106.70544&travelmode=transit
+Soewarna Foodhall 1 | Kalideres 1 | 57 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Kalideres 1 | 55 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.15425%2C106.70544&travelmode=transit
+Terminal Kargo 1 | Kalideres 1 | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.15425%2C106.70544&travelmode=transit
+Terminal Kargo 2 | Kalideres 1 | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.15425%2C106.70544&travelmode=transit
+Perkantoran Soekarno-Hatta | Kalideres 1 | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.12562%2C106.65708&destination=-6.15425%2C106.70544&travelmode=transit
+Stasiun KA Bandara | Kalideres 1 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.12704%2C106.65319&destination=-6.15425%2C106.70544&travelmode=transit
+Imigrasi SHIA | Kalideres 1 | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.12532%2C106.65713&destination=-6.15425%2C106.70544&travelmode=transit
+Bundaran Cargo | Kalideres 1 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.12277%2C106.66227&destination=-6.15425%2C106.70544&travelmode=transit
+Simpang Rawa Bokor | Kalideres 1 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.11480%2C106.68917&destination=-6.15425%2C106.70544&travelmode=transit
+Perumahan Taman Mahkota | Kalideres 1 | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.11917%2C106.68858&destination=-6.15425%2C106.70544&travelmode=transit
+Kp. Kemandoran | Kalideres 1 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.12326%2C106.68661&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Peta Barat 1 | Kalideres 1 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.12887%2C106.68733&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. SMPN 186 | Kalideres 1 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.13468%2C106.69137&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Jln. Rawa Lele 1 | Kalideres 1 | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.13795%2C106.69174&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Peta Barat | Kalideres 1 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.13952%2C106.69166&destination=-6.15425%2C106.70544&travelmode=transit
+Masjid Jami' Almarhumah | Kalideres 1 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.14169%2C106.69441&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Jln. Alam Raya | Kalideres 1 | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.14313%2C106.69756&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Jln. Citra Garden VII | Kalideres 1 | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.14410%2C106.70083&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Peta Barat 2 | Kalideres 1 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.14451%2C106.70180&destination=-6.15425%2C106.70544&travelmode=transit
+Jln. Peta Utara | Kalideres 1 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.14457%2C106.70249&destination=-6.15425%2C106.70544&travelmode=transit
+Simpang Jln. Peta Selatan | Kalideres 1 | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.14530%2C106.70275&destination=-6.15425%2C106.70544&travelmode=transit
+SMK Jakarta 1 | Kalideres 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.14721%2C106.70267&destination=-6.15425%2C106.70544&travelmode=transit
+Ps. Hari Hari Kalideres | Kalideres 1 | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.14824%2C106.70271&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. RS Mitra Keluarga Kalideres | Kalideres 1 | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.14942%2C106.70268&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Heinz Abc Kalideres | Kalideres 1 | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.15219%2C106.70266&destination=-6.15425%2C106.70544&travelmode=transit
+Sbr. Gg. Bali III Kalideres | Kalideres 1 | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.15604%2C106.70369&destination=-6.15425%2C106.70544&travelmode=transit
+Komplek Polri Kalideres | Kalideres 1 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.15640%2C106.70490&destination=-6.15425%2C106.70544&travelmode=transit
+
+KE PERKANTORAN SOEKARNO-HATTA
+
+Kalideres 1 | Perkantoran Soekarno-Hatta | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.15425%2C106.70544&destination=-6.12562%2C106.65708&travelmode=transit
+Pospol Daan Mogot Baru | Perkantoran Soekarno-Hatta | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.15506%2C106.71385&destination=-6.12562%2C106.65708&travelmode=transit
+Mall Daan Mogot Baru | Perkantoran Soekarno-Hatta | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.15118%2C106.71483&destination=-6.12562%2C106.65708&travelmode=transit
+RSUD Kalideres | Perkantoran Soekarno-Hatta | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.14586%2C106.70864&destination=-6.12562%2C106.65708&travelmode=transit
+SMAN 84 | Perkantoran Soekarno-Hatta | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.14483%2C106.70458&destination=-6.12562%2C106.65708&travelmode=transit
+Simpang Jln. Peta Selatan | Perkantoran Soekarno-Hatta | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.14530%2C106.70275&destination=-6.12562%2C106.65708&travelmode=transit
+Sekolah Kairos Gracia | Perkantoran Soekarno-Hatta | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.14667%2C106.70157&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Citra Garden VII | Perkantoran Soekarno-Hatta | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.14546%2C106.70053&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Alam Raya | Perkantoran Soekarno-Hatta | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.14325%2C106.69749&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Rawa Lele | Perkantoran Soekarno-Hatta | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.14107%2C106.69296&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Rawa Lele 1 | Perkantoran Soekarno-Hatta | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.13723%2C106.69143&destination=-6.12562%2C106.65708&travelmode=transit
+SMPN 186 | Perkantoran Soekarno-Hatta | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.13467%2C106.69124&destination=-6.12562%2C106.65708&travelmode=transit
+Sbr. Jln. Peta Barat 1 | Perkantoran Soekarno-Hatta | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.12890%2C106.68721&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Husein Sastranegara 2 | Perkantoran Soekarno-Hatta | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.13059%2C106.68466&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Husein Sastranegara | Perkantoran Soekarno-Hatta | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.11448%2C106.68582&destination=-6.12562%2C106.65708&travelmode=transit
+Gerbang SHIA 1 | Perkantoran Soekarno-Hatta | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.11570%2C106.68208&destination=-6.12562%2C106.65708&travelmode=transit
+Sbr. Sowan Wisata Belanja | Perkantoran Soekarno-Hatta | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.12000%2C106.67561&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Cengkareng Golf Club 1 | Perkantoran Soekarno-Hatta | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.12274%2C106.67148&destination=-6.12562%2C106.65708&travelmode=transit
+Soewarna Foodhall 1 | Perkantoran Soekarno-Hatta | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.12388%2C106.66952&destination=-6.12562%2C106.65708&travelmode=transit
+Jln. Cengkareng Golf Club 3 | Perkantoran Soekarno-Hatta | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.12450%2C106.66702&destination=-6.12562%2C106.65708&travelmode=transit
+Terminal Kargo 1 | Perkantoran Soekarno-Hatta | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.12524%2C106.66494&destination=-6.12562%2C106.65708&travelmode=transit
+Terminal Kargo 2 | Perkantoran Soekarno-Hatta | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.12495%2C106.66344&destination=-6.12562%2C106.65708&travelmode=transit

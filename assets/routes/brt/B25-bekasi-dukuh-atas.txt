@@ -1,0 +1,130 @@
+TRANSJABODETABEK B25: BEKASI - DUKUH ATAS
+=========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE GALUNGGUNG
+
+Terminal Bekasi | Galunggung | 86 | https://www.google.com/maps/dir/?api=1&origin=-6.24950%2C107.01339&destination=-6.20440%2C106.82338&travelmode=transit
+GOR Betos Cut Mutia | Galunggung | 83 | https://www.google.com/maps/dir/?api=1&origin=-6.25362%2C107.00972&destination=-6.20440%2C106.82338&travelmode=transit
+Rawa Baru Cut Mutia | Galunggung | 82 | https://www.google.com/maps/dir/?api=1&origin=-6.25488%2C107.00672&destination=-6.20440%2C106.82338&travelmode=transit
+Unisma | Galunggung | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.25667%2C107.00537&destination=-6.20440%2C106.82338&travelmode=transit
+Sbr. Cut Mutia 3 | Galunggung | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.25983%2C107.00287&destination=-6.20440%2C106.82338&travelmode=transit
+Cut Mutia 5 | Galunggung | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.26177%2C106.99872&destination=-6.20440%2C106.82338&travelmode=transit
+Cut Mutia 6 | Galunggung | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.26013%2C106.99596&destination=-6.20440%2C106.82338&travelmode=transit
+Pekayon Ahmad Yani | Galunggung | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.25669%2C106.99103&destination=-6.20440%2C106.82338&travelmode=transit
+Simpang Pekayon Ahmad Yani | Galunggung | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.25558%2C106.99061&destination=-6.20440%2C106.82338&travelmode=transit
+Bekasi Barat | Galunggung | 68 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Bekasi%20Barat&origin_place_id=ChIJyfFBqHqNaS4RdRxTof2CcKk&destination=-6.20440%2C106.82338&travelmode=transit
+Mall Metropolitan | Galunggung | 66 | https://www.google.com/maps/dir/?api=1&origin=-6.24786%2C106.99215&destination=-6.20440%2C106.82338&travelmode=transit
+Jln. Villa Utama | Galunggung | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.24836%2C106.98901&destination=-6.20440%2C106.82338&travelmode=transit
+Halte Grand | Galunggung | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.24888%2C106.98595&destination=-6.20440%2C106.82338&travelmode=transit
+Jln. Chandrabaga | Galunggung | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.25105%2C106.97907&destination=-6.20440%2C106.82338&travelmode=transit
+Jembatan Chandrabaga | Galunggung | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24801%2C106.97751&destination=-6.20440%2C106.82338&travelmode=transit
+Jln. Borobudur Malabar | Galunggung | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.24979%2C106.96751&destination=-6.20440%2C106.82338&travelmode=transit
+Pedati Prumpung | Galunggung | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.20440%2C106.82338&travelmode=transit
+Stasiun Jatinegara | Galunggung | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.21558%2C106.86805&destination=-6.20440%2C106.82338&travelmode=transit
+Jatinegara | Galunggung | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.20440%2C106.82338&travelmode=transit
+Kampung Melayu | Galunggung | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.20440%2C106.82338&travelmode=transit
+Matraman Baru | Galunggung | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.20440%2C106.82338&travelmode=transit
+Plaza St. Manggarai | Galunggung | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.21023%2C106.85099&destination=-6.20440%2C106.82338&travelmode=transit
+Halte Manggarai Temporer 2 | Galunggung | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.20440%2C106.82338&travelmode=transit
+Pasar Rumput | Galunggung | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.20440%2C106.82338&travelmode=transit
+Halimun | Galunggung | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.20440%2C106.82338&travelmode=transit
+
+KE TERMINAL BEKASI
+
+GOR Betos Cut Mutia | Terminal Bekasi | 122 | https://www.google.com/maps/dir/?api=1&origin=-6.25362%2C107.00972&destination=-6.24950%2C107.01339&travelmode=transit
+Rawa Baru Cut Mutia | Terminal Bekasi | 120 | https://www.google.com/maps/dir/?api=1&origin=-6.25488%2C107.00672&destination=-6.24950%2C107.01339&travelmode=transit
+Unisma | Terminal Bekasi | 119 | https://www.google.com/maps/dir/?api=1&origin=-6.25667%2C107.00537&destination=-6.24950%2C107.01339&travelmode=transit
+Sbr. Cut Mutia 3 | Terminal Bekasi | 117 | https://www.google.com/maps/dir/?api=1&origin=-6.25983%2C107.00287&destination=-6.24950%2C107.01339&travelmode=transit
+Cut Mutia 5 | Terminal Bekasi | 114 | https://www.google.com/maps/dir/?api=1&origin=-6.26177%2C106.99872&destination=-6.24950%2C107.01339&travelmode=transit
+Cut Mutia 6 | Terminal Bekasi | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.26013%2C106.99596&destination=-6.24950%2C107.01339&travelmode=transit
+Pekayon Ahmad Yani | Terminal Bekasi | 109 | https://www.google.com/maps/dir/?api=1&origin=-6.25669%2C106.99103&destination=-6.24950%2C107.01339&travelmode=transit
+Simpang Pekayon Ahmad Yani | Terminal Bekasi | 108 | https://www.google.com/maps/dir/?api=1&origin=-6.25558%2C106.99061&destination=-6.24950%2C107.01339&travelmode=transit
+Bekasi Barat | Terminal Bekasi | 106 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Bekasi%20Barat&origin_place_id=ChIJyfFBqHqNaS4RdRxTof2CcKk&destination=-6.24950%2C107.01339&travelmode=transit
+Mall Metropolitan | Terminal Bekasi | 105 | https://www.google.com/maps/dir/?api=1&origin=-6.24786%2C106.99215&destination=-6.24950%2C107.01339&travelmode=transit
+Jln. Villa Utama | Terminal Bekasi | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.24836%2C106.98901&destination=-6.24950%2C107.01339&travelmode=transit
+Halte Grand | Terminal Bekasi | 101 | https://www.google.com/maps/dir/?api=1&origin=-6.24888%2C106.98595&destination=-6.24950%2C107.01339&travelmode=transit
+Jln. Chandrabaga | Terminal Bekasi | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.25105%2C106.97907&destination=-6.24950%2C107.01339&travelmode=transit
+Jembatan Chandrabaga | Terminal Bekasi | 94 | https://www.google.com/maps/dir/?api=1&origin=-6.24801%2C106.97751&destination=-6.24950%2C107.01339&travelmode=transit
+Plaza St. Manggarai | Terminal Bekasi | 92 | https://www.google.com/maps/dir/?api=1&origin=-6.21023%2C106.85099&destination=-6.24950%2C107.01339&travelmode=transit
+Jln. Borobudur Malabar | Terminal Bekasi | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.24979%2C106.96751&destination=-6.24950%2C107.01339&travelmode=transit
+Halte Manggarai Temporer 2 | Terminal Bekasi | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.24950%2C107.01339&travelmode=transit
+Galunggung | Terminal Bekasi | 77 | https://www.google.com/maps/dir/?api=1&origin=-6.20440%2C106.82338&destination=-6.24950%2C107.01339&travelmode=transit
+Halimun | Terminal Bekasi | 73 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.24950%2C107.01339&travelmode=transit
+Pedati Prumpung | Terminal Bekasi | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.24950%2C107.01339&travelmode=transit
+Pasar Rumput | Terminal Bekasi | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.24950%2C107.01339&travelmode=transit
+Halte Manggarai Temporer 1 | Terminal Bekasi | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.24950%2C107.01339&travelmode=transit
+Timur St. Manggarai | Terminal Bekasi | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.20976%2C106.85110&destination=-6.24950%2C107.01339&travelmode=transit
+Jatinegara | Terminal Bekasi | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.24950%2C107.01339&travelmode=transit
+Kampung Melayu | Terminal Bekasi | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.24950%2C107.01339&travelmode=transit
+Matraman Baru | Terminal Bekasi | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.24950%2C107.01339&travelmode=transit
+Stasiun Jatinegara | Terminal Bekasi | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.21558%2C106.86805&destination=-6.24950%2C107.01339&travelmode=transit
+Flyover Jatinegara | Terminal Bekasi | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.21531%2C106.87392&destination=-6.24950%2C107.01339&travelmode=transit
+Grand Kota Bintang | Terminal Bekasi | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.24943%2C106.95756&destination=-6.24950%2C107.01339&travelmode=transit
+Ruko Jakasampurna | Terminal Bekasi | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.24917%2C106.97046&destination=-6.24950%2C107.01339&travelmode=transit
+Jln. Satria Raya | Terminal Bekasi | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.24746%2C106.97731&destination=-6.24950%2C107.01339&travelmode=transit
+Rumah Sakit Kayuringin Kalimalang | Terminal Bekasi | 24 | https://www.google.com/maps/dir/?api=1&origin=-6.24813%2C106.98373&destination=-6.24950%2C107.01339&travelmode=transit
+Jln. Lele Kayuringin | Terminal Bekasi | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.24748%2C106.99011&destination=-6.24950%2C107.01339&travelmode=transit
+Mega Mall Bekasi | Terminal Bekasi | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.25029%2C106.99200&destination=-6.24950%2C107.01339&travelmode=transit
+Sbr. Simpang Pekayon Ahmad Yani | Terminal Bekasi | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.25638%2C106.99109&destination=-6.24950%2C107.01339&travelmode=transit
+Simpang Rw. Panjang Ahmad Yani | Terminal Bekasi | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.25880%2C106.99423&destination=-6.24950%2C107.01339&travelmode=transit
+Cut Mutia 4 | Terminal Bekasi | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.26074%2C106.99719&destination=-6.24950%2C107.01339&travelmode=transit
+Sbr. Cut Mutia 5 | Terminal Bekasi | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.26156%2C106.99871&destination=-6.24950%2C107.01339&travelmode=transit
+Cut Mutia 3 | Terminal Bekasi | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.25989%2C107.00252&destination=-6.24950%2C107.01339&travelmode=transit
+Sbr. Unisma | Terminal Bekasi | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.25659%2C107.00509&destination=-6.24950%2C107.01339&travelmode=transit
+Melati Cut Mutia | Terminal Bekasi | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.25431%2C107.00692&destination=-6.24950%2C107.01339&travelmode=transit
+Sbr. GOR Betos Cut Mutia | Terminal Bekasi | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.25288%2C107.01089&destination=-6.24950%2C107.01339&travelmode=transit
+
+KE STASIUN JATINEGARA
+
+Terminal Bekasi | Stasiun Jatinegara | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.24950%2C107.01339&destination=-6.21558%2C106.86805&travelmode=transit
+GOR Betos Cut Mutia | Stasiun Jatinegara | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.25362%2C107.00972&destination=-6.21558%2C106.86805&travelmode=transit
+Rawa Baru Cut Mutia | Stasiun Jatinegara | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.25488%2C107.00672&destination=-6.21558%2C106.86805&travelmode=transit
+Unisma | Stasiun Jatinegara | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.25667%2C107.00537&destination=-6.21558%2C106.86805&travelmode=transit
+Sbr. Cut Mutia 3 | Stasiun Jatinegara | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.25983%2C107.00287&destination=-6.21558%2C106.86805&travelmode=transit
+Cut Mutia 5 | Stasiun Jatinegara | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.26177%2C106.99872&destination=-6.21558%2C106.86805&travelmode=transit
+Cut Mutia 6 | Stasiun Jatinegara | 44 | https://www.google.com/maps/dir/?api=1&origin=-6.26013%2C106.99596&destination=-6.21558%2C106.86805&travelmode=transit
+Pekayon Ahmad Yani | Stasiun Jatinegara | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.25669%2C106.99103&destination=-6.21558%2C106.86805&travelmode=transit
+Simpang Pekayon Ahmad Yani | Stasiun Jatinegara | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.25558%2C106.99061&destination=-6.21558%2C106.86805&travelmode=transit
+Bekasi Barat | Stasiun Jatinegara | 38 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Bekasi%20Barat&origin_place_id=ChIJyfFBqHqNaS4RdRxTof2CcKk&destination=-6.21558%2C106.86805&travelmode=transit
+Mall Metropolitan | Stasiun Jatinegara | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.24786%2C106.99215&destination=-6.21558%2C106.86805&travelmode=transit
+Plaza St. Manggarai | Stasiun Jatinegara | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.21023%2C106.85099&destination=-6.21558%2C106.86805&travelmode=transit
+Jln. Villa Utama | Stasiun Jatinegara | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.24836%2C106.98901&destination=-6.21558%2C106.86805&travelmode=transit
+Halte Grand | Stasiun Jatinegara | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.24888%2C106.98595&destination=-6.21558%2C106.86805&travelmode=transit
+Halte Manggarai Temporer 2 | Stasiun Jatinegara | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.20938%2C106.84760&destination=-6.21558%2C106.86805&travelmode=transit
+Jln. Chandrabaga | Stasiun Jatinegara | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.25105%2C106.97907&destination=-6.21558%2C106.86805&travelmode=transit
+Jembatan Chandrabaga | Stasiun Jatinegara | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.24801%2C106.97751&destination=-6.21558%2C106.86805&travelmode=transit
+Jln. Borobudur Malabar | Stasiun Jatinegara | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.24979%2C106.96751&destination=-6.21558%2C106.86805&travelmode=transit
+Galunggung | Stasiun Jatinegara | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20440%2C106.82338&destination=-6.21558%2C106.86805&travelmode=transit
+Halimun | Stasiun Jatinegara | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.20513%2C106.83338&destination=-6.21558%2C106.86805&travelmode=transit
+Pasar Rumput | Stasiun Jatinegara | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.20711%2C106.84112&destination=-6.21558%2C106.86805&travelmode=transit
+Halte Manggarai Temporer 1 | Stasiun Jatinegara | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.20913%2C106.84716&destination=-6.21558%2C106.86805&travelmode=transit
+Jatinegara | Stasiun Jatinegara | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.21558%2C106.86805&travelmode=transit
+Timur St. Manggarai | Stasiun Jatinegara | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.20976%2C106.85110&destination=-6.21558%2C106.86805&travelmode=transit
+Kampung Melayu | Stasiun Jatinegara | 6 | https://www.google.com/maps/dir/?api=1&origin=-6.22463%2C106.86688&destination=-6.21558%2C106.86805&travelmode=transit
+Pedati Prumpung | Stasiun Jatinegara | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.21558%2C106.86805&travelmode=transit
+Matraman Baru | Stasiun Jatinegara | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.21290%2C106.86116&destination=-6.21558%2C106.86805&travelmode=transit
+
+KE KAMPUNG MELAYU
+
+Terminal Bekasi | Kampung Melayu | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.24950%2C107.01339&destination=-6.22463%2C106.86688&travelmode=transit
+GOR Betos Cut Mutia | Kampung Melayu | 59 | https://www.google.com/maps/dir/?api=1&origin=-6.25362%2C107.00972&destination=-6.22463%2C106.86688&travelmode=transit
+Rawa Baru Cut Mutia | Kampung Melayu | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.25488%2C107.00672&destination=-6.22463%2C106.86688&travelmode=transit
+Unisma | Kampung Melayu | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.25667%2C107.00537&destination=-6.22463%2C106.86688&travelmode=transit
+Sbr. Cut Mutia 3 | Kampung Melayu | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.25983%2C107.00287&destination=-6.22463%2C106.86688&travelmode=transit
+Cut Mutia 5 | Kampung Melayu | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.26177%2C106.99872&destination=-6.22463%2C106.86688&travelmode=transit
+Cut Mutia 6 | Kampung Melayu | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.26013%2C106.99596&destination=-6.22463%2C106.86688&travelmode=transit
+Pekayon Ahmad Yani | Kampung Melayu | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.25669%2C106.99103&destination=-6.22463%2C106.86688&travelmode=transit
+Simpang Pekayon Ahmad Yani | Kampung Melayu | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.25558%2C106.99061&destination=-6.22463%2C106.86688&travelmode=transit
+Bekasi Barat | Kampung Melayu | 44 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Bekasi%20Barat&origin_place_id=ChIJyfFBqHqNaS4RdRxTof2CcKk&destination=-6.22463%2C106.86688&travelmode=transit
+Mall Metropolitan | Kampung Melayu | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.24786%2C106.99215&destination=-6.22463%2C106.86688&travelmode=transit
+Jln. Villa Utama | Kampung Melayu | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.24836%2C106.98901&destination=-6.22463%2C106.86688&travelmode=transit
+Halte Grand | Kampung Melayu | 39 | https://www.google.com/maps/dir/?api=1&origin=-6.24888%2C106.98595&destination=-6.22463%2C106.86688&travelmode=transit
+Jln. Chandrabaga | Kampung Melayu | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.25105%2C106.97907&destination=-6.22463%2C106.86688&travelmode=transit
+Jembatan Chandrabaga | Kampung Melayu | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.24801%2C106.97751&destination=-6.22463%2C106.86688&travelmode=transit
+Jln. Borobudur Malabar | Kampung Melayu | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.24979%2C106.96751&destination=-6.22463%2C106.86688&travelmode=transit
+Pedati Prumpung | Kampung Melayu | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.22016%2C106.87440&destination=-6.22463%2C106.86688&travelmode=transit
+Stasiun Jatinegara | Kampung Melayu | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.21558%2C106.86805&destination=-6.22463%2C106.86688&travelmode=transit
+Jatinegara | Kampung Melayu | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.22145%2C106.86809&destination=-6.22463%2C106.86688&travelmode=transit

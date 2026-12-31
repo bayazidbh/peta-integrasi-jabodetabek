@@ -1,0 +1,17 @@
+BRT 9N: PINANG RANTI - SIMPANG CAWANG
+=====================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SIMPANG CAWANG
+
+Pinang Ranti | Simpang Cawang | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.29107%2C106.88633&destination=-6.24479%2C106.87599&travelmode=transit
+Makasar | Simpang Cawang | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.29015%2C106.88119&destination=-6.24479%2C106.87599&travelmode=transit
+Cawang Sentral | Simpang Cawang | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.24479%2C106.87599&travelmode=transit
+
+KE PINANG RANTI
+
+Simpang Cawang | Pinang Ranti | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.24479%2C106.87599&destination=-6.29107%2C106.88633&travelmode=transit
+Cawang Sentral | Pinang Ranti | 25 | https://www.google.com/maps/dir/?api=1&origin=-6.25035%2C106.87357&destination=-6.29107%2C106.88633&travelmode=transit
+Makasar | Pinang Ranti | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.29015%2C106.88119&destination=-6.29107%2C106.88633&travelmode=transit

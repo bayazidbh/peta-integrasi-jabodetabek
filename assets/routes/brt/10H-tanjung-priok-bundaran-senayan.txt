@@ -1,0 +1,59 @@
+BRT 10H: TANJUNG PRIOK - BUNDARAN SENAYAN
+=========================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE BUNDARAN SENAYAN
+
+Tanjung Priok | Bundaran Senayan | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.22787%2C106.80090&travelmode=transit
+Pademangan | Bundaran Senayan | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.22787%2C106.80090&travelmode=transit
+Gunung Sahari | Bundaran Senayan | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.22787%2C106.80090&travelmode=transit
+Jembatan Merah | Bundaran Senayan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.22787%2C106.80090&travelmode=transit
+Pasar Baru Timur | Bundaran Senayan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.22787%2C106.80090&travelmode=transit
+Juanda | Bundaran Senayan | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.22787%2C106.80090&travelmode=transit
+Pecenongan | Bundaran Senayan | 51 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.22787%2C106.80090&travelmode=transit
+Petojo | Bundaran Senayan | 45 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.22787%2C106.80090&travelmode=transit
+Tarakan | Bundaran Senayan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.22787%2C106.80090&travelmode=transit
+Tomang Raya | Bundaran Senayan | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.22787%2C106.80090&travelmode=transit
+Kota Bambu | Bundaran Senayan | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.22787%2C106.80090&travelmode=transit
+Kemanggisan | Bundaran Senayan | 27 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.22787%2C106.80090&travelmode=transit
+Petamburan | Bundaran Senayan | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.22787%2C106.80090&travelmode=transit
+Gerbang Pemuda | Bundaran Senayan | 12 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.22787%2C106.80090&travelmode=transit
+Senayan Bank Jakarta | Bundaran Senayan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.22787%2C106.80090&travelmode=transit
+
+KE TANJUNG PRIOK
+
+Bundaran Senayan | Tanjung Priok | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.10956%2C106.88210&travelmode=transit
+Senayan Bank Jakarta | Tanjung Priok | 100 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.10956%2C106.88210&travelmode=transit
+Gerbang Pemuda | Tanjung Priok | 93 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.10956%2C106.88210&travelmode=transit
+Petamburan | Tanjung Priok | 85 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.10956%2C106.88210&travelmode=transit
+Kemanggisan | Tanjung Priok | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.10956%2C106.88210&travelmode=transit
+Kota Bambu | Tanjung Priok | 75 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.10956%2C106.88210&travelmode=transit
+Tomang Raya | Tanjung Priok | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.10956%2C106.88210&travelmode=transit
+Tarakan | Tanjung Priok | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.10956%2C106.88210&travelmode=transit
+Petojo | Tanjung Priok | 60 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.10956%2C106.88210&travelmode=transit
+Pecenongan | Tanjung Priok | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.10956%2C106.88210&travelmode=transit
+Juanda | Tanjung Priok | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.10956%2C106.88210&travelmode=transit
+Pasar Baru Timur | Tanjung Priok | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.10956%2C106.88210&travelmode=transit
+Jembatan Merah | Tanjung Priok | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.10956%2C106.88210&travelmode=transit
+Gunung Sahari | Tanjung Priok | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.10956%2C106.88210&travelmode=transit
+Pademangan | Tanjung Priok | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.10956%2C106.88210&travelmode=transit
+
+KE PETAMBURAN
+
+Tanjung Priok | Petamburan | 87 | https://www.google.com/maps/dir/?api=1&origin=-6.10956%2C106.88210&destination=-6.20196%2C106.79991&travelmode=transit
+Pademangan | Petamburan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.13370%2C106.83164&destination=-6.20196%2C106.79991&travelmode=transit
+Gunung Sahari | Petamburan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.13681%2C106.83237&destination=-6.20196%2C106.79991&travelmode=transit
+Jembatan Merah | Petamburan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.14673%2C106.83427&destination=-6.20196%2C106.79991&travelmode=transit
+Pasar Baru Timur | Petamburan | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.16227%2C106.83812&destination=-6.20196%2C106.79991&travelmode=transit
+Juanda | Petamburan | 32 | https://www.google.com/maps/dir/?api=1&origin=-6.16805%2C106.83087&destination=-6.20196%2C106.79991&travelmode=transit
+Pecenongan | Petamburan | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.16770%2C106.82819&destination=-6.20196%2C106.79991&travelmode=transit
+Petojo | Petamburan | 25 | https://www.google.com/maps/dir/?api=1&origin=Halte%20Petojo&origin_place_id=ChIJ84oyl3j2aS4RRCn4YOwsxos&destination=-6.20196%2C106.79991&travelmode=transit
+Tarakan | Petamburan | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.17114%2C106.81012&destination=-6.20196%2C106.79991&travelmode=transit
+Bundaran Senayan | Petamburan | 18 | https://www.google.com/maps/dir/?api=1&origin=-6.22787%2C106.80090&destination=-6.20196%2C106.79991&travelmode=transit
+Tomang Raya | Petamburan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.17686%2C106.80036&destination=-6.20196%2C106.79991&travelmode=transit
+Senayan Bank Jakarta | Petamburan | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.20196%2C106.79991&travelmode=transit
+Kota Bambu | Petamburan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.18468%2C106.79682&destination=-6.20196%2C106.79991&travelmode=transit
+Gerbang Pemuda | Petamburan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.20196%2C106.79991&travelmode=transit
+Kemanggisan | Petamburan | 7 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.20196%2C106.79991&travelmode=transit

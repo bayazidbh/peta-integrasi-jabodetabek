@@ -1,0 +1,29 @@
+COMMUTER LINE WALAHAR
+=====================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE CIKARANG
+
+Purwakarta | Cikarang | 84 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cibungur | Cikarang | 71 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibungur%2C%20Kabupaten%20Purwakarta&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cikampek | Cikarang | 60 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikampek%2C%20Kabupaten%20Karawang&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Dawuan | Cikarang | 54 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Dawuan%2C%20Kabupaten%20Karawang&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kosambi | Cikarang | 45 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kosambi%2C%20Kabupaten%20Karawang&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Klari | Cikarang | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klari%2C%20Kabupaten%20Karawang&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Karawang | Cikarang | 23 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Karawang%2C%20Kabupaten%20Karawang&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kedunggedeh | Cikarang | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kedunggedeh%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+Lemahabang | Cikarang | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lemahabang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&travelmode=transit
+
+KE PURWAKARTA
+
+Cikarang | Purwakarta | 87 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikarang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Lemahabang | Purwakarta | 81 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Lemahabang%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Kedunggedeh | Purwakarta | 67 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kedunggedeh%2C%20Kabupaten%20Bekasi&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Karawang | Purwakarta | 56 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Karawang%2C%20Kabupaten%20Karawang&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Klari | Purwakarta | 47 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Klari%2C%20Kabupaten%20Karawang&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Kosambi | Purwakarta | 36 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Kosambi%2C%20Kabupaten%20Karawang&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Dawuan | Purwakarta | 28 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Dawuan%2C%20Kabupaten%20Karawang&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Cikampek | Purwakarta | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cikampek%2C%20Kabupaten%20Karawang&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit
+Cibungur | Purwakarta | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20Cibungur%2C%20Kabupaten%20Purwakarta&destination=Stasiun%20Purwakarta%2C%20Kabupaten%20Purwakarta&travelmode=transit

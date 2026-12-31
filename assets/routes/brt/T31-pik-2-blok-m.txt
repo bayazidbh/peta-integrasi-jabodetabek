@@ -1,0 +1,100 @@
+TRANSJABODETABEK T31: PIK 2 - BLOK M
+====================================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE SEMANGGI
+
+Shelter PIK 2 | Semanggi | 79 | https://www.google.com/maps/dir/?api=1&origin=-6.03990%2C106.69626&destination=-6.22048%2C106.81309&travelmode=transit
+Mega Kuningan PIK 2 | Semanggi | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.04616%2C106.69552&destination=-6.22048%2C106.81309&travelmode=transit
+Nice | Semanggi | 72 | https://www.google.com/maps/dir/?api=1&origin=-6.05573%2C106.68815&destination=-6.22048%2C106.81309&travelmode=transit
+San Antonio | Semanggi | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.06545%2C106.69240&destination=-6.22048%2C106.81309&travelmode=transit
+Sedayu Watertown | Semanggi | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.06829%2C106.70056&destination=-6.22048%2C106.81309&travelmode=transit
+Menara Syariah | Semanggi | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.06794%2C106.70538&destination=-6.22048%2C106.81309&travelmode=transit
+Aloha | Semanggi | 58 | https://www.google.com/maps/dir/?api=1&origin=-6.07072%2C106.71342&destination=-6.22048%2C106.81309&travelmode=transit
+Pantai Pasir Putih 1 | Semanggi | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.07502%2C106.71597&destination=-6.22048%2C106.81309&travelmode=transit
+Marketing Gallery | Semanggi | 53 | https://www.google.com/maps/dir/?api=1&origin=-6.08076%2C106.72034&destination=-6.22048%2C106.81309&travelmode=transit
+Simpang Empat 1 | Semanggi | 49 | https://www.google.com/maps/dir/?api=1&origin=-6.08666%2C106.73280&destination=-6.22048%2C106.81309&travelmode=transit
+Pantai Maju | Semanggi | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.09364%2C106.75068&destination=-6.22048%2C106.81309&travelmode=transit
+Fresh Market PIK | Semanggi | 36 | https://www.google.com/maps/dir/?api=1&origin=-6.10402%2C106.74107&destination=-6.22048%2C106.81309&travelmode=transit
+PIK Avenue | Semanggi | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.10860%2C106.73978&destination=-6.22048%2C106.81309&travelmode=transit
+Kemanggisan | Semanggi | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.22048%2C106.81309&travelmode=transit
+Petamburan | Semanggi | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.22048%2C106.81309&travelmode=transit
+Gerbang Pemuda | Semanggi | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.22048%2C106.81309&travelmode=transit
+
+KE SHELTER PIK 2
+
+Mega Kuningan PIK 2 | Shelter PIK 2 | 130 | https://www.google.com/maps/dir/?api=1&origin=-6.04616%2C106.69552&destination=-6.03990%2C106.69626&travelmode=transit
+Nice | Shelter PIK 2 | 126 | https://www.google.com/maps/dir/?api=1&origin=-6.05573%2C106.68815&destination=-6.03990%2C106.69626&travelmode=transit
+San Antonio | Shelter PIK 2 | 122 | https://www.google.com/maps/dir/?api=1&origin=-6.06545%2C106.69240&destination=-6.03990%2C106.69626&travelmode=transit
+Sedayu Watertown | Shelter PIK 2 | 118 | https://www.google.com/maps/dir/?api=1&origin=-6.06829%2C106.70056&destination=-6.03990%2C106.69626&travelmode=transit
+Menara Syariah | Shelter PIK 2 | 116 | https://www.google.com/maps/dir/?api=1&origin=-6.06794%2C106.70538&destination=-6.03990%2C106.69626&travelmode=transit
+Aloha | Shelter PIK 2 | 112 | https://www.google.com/maps/dir/?api=1&origin=-6.07072%2C106.71342&destination=-6.03990%2C106.69626&travelmode=transit
+Pantai Pasir Putih 1 | Shelter PIK 2 | 110 | https://www.google.com/maps/dir/?api=1&origin=-6.07502%2C106.71597&destination=-6.03990%2C106.69626&travelmode=transit
+Marketing Gallery | Shelter PIK 2 | 107 | https://www.google.com/maps/dir/?api=1&origin=-6.08076%2C106.72034&destination=-6.03990%2C106.69626&travelmode=transit
+Simpang Empat 1 | Shelter PIK 2 | 103 | https://www.google.com/maps/dir/?api=1&origin=-6.08666%2C106.73280&destination=-6.03990%2C106.69626&travelmode=transit
+Pantai Maju | Shelter PIK 2 | 96 | https://www.google.com/maps/dir/?api=1&origin=-6.09364%2C106.75068&destination=-6.03990%2C106.69626&travelmode=transit
+Fresh Market PIK | Shelter PIK 2 | 90 | https://www.google.com/maps/dir/?api=1&origin=-6.10402%2C106.74107&destination=-6.03990%2C106.69626&travelmode=transit
+PIK Avenue | Shelter PIK 2 | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.10860%2C106.73978&destination=-6.03990%2C106.69626&travelmode=transit
+Blok M Jalur 4 | Shelter PIK 2 | 81 | https://www.google.com/maps/dir/?api=1&origin=-6.24347%2C106.80188&destination=-6.03990%2C106.69626&travelmode=transit
+Asean | Shelter PIK 2 | 78 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.03990%2C106.69626&travelmode=transit
+Masjid Agung | Shelter PIK 2 | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.03990%2C106.69626&travelmode=transit
+Senayan Bank Jakarta | Shelter PIK 2 | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.03990%2C106.69626&travelmode=transit
+Semanggi | Shelter PIK 2 | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.03990%2C106.69626&travelmode=transit
+Gerbang Pemuda | Shelter PIK 2 | 67 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.03990%2C106.69626&travelmode=transit
+Kemanggisan | Shelter PIK 2 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.03990%2C106.69626&travelmode=transit
+Petamburan | Shelter PIK 2 | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.03990%2C106.69626&travelmode=transit
+Buddha Tzu Chi | Shelter PIK 2 | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.10800%2C106.73942&destination=-6.03990%2C106.69626&travelmode=transit
+Gold Coast | Shelter PIK 2 | 35 | https://www.google.com/maps/dir/?api=1&origin=-6.10269%2C106.74065&destination=-6.03990%2C106.69626&travelmode=transit
+Food Street | Shelter PIK 2 | 31 | https://www.google.com/maps/dir/?api=1&origin=-6.09220%2C106.74388&destination=-6.03990%2C106.69626&travelmode=transit
+Simpang Empat 2 | Shelter PIK 2 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.08768%2C106.73211&destination=-6.03990%2C106.69626&travelmode=transit
+Pantai Pasir Putih | Shelter PIK 2 | 22 | https://www.google.com/maps/dir/?api=1&origin=-6.08172%2C106.72070&destination=-6.03990%2C106.69626&travelmode=transit
+Thamrin CBD | Shelter PIK 2 | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.06815%2C106.70704&destination=-6.03990%2C106.69626&travelmode=transit
+Spring Ville | Shelter PIK 2 | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.06605%2C106.69273&destination=-6.03990%2C106.69626&travelmode=transit
+Tokyo Riverside Selatan | Shelter PIK 2 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.04197%2C106.69333&destination=-6.03990%2C106.69626&travelmode=transit
+
+KE BLOK M JALUR 4
+
+Shelter PIK 2 | Blok M Jalur 4 | 91 | https://www.google.com/maps/dir/?api=1&origin=-6.03990%2C106.69626&destination=-6.24347%2C106.80188&travelmode=transit
+Mega Kuningan PIK 2 | Blok M Jalur 4 | 88 | https://www.google.com/maps/dir/?api=1&origin=-6.04616%2C106.69552&destination=-6.24347%2C106.80188&travelmode=transit
+Nice | Blok M Jalur 4 | 84 | https://www.google.com/maps/dir/?api=1&origin=-6.05573%2C106.68815&destination=-6.24347%2C106.80188&travelmode=transit
+San Antonio | Blok M Jalur 4 | 80 | https://www.google.com/maps/dir/?api=1&origin=-6.06545%2C106.69240&destination=-6.24347%2C106.80188&travelmode=transit
+Sedayu Watertown | Blok M Jalur 4 | 76 | https://www.google.com/maps/dir/?api=1&origin=-6.06829%2C106.70056&destination=-6.24347%2C106.80188&travelmode=transit
+Menara Syariah | Blok M Jalur 4 | 74 | https://www.google.com/maps/dir/?api=1&origin=-6.06794%2C106.70538&destination=-6.24347%2C106.80188&travelmode=transit
+Aloha | Blok M Jalur 4 | 70 | https://www.google.com/maps/dir/?api=1&origin=-6.07072%2C106.71342&destination=-6.24347%2C106.80188&travelmode=transit
+Pantai Pasir Putih 1 | Blok M Jalur 4 | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.07502%2C106.71597&destination=-6.24347%2C106.80188&travelmode=transit
+Marketing Gallery | Blok M Jalur 4 | 65 | https://www.google.com/maps/dir/?api=1&origin=-6.08076%2C106.72034&destination=-6.24347%2C106.80188&travelmode=transit
+Simpang Empat 1 | Blok M Jalur 4 | 61 | https://www.google.com/maps/dir/?api=1&origin=-6.08666%2C106.73280&destination=-6.24347%2C106.80188&travelmode=transit
+Pantai Maju | Blok M Jalur 4 | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.09364%2C106.75068&destination=-6.24347%2C106.80188&travelmode=transit
+Fresh Market PIK | Blok M Jalur 4 | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.10402%2C106.74107&destination=-6.24347%2C106.80188&travelmode=transit
+PIK Avenue | Blok M Jalur 4 | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.10860%2C106.73978&destination=-6.24347%2C106.80188&travelmode=transit
+Kemanggisan | Blok M Jalur 4 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.24347%2C106.80188&travelmode=transit
+Petamburan | Blok M Jalur 4 | 20 | https://www.google.com/maps/dir/?api=1&origin=-6.20196%2C106.79991&destination=-6.24347%2C106.80188&travelmode=transit
+Gerbang Pemuda | Blok M Jalur 4 | 15 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.24347%2C106.80188&travelmode=transit
+Senayan Bank Jakarta | Blok M Jalur 4 | 10 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.24347%2C106.80188&travelmode=transit
+Masjid Agung | Blok M Jalur 4 | 4 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.24347%2C106.80188&travelmode=transit
+Kejaksaan Agung | Blok M Jalur 4 | 2 | https://www.google.com/maps/dir/?api=1&origin=-6.24046%2C106.79848&destination=-6.24347%2C106.80188&travelmode=transit
+
+KE PETAMBURAN
+
+Shelter PIK 2 | Petamburan | 71 | https://www.google.com/maps/dir/?api=1&origin=-6.03990%2C106.69626&destination=-6.20196%2C106.79991&travelmode=transit
+Mega Kuningan PIK 2 | Petamburan | 68 | https://www.google.com/maps/dir/?api=1&origin=-6.04616%2C106.69552&destination=-6.20196%2C106.79991&travelmode=transit
+Nice | Petamburan | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.05573%2C106.68815&destination=-6.20196%2C106.79991&travelmode=transit
+San Antonio | Petamburan | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.06545%2C106.69240&destination=-6.20196%2C106.79991&travelmode=transit
+Sedayu Watertown | Petamburan | 56 | https://www.google.com/maps/dir/?api=1&origin=-6.06829%2C106.70056&destination=-6.20196%2C106.79991&travelmode=transit
+Menara Syariah | Petamburan | 54 | https://www.google.com/maps/dir/?api=1&origin=-6.06794%2C106.70538&destination=-6.20196%2C106.79991&travelmode=transit
+Aloha | Petamburan | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.07072%2C106.71342&destination=-6.20196%2C106.79991&travelmode=transit
+Pantai Pasir Putih 1 | Petamburan | 48 | https://www.google.com/maps/dir/?api=1&origin=-6.07502%2C106.71597&destination=-6.20196%2C106.79991&travelmode=transit
+Marketing Gallery | Petamburan | 45 | https://www.google.com/maps/dir/?api=1&origin=-6.08076%2C106.72034&destination=-6.20196%2C106.79991&travelmode=transit
+Simpang Empat 1 | Petamburan | 41 | https://www.google.com/maps/dir/?api=1&origin=-6.08666%2C106.73280&destination=-6.20196%2C106.79991&travelmode=transit
+Pantai Maju | Petamburan | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.09364%2C106.75068&destination=-6.20196%2C106.79991&travelmode=transit
+Fresh Market PIK | Petamburan | 28 | https://www.google.com/maps/dir/?api=1&origin=-6.10402%2C106.74107&destination=-6.20196%2C106.79991&travelmode=transit
+PIK Avenue | Petamburan | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.10860%2C106.73978&destination=-6.20196%2C106.79991&travelmode=transit
+Blok M Jalur 4 | Petamburan | 19 | https://www.google.com/maps/dir/?api=1&origin=-6.24347%2C106.80188&destination=-6.20196%2C106.79991&travelmode=transit
+Asean | Petamburan | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79897&destination=-6.20196%2C106.79991&travelmode=transit
+Masjid Agung | Petamburan | 14 | https://www.google.com/maps/dir/?api=1&origin=-6.23648%2C106.79846&destination=-6.20196%2C106.79991&travelmode=transit
+Senayan Bank Jakarta | Petamburan | 9 | https://www.google.com/maps/dir/?api=1&origin=-6.22423%2C106.80577&destination=-6.20196%2C106.79991&travelmode=transit
+Semanggi | Petamburan | 8 | https://www.google.com/maps/dir/?api=1&origin=-6.22048%2C106.81309&destination=-6.20196%2C106.79991&travelmode=transit
+Gerbang Pemuda | Petamburan | 5 | https://www.google.com/maps/dir/?api=1&origin=-6.21401%2C106.80858&destination=-6.20196%2C106.79991&travelmode=transit
+Kemanggisan | Petamburan | 3 | https://www.google.com/maps/dir/?api=1&origin=-6.18988%2C106.79702&destination=-6.20196%2C106.79991&travelmode=transit

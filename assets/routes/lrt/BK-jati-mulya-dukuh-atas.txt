@@ -1,0 +1,37 @@
+LRT JABODEBEK LIN BEKASI
+========================
+
+Dari tiap stasiun ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE DUKUH ATAS
+
+Jati Mulya | Dukuh Atas | 49 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Bekasi Barat | Dukuh Atas | 44 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Bekasi%20Barat%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cikunir 2 | Dukuh Atas | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikunir%202%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cikunir 1 | Dukuh Atas | 37 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikunir%201%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Jatibening Baru | Dukuh Atas | 33 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Jatibening%20Baru%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Halim | Dukuh Atas | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Halim%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cawang | Dukuh Atas | 22 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cawang%2C%20Jakarta%20Timur&origin_place_id=ChIJCVWnhFrzaS4RjudZbXQcMvg&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Ciliwung | Dukuh Atas | 19 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciliwung%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Cikoko | Dukuh Atas | 16 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikoko%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Pancoran | Dukuh Atas | 13 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pancoran%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Kuningan | Dukuh Atas | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kuningan%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Rasuna Said | Dukuh Atas | 5 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rasuna%20Said%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+Setiabudi | Dukuh Atas | 2 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&travelmode=transit
+
+KE JATI MULYA
+
+Dukuh Atas | Jati Mulya | 49 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Dukuh%20Atas%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Setiabudi | Jati Mulya | 46 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Setiabudi%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Rasuna Said | Jati Mulya | 43 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Rasuna%20Said%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Kuningan | Jati Mulya | 40 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Kuningan%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Pancoran | Jati Mulya | 35 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Pancoran%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cikoko | Jati Mulya | 31 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikoko%2C%20Jakarta%20Selatan&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Ciliwung | Jati Mulya | 29 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Ciliwung%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cawang | Jati Mulya | 26 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cawang%2C%20Jakarta%20Timur&origin_place_id=ChIJCVWnhFrzaS4RjudZbXQcMvg&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Halim | Jati Mulya | 21 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Halim%2C%20Jakarta%20Timur&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Jatibening Baru | Jati Mulya | 15 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Jatibening%20Baru%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cikunir 1 | Jati Mulya | 11 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikunir%201%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Cikunir 2 | Jati Mulya | 8 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Cikunir%202%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit
+Bekasi Barat | Jati Mulya | 4 | https://www.google.com/maps/dir/?api=1&origin=Stasiun%20LRT%20Bekasi%20Barat%2C%20Kota%20Bekasi&destination=Stasiun%20LRT%20Jati%20Mulya%2C%20Kabupaten%20Bekasi&travelmode=transit

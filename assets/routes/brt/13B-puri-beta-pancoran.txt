@@ -1,0 +1,38 @@
+BRT 13B: PURI BETA - PANCORAN
+=============================
+
+Dari tiap halte ke ujung jalurnya, dengan transportasi umum.
+Format: asal | tujuan | menit menurut jadwal kita | tautan Google Maps
+
+KE PURI BETA 2
+
+Puri Beta 1 | Puri Beta 2 | 132 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.23053%2C106.72369&travelmode=transit
+Pancoran | Puri Beta 2 | 63 | https://www.google.com/maps/dir/?api=1&origin=-6.24161%2C106.83760&destination=-6.23053%2C106.72369&travelmode=transit
+Tegal Mampang | Puri Beta 2 | 60 | https://www.google.com/maps/dir/?api=1&origin=-6.24022%2C106.83091&destination=-6.23053%2C106.72369&travelmode=transit
+Rawa Barat | Puri Beta 2 | 52 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.23053%2C106.72369&travelmode=transit
+Pasar Santa | Puri Beta 2 | 47 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.23053%2C106.72369&travelmode=transit
+CSW 1 | Puri Beta 2 | 42 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.23053%2C106.72369&travelmode=transit
+Mayestik | Puri Beta 2 | 38 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.23053%2C106.72369&travelmode=transit
+Velbak | Puri Beta 2 | 34 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.23053%2C106.72369&travelmode=transit
+Kebayoran Lama | Puri Beta 2 | 30 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.23053%2C106.72369&travelmode=transit
+Seskoal | Puri Beta 2 | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.23053%2C106.72369&travelmode=transit
+Cipulir | Puri Beta 2 | 23 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.23053%2C106.72369&travelmode=transit
+Swadarma ParagonCorp | Puri Beta 2 | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.23053%2C106.72369&travelmode=transit
+JORR | Puri Beta 2 | 17 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.23053%2C106.72369&travelmode=transit
+Petukangan D'MASIV | Puri Beta 2 | 13 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.23053%2C106.72369&travelmode=transit
+
+KE PANCORAN
+
+Puri Beta 2 | Pancoran | 64 | https://www.google.com/maps/dir/?api=1&origin=-6.23053%2C106.72369&destination=-6.24161%2C106.83760&travelmode=transit
+Puri Beta 1 | Pancoran | 62 | https://www.google.com/maps/dir/?api=1&origin=-6.23060%2C106.72602&destination=-6.24161%2C106.83760&travelmode=transit
+Petukangan D'MASIV | Pancoran | 50 | https://www.google.com/maps/dir/?api=1&origin=-6.23645%2C106.74778&destination=-6.24161%2C106.83760&travelmode=transit
+JORR | Pancoran | 46 | https://www.google.com/maps/dir/?api=1&origin=-6.23616%2C106.75492&destination=-6.24161%2C106.83760&travelmode=transit
+Swadarma ParagonCorp | Pancoran | 43 | https://www.google.com/maps/dir/?api=1&origin=-6.23756%2C106.76066&destination=-6.24161%2C106.83760&travelmode=transit
+Cipulir | Pancoran | 40 | https://www.google.com/maps/dir/?api=1&origin=-6.23783%2C106.76541&destination=-6.24161%2C106.83760&travelmode=transit
+Seskoal | Pancoran | 37 | https://www.google.com/maps/dir/?api=1&origin=-6.23805%2C106.77121&destination=-6.24161%2C106.83760&travelmode=transit
+Kebayoran Lama | Pancoran | 33 | https://www.google.com/maps/dir/?api=1&origin=-6.23833%2C106.77752&destination=-6.24161%2C106.83760&travelmode=transit
+Velbak | Pancoran | 29 | https://www.google.com/maps/dir/?api=1&origin=-6.23942%2C106.78555&destination=-6.24161%2C106.83760&travelmode=transit
+Mayestik | Pancoran | 26 | https://www.google.com/maps/dir/?api=1&origin=-6.24193%2C106.79076&destination=-6.24161%2C106.83760&travelmode=transit
+CSW 1 | Pancoran | 21 | https://www.google.com/maps/dir/?api=1&origin=-6.23989%2C106.79842&destination=-6.24161%2C106.83760&travelmode=transit
+Pasar Santa | Pancoran | 16 | https://www.google.com/maps/dir/?api=1&origin=-6.23921%2C106.80776&destination=-6.24161%2C106.83760&travelmode=transit
+Rawa Barat | Pancoran | 11 | https://www.google.com/maps/dir/?api=1&origin=-6.23893%2C106.81624&destination=-6.24161%2C106.83760&travelmode=transit
