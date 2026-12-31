@@ -5,6 +5,8 @@ Isi tombol info (i) di peta. Untuk sekarang baru stasiun yang sudah beroperasi; 
 - `database/{moda}/{nama}.txt`: satu file per stasiun. Formatnya `Nama : isi`, dan ringkasan ada di bagian bawah. Kolom boleh dikosongkan.
 - `pictures/{moda}/`: gambar stasiun. Kolom `Gambar` berisi lokasinya di dalam folder ini, lengkap dengan kredit dan lisensinya.
 
+- `google-maps.txt`: semua stasiun dan halte dengan Google Place ID-nya, untuk tombol pin. Kalau ID-nya kosong, tombolnya mencari nama tempat itu di Google Maps. ID bisa diisi dengan `python tools/fetch_places.py` (butuh API key Google Maps Platform).
+
 Cara mengubah:
 
 1. Edit file teksnya. Atau jalankan `python tools/fetch_stops.py` untuk mengisi ringkasan dan gambar dari Wikipedia dan Wikimedia Commons.

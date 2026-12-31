@@ -1,0 +1,865 @@
+# Stasiun dan halte di Google Maps
+# moda | nama | koordinat | Google Place ID (boleh kosong)
+# Tombol pin membuka tempatnya langsung kalau Place ID ada. Kalau kosong, tombolnya mencari nama itu.
+# Isi yang kosong: python tools/fetch_places.py, lalu python tools/build_stops.py
+
+KRL | Ancol | -6.12808, 106.84513 | ChIJDTn_sCMeai4RrhC53jrW2iE
+KRL | Angke | -6.14474, 106.80076 | ChIJJ7Z-JRr2aS4RbEXJkLMZ33Q
+KRL | Batu Ceper | -6.17221, 106.66532 | ChIJW5dDsfr4aS4RX78iZfb5Lso
+KRL | Batutulis | -6.62612, 106.80972 | ChIJDSLcSPnFaS4RM_XAL3ecBNE
+KRL | Bekasi | -6.23607, 106.99884 | ChIJ0xR4NSGNaS4RvDhbPWzjBe8
+KRL | Bekasi Timur | -6.24684, 107.01809 | ChIJ_5m0BYaOaS4RJMHBRUrAi-w
+KRL | BNI City | -6.20159, 106.81972 | ChIJE15RcB70aS4RFOMlGKkaQjA
+KRL | Bogor | -6.59405, 106.79074 | ChIJhS3S-rbFaS4RTOuhzFb3AgA
+KRL | Bogor Paledang | -6.59790, 106.79073 | ChIJn4C70bnFaS4RP8s7BMkz4fM
+KRL | Bojong Gede | -6.49323, 106.79500 | ChIJ66lcTT_CaS4RsjtWJgwtX0k
+KRL | Bojong Indah | -6.16020, 106.73613 |
+KRL | Buaran | -6.21557, 106.92316 |
+KRL | Cakung | -6.21900, 106.95249 |
+KRL | Catang | -6.26567, 106.26786 |
+KRL | Cawang | -6.24255, 106.85869 |
+KRL | Cibadak | -6.88822, 106.78042 |
+KRL | Cibinong | -6.46412, 106.85250 |
+KRL | Cibitung | -6.26186, 107.08380 |
+KRL | Cibungur | -6.46780, 107.47955 |
+KRL | Cicayur | -6.32968, 106.61897 |
+KRL | Cicurug | -6.79001, 106.77982 |
+KRL | Cikampek | -6.40650, 107.45889 |
+KRL | Cikarang | -6.25531, 107.14508 |
+KRL | Cikeusal | -6.21706, 106.24460 |
+KRL | Cikini | -6.19854, 106.84123 |
+KRL | Cikoya | -6.33573, 106.41165 |
+KRL | Cilebut | -6.53072, 106.80063 |
+KRL | Cilegon | -6.01972, 106.05311 |
+KRL | Cilejit | -6.35427, 106.50964 |
+KRL | Ciomas | -6.66362, 106.81696 |
+KRL | Cisaat | -6.91407, 106.88747 |
+KRL | Cisauk | -6.32444, 106.64162 | ChIJgQjeTL3kaS4RXLXDI452ofo
+KRL | Citayam | -6.44882, 106.80235 |
+KRL | Citeras | -6.33499, 106.33266 |
+KRL | Daru | -6.33799, 106.49253 |
+KRL | Dawuan | -6.39309, 107.43329 |
+KRL | Depok | -6.40481, 106.81698 |
+KRL | Depok Baru | -6.39112, 106.82161 |
+KRL | Duren Kalibata | -6.25520, 106.85517 |
+KRL | Duri | -6.15528, 106.80122 |
+KRL | Gang Sentiong | -6.18617, 106.85085 |
+KRL | Gondangdia | -6.18590, 106.83260 |
+KRL | Grogol | -6.16210, 106.78961 |
+KRL | Jakarta Kota | -6.13780, 106.81483 |
+KRL | Jambubaru | -6.30299, 106.26045 |
+KRL | Jatake | -6.33494, 106.60660 |
+KRL | Jatinegara | -6.21499, 106.87034 |
+KRL | Jayakarta | -6.14131, 106.82312 |
+KRL | JIS | -6.12280, 106.86135 |
+KRL | Juanda | -6.16668, 106.83046 |
+KRL | Jurangmangu | -6.28858, 106.72914 |
+KRL | Kalideres | -6.16596, 106.70373 |
+KRL | Kampung Bandan | -6.13251, 106.82861 |
+KRL | Karangantu | -6.03917, 106.16200 |
+KRL | Karawang | -6.30510, 107.30024 |
+KRL | Kebayoran | -6.23723, 106.78253 |
+KRL | Kedunggedeh | -6.26994, 107.26115 |
+KRL | Kemayoran | -6.16169, 106.84146 |
+KRL | Klari | -6.34984, 107.34542 |
+KRL | Klender | -6.21337, 106.89941 |
+KRL | Klender Baru | -6.21761, 106.94019 |
+KRL | Kosambi | -6.36907, 107.37484 |
+KRL | Kramat | -6.19364, 106.85649 |
+KRL | Kranji | -6.22440, 106.97990 |
+KRL | Krenceng | -6.00984, 106.02312 |
+KRL | Lemahabang | -6.27069, 107.17963 |
+KRL | Lenteng Agung | -6.33031, 106.83468 |
+KRL | Maja | -6.33247, 106.39649 |
+KRL | Mangga Besar | -6.14980, 106.82701 |
+KRL | Manggarai | -6.21016, 106.84995 |
+KRL | Maseng | -6.70279, 106.81459 |
+KRL | Matraman | -6.21254, 106.85974 |
+KRL | Merak | -5.93020, 105.99677 |
+KRL | Metland Telagamurni | -6.25748, 107.11123 |
+KRL | Nambo | -6.46650, 106.90622 |
+KRL | Palmerah | -6.20791, 106.79721 |
+KRL | Parung Panjang | -6.34432, 106.56985 |
+KRL | Parungkuda | -6.84663, 106.76054 |
+KRL | Pasar Minggu | -6.28333, 106.84485 |
+KRL | Pasar Minggu Baru | -6.26280, 106.85180 |
+KRL | Pasar Senen | -6.17446, 106.84447 |
+KRL | Pesing | -6.16123, 106.77191 |
+KRL | Pondok Cina | -6.36905, 106.83206 |
+KRL | Pondok Jati | -6.20913, 106.86233 |
+KRL | Pondok Rajeg | -6.46069, 106.82429 |
+KRL | Pondok Ranji | -6.27668, 106.74469 |
+KRL | Poris | -6.16971, 106.68075 |
+KRL | Purwakarta | -6.55279, 107.44654 |
+KRL | Rajawali | -6.14511, 106.83681 |
+KRL | Rangkasbitung | -6.35281, 106.25171 |
+KRL | Rawa Buaya | -6.16281, 106.72277 |
+KRL | Rawa Buntu | -6.31489, 106.67616 |
+KRL | Sawah Besar | -6.16067, 106.82767 |
+KRL | Serang | -6.11229, 106.15869 |
+KRL | Serpong | -6.32019, 106.66558 |
+KRL | Soekarno-Hatta | -6.12755, 106.65182 |
+KRL | Sudimara | -6.29686, 106.71266 |
+KRL | Sudirman | -6.20242, 106.82345 |
+KRL | Sukabumi | -6.92512, 106.92959 |
+KRL | Taman Kota | -6.15863, 106.75657 |
+KRL | Tambun | -6.25862, 107.05578 |
+KRL | Tanah Abang | -6.18570, 106.81102 |
+KRL | Tanah Tinggi | -6.17518, 106.64671 |
+KRL | Tangerang | -6.17697, 106.63305 |
+KRL | Tanjung Barat | -6.30804, 106.83895 |
+KRL | Tanjung Priok | -6.11107, 106.88097 |
+KRL | Tebet | -6.22640, 106.85840 |
+KRL | Tenjo | -6.32734, 106.46165 |
+KRL | Tigaraksa | -6.32882, 106.43405 |
+KRL | Tonjong Baru | -6.03127, 106.12146 |
+KRL | Univ. Indonesia | -6.36043, 106.83177 |
+KRL | Univ. Pancasila | -6.33934, 106.83423 |
+KRL | Walantaka | -6.15549, 106.21873 |
+LRT | Bekasi Barat | -6.25297, 106.99042 |
+LRT | Boulevard Selatan | -6.16920, 106.89988 |
+LRT | Boulevard Utara | -6.15942, 106.90599 |
+LRT | Cawang | -6.24590, 106.87123 | ChIJCVWnhFrzaS4RjudZbXQcMvg
+LRT | Cikoko | -6.24352, 106.85707 |
+LRT | Cikunir 1 | -6.25662, 106.95188 |
+LRT | Cikunir 2 | -6.25468, 106.96318 |
+LRT | Ciliwung | -6.24346, 106.86397 |
+LRT | Ciracas | -6.32377, 106.88666 |
+LRT | Dukuh Atas | -6.20485, 106.82552 |
+LRT | Equestrian | -6.18355, 106.89137 |
+LRT | Halim | -6.24585, 106.88728 |
+LRT | Harjamukti | -6.37389, 106.89569 |
+LRT | Jati Mulya | -6.26409, 107.02167 |
+LRT | Jatibening Baru | -6.25774, 106.92792 |
+LRT | Kampung Rambutan | -6.30955, 106.88436 |
+LRT | Kelapa Gading | -6.15704, 106.91413 | ChIJOUCuHcuKaS4RGc2IL_gHxbs
+LRT | Kuningan | -6.22878, 106.83322 |
+LRT | Manggarai | -6.20868, 106.84567 |
+LRT | Matraman | -6.19517, 106.85989 |
+LRT | Pancoran | -6.24216, 106.83851 |
+LRT | Pramuka | -6.19203, 106.87071 |
+LRT | Proklamasi | -6.20211, 106.85025 |
+LRT | Pulomas | -6.17732, 106.89341 |
+LRT | Rasuna Said | -6.22163, 106.83227 |
+LRT | Rawamangun | -6.19319, 106.88277 |
+LRT | Setiabudi | -6.20935, 106.83021 |
+LRT | TMII | -6.29291, 106.88054 |
+LRT | Velodrome | -6.19204, 106.89117 |
+MRT | ASEAN | -6.23877, 106.79847 |
+MRT | Bendungan Hilir | -6.21506, 106.81799 |
+MRT | Blok A | -6.25578, 106.79712 |
+MRT | Blok M | -6.24442, 106.79824 |
+MRT | Bundaran HI | -6.19188, 106.82304 |
+MRT | Cipete Raya | -6.27836, 106.79730 |
+MRT | Dukuh Atas | -6.20079, 106.82275 | ChIJl3qMuB70aS4RnNcqBB20o04
+MRT | Fatmawati | -6.29243, 106.79247 |
+MRT | Haji Nawi | -6.26670, 106.79735 |
+MRT | Istora | -6.22244, 106.80866 |
+MRT | Lebak Bulus | -6.28925, 106.77494 |
+MRT | Senayan | -6.22678, 106.80252 |
+MRT | Setiabudi | -6.20905, 106.82164 |
+BRT | ACC Simatupang | -6.30448, 106.84858 |
+BRT | ACE Hardware | -6.38753, 106.82738 |
+BRT | Akses Bawah Flyover Slipi | -6.20104, 106.79941 |
+BRT | Al Mahbubiyah | -6.29187, 106.81255 |
+BRT | Aloha | -6.07072, 106.71342 |
+BRT | Ampera 1 | -6.29207, 106.81774 |
+BRT | Ampera 2 | -6.29264, 106.81563 |
+BRT | Ancol | -6.12756, 106.83039 |
+BRT | Antena II | -6.25058, 106.79161 |
+BRT | Antena III | -6.25013, 106.79176 |
+BRT | Arjuna | -6.30029, 107.15557 |
+BRT | Arteri | -6.21840, 106.77761 |
+BRT | Asean | -6.23989, 106.79897 |
+BRT | Astek | -6.29117, 106.66598 |
+BRT | Auto 2000 | -6.25922, 106.78922 |
+BRT | Baileys Lagoon City | -6.31546, 106.74677 |
+BRT | Balai Kota | -6.18050, 106.82644 |
+BRT | Balai Kota Depok 2 | -6.39497, 106.82277 |
+BRT | Bali Mester | -6.21578, 106.86637 |
+BRT | Bandar Djakarta Bekasi | -6.22708, 106.99683 |
+BRT | Bandengan | -6.13632, 106.80347 |
+BRT | Batalyon Kavaleri 1 | -6.25281, 106.65064 |
+BRT | Batalyon Kavaleri 2 | -6.25270, 106.65081 |
+BRT | Baung | -6.30204, 106.83656 |
+BRT | Bekasi Barat | -6.25005, 106.99167 | ChIJyfFBqHqNaS4RdRxTof2CcKk
+BRT | Bendungan Hilir | -6.21712, 106.81531 |
+BRT | Benteng Betawi | -6.17416, 106.65559 |
+BRT | Bermis | -6.17820, 106.89851 |
+BRT | Beverly Tower | -6.29181, 106.78636 |
+BRT | Bhayangkara 1 | -6.23695, 106.64549 |
+BRT | Bhayangkara 2 | -6.23671, 106.64559 |
+BRT | Bidara Cina | -6.22973, 106.86723 |
+BRT | Blok M | -6.24331, 106.80175 |
+BRT | Blok M Jalur 4 | -6.24347, 106.80188 |
+BRT | Blok M Jalur 6 | -6.24357, 106.80188 |
+BRT | BNN 2 | -6.24569, 106.87111 |
+BRT | Botani Square | -6.60193, 106.80634 | ChIJ7YthMYfFaS4RVk_vW_KgVQg
+BRT | Boulevard Arcade | -6.30034, 107.15268 |
+BRT | BSD City 1 | -6.29943, 106.66668 |
+BRT | BSD Plaza 1 | -6.27826, 106.66103 |
+BRT | BSD Plaza 2 | -6.28085, 106.66305 |
+BRT | BTC 1 | -6.25821, 107.02073 |
+BRT | BTC 2 | -6.25826, 107.02060 |
+BRT | Buaran | -6.21511, 106.91770 |
+BRT | Buddha Tzu Chi | -6.10800, 106.73942 |
+BRT | Bulak Kapal 3 | -6.25071, 107.02395 |
+BRT | Bulak Kapal 4 | -6.25112, 107.02366 |
+BRT | Buncit Indah | -6.27435, 106.83032 |
+BRT | Bundaran Alam Sutera 1 | -6.24411, 106.64889 |
+BRT | Bundaran Alam Sutera 2 | -6.24390, 106.64901 |
+BRT | Bundaran Cargo | -6.12277, 106.66227 |
+BRT | Bundaran HI Astra | -6.19376, 106.82304 |
+BRT | Bundaran Senayan | -6.22787, 106.80090 |
+BRT | Bundaran Senayan 1 | -6.22745, 106.80187 |
+BRT | Bundaran Senayan 2 | -6.22788, 106.80068 |
+BRT | Bungur | -6.25269, 106.78164 |
+BRT | Buperta Cibubur | -6.36961, 106.89619 |
+BRT | Cafe Walk | -6.27803, 107.04740 |
+BRT | Cawang | -6.24587, 106.87114 |
+BRT | Cawang Baru | -6.24362, 106.86877 |
+BRT | Cawang Cililitan | -6.25771, 106.87000 |
+BRT | Cawang Sentral | -6.25035, 106.87357 |
+BRT | Cawang Sentral 1 | -6.25066, 106.87375 |
+BRT | Cawang Sentral 2 | -6.24965, 106.87366 |
+BRT | CBD Ciledug | -6.22363, 106.70904 |
+BRT | Cempaka Baru | -6.17040, 106.86659 |
+BRT | Cempaka Mas | -6.16657, 106.87591 |
+BRT | Cempaka Putih | -6.17422, 106.87643 |
+BRT | Cibubur Junction | -6.36874, 106.89366 |
+BRT | Cikoko | -6.24314, 106.85814 |
+BRT | Cilandak | -6.29195, 106.81519 |
+BRT | Cilandak Tengah | -6.29203, 106.80206 |
+BRT | Cilandak Town Square | -6.29199, 106.79984 |
+BRT | Cililitan | -6.26247, 106.86637 |
+BRT | Ciliwung | -6.24315, 106.86354 |
+BRT | Cipinang | -6.21364, 106.88988 |
+BRT | Cipulir | -6.23783, 106.76541 |
+BRT | CSW 1 | -6.23989, 106.79842 |
+BRT | Cut Mutia 3 | -6.25989, 107.00252 |
+BRT | Cut Mutia 4 | -6.26074, 106.99719 |
+BRT | Cut Mutia 5 | -6.26177, 106.99872 |
+BRT | Cut Mutia 6 | -6.26013, 106.99596 |
+BRT | Cyberpark Karawaci | -6.22245, 106.61932 |
+BRT | D Mall | -6.38679, 106.82773 |
+BRT | Damai | -6.16334, 106.77514 |
+BRT | Danau Agung | -6.14687, 106.85807 |
+BRT | Danau Sunter | -6.14121, 106.85700 |
+BRT | Denpasar | -6.23321, 106.82188 |
+BRT | Depan Flyover Raya Bogor | -6.30647, 106.86609 |
+BRT | DPR MPR 1 | -6.20852, 106.80379 |
+BRT | Dukuh Atas | -6.20568, 106.82226 |
+BRT | Duren Tiga | -6.25236, 106.82698 |
+BRT | Duri Kepa | -6.18527, 106.76844 |
+BRT | Dwijaya | -6.26229, 106.78855 |
+BRT | Escala 1 | -6.22131, 106.65853 |
+BRT | Exit Tol Desari 1 | -6.39541, 106.78275 |
+BRT | Exit Tol Desari 2 | -6.39558, 106.78287 |
+BRT | Fatmawati 1 | -6.29257, 106.79743 |
+BRT | Fatmawati 2 | -6.29199, 106.79606 |
+BRT | Flavor Bliss | -6.24415, 106.65083 |
+BRT | Flyover Cipinang | -6.21464, 106.88227 |
+BRT | Flyover Jatinegara | -6.21531, 106.87392 |
+BRT | Flyover Kuningan | -6.20278, 106.82765 |
+BRT | Flyover Pondok Kopi | -6.21667, 106.93054 |
+BRT | Flyover Pramuka | -6.19891, 106.85450 |
+BRT | Flyover Raya Bogor | -6.30656, 106.86568 |
+BRT | Flyover Raya Bogor 1 | -6.30669, 106.86550 | ChIJ6YC1DHjtaS4RPiGaIcUiXlY
+BRT | Food Street | -6.09220, 106.74388 |
+BRT | Forest Park | -6.22347, 106.65462 |
+BRT | Fresh Market PIK | -6.10402, 106.74107 |
+BRT | FX Sudirman | -6.22553, 106.80370 |
+BRT | Gading Serpong 1 | -6.23073, 106.64138 |
+BRT | Gading Serpong 2 | -6.23046, 106.64147 |
+BRT | Galunggung | -6.20440, 106.82338 |
+BRT | Galur | -6.17438, 106.85486 |
+BRT | Gambir | -6.17461, 106.83040 |
+BRT | Gambir 2 | -6.17893, 106.83106 |
+BRT | Gas Alam | -6.38213, 106.86633 |
+BRT | Gedong Panjang | -6.13258, 106.80602 |
+BRT | Gelanggang Remaja | -6.23545, 106.86796 |
+BRT | Gelanggang TB Simatupang | -6.28910, 106.77909 |
+BRT | Gelora Bung Karno 1 | -6.22464, 106.80560 |
+BRT | Gelora Bung Karno 2 | -6.22413, 106.80558 |
+BRT | Gerbang Pemuda | -6.21401, 106.80858 |
+BRT | Gerbang SHIA 1 | -6.11570, 106.68208 |
+BRT | Gerbang Tol Tj. Duren | -6.17323, 106.79049 |
+BRT | Gereja St. Stefanus | -6.29189, 106.79170 |
+BRT | Gg. Ali | -6.30768, 106.87636 |
+BRT | Gg. Ampera BMW Astra | -6.29255, 106.79002 |
+BRT | Gg. Beringin | -6.38514, 106.82901 |
+BRT | Gg. H. Sara Sawangan | -6.39604, 106.77690 |
+BRT | Gg. Ikhlas | -6.33925, 106.83572 |
+BRT | Gg. Kancil I Lenteng Agung | -6.31651, 106.83774 |
+BRT | Gg. Langgar II | -6.25548, 106.79037 |
+BRT | Gg. Molen | -6.30713, 106.87629 |
+BRT | Gg. Saminten | -6.37944, 106.84923 |
+BRT | Glodok | -6.14448, 106.81548 | ChIJYWjhtwf2aS4RbWlTVujlpL8
+BRT | Gold Coast | -6.10269, 106.74065 |
+BRT | GOR Betos Cut Mutia | -6.25362, 107.00972 |
+BRT | GP Mall 1 | -6.25964, 107.01988 |
+BRT | GP Mall 2 | -6.25947, 107.01987 |
+BRT | Grand Dhika City | -6.26215, 107.01844 |
+BRT | Grand Kota Bintang | -6.24943, 106.95756 |
+BRT | Grogol | -6.16680, 106.78973 |
+BRT | Grogol Reformasi | -6.16734, 106.78810 |
+BRT | Groserindo | -6.24901, 107.01686 |
+BRT | Gunung Sahari | -6.13681, 106.83237 |
+BRT | H. Alwi | -6.30959, 106.83890 | ChIJ2wLJcO3taS4R3KHOHyqQxsw
+BRT | H. Moh Nail | -6.37939, 106.85035 |
+BRT | Halim | -6.23907, 106.87801 |
+BRT | Halimun | -6.20513, 106.83338 |
+BRT | Halte Grand | -6.24888, 106.98595 |
+BRT | Halte Manggarai Temporer 1 | -6.20913, 106.84716 |
+BRT | Halte Manggarai Temporer 2 | -6.20938, 106.84760 |
+BRT | Harmoni | -6.16271, 106.81985 |
+BRT | Hollywood Junction | -6.29299, 107.17046 |
+BRT | Hotel Melawai | -6.24586, 106.79979 |
+BRT | Hotel Olive 1 | -6.21720, 106.61882 |
+BRT | Hotel Olive 2 | -6.21659, 106.61888 |
+BRT | IKEA | -6.22057, 106.66288 |
+BRT | Imigrasi SHIA | -6.12532, 106.65713 |
+BRT | Industri Utama 1 | -6.29987, 107.15554 |
+BRT | Ir H Djuanda | -6.38186, 106.86551 |
+BRT | Islamic | -6.22852, 106.61473 |
+BRT | Istiqlal | -6.17225, 106.83093 |
+BRT | ITC Serpong 1 | -6.28602, 106.66493 |
+BRT | ITC Serpong 2 | -6.28662, 106.66563 |
+BRT | Jaga Jakarta | -6.17816, 106.84203 |
+BRT | Jagakarsa St. Lenteng Agung | -6.33240, 106.83506 |
+BRT | Jaha | -6.29243, 106.81245 |
+BRT | Jakarta International Stadium | -6.12669, 106.85587 |
+BRT | Jasa Warga | -6.38004, 106.85354 |
+BRT | Jati Barat | -6.29097, 106.82367 |
+BRT | Jati Padang | -6.28535, 106.82632 |
+BRT | Jatibening 1 | -6.25762, 106.94162 |
+BRT | Jatibening 2 | -6.25709, 106.94168 |
+BRT | Jatinegara | -6.22145, 106.86809 |
+BRT | Jatipadang Raya | -6.29399, 106.82335 |
+BRT | Jelambar | -6.16654, 106.78651 |
+BRT | Jelambar 2 | -6.16671, 106.78643 |
+BRT | Jembatan Baru | -6.15481, 106.73038 |
+BRT | Jembatan Besi | -6.15200, 106.79489 |
+BRT | Jembatan Chandrabaga | -6.24801, 106.97751 |
+BRT | Jembatan Dua | -6.14328, 106.79352 |
+BRT | Jembatan Gantung | -6.15550, 106.74947 |
+BRT | Jembatan Item | -6.13097, 106.85519 |
+BRT | Jembatan Merah | -6.14673, 106.83427 |
+BRT | Jembatan Tiga | -6.13338, 106.79270 |
+BRT | JGC Indonesia | -6.29269, 106.80242 |
+BRT | JIEXPO Kemayoran | -6.14487, 106.84867 |
+BRT | Jln. Alam Raya | -6.14325, 106.69749 |
+BRT | Jln. Ar Ridho | -6.30815, 106.86935 |
+BRT | Jln. Asmin 2 | -6.30872, 106.87205 |
+BRT | Jln. Bakti | -6.24917, 107.01577 |
+BRT | Jln. Baru 1 | -6.19698, 106.62583 |
+BRT | Jln. Baru Tanah Merdeka | -6.30782, 106.87362 |
+BRT | Jln. Borobudur Malabar | -6.24979, 106.96751 |
+BRT | Jln. Cengkareng Golf Club 1 | -6.12274, 106.67148 |
+BRT | Jln. Cengkareng Golf Club 3 | -6.12450, 106.66702 |
+BRT | Jln. Chandrabaga | -6.25105, 106.97907 |
+BRT | Jln. Citra Garden VII | -6.14546, 106.70053 |
+BRT | Jln. Gabus Raya | -6.30122, 106.83623 |
+BRT | Jln. Gelong Baru Utara | -6.17568, 106.79315 |
+BRT | Jln. H. Ahmad | -6.26257, 106.78857 |
+BRT | Jln. H. Saidi | -6.30351, 106.84433 |
+BRT | Jln. H. Zainuddin | -6.25908, 106.78936 |
+BRT | Jln. Husein Sastranegara | -6.11448, 106.68582 |
+BRT | Jln. Husein Sastranegara 2 | -6.13059, 106.68466 |
+BRT | Jln. Industri 1 | -6.20329, 106.62026 |
+BRT | Jln. Industri 2 | -6.20309, 106.62023 |
+BRT | Jln. Industri Raya 1 | -6.31086, 107.14330 |
+BRT | Jln. Industri Raya 2 | -6.31381, 107.14130 |
+BRT | Jln. Jatipadang Poncol | -6.29777, 106.83089 |
+BRT | Jln. Kaimun Jaya | -6.29254, 106.78705 |
+BRT | Jln. Kb. Nanas 1 | -6.21593, 106.63055 |
+BRT | Jln. Kb. Nanas 2 | -6.21615, 106.63049 |
+BRT | Jln. KRI Harimau | -6.25347, 106.79112 |
+BRT | Jln. Kunang Kunang 1 | -6.25666, 107.02149 |
+BRT | Jln. Kunang Kunang 2 | -6.25692, 107.02125 |
+BRT | Jln. Lele Kayuringin | -6.24748, 106.99011 |
+BRT | Jln. Makmur | -6.30788, 106.86715 |
+BRT | Jln. Mastrip | -6.30665, 106.87794 |
+BRT | Jln. Metro Kencana IV | -6.27426, 106.78254 |
+BRT | Jln. Muara 1 | -6.30406, 106.85061 |
+BRT | Jln. Mujair Raya | -6.29948, 106.83347 |
+BRT | Jln. Nangka 1 | -6.30388, 106.84724 |
+BRT | Jln. Nangka Raya | -6.30418, 106.84515 |
+BRT | Jln. Niaga Hijau 1 | -6.28451, 106.77530 |
+BRT | Jln. Pahlawan | -6.30058, 106.76211 |
+BRT | Jln. Palatehan | -6.24006, 106.80076 |
+BRT | Jln. Palem Jepang Baru | -6.21839, 106.61589 |
+BRT | Jln. Pesanggrahan | -6.30834, 106.75598 |
+BRT | Jln. Peta Barat | -6.13952, 106.69166 |
+BRT | Jln. Peta Barat 1 | -6.12887, 106.68733 |
+BRT | Jln. Peta Barat 2 | -6.14451, 106.70180 |
+BRT | Jln. Peta Utara | -6.14457, 106.70249 |
+BRT | Jln. Rawa Lele | -6.14107, 106.69296 |
+BRT | Jln. Rawa Lele 1 | -6.13723, 106.69143 |
+BRT | Jln. Raya Narogong | -6.30985, 106.98446 |
+BRT | Jln. Sandratex 1 | -6.29385, 106.76507 |
+BRT | Jln. Sandratex 2 | -6.29363, 106.76529 |
+BRT | Jln. Satria Raya | -6.24746, 106.97731 |
+BRT | Jln. Supriyadi | -6.17379, 106.65622 |
+BRT | Jln. Tiang Dua Sawangan | -6.39603, 106.77827 |
+BRT | Jln. Villa Utama | -6.24836, 106.98901 |
+BRT | Jln. Wr Supratman | -6.30566, 106.75749 |
+BRT | Joe | -6.31813, 106.83576 |
+BRT | JORR | -6.23616, 106.75492 |
+BRT | JPO Barat Pondok Indah 1 | -6.28723, 106.77936 |
+BRT | JPO Timur Pondok Indah 1 | -6.28630, 106.78034 |
+BRT | Juanda | -6.16805, 106.83087 |
+BRT | Juanda Istiqlal | -6.16815, 106.83112 |
+BRT | Kali Besar | -6.13535, 106.81143 |
+BRT | Kali Grogol | -6.15996, 106.79107 |
+BRT | Kalideres | -6.15441, 106.70549 |
+BRT | Kalideres 1 | -6.15425, 106.70544 |
+BRT | Kampung Melayu | -6.22463, 106.86688 |
+BRT | Kampung Rambutan | -6.30980, 106.88210 |
+BRT | Kampung Rambutan 1 | -6.30955, 106.88186 |
+BRT | Kampung Sumur | -6.21439, 106.91188 |
+BRT | Kampus 2 Uin | -6.30563, 106.75767 |
+BRT | Kampus IISIP | -6.32318, 106.83487 |
+BRT | Kampus Uin 1 | -6.30757, 106.75603 |
+BRT | Kampus Uin 2 | -6.30753, 106.75621 |
+BRT | Karet | -6.21243, 106.82006 |
+BRT | Karet Kuningan | -6.21669, 106.83075 |
+BRT | Kasuari | -6.29972, 107.16333 |
+BRT | Kayu Jati | -6.19327, 106.88367 |
+BRT | Kayu Putih Rawasari | -6.18747, 106.87542 |
+BRT | Kayuringin 1 | -6.24582, 106.99277 |
+BRT | Kayuringin 2 | -6.24595, 106.99247 |
+BRT | Kb. Kangkung | -6.17964, 106.64400 |
+BRT | Kb. Nanas | -6.22129, 106.63364 |
+BRT | Kebagusan Raya | -6.29631, 106.82703 |
+BRT | Kebayoran | -6.23839, 106.78323 |
+BRT | Kebayoran Lama | -6.23833, 106.77752 |
+BRT | Kebon Jeruk | -6.19431, 106.76890 |
+BRT | Kebon Nanas | -6.23166, 106.87636 |
+BRT | Kebon Sirih | -6.18384, 106.82313 |
+BRT | Kedasih | -6.30005, 107.16658 |
+BRT | Kedondong | -6.38309, 106.82952 |
+BRT | Kedoya | -6.16443, 106.76301 |
+BRT | Kedoya Panjang | -6.17450, 106.76586 |
+BRT | Kehakiman | -6.17667, 106.64456 |
+BRT | Kejaksaan Agung | -6.24046, 106.79848 |
+BRT | Kel. Gandaria Utara | -6.25704, 106.78981 |
+BRT | Kelapa Dua Sasak | -6.20556, 106.76952 |
+BRT | Kemanggisan | -6.18988, 106.79702 |
+BRT | Kemayoran | -6.15888, 106.85152 |
+BRT | Kemensos Bekasi Timur | -6.25414, 107.02237 |
+BRT | Kementan | -6.29498, 106.82448 |
+BRT | Kementan 2 | -6.29463, 106.82363 |
+BRT | Kesatrian | -6.20854, 106.85930 |
+BRT | KH Ahmad Dahlan | -6.24709, 106.79194 |
+BRT | Klender | -6.21359, 106.90309 |
+BRT | Kodamar | -6.16206, 106.88169 |
+BRT | Koja | -6.11427, 106.89312 |
+BRT | Komplek Mandiri Giant Express 1 | -6.29739, 106.76499 |
+BRT | Komplek Mandiri Giant Express 2 | -6.29757, 106.76499 |
+BRT | Komplek Pelni | -6.38002, 106.85409 |
+BRT | Komplek Pemda 1 | -6.21249, 106.61943 |
+BRT | Komplek Pemda 2 | -6.21234, 106.61938 |
+BRT | Komplek Polri Kalideres | -6.15640, 106.70490 |
+BRT | Komsen | -6.29287, 106.95943 |
+BRT | Kota | -6.13683, 106.81488 |
+BRT | Kota Ayodhya | -6.20064, 106.62827 |
+BRT | Kota Bambu | -6.18468, 106.79682 |
+BRT | Kp. Kemandoran | -6.12326, 106.68661 |
+BRT | KPP Pratama Cilandak | -6.29252, 106.80893 |
+BRT | KPPU | -6.16721, 106.82260 |
+BRT | Kramat Jati | -6.26879, 106.86663 |
+BRT | Kramat Pela | -6.24996, 106.79544 |
+BRT | Kramat Sentiong | -6.18798, 106.84596 |
+BRT | Kuningan | -6.22879, 106.83320 |
+BRT | Kuningan Madya | -6.21345, 106.83049 |
+BRT | Kwitang | -6.18108, 106.83867 |
+BRT | Landasan Pacu | -6.15217, 106.85424 |
+BRT | Lapangan Banteng | -6.16606, 106.83906 |
+BRT | Layur | -6.19353, 106.89910 |
+BRT | Lebak Bulus | -6.28938, 106.77408 |
+BRT | Lebak Bulus 1 | -6.28946, 106.77502 |
+BRT | Lenteng Agung | -6.32203, 106.83629 |
+BRT | Lenteng Agung Barat | -6.30896, 106.83803 |
+BRT | Les Belles Maisons 1 | -6.26258, 106.65378 |
+BRT | Les Belles Maisons 2 | -6.26239, 106.65391 |
+BRT | Living Plaza Cikarang | -6.29881, 107.14895 |
+BRT | Lotte Mart Serpong 1 | -6.24816, 106.64973 |
+BRT | Lotte Mart Serpong 2 | -6.24812, 106.64991 |
+BRT | LPP RRI 1 | -6.25213, 106.79130 |
+BRT | LPP RRI 2 | -6.25209, 106.79141 |
+BRT | M Bloc | -6.24144, 106.79855 |
+BRT | Makasar | -6.29015, 106.88119 |
+BRT | Mall | -6.22232, 106.65501 |
+BRT | Mall Bale Kota | -6.18131, 106.64346 |
+BRT | Mall Bellanova Sentul | -6.56590, 106.84481 |
+BRT | Mall Daan Mogot Baru | -6.15118, 106.71483 |
+BRT | Mall Metropolitan | -6.24786, 106.99215 |
+BRT | Mambo | -6.11011, 106.89239 |
+BRT | Mampang Prapatan | -6.24273, 106.82572 |
+BRT | Mangga Besar | -6.15361, 106.81771 |
+BRT | Mangga Dua | -6.13616, 106.82600 |
+BRT | Mangga Dua Raya | -6.13760, 106.81794 |
+BRT | Margaguna 1 | -6.26330, 106.78756 |
+BRT | Margaguna 2 | -6.26343, 106.78772 |
+BRT | Marketing Gallery | -6.08076, 106.72034 |
+BRT | Masjid Agung | -6.23648, 106.79846 |
+BRT | Masjid Amar Maruf 1 | -6.25523, 107.02205 |
+BRT | Masjid Amar Maruf 2 | -6.25506, 107.02206 |
+BRT | Masjid Annur Radio Dalam | -6.26067, 106.78889 |
+BRT | Masjid Ar-Raudhah | -6.29385, 106.82147 |
+BRT | Masjid Arrohmah | -6.31473, 106.83653 |
+BRT | Masjid At Taqwa | -6.24055, 106.64720 |
+BRT | Masjid Baiturrahman 1 | -6.21037, 106.61931 |
+BRT | Masjid Baiturrahman 2 | -6.20947, 106.61918 |
+BRT | Masjid Jami Al Mubarok | -6.32856, 106.83339 |
+BRT | Masjid Jami Al-Sofwa | -6.32055, 106.83585 |
+BRT | Masjid Jami' Almarhumah | -6.14169, 106.69441 |
+BRT | Matraman | -6.19998, 106.85443 |
+BRT | Matraman Baru | -6.21290, 106.86116 |
+BRT | Mayestik | -6.24193, 106.79076 |
+BRT | Mega Kuningan PIK 2 | -6.04616, 106.69552 |
+BRT | Mega Mall Bekasi | -6.25029, 106.99200 |
+BRT | Melati Cut Mutia | -6.25431, 107.00692 |
+BRT | Melati Mas Residence 1 | -6.27134, 106.65549 |
+BRT | Melati Mas Residence 2 | -6.27129, 106.65563 |
+BRT | Melawai Plaza | -6.24575, 106.80330 |
+BRT | Menara Syariah | -6.06794, 106.70538 |
+BRT | Metro Pondok Indah | -6.26597, 106.78347 |
+BRT | MH Thamrin | -6.18817, 106.82300 |
+BRT | Moch Yusuf Raya 1 | -6.37963, 106.84094 |
+BRT | Moch Yusuf Raya 2 | -6.37968, 106.84152 |
+BRT | Monumen Nasional | -6.17625, 106.82287 |
+BRT | Monumen Pancakarsa | -6.53248, 106.85365 |
+BRT | Movieland | -6.29790, 107.16816 |
+BRT | MTsN 3 Jakarta | -6.28264, 106.77188 |
+BRT | Museum Sejarah Jakarta | -6.13388, 106.81214 | ChIJe037LP8dai4RUNQ1CnZ5xtc
+BRT | Niaga Raya | -6.29918, 107.14870 |
+BRT | Nice | -6.05573, 106.68815 |
+BRT | Olivia | -6.23581, 106.65900 |
+BRT | Onyx | -6.23508, 106.65993 |
+BRT | Pademangan | -6.13370, 106.83164 |
+BRT | Pakin | -6.12795, 106.80475 |
+BRT | Pakualam | -6.23286, 106.64262 |
+BRT | Pal Putih | -6.18463, 106.84402 |
+BRT | Palem Semi 1 | -6.21881, 106.61807 |
+BRT | Palem Semi 2 | -6.22036, 106.61649 |
+BRT | Pancoran | -6.24161, 106.83760 |
+BRT | Pancoran Tugu | -6.24314, 106.84391 |
+BRT | Pantai Maju | -6.09364, 106.75068 |
+BRT | Pantai Pasir Putih | -6.08172, 106.72070 |
+BRT | Pantai Pasir Putih 1 | -6.07502, 106.71597 |
+BRT | Pasar Baru | -6.16613, 106.83483 |
+BRT | Pasar Baru Timur | -6.16227, 106.83812 |
+BRT | Pasar Cempaka Putih | -6.17232, 106.86247 |
+BRT | Pasar Enjo | -6.21487, 106.87817 |
+BRT | Pasar Genjing | -6.19444, 106.86092 |
+BRT | Pasar Induk | -6.29422, 106.87206 |
+BRT | Pasar Pulo Gadung | -6.18744, 106.90591 |
+BRT | Pasar Rumput | -6.20711, 106.84112 |
+BRT | Pasar Santa | -6.23921, 106.80776 |
+BRT | Paseban | -6.19678, 106.85102 |
+BRT | Patra Kuningan | -6.23267, 106.83208 |
+BRT | Pecenongan | -6.16770, 106.82819 |
+BRT | Pecenongan 1 | -6.16695, 106.82572 |
+BRT | Pecenongan 2 | -6.16786, 106.82750 |
+BRT | Pedati Prumpung | -6.22016, 106.87440 |
+BRT | Pedongkelan | -6.16796, 106.88246 |
+BRT | Pejambon | -6.17350, 106.83472 |
+BRT | Pejaten | -6.27841, 106.82974 |
+BRT | Pekayon Ahmad Yani | -6.25669, 106.99103 |
+BRT | Pemuda Merdeka | -6.19242, 106.90488 |
+BRT | Pemuda Pramuka | -6.19282, 106.87497 |
+BRT | Pemuda Rawamangun | -6.19350, 106.89166 |
+BRT | Pengayoman | -6.17536, 106.64801 |
+BRT | Penggilingan | -6.21414, 106.93962 |
+BRT | Penjaringan | -6.12631, 106.79201 |
+BRT | Perintis Kemerdekaan | -6.17173, 106.88870 |
+BRT | Perkantoran Soekarno-Hatta | -6.12562, 106.65708 |
+BRT | Permata Hijau | -6.22144, 106.78325 |
+BRT | Perpustakaan Riset BPK | -6.20633, 106.80270 |
+BRT | Perumahan Taman Mahkota | -6.11917, 106.68858 |
+BRT | Pesakih | -6.15482, 106.71529 |
+BRT | Pesona Khayangan | -6.38253, 106.83001 |
+BRT | Pesona Square | -6.37961, 106.84312 |
+BRT | Petamburan | -6.20196, 106.79991 |
+BRT | Petojo | -6.16998, 106.81699 | ChIJ84oyl3j2aS4RRCn4YOwsxos
+BRT | Petojo 1 | -6.17011, 106.81698 |
+BRT | Petojo 2 | -6.16983, 106.81686 | ChIJtSwPkXj2aS4RwSEQcTLGfPA
+BRT | Petukangan D'MASIV | -6.23645, 106.74778 |
+BRT | PGC | -6.26190, 106.86570 |
+BRT | Phe Tower Kebagusan | -6.29988, 106.83323 |
+BRT | PIK Avenue | -6.10860, 106.73978 |
+BRT | Pinang Ranti | -6.29107, 106.88633 |
+BRT | Pinangsia | -6.22153, 106.61673 |
+BRT | Pintu Air Juanda | -6.16786, 106.82997 |
+BRT | Pintu Tol Cijago | -6.38090, 106.86742 |
+BRT | Pintu Tol Citeureup 1 | -6.48535, 106.87203 |
+BRT | Pintu Tol Citeureup 2 | -6.48514, 106.87340 |
+BRT | Pisangan | -6.20552, 106.87379 |
+BRT | Plaza Europa | -6.22119, 106.61667 |
+BRT | Plaza Oleos | -6.29771, 106.82965 |
+BRT | Plaza St. Manggarai | -6.21023, 106.85099 |
+BRT | Pluit | -6.11579, 106.79125 |
+BRT | Pluit Selatan | -6.12524, 106.79971 |
+BRT | Plumpang | -6.12847, 106.89375 |
+BRT | Poins Square | -6.28921, 106.77718 |
+BRT | Polda Metro Jaya | -6.22109, 106.81027 |
+BRT | Polsek Ciputat 1 | -6.31037, 106.75502 |
+BRT | Polsek Ciputat 2 | -6.31046, 106.75510 |
+BRT | Poltek Bunda Kandung | -6.31205, 106.83849 |
+BRT | Pom Bensin Ciputat | -6.32131, 106.74627 |
+BRT | Pom Bensin Mulyadi | -6.25293, 107.02303 |
+BRT | Pondok Indah | -6.26722, 106.78365 |
+BRT | Pondok Indah 3 | -6.26740, 106.78375 |
+BRT | Pondok Indah Mall 1 | -6.26320, 106.78479 |
+BRT | Pondok Indah Plaza | -6.28404, 106.78033 |
+BRT | Pondok Pinang | -6.28213, 106.77203 |
+BRT | Pool BMP Ciputat | -6.33887, 106.74960 |
+BRT | Pool PPD Ciputat | -6.33123, 106.74851 |
+BRT | Pool Taksi Cawang | -6.24884, 106.87801 |
+BRT | Pos Pengumben | -6.21294, 106.77226 |
+BRT | Pospol Daan Mogot Baru | -6.15506, 106.71385 |
+BRT | Pramuka Sari | -6.19223, 106.86858 |
+BRT | Prasetya Mulya | -6.29190, 106.78922 |
+BRT | Pratama Abadi | -6.23312, 106.64256 |
+BRT | Prominence | -6.22833, 106.65676 |
+BRT | Ps. Ciputat | -6.31576, 106.74695 |
+BRT | Ps. Hari Hari Kalideres | -6.14824, 106.70271 |
+BRT | Pulo Gadung | -6.18317, 106.90891 |
+BRT | Pulo Gebang | -6.21331, 106.95327 |
+BRT | Pulo Mas | -6.17473, 106.89279 |
+BRT | Pulo Mas Bypass | -6.17699, 106.87601 |
+BRT | Pulo Nangka | -6.15458, 106.73810 |
+BRT | Puri Beta 1 | -6.23060, 106.72602 |
+BRT | Puri Beta 2 | -6.23053, 106.72369 |
+BRT | Pusdiklat Kemenag 1 | -6.31208, 106.75228 |
+BRT | Pusdiklat Kemenag 2 | -6.31221, 106.75252 |
+BRT | RA Kartini | -6.28215, 106.77315 |
+BRT | Ragunan | -6.30572, 106.81889 |
+BRT | Ranch Market Pondok Indah | -6.26305, 106.78470 |
+BRT | Rasuna Said | -6.22162, 106.83225 |
+BRT | Ratu Prabu | -6.29201, 106.80853 |
+BRT | Rawa Barat | -6.23893, 106.81624 |
+BRT | Rawa Baru Cut Mutia | -6.25488, 107.00672 |
+BRT | Rawa Buaya | -6.15389, 106.72620 |
+BRT | Rawa Selatan | -6.17392, 106.85809 |
+BRT | Rawamangun | -6.19293, 106.88034 |
+BRT | Renata | -6.22368, 106.66344 |
+BRT | Rest Area Km 13 Jakarta Merak | -6.21458, 106.68105 |
+BRT | Rest Area Km 13 Merak Jakarta | -6.21427, 106.67784 |
+BRT | Roxy | -6.16628, 106.79676 |
+BRT | RS Asshobirin 1 | -6.25863, 106.65185 |
+BRT | RS Asshobirin 2 | -6.25848, 106.65199 |
+BRT | RS Harapan Kita 1 | -6.18492, 106.79664 |
+BRT | RS Harapan Kita 2 | -6.18494, 106.79724 |
+BRT | RS Jantung Binawaluya | -6.30835, 106.87106 |
+BRT | RS Mitra Keluarga 1 | -6.24067, 106.99317 |
+BRT | RS Mitra Keluarga 2 | -6.24088, 106.99285 |
+BRT | RS Siloam | -6.29207, 106.78467 |
+BRT | RSPAD | -6.17549, 106.83674 |
+BRT | RSUD Kalideres | -6.14586, 106.70864 |
+BRT | RSUD Tarakan 2 | -6.17096, 106.81033 |
+BRT | RSUD Tarakan 3 | -6.17135, 106.80998 |
+BRT | Rukan Teuku Umar | -6.19550, 106.62391 |
+BRT | Ruko BSD Sektor 7 | -6.28103, 106.66287 |
+BRT | Ruko Jakasampurna | -6.24917, 106.97046 |
+BRT | Rumah Sakit Kayuringin Kalimalang | -6.24813, 106.98373 |
+BRT | Salemba | -6.19337, 106.84891 |
+BRT | Samsat BSD | -6.29101, 106.66580 |
+BRT | San Antonio | -6.06545, 106.69240 |
+BRT | Sawah Besar | -6.15740, 106.81858 |
+BRT | Sbr. Cut Mutia 3 | -6.25983, 107.00287 |
+BRT | Sbr. Cut Mutia 5 | -6.26156, 106.99871 |
+BRT | Sbr. DPR MPR 1 | -6.20812, 106.80420 |
+BRT | Sbr. Duta Merlin | -6.16849, 106.82011 |
+BRT | Sbr. Gg. Bali III Kalideres | -6.15604, 106.70369 |
+BRT | Sbr. Gg. Saminten | -6.37927, 106.84919 |
+BRT | Sbr. GOR Betos Cut Mutia | -6.25288, 107.01089 |
+BRT | Sbr. Heinz Abc Kalideres | -6.15219, 106.70266 |
+BRT | Sbr. Jln. Alam Raya | -6.14313, 106.69756 |
+BRT | Sbr. Jln. Citra Garden VII | -6.14410, 106.70083 |
+BRT | Sbr. Jln. Metro Kencana IV | -6.27411, 106.78237 |
+BRT | Sbr. Jln. Peta Barat 1 | -6.12890, 106.68721 |
+BRT | Sbr. Jln. Rawa Lele 1 | -6.13795, 106.69174 |
+BRT | Sbr. Marketing Office Vida | -6.32338, 106.98506 |
+BRT | Sbr. Pesona Square | -6.37968, 106.84426 |
+BRT | Sbr. Pondok Indah Plaza | -6.28406, 106.78012 |
+BRT | Sbr. Ps. Blok A | -6.24829, 106.79779 |
+BRT | Sbr. RS Mitra Keluarga Kalideres | -6.14942, 106.70268 |
+BRT | Sbr. Simpang Pekayon Ahmad Yani | -6.25638, 106.99109 |
+BRT | Sbr. SMAN 38 | -6.33583, 106.83481 |
+BRT | Sbr. SMPN 186 | -6.13468, 106.69137 |
+BRT | Sbr. Sowan Wisata Belanja | -6.12000, 106.67561 |
+BRT | Sbr. Term. Kampung Rambutan | -6.30607, 106.88003 |
+BRT | Sbr. Unisma | -6.25659, 107.00509 |
+BRT | SD Santa Maria Gambir | -6.16701, 106.82442 |
+BRT | SDN Cikokol | -6.20052, 106.62807 |
+BRT | SDN Pondok Jagung 1 | -6.25626, 106.65132 |
+BRT | SDN Pondok Jagung 2 | -6.25613, 106.65144 |
+BRT | SDN Sukasari Enam 1 | -6.18978, 106.64190 |
+BRT | SDN Sukasari Enam 2 | -6.18931, 106.64182 |
+BRT | Sedayu Watertown | -6.06829, 106.70056 |
+BRT | Sekolah Ibu Pertiwi | -6.19427, 106.79763 |
+BRT | Sekolah Kairos Gracia | -6.14667, 106.70157 |
+BRT | Selapa Polri | -6.28649, 106.77119 |
+BRT | Semanggi | -6.22048, 106.81309 |
+BRT | Senayan Bank Jakarta | -6.22423, 106.80577 |
+BRT | Senen Raya | -6.17625, 106.84023 |
+BRT | Senen TOYOTA Rangga | -6.17821, 106.84250 |
+BRT | Sentul | -6.53185, 106.85174 |
+BRT | Serpong BSD | -6.29911, 106.66566 |
+BRT | Seskoal | -6.23805, 106.77121 |
+BRT | Setiabudi Integritas | -6.20918, 106.83024 |
+BRT | Shelter PIK 2 | -6.03990, 106.69626 |
+BRT | Simpang Buaran | -6.21597, 106.92440 |
+BRT | Simpang Cawang | -6.24479, 106.87599 |
+BRT | Simpang Cempaka | -6.16589, 106.87920 |
+BRT | Simpang Cipendawa 1 | -6.29841, 106.98418 |
+BRT | Simpang Cipendawa 2 | -6.29816, 106.98422 |
+BRT | Simpang Dinkes | -6.17038, 106.81543 |
+BRT | Simpang Empat 1 | -6.08666, 106.73280 |
+BRT | Simpang Empat 2 | -6.08768, 106.73211 |
+BRT | Simpang Jln. Peta Selatan | -6.14530, 106.70275 |
+BRT | Simpang Kuningan | -6.23723, 106.82794 |
+BRT | Simpang Parung Bingung 1 | -6.39485, 106.77335 |
+BRT | Simpang Parung Bingung 2 | -6.39490, 106.77322 |
+BRT | Simpang Pekayon Ahmad Yani | -6.25558, 106.99061 |
+BRT | Simpang Pramuka | -6.19219, 106.87401 |
+BRT | Simpang Pramuka 1 | -6.19182, 106.87328 |
+BRT | Simpang Pramuka 2 | -6.19246, 106.87455 |
+BRT | Simpang Ragunan Ar-Raudhah | -6.29465, 106.82214 |
+BRT | Simpang Rawa Bokor | -6.11480, 106.68917 |
+BRT | Simpang Rw. Panjang Ahmad Yani | -6.25880, 106.99423 |
+BRT | Simpang Sentul | -6.53129, 106.85176 |
+BRT | Simprug | -6.23394, 106.78647 |
+BRT | Sinarmas Land | -6.27800, 106.66120 |
+BRT | Situ Gintung 2 | -6.30163, 106.76139 |
+BRT | Slipi Kemanggisan 1 | -6.19027, 106.79685 |
+BRT | Slipi Kemanggisan 2 | -6.19027, 106.79741 |
+BRT | Slipi Petamburan 2 | -6.20118, 106.79980 |
+BRT | Slipi Petamburan 3 | -6.20098, 106.79912 |
+BRT | SMAN 109 | -6.34469, 106.83351 |
+BRT | SMAN 38 | -6.33620, 106.83579 |
+BRT | SMAN 84 | -6.14483, 106.70458 |
+BRT | SMK Darussalam | -6.31995, 106.74598 |
+BRT | SMK Jakarta 1 | -6.14721, 106.70267 |
+BRT | SMPN 186 | -6.13467, 106.69124 |
+BRT | SMPN 188 | -6.30729, 106.87793 |
+BRT | SMPN 240 | -6.26076, 106.78895 |
+BRT | Soewarna Foodhall 1 | -6.12388, 106.66952 |
+BRT | SPBU Jln. Guru | -6.31816, 106.83745 |
+BRT | Sports Center | -6.23956, 106.65787 |
+BRT | Spring Ville | -6.06605, 106.69273 |
+BRT | St. Lenteng Agung 1 | -6.33088, 106.83542 |
+BRT | St. Lenteng Agung 2 | -6.33134, 106.83467 |
+BRT | St. MRT Blok M 1 | -6.24516, 106.79826 |
+BRT | St. MRT Fatmawati | -6.29253, 106.79435 |
+BRT | St. MRT Lebak Bulus | -6.28942, 106.77436 |
+BRT | St. Tanah Tinggi 1 | -6.17560, 106.64650 |
+BRT | St. Tanah Tinggi 2 | -6.17546, 106.64576 |
+BRT | St. Tj. Barat 1 | -6.30680, 106.83962 |
+BRT | St. Tj. Barat 2 | -6.30768, 106.83860 |
+BRT | Stasiun Jatinegara | -6.21558, 106.86805 |
+BRT | Stasiun KA Bandara | -6.12704, 106.65319 |
+BRT | Stasiun Klender | -6.21352, 106.89865 |
+BRT | STIAMI 1 | -6.37739, 106.83318 |
+BRT | STIAMI 2 | -6.37737, 106.83281 |
+BRT | STM Mandiri | -6.38928, 106.82612 |
+BRT | STMIK Jakarta | -6.25716, 106.78985 |
+BRT | STT NF | -6.35278, 106.83241 |
+BRT | Summarecon Bekasi | -6.22557, 107.00281 |
+BRT | Summitmas | -6.22583, 106.80402 |
+BRT | Sumur Batu | -6.16867, 106.87027 |
+BRT | Sumur Bor | -6.15304, 106.71930 |
+BRT | Sunter Boulevard Barat | -6.14964, 106.88898 |
+BRT | Sunter Karya | -6.13762, 106.87080 |
+BRT | Sunter Kelapa Gading | -6.14293, 106.89082 |
+BRT | Sunter Utara | -6.13977, 106.85921 |
+BRT | Superindo Bulak Kapal 1 | -6.24914, 107.02344 |
+BRT | Superindo Bulak Kapal 2 | -6.24949, 107.02384 |
+BRT | Supriyadi | -6.30900, 106.87046 |
+BRT | Sutera Niaga 2 | -6.24049, 106.64740 |
+BRT | Sutera Utama | -6.24360, 106.65363 |
+BRT | Swadarma ParagonCorp | -6.23756, 106.76066 |
+BRT | Swadaya Slipi | -6.19677, 106.79805 |
+BRT | Syibi | -6.35035, 106.83272 |
+BRT | Taman Anggrek | -6.17624, 106.79281 |
+BRT | Taman Ayodya | -6.24569, 106.79467 |
+BRT | Taman Kota | -6.15716, 106.75790 |
+BRT | Taman Lenteng Agung | -6.32296, 106.83569 |
+BRT | Taman Margahayu 1 | -6.24814, 107.02075 |
+BRT | Taman Margahayu 2 | -6.24846, 107.02153 |
+BRT | Taman Martha Tiahahu | -6.24289, 106.79838 |
+BRT | Taman Royal | -6.17337, 106.66059 |
+BRT | Taman Sari | -6.14930, 106.81669 |
+BRT | Tanah Kusir | -6.25700, 106.78170 |
+BRT | Tanah Merdeka | -6.30804, 106.87391 |
+BRT | Tanah Merdeka 1 | -6.30813, 106.87454 |
+BRT | Tanah Tinggi | -6.17136, 106.85219 |
+BRT | Tangerang City 2 | -6.19454, 106.63475 |
+BRT | Tangerang City Mall 1 | -6.19419, 106.63605 |
+BRT | Tanjung Duren | -6.17567, 106.79246 |
+BRT | Tanjung Priok | -6.10956, 106.88210 |
+BRT | Tarakan | -6.17114, 106.81012 |
+BRT | Tebet Eco Park | -6.24313, 106.85209 |
+BRT | Tegal Mampang | -6.24022, 106.83091 |
+BRT | Tegal Parang | -6.23897, 106.83085 |
+BRT | Tegalan | -6.20310, 106.85715 |
+BRT | Telkomsel Jln. Nangka | -6.30425, 106.84593 |
+BRT | Teraskota | -6.29526, 106.66658 |
+BRT | Term. Depok | -6.39164, 106.82466 |
+BRT | Term. Depok Baru | -6.39107, 106.82251 |
+BRT | Term. Kampung Rambutan 3 | -6.30979, 106.88309 |
+BRT | Term. Poris Plawad | -6.17286, 106.66501 |
+BRT | Term. Sawangan | -6.40289, 106.77174 |
+BRT | Terminal Bekasi | -6.24950, 107.01339 |
+BRT | Terminal Kargo 1 | -6.12524, 106.66494 |
+BRT | Terminal Kargo 2 | -6.12495, 106.66344 |
+BRT | Thamrin CBD | -6.06815, 106.70704 |
+BRT | Timur St. Manggarai | -6.20976, 106.85110 |
+BRT | TIP TOP Ciputat | -6.33197, 106.74876 |
+BRT | Tj. Mas Raya | -6.30843, 106.83910 |
+BRT | Tokyo Riverside Selatan | -6.04197, 106.69333 |
+BRT | Tol Barat 2 | -6.25005, 106.99167 |
+BRT | Tol Bekasi Timur 2 | -6.26170, 107.01832 |
+BRT | Tol Kb. Jeruk 1 | -6.19020, 106.76759 |
+BRT | Tol Kb. Jeruk 2 | -6.18984, 106.76681 |
+BRT | Tomang Mandala 1 | -6.17700, 106.80006 |
+BRT | Tomang Raya | -6.17686, 106.80036 |
+BRT | Tomang Raya 2 | -6.17695, 106.80049 |
+BRT | Tosari | -6.19683, 106.82311 |
+BRT | Transmart MH Thamrin 1 | -6.20755, 106.62831 |
+BRT | Transmart MH Thamrin 2 | -6.20770, 106.62807 |
+BRT | Trikora | -6.30196, 106.86803 |
+BRT | UKRIDA | -6.17237, 106.78870 |
+BRT | UMJ 1 | -6.29606, 106.76544 |
+BRT | UMJ 2 | -6.29570, 106.76554 |
+BRT | Underpass Kuningan | -6.23475, 106.82904 |
+BRT | Underpass Lebak Bulus | -6.28678, 106.77998 |
+BRT | Unisma | -6.25667, 107.00537 |
+BRT | Univ. Indonesia | -6.35336, 106.83186 |
+BRT | Univ. Tarumanegara | -6.16976, 106.78866 |
+BRT | Univ. Tarumanegara 2 | -6.16975, 106.78770 |
+BRT | Univ. Trisakti | -6.16866, 106.78850 |
+BRT | Universitas Pancasila | -6.33937, 106.83396 |
+BRT | Universitas Pancasila 2 | -6.34218, 106.83335 |
+BRT | Utan Kayu | -6.19271, 106.86457 |
+BRT | Utan Kayu Rawamangun | -6.19754, 106.87403 |
+BRT | Velbak | -6.23942, 106.78555 |
+BRT | Velodrome | -6.19346, 106.88830 |
+BRT | Victoria Park 1 | -6.20163, 106.62053 |
+BRT | Victoria Park 2 | -6.19768, 106.62187 |
+BRT | Walikota Jakarta Timur | -6.21253, 106.94536 |
+BRT | Walikota Jakarta Utara | -6.11886, 106.89328 |
+BRT | Warung Buncit | -6.25697, 106.82810 |
+BRT | Warung Jati | -6.26236, 106.82977 |
+BRT | Warung Mangga 1 | -6.22590, 106.63778 |
+BRT | Warung Mangga 2 | -6.22573, 106.63785 |
+BRT | Widya Chandra Telkomsel | -6.22694, 106.81750 |
+BRT | Wijaya Kusuma | -6.33301, 106.83567 |
+BRT | Wisma BCA | -6.29529, 106.66633 |
+BRT | WTC Matahari 1 | -6.26681, 106.65449 |
+BRT | WTC Matahari 2 | -6.26672, 106.65469 |
+BRT | Yado I | -6.25375, 106.79098 |
+BRT | Yado III | -6.25528, 106.79037 |
